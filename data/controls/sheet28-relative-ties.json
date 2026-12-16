@@ -1,0 +1,630 @@
+{
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "source": "Manual picks from original 1901 scans at reduced display resolution; feature identity requires further verification.",
+  "observations": [
+    {
+      "feature": "9th / Scott pipe",
+      "status": "approximate, unverified",
+      "role": "fit",
+      "a": {
+        "sheet": 25,
+        "part": null,
+        "uv": [
+          0.9546247818499127,
+          0.5751488095238095
+        ],
+        "picked_pixel": [
+          1094,
+          773
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 28,
+        "part": null,
+        "uv": [
+          0.25392670157068065,
+          0.9315476190476191
+        ],
+        "picked_pixel": [
+          92,
+          291
+        ],
+        "display_size": [
+          1344,
+          1146
+        ],
+        "display_rotated_clockwise": true
+      }
+    },
+    {
+      "feature": "9th / Pleasant pipe",
+      "status": "approximate, unverified",
+      "role": "fit",
+      "a": {
+        "sheet": 25,
+        "part": null,
+        "uv": [
+          0.9546247818499127,
+          0.9241071428571429
+        ],
+        "picked_pixel": [
+          1094,
+          1242
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 28,
+        "part": null,
+        "uv": [
+          0.6553228621291448,
+          0.9315476190476191
+        ],
+        "picked_pixel": [
+          92,
+          751
+        ],
+        "display_size": [
+          1344,
+          1146
+        ],
+        "display_rotated_clockwise": true
+      }
+    },
+    {
+      "feature": "9th / Pleasant SW corner",
+      "status": "approximate, unverified",
+      "role": "fit",
+      "a": {
+        "sheet": 26,
+        "part": "a",
+        "uv": [
+          0.943717277486911,
+          0.49776785714285715
+        ],
+        "picked_pixel": [
+          1081.5,
+          669
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 28,
+        "part": null,
+        "uv": [
+          0.6727748691099477,
+          0.9527529761904762
+        ],
+        "picked_pixel": [
+          63.5,
+          771
+        ],
+        "display_size": [
+          1344,
+          1146
+        ],
+        "display_rotated_clockwise": true
+      }
+    },
+    {
+      "feature": "9th / High NW corner",
+      "status": "approximate, unverified",
+      "role": "fit",
+      "a": {
+        "sheet": 26,
+        "part": "a",
+        "uv": [
+          0.9424083769633508,
+          0.7594494047619048
+        ],
+        "picked_pixel": [
+          1080,
+          1020.7
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 28,
+        "part": null,
+        "uv": [
+          0.9668411867364747,
+          0.8813244047619048
+        ],
+        "picked_pixel": [
+          159.5,
+          1108
+        ],
+        "display_size": [
+          1344,
+          1146
+        ],
+        "display_rotated_clockwise": true
+      }
+    },
+    {
+      "feature": "Pleasant upper bend",
+      "status": "approximate, unverified",
+      "role": "fit",
+      "a": {
+        "sheet": 25,
+        "part": null,
+        "uv": [
+          0.3411867364746946,
+          0.6778273809523809
+        ],
+        "picked_pixel": [
+          391,
+          911
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 26,
+        "part": "a",
+        "uv": [
+          0.47033158813263526,
+          0.109375
+        ],
+        "picked_pixel": [
+          539,
+          147
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      }
+    },
+    {
+      "feature": "Pleasant lower bend",
+      "status": "approximate, unverified",
+      "role": "fit",
+      "a": {
+        "sheet": 25,
+        "part": null,
+        "uv": [
+          0.3900523560209424,
+          0.8794642857142857
+        ],
+        "picked_pixel": [
+          447,
+          1182
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 26,
+        "part": "a",
+        "uv": [
+          0.456369982547993,
+          0.3132440476190476
+        ],
+        "picked_pixel": [
+          523,
+          421
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      }
+    },
+    {
+      "feature": "9th / Pleasant pipe",
+      "status": "approximate, unverified",
+      "role": "held out",
+      "a": {
+        "sheet": 26,
+        "part": "a",
+        "uv": [
+          0.962914485165794,
+          0.4888392857142857
+        ],
+        "picked_pixel": [
+          1103.5,
+          657
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 28,
+        "part": null,
+        "uv": [
+          0.6553228621291448,
+          0.9315476190476191
+        ],
+        "picked_pixel": [
+          92,
+          751
+        ],
+        "display_size": [
+          1344,
+          1146
+        ],
+        "display_rotated_clockwise": true
+      }
+    },
+    {
+      "feature": "8th / Park pipe",
+      "status": "approximate, unverified",
+      "role": "fit",
+      "a": {
+        "sheet": 27,
+        "part": null,
+        "uv": [
+          0.9633507853403142,
+          0.5915178571428571
+        ],
+        "picked_pixel": [
+          1104,
+          795
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 28,
+        "part": null,
+        "uv": [
+          0.0506108202443281,
+          0.6056547619047619
+        ],
+        "picked_pixel": [
+          530,
+          58
+        ],
+        "display_size": [
+          1344,
+          1146
+        ],
+        "display_rotated_clockwise": true
+      }
+    },
+    {
+      "feature": "7th / Park pipe",
+      "status": "approximate, unverified",
+      "role": "fit",
+      "a": {
+        "sheet": 27,
+        "part": null,
+        "uv": [
+          0.9633507853403142,
+          0.33407738095238093
+        ],
+        "picked_pixel": [
+          1104,
+          449
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 28,
+        "part": null,
+        "uv": [
+          0.0506108202443281,
+          0.34895833333333337
+        ],
+        "picked_pixel": [
+          875,
+          58
+        ],
+        "display_size": [
+          1344,
+          1146
+        ],
+        "display_rotated_clockwise": true
+      }
+    },
+    {
+      "feature": "8th / High pipe",
+      "status": "approximate, unverified",
+      "role": "fit",
+      "a": {
+        "sheet": 11,
+        "part": null,
+        "uv": [
+          0.9492563429571304,
+          0.13998510796723754
+        ],
+        "picked_pixel": [
+          1085,
+          188
+        ],
+        "display_size": [
+          1143,
+          1343
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 28,
+        "part": null,
+        "uv": [
+          0.9083769633507853,
+          0.5944940476190477
+        ],
+        "picked_pixel": [
+          545,
+          1041
+        ],
+        "display_size": [
+          1344,
+          1146
+        ],
+        "display_rotated_clockwise": true
+      }
+    },
+    {
+      "feature": "7th / High pipe",
+      "status": "approximate, unverified",
+      "role": "fit",
+      "a": {
+        "sheet": 12,
+        "part": null,
+        "uv": [
+          0.4881889763779528,
+          0.14817572598659717
+        ],
+        "picked_pixel": [
+          558,
+          199
+        ],
+        "display_size": [
+          1143,
+          1343
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 28,
+        "part": null,
+        "uv": [
+          0.8211169284467714,
+          0.33333333333333337
+        ],
+        "picked_pixel": [
+          896,
+          941
+        ],
+        "display_size": [
+          1344,
+          1146
+        ],
+        "display_rotated_clockwise": true
+      }
+    },
+    {
+      "feature": "9th / Center pipe",
+      "status": "approximate, unverified",
+      "role": "held out",
+      "a": {
+        "sheet": 25,
+        "part": null,
+        "uv": [
+          0.9511343804537522,
+          0.09300595238095238
+        ],
+        "picked_pixel": [
+          1090,
+          125
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 27,
+        "part": null,
+        "uv": [
+          0.6273996509598604,
+          0.9181547619047619
+        ],
+        "picked_pixel": [
+          719,
+          1234
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      }
+    },
+    {
+      "feature": "10th / Center pipe",
+      "status": "approximate, unverified",
+      "role": "held out",
+      "a": {
+        "sheet": 25,
+        "part": null,
+        "uv": [
+          0.712914485165794,
+          0.09226190476190477
+        ],
+        "picked_pixel": [
+          817,
+          124
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 40,
+        "part": null,
+        "uv": [
+          0.6308900523560209,
+          0.30282738095238093
+        ],
+        "picked_pixel": [
+          723,
+          407
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      }
+    },
+    {
+      "feature": "Oak / Center pipe",
+      "status": "approximate, unverified",
+      "role": "held out",
+      "a": {
+        "sheet": 25,
+        "part": null,
+        "uv": [
+          0.5165794066317626,
+          0.09226190476190477
+        ],
+        "picked_pixel": [
+          592,
+          124
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 40,
+        "part": null,
+        "uv": [
+          0.631762652705061,
+          0.47172619047619047
+        ],
+        "picked_pixel": [
+          724,
+          634
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      }
+    },
+    {
+      "feature": "10th / High pipe",
+      "status": "approximate, unverified",
+      "role": "held out",
+      "a": {
+        "sheet": 26,
+        "part": "a",
+        "uv": [
+          0.6657940663176265,
+          0.7909226190476191
+        ],
+        "picked_pixel": [
+          763,
+          1063
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 11,
+        "part": null,
+        "uv": [
+          0.3342082239720035,
+          0.13998510796723754
+        ],
+        "picked_pixel": [
+          382,
+          188
+        ],
+        "display_size": [
+          1143,
+          1343
+        ],
+        "display_rotated_clockwise": false
+      }
+    },
+    {
+      "feature": "10th / Grand pipe",
+      "status": "approximate, unverified",
+      "role": "held out",
+      "a": {
+        "sheet": 26,
+        "part": "a",
+        "uv": [
+          0.6649214659685864,
+          0.9836309523809523
+        ],
+        "picked_pixel": [
+          762,
+          1322
+        ],
+        "display_size": [
+          1146,
+          1344
+        ],
+        "display_rotated_clockwise": false
+      },
+      "b": {
+        "sheet": 11,
+        "part": null,
+        "uv": [
+          0.3342082239720035,
+          0.347728965003723
+        ],
+        "picked_pixel": [
+          382,
+          467
+        ],
+        "display_size": [
+          1143,
+          1343
+        ],
+        "display_rotated_clockwise": false
+      }
+    }
+  ]
+}
