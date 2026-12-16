@@ -1,0 +1,192 @@
+{
+  "status": "diagnostic only; not a release candidate",
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "source": "2017 parcels and historical aerial imagery, manual approximate picks in exported reference image coordinate frame",
+  "frame": {
+    "crs": 3857,
+    "xmin": -10423734.487734985,
+    "ymin": 5098866.92484383,
+    "xmax": -10421897.698468026,
+    "ymax": 5100429.726378467,
+    "width": 2400,
+    "height": 2042
+  },
+  "fit": "Mean UTM zone 15N (EPSG:26915) reference minus baseline vector for two fit points per sheet. Sheet 26 main part only.",
+  "translations_utm_m": {
+    "11": [
+      18.327891500899568,
+      -21.115398723632097
+    ],
+    "26": [
+      15.132925143640023,
+      -26.943599991034716
+    ]
+  },
+  "observations": [
+    {
+      "sheet": 26,
+      "feature": "9th/Pleasant NW corner",
+      "baseline_pixel": [
+        1176.5,
+        1063.5
+      ],
+      "reference_pixel": [
+        1204,
+        1111.5
+      ],
+      "role": "fit",
+      "before_ft": 103.7,
+      "after_ft": 2.3
+    },
+    {
+      "sheet": 26,
+      "feature": "10th/Grand NW corner",
+      "baseline_pixel": [
+        1085,
+        1456
+      ],
+      "reference_pixel": [
+        1111,
+        1502
+      ],
+      "role": "fit",
+      "before_ft": 99.1,
+      "after_ft": 2.3
+    },
+    {
+      "sheet": 26,
+      "feature": "10th/High NW corner",
+      "baseline_pixel": [
+        1046,
+        1319.5
+      ],
+      "reference_pixel": [
+        1069.5,
+        1360
+      ],
+      "role": "check",
+      "before_ft": 87.8,
+      "after_ft": 13.6
+    },
+    {
+      "sheet": 11,
+      "feature": "10th/Grand NW corner",
+      "baseline_pixel": [
+        1071.5,
+        1465
+      ],
+      "reference_pixel": [
+        1111,
+        1502
+      ],
+      "role": "fit",
+      "before_ft": 101.6,
+      "after_ft": 13.6
+    },
+    {
+      "sheet": 11,
+      "feature": "9th/Locust SE corner",
+      "baseline_pixel": [
+        1357.5,
+        1619
+      ],
+      "reference_pixel": [
+        1382.5,
+        1655.5
+      ],
+      "role": "fit",
+      "before_ft": 83,
+      "after_ft": 13.6
+    },
+    {
+      "sheet": 11,
+      "feature": "10th/High NW corner",
+      "baseline_pixel": [
+        1028,
+        1323.5
+      ],
+      "reference_pixel": [
+        1069.5,
+        1360
+      ],
+      "role": "check",
+      "before_ft": 103.7,
+      "after_ft": 17.4
+    }
+  ],
+  "relative_checks": [
+    {
+      "feature": "9th/Pleasant SW corner",
+      "sheets": [
+        26,
+        28
+      ],
+      "before_ft": 133.1,
+      "after_ft": 31.7
+    },
+    {
+      "feature": "9th/High NW corner",
+      "sheets": [
+        26,
+        28
+      ],
+      "before_ft": 129.8,
+      "after_ft": 28.4
+    },
+    {
+      "feature": "Pleasant upper bend",
+      "sheets": [
+        25,
+        26
+      ],
+      "before_ft": 81.8,
+      "after_ft": 43.3
+    },
+    {
+      "feature": "Pleasant lower bend",
+      "sheets": [
+        25,
+        26
+      ],
+      "before_ft": 65.1,
+      "after_ft": 46.7
+    },
+    {
+      "feature": "9th/Pleasant pipe",
+      "sheets": [
+        26,
+        28
+      ],
+      "before_ft": 136.5,
+      "after_ft": 35.9
+    },
+    {
+      "feature": "8th/High pipe",
+      "sheets": [
+        11,
+        28
+      ],
+      "before_ft": 133.9,
+      "after_ft": 46.6
+    },
+    {
+      "feature": "10th/High pipe",
+      "sheets": [
+        26,
+        11
+      ],
+      "before_ft": 31.7,
+      "after_ft": 23.9
+    },
+    {
+      "feature": "10th/Grand pipe",
+      "sheets": [
+        26,
+        11
+      ],
+      "before_ft": 41.1,
+      "after_ft": 19.4
+    }
+  ],
+  "limitations": "Manual approximate street-corner matches; historical right-of-way continuity and parcel accuracy unverified. Shared intersections between 11 and 26 are correlated. Prior relative matches are not a fresh final validation set; only previously recorded seams tested. All other joins, clipping, distortion, and browser rendering require checks. No actual placement changed. Use ordinal lot sequence and footprint history rather than historical street numbers to identify structures."
+}
