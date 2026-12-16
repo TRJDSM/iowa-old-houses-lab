@@ -1,0 +1,101 @@
+{
+  "status": "unverified candidates; not approved fitting controls",
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "sheet": "g02629190101:02629_01_1901-0028",
+  "region": "full",
+  "reference": "Iowa Parcels 2017; exported 2026-12-16; 1930s and 1950s aerials consulted visually",
+  "errorCRS": "EPSG:26915",
+  "notes": "Manual picks on resampled baseline; approximate discrepancy only. First four corners belong to one block and are correlated. West corner historical continuity uncertain. No candidate is approved for fitting. Use surviving feature anchors and independent block-group holdouts before propagating to demolished areas. Do not rely on 1884/1920 overlay coordinates as truth.",
+  "observations": [
+    {
+      "feature": "7th / Park, southeast block corner",
+      "uv": [
+        0.06635379,
+        0.31601834
+      ],
+      "reference_lon_lat": [
+        -93.6267307416553,
+        41.5904274169211
+      ],
+      "parcel_oid": 1826668,
+      "group": "east block",
+      "approx_error_ft": 6.5,
+      "status": "unverified"
+    },
+    {
+      "feature": "6th / Park, southwest block corner",
+      "uv": [
+        0.06703158,
+        0.1160862
+      ],
+      "reference_lon_lat": [
+        -93.6257911227327,
+        41.5904192256267
+      ],
+      "parcel_oid": 1826668,
+      "group": "east block",
+      "approx_error_ft": 2.3,
+      "status": "unverified"
+    },
+    {
+      "feature": "7th / Chestnut, northeast block corner",
+      "uv": [
+        0.3068843,
+        0.31692975
+      ],
+      "reference_lon_lat": [
+        -93.6267263084694,
+        41.5897022508814
+      ],
+      "parcel_oid": 1826668,
+      "group": "east block",
+      "approx_error_ft": 6.6,
+      "status": "unverified"
+    },
+    {
+      "feature": "6th / Chestnut, northwest block corner",
+      "uv": [
+        0.3085789,
+        0.11758892
+      ],
+      "reference_lon_lat": [
+        -93.625786809921,
+        41.5896942180553
+      ],
+      "parcel_oid": 1826668,
+      "group": "east block",
+      "approx_error_ft": 3.3,
+      "status": "unverified"
+    },
+    {
+      "feature": "6th / High, northwest church parcel corner",
+      "uv": [
+        0.69605614,
+        0.06865917
+      ],
+      "reference_lon_lat": [
+        -93.6255790322908,
+        41.5885410463239
+      ],
+      "parcel_oid": 1717358,
+      "group": "church block",
+      "approx_error_ft": 13.4,
+      "status": "unverified"
+    },
+    {
+      "feature": "9th / Pleasant, northeast block corner",
+      "uv": [
+        0.62784411,
+        0.9055535
+      ],
+      "reference_lon_lat": [
+        -93.6295042370944,
+        41.5887661585621
+      ],
+      "parcel_oid": 1826668,
+      "group": "west block",
+      "approx_error_ft": 25.3,
+      "status": "unverified"
+    }
+  ]
+}
