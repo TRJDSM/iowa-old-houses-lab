@@ -20,5 +20,14 @@ Maintain a separate control observation dataset with normalized image coordinate
 5. Review withheld point errors and outward seam regression checks.
 6. Obtain Tyler's approval before transferring anything to production.
 
-## Current status
-Viewer source parses successfully. Browser runtime and GIS exports have not yet been tested. There is no optimization engine or corrected map in this initial commit series. GitHub Pages must be enabled separately if not already configured.
+## Current status (supersedes initial setup notes above)
+GitHub Pages is active. The user has successfully exported downtown and Sherman Hill reference data and visually reviewed the full-interface review.html copy. Nine placement entries have positive user visual reviews: 11, 19, 20, 21, 22, 24, 26a, 27 and 28. Preserve the baseline and approved anchors. Sheet 25 remains unresolved. The production repository is untouched. Visual approval is not survey certification; continue checking seams and historical feature continuity.
+
+## Growing correction playbook
+- **Consistent displacement:** identify matching named street or lot corners across separated blocks; fit translation and check withheld points. Examples: sheets 27 and 24 (see data/controls/sheet27-corner-test-02.json and sheet24-boundary-test-01.json).
+- **One side accurate, another displaced:** test a small rigid rotation about the well-supported area before testing scale or shear. Compare baseline, translation, rigid and similarity results on held-out points and all observable neighboring seams. Sheet 28 is the first visually approved rigid example (data/controls/sheet28-rigid-test-02.json); residual seam discrepancies remain. Do not assume rotation will fix every similar case.
+- **Conflicting evidence or suspected scale error:** preserve the original geometry while establishing independent controls around the difficult sheet. Revisit when there is better evidence, as with sheet 25. Do not choose a model solely because it minimizes fitting residuals.
+- **Changed streets:** distinguish the paved roadway from the full right-of-way. Use opposite parcel edges and historical imagery where continuity is supported; avoid freeway replacements, widened roads and altered parcels as unquestioned anchors. See sheet20-right-of-way-check.json.
+- **Already accurate areas:** preserve existing placements if a new fit does not provide defensible improvement. Line proximity is a screening metric, not proof of historical correspondence.
+- For each experiment, record feature identity, reference provenance, original and candidate anchors, fitting and withheld checks, limitations, visual review, and rollback information. Publish promising candidates only in the separate review copy. Update this playbook as new failure modes and successful approaches are established.
+
