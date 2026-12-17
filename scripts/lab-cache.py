@@ -95,10 +95,18 @@ def store(identity, kind, stream, limit):
     guard(limit)
     ROOT.mkdir(parents=True, exist_ok=True)
     p, m = paths(identity, kind)
-    fd, name = tempfile.mkstemp(dir=ROOT, prefix=".partial-")
-    tmp = Path(name)
-    meta_tmp = None
+    lock = ROOT / (p.name + ".lock")
+    # One cooperating writer per entry, including on external exFAT drives.
+    # A crashed writer leaves a visible lock for inspection, never automatic removal.
+    lock.mkdir()
+    tmp = meta_tmp = None
+    installed = False
     try:
+        found = hit(identity, kind)
+        if found:
+            return found
+        fd, name = tempfile.mkstemp(dir=ROOT, prefix=".partial-")
+        tmp = Path(name)
         total = 0
         h = hashlib.sha256()
         with os.fdopen(fd, "wb") as out:
@@ -120,14 +128,22 @@ def store(identity, kind, stream, limit):
         meta_tmp = Path(name2)
         with os.fdopen(fd2, "w", encoding="utf-8") as out:
             json.dump(meta, out, indent=2)
-        # Hard links fail if destination already exists: never overwrite another run.
-        os.link(tmp, p)
-        os.link(meta_tmp, m)
+        if p.exists() or m.exists():
+            raise RuntimeError("Destination unexpectedly exists; inspect manually")
+        os.replace(tmp, p)
+        installed = True
+        os.replace(meta_tmp, m)
         return {"path": str(p), "metadata": str(m), "cache_hit": False, "sha256": meta["sha256"]}
+    except Exception:
+        if installed and not m.exists():
+            p.unlink(missing_ok=True)
+        raise
     finally:
-        tmp.unlink(missing_ok=True)
+        if tmp is not None:
+            tmp.unlink(missing_ok=True)
         if meta_tmp is not None:
             meta_tmp.unlink(missing_ok=True)
+        lock.rmdir()
 
 def check_url(url):
     u = urlsplit(url)
@@ -178,6 +194,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("status")
+    sub.add_parser("check")
     a = sub.add_parser("scan")
     a.add_argument("source")
     a = sub.add_parser("fetch")
@@ -185,7 +202,11 @@ def main():
     a.add_argument("--kind", choices=["jpg", "jp2", "png", "json", "tif"], required=True)
     a.add_argument("--max-mib", type=int, default=32)
     args = p.parse_args()
-    result = status() if args.cmd == "status" else scan(args.source) if args.cmd == "scan" else fetch(args.url, args.kind, args.max_mib)
+    if args.cmd == "check":
+        guard()
+        result = {"ready": True, **status()}
+    else:
+        result = status() if args.cmd == "status" else scan(args.source) if args.cmd == "scan" else fetch(args.url, args.kind, args.max_mib)
     print(json.dumps(result, indent=2))
 
 if __name__ == "__main__":
