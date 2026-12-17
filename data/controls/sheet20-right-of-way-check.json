@@ -1,0 +1,129 @@
+{
+  "status": "preliminary diagnostic, not survey verification",
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "sheet": 20,
+  "frame": {
+    "crs": 3857,
+    "width": 2400,
+    "height": 3456,
+    "xmin": -10425070.31279007,
+    "ymin": 5098866.870346185,
+    "xmax": -10423623.159409756,
+    "ymax": 5100950.771213837
+  },
+  "method": "Visually identify opposite historic block edges; refine each using minimum 15-pixel averaged grayscale profile within ±5 px. Modern comparison: strongest parcel raster line within ±10 px using same strip. Sample widths as distance between opposing edges, not paved roadway width. Pixel coordinates of full exported reference frame, y down. No fitting or adjustments. Historical and modern boundaries not independently surveyed; selected locations are correlated and some parcel edges are rasterized at subpixel resolution.",
+  "columns": [
+    "street",
+    "cross_section_axis",
+    "fixed_pixel",
+    "historic_edge_pixels",
+    "modern_edge_pixels",
+    "historic_width_px",
+    "modern_width_px",
+    "modern_minus_historic_midpoint_px"
+  ],
+  "observations": [
+    [
+      "Pleasant",
+      "y",
+      1210,
+      [
+        1985,
+        2029
+      ],
+      [
+        1985,
+        2030
+      ],
+      44,
+      45,
+      0.5
+    ],
+    [
+      "Pleasant",
+      "y",
+      1320,
+      [
+        1985,
+        2029
+      ],
+      [
+        1984,
+        2029
+      ],
+      44,
+      45,
+      -0.5
+    ],
+    [
+      "Pleasant",
+      "y",
+      1440,
+      [
+        1986,
+        2031
+      ],
+      [
+        1983,
+        2028
+      ],
+      45,
+      45,
+      -3
+    ],
+    [
+      "Pleasant",
+      "y",
+      1530,
+      [
+        1987,
+        2031
+      ],
+      [
+        1983,
+        2028
+      ],
+      44,
+      45,
+      -3.5
+    ],
+    [
+      "20th",
+      "x",
+      1965,
+      [
+        1139,
+        1184
+      ],
+      [
+        1139,
+        1184
+      ],
+      45,
+      45,
+      0
+    ],
+    [
+      "19th",
+      "x",
+      1965,
+      [
+        1362,
+        1406
+      ],
+      [
+        1362,
+        1406
+      ],
+      44,
+      44,
+      0
+    ]
+  ],
+  "rules": [
+    "Distinguish full public right-of-way from curb/pavement width; compare like features.",
+    "Do not assume unchanged width or symmetric widening. Prefer both opposing parcel edges, confirmed stable lot lines, historic imagery and surviving buildings.",
+    "Changed widths or asymmetric edge displacement trigger exclusion from direct controls until historical continuity is established.",
+    "Preserve original proportions; use scale or localized warp only after multiple independent controls and withheld block checks justify it."
+  ]
+}
