@@ -1,0 +1,239 @@
+{
+  "sheet": 24,
+  "status": "candidate awaiting user visual review",
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "shiftPx": [
+    -1,
+    21
+  ],
+  "anchorBefore": [
+    [
+      41.591106,
+      -93.6330667
+    ],
+    [
+      41.5880413,
+      -93.633054
+    ],
+    [
+      41.5910948,
+      -93.6378531
+    ]
+  ],
+  "anchorAfter": [
+    [
+      41.590998020643546,
+      -93.63307357506613
+    ],
+    [
+      41.58793331551738,
+      -93.63306087506614
+    ],
+    [
+      41.59098682062481,
+      -93.63785997506614
+    ]
+  ],
+  "columns": [
+    "feature",
+    "axis (0=x,1=y)",
+    "fixed pixel",
+    "historic edge",
+    "modern parcel edge",
+    "local slope",
+    "partition"
+  ],
+  "points": [
+    [
+      "Pleasant north",
+      1,
+      100,
+      867,
+      886,
+      0,
+      "fit"
+    ],
+    [
+      "Pleasant south",
+      1,
+      100,
+      898,
+      918,
+      0,
+      "fit"
+    ],
+    [
+      "Pleasant north",
+      1,
+      160,
+      864,
+      883,
+      0,
+      "fit"
+    ],
+    [
+      "Pleasant south",
+      1,
+      160,
+      895,
+      919,
+      0,
+      "fit"
+    ],
+    [
+      "Pleasant north",
+      1,
+      260,
+      880,
+      897,
+      0.28,
+      "fit"
+    ],
+    [
+      "Pleasant south",
+      1,
+      260,
+      909,
+      931,
+      0.28,
+      "fit"
+    ],
+    [
+      "Pleasant north",
+      1,
+      320,
+      895,
+      917,
+      0.28,
+      "fit"
+    ],
+    [
+      "Pleasant south",
+      1,
+      320,
+      923,
+      946,
+      0.28,
+      "fit"
+    ],
+    [
+      "14th west",
+      0,
+      980,
+      197,
+      194,
+      0,
+      "fit"
+    ],
+    [
+      "14th east",
+      0,
+      980,
+      212,
+      211,
+      0,
+      "fit"
+    ],
+    [
+      "14th west",
+      0,
+      1100,
+      195,
+      194,
+      0,
+      "fit"
+    ],
+    [
+      "14th east",
+      0,
+      1100,
+      212,
+      212,
+      0,
+      "fit"
+    ],
+    [
+      "Woodland north",
+      1,
+      80,
+      1217,
+      1233,
+      0,
+      "check"
+    ],
+    [
+      "Woodland north",
+      1,
+      260,
+      1217,
+      1234,
+      0,
+      "check"
+    ],
+    [
+      "Woodland north",
+      1,
+      450,
+      1217,
+      1237,
+      0,
+      "check"
+    ],
+    [
+      "Woodland north",
+      1,
+      650,
+      1215,
+      1240,
+      0,
+      "check"
+    ],
+    [
+      "14th west",
+      0,
+      1180,
+      195,
+      195,
+      0,
+      "check"
+    ],
+    [
+      "14th east",
+      0,
+      1180,
+      212,
+      212,
+      0,
+      "check"
+    ],
+    [
+      "13th west block east edge",
+      0,
+      1060,
+      389,
+      385,
+      0,
+      "check"
+    ],
+    [
+      "13th west block east edge",
+      0,
+      1180,
+      389,
+      385,
+      0,
+      "check"
+    ]
+  ],
+  "rmse": {
+    "fit": [
+      17.066048165876012,
+      1.9432275557261258
+    ],
+    "check": [
+      14.150971698084906,
+      3.122498999199199
+    ]
+  },
+  "method": "Approximate directional line residuals in reference pixels. Selected historic block edges and modern parcel edges by visual identification and local raster profiles. Fit Pleasant and 14th; check Woodland and 13th/14th southern sections. Park Street removed: 1930/1950 aerial visually supports southward shift but no quantitative control; modern parking lot boundary not assumed unchanged. Correlated samples; no surveyed accuracy, seam checks pending. Translation only, no resizing. Local renderer not exact PBX crop. Two withheld 14th Street edges regress by one pixel; publish candidate for visual review, not final acceptance."
+}
