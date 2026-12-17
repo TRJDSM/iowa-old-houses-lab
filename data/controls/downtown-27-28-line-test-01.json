@@ -1,0 +1,114 @@
+{
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "method": "Same directional nearest-line metric as Sherman Hill experiment, using downtown export, original anchors and source JP2 rendered at longest edge 2000 pixels. Translation search -18 to +18 integer pixels; independent geographic zones; sample counts correlated; not survey accuracy. Local render does not reproduce PBX trimming.",
+  "sheet25": "Inspected against 2017 parcel geometry; northern blocks substantially altered by road construction; no adjustment attempted.",
+  "results": [
+    {
+      "sheet": 27,
+      "shiftPx": [
+        -18,
+        3
+      ],
+      "fit": [
+        6.2493,
+        4.6102
+      ],
+      "check": [
+        6.332,
+        3.5191
+      ],
+      "zones": [
+        [
+          "NW",
+          "fit",
+          347,
+          8.302,
+          5.181
+        ],
+        [
+          "NE",
+          "check",
+          358,
+          9.515,
+          4.466
+        ],
+        [
+          "N-middle",
+          "fit",
+          252,
+          4.649,
+          5.197
+        ],
+        [
+          "S-middle",
+          "check",
+          222,
+          3.149,
+          2.572
+        ],
+        [
+          "SE",
+          "fit",
+          408,
+          5.797,
+          3.453
+        ]
+      ],
+      "decision": "Reject for publication: optimum at search boundary, one fit zone worsens, and ambiguous correspondence of modern road/parcel edge to historical printed ink."
+    },
+    {
+      "sheet": 28,
+      "shiftPx": [
+        0,
+        -5
+      ],
+      "fit": [
+        1.92,
+        1.2701
+      ],
+      "check": [
+        4.5467,
+        4.6078
+      ],
+      "zones": [
+        [
+          "NE",
+          "fit",
+          227,
+          0.768,
+          1.047
+        ],
+        [
+          "E-south",
+          "check",
+          135,
+          6.88,
+          6.819
+        ],
+        [
+          "W-south",
+          "check",
+          40,
+          2.213,
+          2.397
+        ],
+        [
+          "N-middle",
+          "fit",
+          50,
+          3.072,
+          1.493
+        ]
+      ],
+      "decision": "Reject: held-out score worsens and existing near-aligned NE zone worsens."
+    }
+  ],
+  "zoneColumns": [
+    "name",
+    "partition",
+    "samples",
+    "baselineScorePx",
+    "candidateScorePx"
+  ],
+  "placementChanges": 0
+}
