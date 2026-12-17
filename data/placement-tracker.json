@@ -2636,7 +2636,7 @@
       "key": "g02629190101:02629_01_1901-0081:",
       "sheet": 81,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6123417,
@@ -2665,8 +2665,8 @@
           -93.6307559
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-01.json",
+      "note": "Franklin and Jefferson fit worsens the withheld Washington blocks. Keep original street grid."
     },
     {
       "key": "g02629190102:02629_02_1901-0203:",
@@ -2744,7 +2744,7 @@
       "key": "g02629190101:02629_01_1901-0066:",
       "sheet": 66,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6027651,
@@ -2773,8 +2773,8 @@
           -93.6319996
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-01.json",
+      "note": "Mary and Indiana fit worsens University and North. No change. Check the 8th frontage separately as the corner at Indiana is ambiguous."
     },
     {
       "key": "g02629190101:02629_01_1901-0071:a",
@@ -2888,7 +2888,7 @@
       "key": "g02629190101:02629_01_1901-0069:",
       "sheet": 69,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6060441,
@@ -2917,8 +2917,8 @@
           -93.6343849
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-01.json",
+      "note": "Clark fit worsens Forest and Mary. Verify whether the east edge by 10th changed before further work."
     },
     {
       "key": "g02629190102:02629_02_1901-0168:",
@@ -3032,7 +3032,7 @@
       "key": "g02629190101:02629_01_1901-0076:",
       "sheet": 76,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.609154,
@@ -3061,8 +3061,8 @@
           -93.6271983
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-01.json",
+      "note": "Translation gain at Clark is below picking precision. Rotation worsens Clark. Preserve through the bend near 5th."
     },
     {
       "key": "g02629190101:02629_01_1901-0065:a",
@@ -3212,7 +3212,7 @@
       "key": "g02629190101:02629_01_1901-0074:",
       "sheet": 74,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.60918,
@@ -3241,14 +3241,14 @@
           -93.6344178
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-01.json",
+      "note": "Original Clark checks beat both models fitted to Washington and College. Preserve 13th seam until 73 is resolved."
     },
     {
       "key": "g02629190101:02629_01_1901-0075:",
       "sheet": 75,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6091599,
@@ -3277,8 +3277,8 @@
           -93.6307547
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-01.json",
+      "note": "Both fits worsen held-out Clark checks. Recheck the west end at 10th before any future adjustment."
     },
     {
       "key": "g02629190102:02629_02_1901-0178:",
@@ -3608,7 +3608,7 @@
       "key": "g02629190101:02629_01_1901-0082:",
       "sheet": 82,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6123569,
@@ -3637,8 +3637,8 @@
           -93.6273104
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-01.json",
+      "note": "Small translation gain near 7th is below precision. Rotation regresses southern frontage. Verify the former 6th right-of-way before moving."
     },
     {
       "key": "g02629190101:02629_01_1901-0083:",
@@ -3788,7 +3788,7 @@
       "key": "g02629190101:02629_01_1901-0063:",
       "sheet": 63,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6059915,
@@ -3817,8 +3817,8 @@
           -93.6390616
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-01.json",
+      "note": "Clark and Harrison are close but Forest residuals are larger. Check historic widths at Forest and the 14th join with 73."
     },
     {
       "key": "g02629190101:02629_01_1901-0022:",
@@ -4184,7 +4184,7 @@
       "key": "g02629190101:02629_01_1901-0048:",
       "sheet": 48,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5997789,
@@ -4213,8 +4213,8 @@
           -93.6333328
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-01.json",
+      "note": "Charles and Grove show residuals on the 9th side. Used this scan for the 49 seam. Need confirmed corners at the west end of Lincoln before moving the sheet."
     },
     {
       "key": "g02629190102:02629_02_1901-0199:",
@@ -4328,7 +4328,7 @@
       "key": "g02629190101:02629_01_1901-0079:",
       "sheet": 79,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6119372,
@@ -4357,8 +4357,8 @@
           -93.6379462
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-01.json",
+      "note": "Jefferson already aligns closely and the tiny gain farther south is below precision. Verify the Spring Creek edge separately."
     },
     {
       "key": "g02629190101:02629_01_1901-0085:",
@@ -5192,7 +5192,7 @@
       "key": "g02629190101:02629_01_1901-0067:",
       "sheet": 67,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6027971,
@@ -5221,14 +5221,14 @@
           -93.6283426
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-01.json",
+      "note": "Indiana and North imply different corrections from those south of University. Verify the 8th and 6th rights-of-way and displaced northern join of 49."
     },
     {
       "key": "g02629190101:02629_01_1901-0073:",
       "sheet": 73,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6090399,
@@ -5257,8 +5257,8 @@
           -93.6381701
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-01.json",
+      "note": "Strong eastward correction on retained frontages, but both Clark and 14th joins with 63 get worse. Resolve the south edge, lot sequence west of 14th and north-south scale before moving."
     },
     {
       "key": "g02629190102:02629_02_1901-0174:",
@@ -5624,7 +5624,7 @@
       "key": "g02629190101:02629_01_1901-0080:",
       "sheet": 80,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.612354,
@@ -5653,8 +5653,8 @@
           -93.6343445
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-01.json",
+      "note": "Opposing offsets from 13th to 10th and latitude-dependent residuals. Both models worsen Washington. Verify former street widths near the present ball field and the 73 seam before considering scale."
     },
     {
       "key": "g02629190102:02629_02_1901-0206:",

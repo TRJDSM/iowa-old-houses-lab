@@ -1,0 +1,4481 @@
+{
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "sources": {
+    "ne": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.639%2C41.598%2C-93.614%2C41.614&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 2638,
+      "bboxLonLat": [
+        -93.639,
+        41.598,
+        -93.614,
+        41.614
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10423845.798391342%2C5100950.716716194%2C-10421062.811121512%2C5103332.746723329&bboxSR=3857&imageSR=3857&size=3000%2C2568&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423845.798391342,
+            "ymin": 5100950.613168274,
+            "xmax": -10421062.811121512,
+            "ymax": 5103332.850271248,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2568,
+          "sha256": "5a4f73ed71e0d198085662162be08fd3ca928c73fb16fd7684ba2aae26aa15d9"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10423845.798391342%2C5100950.716716194%2C-10421062.811121512%2C5103332.746723329&bboxSR=3857&imageSR=3857&size=3000%2C2568&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423845.798391342,
+            "ymin": 5100950.613168274,
+            "xmax": -10421062.811121512,
+            "ymax": 5103332.850271248,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2568,
+          "sha256": "01b78651ecbfabf39d1e574396635758e71a0306466689c30b5efa7c08049dfb"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10423845.798391342%2C5100950.716716194%2C-10421062.811121512%2C5103332.746723329&bboxSR=3857&imageSR=3857&size=3000%2C2568&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423845.798391342,
+            "ymin": 5100950.613168274,
+            "xmax": -10421062.811121512,
+            "ymax": 5103332.850271248,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2568,
+          "sha256": "9acadbe578ee2d5dc7385b283ac469dc1abb263d73f0cef939576f184c5158bb"
+        }
+      }
+    },
+    "central": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.634%2C41.583%2C-93.618%2C41.6&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 894,
+      "bboxLonLat": [
+        -93.634,
+        41.583,
+        -93.618,
+        41.6
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10423289.200937377%2C5098718.099857604%2C-10421508.089084685%2C5101248.438166104&bboxSR=3857&imageSR=3857&size=2534%2C3600&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423289.200937375,
+            "ymin": 5098718.075114914,
+            "xmax": -10421508.089084683,
+            "ymax": 5101248.462908794,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 2534,
+          "height": 3600,
+          "sha256": "d5e51bc10a6778dffd660bdeff1a8b27071d477b055fb470c83cdf65c7a958c0"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10423289.200937377%2C5098718.099857604%2C-10421508.089084685%2C5101248.438166104&bboxSR=3857&imageSR=3857&size=2534%2C3600&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423289.200937375,
+            "ymin": 5098718.075114914,
+            "xmax": -10421508.089084683,
+            "ymax": 5101248.462908794,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 2534,
+          "height": 3600,
+          "sha256": "29fc666d997a36496c8ac427ed07a9a8d5d8f702c66dd7d98bda2532e923b31c"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10423289.200937377%2C5098718.099857604%2C-10421508.089084685%2C5101248.438166104&bboxSR=3857&imageSR=3857&size=2534%2C3600&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423289.200937375,
+            "ymin": 5098718.075114914,
+            "xmax": -10421508.089084683,
+            "ymax": 5101248.462908794,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 2534,
+          "height": 3600,
+          "sha256": "d06b8d4745725a7cf47b1f23d7b3e5e43ef697074d3c96211ac2bc90816e7270"
+        }
+      }
+    },
+    "west": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.656%2C41.587%2C-93.628%2C41.602&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 2659,
+      "bboxLonLat": [
+        -93.656,
+        41.587,
+        -93.628,
+        41.602
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "56a91e8f6d682f7c0b2daf4aa26fde3f1a40d8f5d84dbe83ef1ea08ef70b25ba"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "64aa897464fb44ba31fef23c0fb6a31c6418fbbf1ae7a24a94218e3d112986f0"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "79d502d819cab646521d28f938f0fcb85bb3280f1a66aaac152b601b03b5f8e2"
+        }
+      }
+    }
+  },
+  "notes": "All metrics in metres. Separate held-out rows or blocks. Closely spaced corners share street geography. 48 and 67 were visual screens. 73 and 80 were remeasured after the first pass selected interior parcel boundaries. On 66 the 8th and Indiana vertex was excluded because it snapped one lot away. Data from later years are fallible. No release or full seam check except the recorded diagnostic on 73.",
+  "method": "Visual identification of block corners on the viewer crop. Refine each side with darkest median luminance in an inward strip (about 2–11 px from corner, ±3 px search at 540 px display width, original resolution). Coordinates uv normalized to the unrotated requested image, origin upper left. Compare with selected 2017 parcel vertices by OBJECTID (longitude, latitude). Interpolate the three viewer anchors in EPSG:3857 and transform to EPSG:26915. Fit component-wise median translation first, then proper least-squares rigid rotation about fit centroid with no scale. Convert three transformed anchors back through EPSG:3857 for evaluation. Euclidean point errors in metres in observation order. Uncertainty is nominal identification tolerance, not a survey bound or allowance for changed streets. Shared blocks correlate. Holdouts excluded from fitting. No PBX or seam certification for failed screens. All masks and anchors preserved.",
+  "entries": [
+    {
+      "key": "g02629190101:02629_01_1901-0048:",
+      "status": "deferred",
+      "decision": "Charles and Grove show residuals on the 9th side. Used this scan for the 49 seam. Need confirmed corners at the west end of Lincoln before moving the sheet.",
+      "source": "https://tile.loc.gov/storage-services/service/gmd/gmd415m/g4154m/g4154dm/g02629190101/02629_01_1901-0048.jp2",
+      "sourcePixels": [
+        2400,
+        2811
+      ],
+      "sha256": "da7e676b238ce1ec85b6c16a3fc1f0482dce7c47099204d26fe6469d56b5d9f6",
+      "anchorBefore": [
+        [
+          41.5997789,
+          -93.633369
+        ],
+        [
+          41.5997115,
+          -93.6292758
+        ],
+        [
+          41.5962248,
+          -93.6333328
+        ]
+      ],
+      "originalPixels": [
+        6756,
+        7914
+      ],
+      "originalSHA256": "f75486c2aa8f982d59934f2631823fe4a144536685bb4fe4e8ca6ac0b6a5fb14",
+      "conversion": "Rendered using Pillow 11.3.0 thumbnail bounded by 2400 × 3000 and saved as quality 95 JPEG. sourcePixels and sha256 describe that render."
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0063:",
+      "status": "deferred",
+      "decision": "Clark and Harrison are close but Forest residuals are larger. Check historic widths at Forest and the 14th join with 73.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0063/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2817
+      ],
+      "sha256": "68ecda87f1b169b8b0b2ee6acc678a0390e9529f079a8cfe039e3c6e9a986364",
+      "anchorBefore": [
+        [
+          41.6059915,
+          -93.6341687
+        ],
+        [
+          41.603046,
+          -93.6341432
+        ],
+        [
+          41.605973,
+          -93.6390616
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "14th / Clark SW",
+          "role": "fit",
+          "uv": [
+            0.05729166666666663,
+            0.5212992545260916
+          ],
+          "parcelOID": 1724919,
+          "lonLat": [
+            -93.6367151073048,
+            41.605825794189904
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "14th / Clark SE",
+          "role": "fit",
+          "uv": [
+            0.05729166666666663,
+            0.4836705715299965
+          ],
+          "parcelOID": 1724891,
+          "lonLat": [
+            -93.63653228307649,
+            41.60582545565419
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / Clark SW",
+          "role": "fit",
+          "uv": [
+            0.05770833333333336,
+            0.028221512247071368
+          ],
+          "parcelOID": 1725168,
+          "lonLat": [
+            -93.63430483756599,
+            41.605821277022
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "14th / Harrison NW",
+          "role": "fit",
+          "uv": [
+            0.30937499999999996,
+            0.5220092296769613
+          ],
+          "parcelOID": 1724809,
+          "lonLat": [
+            -93.63671420898949,
+            41.6050687843047
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "14th / Harrison NE",
+          "role": "fit",
+          "uv": [
+            0.30937499999999996,
+            0.48438054668086616
+          ],
+          "parcelOID": 1731248,
+          "lonLat": [
+            -93.63653138745619,
+            41.605068497486386
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / Harrison NW",
+          "role": "fit",
+          "uv": [
+            0.311875,
+            0.029641462548810837
+          ],
+          "parcelOID": 1724605,
+          "lonLat": [
+            -93.6343026753211,
+            41.6050649703597
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "14th / Forest NW",
+          "role": "holdout",
+          "uv": [
+            0.6035416666666666,
+            0.5237841675541356
+          ],
+          "parcelOID": 1722784,
+          "lonLat": [
+            -93.63671318311349,
+            41.6041648985573
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "14th / Forest NE",
+          "role": "holdout",
+          "uv": [
+            0.6077083333333333,
+            0.4854455094071708
+          ],
+          "parcelOID": 1777991,
+          "lonLat": [
+            -93.63653036427509,
+            41.60416477697691
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / Forest NW",
+          "role": "holdout",
+          "uv": [
+            0.604375,
+            0.030706425275115357
+          ],
+          "parcelOID": 1722685,
+          "lonLat": [
+            -93.6343000953596,
+            41.60416322733019
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6059915,
+              -93.6341687
+            ],
+            [
+              41.603046,
+              -93.6341432
+            ],
+            [
+              41.605973,
+              -93.6390616
+            ]
+          ],
+          "fitRMSE_m": 0.8764400640047386,
+          "holdoutRMSE_m": 4.3378637827133835,
+          "errors_m": [
+            1.4278,
+            1.2998,
+            0.0501,
+            0.2101,
+            0.3133,
+            0.858,
+            4.3586,
+            3.0855,
+            5.2852
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.60599073648071,
+              -93.63416751982409
+            ],
+            [
+              41.603045236479694,
+              -93.63414201987847
+            ],
+            [
+              41.60597223653136,
+              -93.63906041976735
+            ]
+          ],
+          "fitRMSE_m": 0.8958904546631214,
+          "holdoutRMSE_m": 4.253380837673984,
+          "errors_m": [
+            1.4994,
+            1.3788,
+            0.1294,
+            0.1217,
+            0.2674,
+            0.7506,
+            4.2694,
+            3.0077,
+            5.1961
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.6059883850587,
+              -93.634164352921
+            ],
+            [
+              41.60304283112277,
+              -93.6341550668212
+            ],
+            [
+              41.6059850579393,
+              -93.63905731333847
+            ]
+          ],
+          "fitRMSE_m": 0.7272068067272387,
+          "holdoutRMSE_m": 4.560282934022111,
+          "errors_m": [
+            0.878,
+            0.8399,
+            0.4101,
+            0.7423,
+            0.7783,
+            0.6097,
+            4.9347,
+            3.5623,
+            5.0346
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0066:",
+      "status": "retained_original",
+      "decision": "Mary and Indiana fit worsens University and North. No change. Check the 8th frontage separately as the corner at Indiana is ambiguous.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0066/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2817
+      ],
+      "sha256": "934ac6409e61cabba4ddfc9cc2a5697e91dff88f7bde6576f0ec59fb9f4faee6",
+      "anchorBefore": [
+        [
+          41.6027651,
+          -93.63204
+        ],
+        [
+          41.6028181,
+          -93.6279912
+        ],
+        [
+          41.599224,
+          -93.6319996
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "11th / Mary SE",
+          "role": "fit",
+          "uv": [
+            0.08479166666666667,
+            0.036386226482073125
+          ],
+          "parcelOID": 1735152,
+          "lonLat": [
+            -93.6316969726007,
+            41.6026567992607
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Mary SW",
+          "role": "fit",
+          "uv": [
+            0.33979166666666666,
+            0.03851615193468229
+          ],
+          "parcelOID": 1733499,
+          "lonLat": [
+            -93.63066959007149,
+            41.6026546604697
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Mary SE",
+          "role": "fit",
+          "uv": [
+            0.3852083333333333,
+            0.03887113951011715
+          ],
+          "parcelOID": 1735089,
+          "lonLat": [
+            -93.6304867676398,
+            41.6026542795984
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Mary SW",
+          "role": "fit",
+          "uv": [
+            0.635625,
+            0.041001064962726305
+          ],
+          "parcelOID": 1733498,
+          "lonLat": [
+            -93.62946357215809,
+            41.60265214483779
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Indiana SE",
+          "role": "fit",
+          "uv": [
+            0.6802083333333333,
+            0.28416755413560524
+          ],
+          "parcelOID": 1767745,
+          "lonLat": [
+            -93.62926583320119,
+            41.601800885621195
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / University NE",
+          "role": "holdout",
+          "uv": [
+            0.07979166666666666,
+            0.644124955626553
+          ],
+          "parcelOID": 1763457,
+          "lonLat": [
+            -93.6316879750748,
+            41.6005003689923
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / University NW",
+          "role": "holdout",
+          "uv": [
+            0.335625,
+            0.6462548810791622
+          ],
+          "parcelOID": 1763566,
+          "lonLat": [
+            -93.63065706126818,
+            41.6004976248803
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / University NE",
+          "role": "holdout",
+          "uv": [
+            0.3802083333333333,
+            0.6462548810791622
+          ],
+          "parcelOID": 1768946,
+          "lonLat": [
+            -93.6304742496163,
+            41.6004971365156
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / University NW",
+          "role": "holdout",
+          "uv": [
+            0.633125,
+            0.6483848065317714
+          ],
+          "parcelOID": 1729703,
+          "lonLat": [
+            -93.6294527205095,
+            41.6004944091972
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / North NE",
+          "role": "holdout",
+          "uv": [
+            0.678125,
+            0.5553780617678381
+          ],
+          "parcelOID": 1733128,
+          "lonLat": [
+            -93.6292607667029,
+            41.60083779312419
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / North NW",
+          "role": "holdout",
+          "uv": [
+            0.9285416666666667,
+            0.5564430244941427
+          ],
+          "parcelOID": 1729543,
+          "lonLat": [
+            -93.6282493723892,
+            41.6008351376974
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6027651,
+              -93.63204
+            ],
+            [
+              41.6028181,
+              -93.6279912
+            ],
+            [
+              41.599224,
+              -93.6319996
+            ]
+          ],
+          "fitRMSE_m": 1.1179011804719017,
+          "holdoutRMSE_m": 0.9428525335357191,
+          "errors_m": [
+            1.7878,
+            1.052,
+            0.9731,
+            0.1927,
+            0.9806,
+            1.3469,
+            0.3909,
+            0.041,
+            0.9386,
+            1.0061,
+            1.2133
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.6027715410861,
+              -93.63204165343265
+            ],
+            [
+              41.602824541147065,
+              -93.62799285303211
+            ],
+            [
+              41.5992304410913,
+              -93.63200125333385
+            ]
+          ],
+          "fitRMSE_m": 0.8002963840821927,
+          "holdoutRMSE_m": 1.2021096254950385,
+          "errors_m": [
+            1.0668,
+            0.4673,
+            0.5264,
+            0.9099,
+            0.8609,
+            0.7196,
+            0.365,
+            0.6984,
+            1.6347,
+            1.1241,
+            1.8962
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.602776462822504,
+              -93.63204003008624
+            ],
+            [
+              41.602819177332094,
+              -93.62799101390465
+            ],
+            [
+              41.59923528048377,
+              -93.63201559651317
+            ]
+          ],
+          "fitRMSE_m": 0.7470585960655309,
+          "holdoutRMSE_m": 1.4236394834895119,
+          "errors_m": [
+            0.6249,
+            0.527,
+            0.6266,
+            0.7132,
+            1.105,
+            1.1148,
+            0.861,
+            1.1778,
+            1.5948,
+            1.6664,
+            1.8626
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0067:",
+      "status": "deferred",
+      "decision": "Indiana and North imply different corrections from those south of University. Verify the 8th and 6th rights-of-way and displaced northern join of 49.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0067/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2817
+      ],
+      "sha256": "0891e594b83e242397bbd4ed6cfcf39b8f450d583ae4a9d45a220b5a920fa615",
+      "anchorBefore": [
+        [
+          41.6027971,
+          -93.6283598
+        ],
+        [
+          41.6027812,
+          -93.6243139
+        ],
+        [
+          41.5993775,
+          -93.6283426
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0069:",
+      "status": "retained_original",
+      "decision": "Clark fit worsens Forest and Mary. Verify whether the east edge by 10th changed before further work.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0069/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2817
+      ],
+      "sha256": "80a973ad78a8ac73309d4a595209b29a56c42e70db2430c0efa054fbb398287b",
+      "anchorBefore": [
+        [
+          41.6060441,
+          -93.6344029
+        ],
+        [
+          41.6060384,
+          -93.6303412
+        ],
+        [
+          41.6025419,
+          -93.6343849
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "13th / Clark SE",
+          "role": "fit",
+          "uv": [
+            0.06895833333333333,
+            0.06727014554490593
+          ],
+          "parcelOID": 1724918,
+          "lonLat": [
+            -93.634122014236,
+            41.6058208659429
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "12th / Clark SW",
+          "role": "fit",
+          "uv": [
+            0.32145833333333335,
+            0.06691515796947106
+          ],
+          "parcelOID": 1725167,
+          "lonLat": [
+            -93.63309892475559,
+            41.60581820266081
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "12th / Clark SE",
+          "role": "fit",
+          "uv": [
+            0.366875,
+            0.06691515796947106
+          ],
+          "parcelOID": 1725166,
+          "lonLat": [
+            -93.63291609693398,
+            41.6058177237402
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Clark SW",
+          "role": "fit",
+          "uv": [
+            0.6189583333333334,
+            0.06727014554490593
+          ],
+          "parcelOID": 1724963,
+          "lonLat": [
+            -93.63189301464008,
+            41.6058150530693
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Clark SE",
+          "role": "fit",
+          "uv": [
+            0.6635416666666667,
+            0.06762513312034078
+          ],
+          "parcelOID": 1724740,
+          "lonLat": [
+            -93.6316918513052,
+            41.605800852030406
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Clark SW",
+          "role": "fit",
+          "uv": [
+            0.9152083333333333,
+            0.06940007099751509
+          ],
+          "parcelOID": 1724961,
+          "lonLat": [
+            -93.6307108092683,
+            41.60579823039271
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / Forest NE",
+          "role": "holdout",
+          "uv": [
+            0.068125,
+            0.5358537451189208
+          ],
+          "parcelOID": 1722895,
+          "lonLat": [
+            -93.63411727652118,
+            41.60416297006329
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "12th / Forest NW",
+          "role": "holdout",
+          "uv": [
+            0.320625,
+            0.5362087326943556
+          ],
+          "parcelOID": 1722640,
+          "lonLat": [
+            -93.6330930740281,
+            41.6041607916911
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "12th / Forest NE",
+          "role": "holdout",
+          "uv": [
+            0.365625,
+            0.5365637202697906
+          ],
+          "parcelOID": 1722705,
+          "lonLat": [
+            -93.6329102542914,
+            41.604160400081206
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Forest NW",
+          "role": "holdout",
+          "uv": [
+            0.6189583333333334,
+            0.5369187078452254
+          ],
+          "parcelOID": 1722674,
+          "lonLat": [
+            -93.63188605898479,
+            41.604158208946295
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Forest NE",
+          "role": "holdout",
+          "uv": [
+            0.6639583333333333,
+            0.5369187078452254
+          ],
+          "parcelOID": 1722483,
+          "lonLat": [
+            -93.63168495763368,
+            41.60415781800809
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Forest NW",
+          "role": "holdout",
+          "uv": [
+            0.915625,
+            0.5372736954206603
+          ],
+          "parcelOID": 1718863,
+          "lonLat": [
+            -93.630702810669,
+            41.604155663145804
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Mary NE",
+          "role": "holdout",
+          "uv": [
+            0.6614583333333334,
+            0.9277600283990061
+          ],
+          "parcelOID": 1742973,
+          "lonLat": [
+            -93.63169743074148,
+            41.60276657542939
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Mary NW",
+          "role": "holdout",
+          "uv": [
+            0.911875,
+            0.9277600283990061
+          ],
+          "parcelOID": 1735431,
+          "lonLat": [
+            -93.63067022607869,
+            41.6027644359705
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6060441,
+              -93.6344029
+            ],
+            [
+              41.6060384,
+              -93.6303412
+            ],
+            [
+              41.6025419,
+              -93.6343849
+            ]
+          ],
+          "fitRMSE_m": 1.4563976848406146,
+          "holdoutRMSE_m": 1.7294344553876904,
+          "errors_m": [
+            1.4156,
+            1.1665,
+            1.1791,
+            1.2034,
+            1.2614,
+            2.2209,
+            0.459,
+            0.436,
+            0.3255,
+            0.6118,
+            0.9852,
+            2.3879,
+            2.7324,
+            2.9846
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.60605417065671,
+              -93.63440661633487
+            ],
+            [
+              41.60604847079243,
+              -93.63034491570455
+            ],
+            [
+              41.60255197066482,
+              -93.63438861612433
+            ]
+          ],
+          "fitRMSE_m": 1.215326430748858,
+          "holdoutRMSE_m": 2.506606746684315,
+          "errors_m": [
+            0.405,
+            0.0721,
+            0.0685,
+            0.136,
+            2.0859,
+            2.0781,
+            1.5927,
+            1.523,
+            1.4008,
+            1.3642,
+            1.8537,
+            2.4436,
+            3.8755,
+            4.1422
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.60605857177395,
+              -93.63440547689295
+            ],
+            [
+              41.60603801274921,
+              -93.63034386171957
+            ],
+            [
+              41.602556347538936,
+              -93.63441022010156
+            ]
+          ],
+          "fitRMSE_m": 1.0808265649862,
+          "holdoutRMSE_m": 2.5402018455884274,
+          "errors_m": [
+            0.3179,
+            0.1213,
+            0.1204,
+            0.5416,
+            1.7681,
+            1.8599,
+            2.2725,
+            1.8152,
+            1.6615,
+            1.0449,
+            2.3168,
+            1.1739,
+            3.8908,
+            4.1744
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0073:",
+      "status": "deferred",
+      "decision": "Strong eastward correction on retained frontages, but both Clark and 14th joins with 63 get worse. Resolve the south edge, lot sequence west of 14th and north-south scale before moving.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0073/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "0e14fe3f385f3eabe34b67a81ac4efbc42b0e4214c553d437de2d07a010d4ced",
+      "anchorBefore": [
+        [
+          41.6090399,
+          -93.6381415
+        ],
+        [
+          41.6090067,
+          -93.6341226
+        ],
+        [
+          41.6055956,
+          -93.6381701
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "13th / May SW",
+          "role": "fit",
+          "uv": [
+            0.9060416666666666,
+            0.14394475920679886
+          ],
+          "parcelOID": 1737241,
+          "lonLat": [
+            -93.634313447918,
+            41.6085421487675
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / College NW",
+          "role": "fit",
+          "uv": [
+            0.9085416666666667,
+            0.35995042492917845
+          ],
+          "parcelOID": 1737006,
+          "lonLat": [
+            -93.6343104969523,
+            41.6077757168933
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / College SW",
+          "role": "fit",
+          "uv": [
+            0.909375,
+            0.39925637393767704
+          ],
+          "parcelOID": 1736988,
+          "lonLat": [
+            -93.6343100352182,
+            41.6076384977343
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "Block 2 west frontage / College SE",
+          "role": "fit",
+          "uv": [
+            0.358125,
+            0.4006728045325779
+          ],
+          "parcelOID": 1731606,
+          "lonLat": [
+            -93.63653438154098,
+            41.607645306543404
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "Block 2 west frontage / Norton NE",
+          "role": "holdout",
+          "uv": [
+            0.3597916666666667,
+            0.619157223796034
+          ],
+          "parcelOID": 1736855,
+          "lonLat": [
+            -93.6365334931072,
+            41.6068726038932
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / Norton NW",
+          "role": "holdout",
+          "uv": [
+            0.910625,
+            0.6170325779036827
+          ],
+          "parcelOID": 1731809,
+          "lonLat": [
+            -93.6343078298542,
+            41.6068671108374
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "Block 3 west frontage / Norton SE",
+          "role": "holdout",
+          "uv": [
+            0.36020833333333335,
+            0.6577549575070821
+          ],
+          "parcelOID": 1731521,
+          "lonLat": [
+            -93.63653333769868,
+            41.6067353807984
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / Norton SW",
+          "role": "holdout",
+          "uv": [
+            0.9114583333333334,
+            0.6559844192634561
+          ],
+          "parcelOID": 1725085,
+          "lonLat": [
+            -93.6343074381887,
+            41.6067298884026
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "Block 3 west frontage / Clark NE",
+          "role": "holdout",
+          "uv": [
+            0.3622916666666667,
+            0.8758852691218131
+          ],
+          "parcelOID": 1724973,
+          "lonLat": [
+            -93.6365324420783,
+            41.60596267262391
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / Clark NW",
+          "role": "holdout",
+          "uv": [
+            0.9114583333333334,
+            0.8730524079320113
+          ],
+          "parcelOID": 1785376,
+          "lonLat": [
+            -93.6343052337231,
+            41.6059584966874
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6090399,
+              -93.6381415
+            ],
+            [
+              41.6090067,
+              -93.6341226
+            ],
+            [
+              41.6055956,
+              -93.6381701
+            ]
+          ],
+          "fitRMSE_m": 15.677308125815044,
+          "holdoutRMSE_m": 15.930405491912598,
+          "errors_m": [
+            16.2084,
+            15.8416,
+            15.6879,
+            14.9443,
+            15.1907,
+            16.0818,
+            15.2429,
+            15.9735,
+            15.7833,
+            17.2243
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.60904473772856,
+              -93.63795241851697
+            ],
+            [
+              41.60901153111979,
+              -93.63393351823122
+            ],
+            [
+              41.605600437707466,
+              -93.63798102857328
+            ]
+          ],
+          "fitRMSE_m": 1.4222868595325386,
+          "holdoutRMSE_m": 4.14357383500814,
+          "errors_m": [
+            2.5885,
+            0.1245,
+            0.1245,
+            1.1663,
+            3.1661,
+            2.4697,
+            3.6347,
+            2.7979,
+            5.9805,
+            5.485
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.60903428672219,
+              -93.6379638381561
+            ],
+            [
+              41.60901978284611,
+              -93.63394474085678
+            ],
+            [
+              41.60558991976296,
+              -93.63796399340458
+            ]
+          ],
+          "fitRMSE_m": 1.2220977987493409,
+          "holdoutRMSE_m": 4.396368329020299,
+          "errors_m": [
+            2.0076,
+            0.6425,
+            0.8298,
+            0.9178,
+            2.9528,
+            3.2023,
+            3.4355,
+            3.5692,
+            5.8641,
+            6.1696
+          ]
+        }
+      },
+      "discardedScreen": {
+        "reason": "Automatic nearest orientation-compatible vertex selected internal lot subdivisions or the wrong street side. These are invalid diagnostic associations. Do not reuse as controls.",
+        "trial": {
+          "key": "g02629190101:02629_01_1901-0073:",
+          "anchorBefore": [
+            [
+              41.6090399,
+              -93.6381415
+            ],
+            [
+              41.6090067,
+              -93.6341226
+            ],
+            [
+              41.6055956,
+              -93.6381701
+            ]
+          ],
+          "observations": [
+            {
+              "feature": "Block 2 west end / College SE",
+              "role": "fit",
+              "uv": [
+                0.358125,
+                0.4006728045325779
+              ],
+              "parcelOID": 1739895,
+              "lonLat": [
+                -93.6367172102609,
+                41.60764586470851
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "13th / College SW",
+              "role": "fit",
+              "uv": [
+                0.909375,
+                0.39925637393767704
+              ],
+              "parcelOID": 1736989,
+              "lonLat": [
+                -93.63467463354428,
+                41.60763961675149
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "Block 2 west end / Norton NE",
+              "role": "fit",
+              "uv": [
+                0.3597916666666667,
+                0.619157223796034
+              ],
+              "parcelOID": 1736855,
+              "lonLat": [
+                -93.6365334931072,
+                41.6068726038932
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "13th / Norton NW",
+              "role": "fit",
+              "uv": [
+                0.9110416666666666,
+                0.6170325779036827
+              ],
+              "parcelOID": 1731636,
+              "lonLat": [
+                -93.6346909370684,
+                41.6068680606028
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "13th / Clark NW",
+              "role": "holdout",
+              "uv": [
+                0.9114583333333334,
+                0.8730524079320113
+              ],
+              "parcelOID": 1785304,
+              "lonLat": [
+                -93.63468860863522,
+                41.605959218761
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "13th / May SW",
+              "role": "holdout",
+              "uv": [
+                0.9060416666666666,
+                0.14394475920679886
+              ],
+              "parcelOID": 1737144,
+              "lonLat": [
+                -93.6346415207446,
+                41.6085431542568
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "13th / College NW",
+              "role": "holdout",
+              "uv": [
+                0.9085416666666667,
+                0.35995042492917845
+              ],
+              "parcelOID": 1737126,
+              "lonLat": [
+                -93.63451103955128,
+                41.60777633349319
+              ],
+              "uncertainty_m": 1.5
+            }
+          ],
+          "models": {
+            "original": {
+              "anchors": [
+                [
+                  41.6090399,
+                  -93.6381415
+                ],
+                [
+                  41.6090067,
+                  -93.6341226
+                ],
+                [
+                  41.6055956,
+                  -93.6381701
+                ]
+              ],
+              "fitRMSE_m": 13.32000706677275,
+              "holdoutRMSE_m": 11.601235469043184,
+              "errors_m": [
+                0.3767,
+                14.7098,
+                15.1907,
+                16.1992,
+                16.1665,
+                11.8801,
+                1.1293
+              ]
+            },
+            "translation": {
+              "anchors": [
+                [
+                  41.609030694956566,
+                  -93.63823135775446
+                ],
+                [
+                  41.60899749809425,
+                  -93.63421245831896
+                ],
+                [
+                  41.60558639496251,
+                  -93.63825995297694
+                ]
+              ],
+              "fitRMSE_m": 13.12080243444677,
+              "holdoutRMSE_m": 7.252362611512071,
+              "errors_m": [
+                7.2369,
+                7.3831,
+                22.5163,
+                8.6462,
+                8.8045,
+                5.8012,
+                6.8277
+              ]
+            },
+            "rigid": {
+              "anchors": [
+                [
+                  41.60899515782204,
+                  -93.63823333322557
+                ],
+                [
+                  41.60901801936184,
+                  -93.63421430628723
+                ],
+                [
+                  41.60555105373731,
+                  -93.63817664236974
+                ]
+              ],
+              "fitRMSE_m": 12.529456858830681,
+              "holdoutRMSE_m": 9.555305683756393,
+              "errors_m": [
+                5.1511,
+                9.8951,
+                18.2271,
+                13.0873,
+                15.0516,
+                5.4496,
+                4.2026
+              ]
+            }
+          }
+        }
+      },
+      "seams": [
+        {
+          "neighbor": "g02629190101:02629_01_1901-0079:",
+          "feature": "May at 13th water main",
+          "kind": "point",
+          "uv": [
+            0.9333333333333333,
+            0.13011542497376705
+          ],
+          "neighborUV": [
+            0.928395061728395,
+            0.9496327387198321
+          ],
+          "neighborAnchors": [
+            [
+              41.6119372,
+              -93.6379563
+            ],
+            [
+              41.6119354,
+              -93.6339352
+            ],
+            [
+              41.6084165,
+              -93.6379462
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 15.456,
+            "translation": 3.031,
+            "rigid": 2.174
+          }
+        },
+        {
+          "neighbor": "g02629190101:02629_01_1901-0079:",
+          "feature": "May north property edge, west section",
+          "kind": "horizontal",
+          "uv": [
+            0.16049382716049382,
+            0.10912906610703044
+          ],
+          "neighborUV": [
+            0.16666666666666666,
+            0.9233997901364114
+          ],
+          "neighborAnchors": [
+            [
+              41.6119372,
+              -93.6379563
+            ],
+            [
+              41.6119354,
+              -93.6339352
+            ],
+            [
+              41.6084165,
+              -93.6379462
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 3.029,
+            "translation": 2.483,
+            "rigid": 3.311
+          }
+        },
+        {
+          "neighbor": "g02629190101:02629_01_1901-0079:",
+          "feature": "May north edge central",
+          "kind": "horizontal",
+          "uv": [
+            0.5925925925925926,
+            0.10598111227701994
+          ],
+          "neighborUV": [
+            0.6074074074074074,
+            0.9233997901364114
+          ],
+          "neighborAnchors": [
+            [
+              41.6119372,
+              -93.6379563
+            ],
+            [
+              41.6119354,
+              -93.6339352
+            ],
+            [
+              41.6084165,
+              -93.6379462
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 3.332,
+            "translation": 2.786,
+            "rigid": 2.717
+          }
+        },
+        {
+          "neighbor": "g02629190101:02629_01_1901-0080:",
+          "feature": "13th main northward continuation",
+          "kind": "vertical",
+          "uv": [
+            0.9320987654320988,
+            0.060860440713536204
+          ],
+          "neighborUV": [
+            0.0654320987654321,
+            0.9758656873032528
+          ],
+          "neighborAnchors": [
+            [
+              41.612354,
+              -93.6343619
+            ],
+            [
+              41.6123478,
+              -93.6305244
+            ],
+            [
+              41.6089457,
+              -93.6343445
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 25.378,
+            "translation": 9.621,
+            "rigid": 10.41
+          }
+        },
+        {
+          "neighbor": "g02629190101:02629_01_1901-0074:",
+          "feature": "13th main at May",
+          "kind": "point",
+          "uv": [
+            0.9333333333333333,
+            0.13011542497376705
+          ],
+          "neighborUV": [
+            0.05925925925925926,
+            0.16998950682056663
+          ],
+          "neighborAnchors": [
+            [
+              41.60918,
+              -93.6344202
+            ],
+            [
+              41.6091641,
+              -93.6303838
+            ],
+            [
+              41.6056708,
+              -93.6344178
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 17.966,
+            "translation": 2.78,
+            "rigid": 2.894
+          }
+        },
+        {
+          "neighbor": "g02629190101:02629_01_1901-0074:",
+          "feature": "13th east hydrant at College",
+          "kind": "point",
+          "uv": [
+            0.9444444444444444,
+            0.39979013641133265
+          ],
+          "neighborUV": [
+            0.0691358024691358,
+            0.4386149003147954
+          ],
+          "neighborAnchors": [
+            [
+              41.60918,
+              -93.6344202
+            ],
+            [
+              41.6091641,
+              -93.6303838
+            ],
+            [
+              41.6056708,
+              -93.6344178
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 18.123,
+            "translation": 2.374,
+            "rigid": 2.372
+          }
+        },
+        {
+          "neighbor": "g02629190101:02629_01_1901-0074:",
+          "feature": "13th east hydrant south of Norton",
+          "kind": "point",
+          "uv": [
+            0.9469135802469136,
+            0.6495278069254984
+          ],
+          "neighborUV": [
+            0.0654320987654321,
+            0.695697796432319
+          ],
+          "neighborAnchors": [
+            [
+              41.60918,
+              -93.6344202
+            ],
+            [
+              41.6091641,
+              -93.6303838
+            ],
+            [
+              41.6056708,
+              -93.6344178
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 17.089,
+            "translation": 4.373,
+            "rigid": 5.086
+          }
+        },
+        {
+          "neighbor": "g02629190101:02629_01_1901-0074:",
+          "feature": "13th main near Clark",
+          "kind": "vertical",
+          "uv": [
+            0.9419753086419753,
+            0.8971668415529905
+          ],
+          "neighborUV": [
+            0.05802469135802469,
+            0.9527806925498427
+          ],
+          "neighborAnchors": [
+            [
+              41.60918,
+              -93.6344202
+            ],
+            [
+              41.6091641,
+              -93.6303838
+            ],
+            [
+              41.6056708,
+              -93.6344178
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 16.474,
+            "translation": 0.718,
+            "rigid": 0.473
+          }
+        },
+        {
+          "neighbor": "g02629190101:02629_01_1901-0069:",
+          "feature": "13th main near Clark",
+          "kind": "vertical",
+          "uv": [
+            0.9419753086419753,
+            0.8971668415529905
+          ],
+          "neighborUV": [
+            0.05185185185185185,
+            0.06309148264984227
+          ],
+          "neighborAnchors": [
+            [
+              41.6060441,
+              -93.6344029
+            ],
+            [
+              41.6060384,
+              -93.6303412
+            ],
+            [
+              41.6025419,
+              -93.6343849
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 15.816,
+            "translation": 0.059,
+            "rigid": 1.135
+          }
+        },
+        {
+          "neighbor": "g02629190101:02629_01_1901-0063:",
+          "feature": "Clark / 14th SW",
+          "kind": "point",
+          "uv": [
+            0.34074074074074073,
+            0.9150052465897167
+          ],
+          "neighborUV": [
+            0.05652173913043479,
+            0.5222222222222221
+          ],
+          "neighborAnchors": [
+            [
+              41.6059915,
+              -93.6341687
+            ],
+            [
+              41.603046,
+              -93.6341432
+            ],
+            [
+              41.605973,
+              -93.6390616
+            ]
+          ],
+          "neighborRotationCW": 90,
+          "errors_m": {
+            "original": 9.318,
+            "translation": 11.983,
+            "rigid": 12.713
+          }
+        },
+        {
+          "neighbor": "g02629190101:02629_01_1901-0063:",
+          "feature": "Clark / 14th SE",
+          "kind": "point",
+          "uv": [
+            0.38395061728395063,
+            0.9150052465897167
+          ],
+          "neighborUV": [
+            0.05652173913043479,
+            0.4839506172839506
+          ],
+          "neighborAnchors": [
+            [
+              41.6059915,
+              -93.6341687
+            ],
+            [
+              41.603046,
+              -93.6341432
+            ],
+            [
+              41.605973,
+              -93.6390616
+            ]
+          ],
+          "neighborRotationCW": 90,
+          "errors_m": {
+            "original": 9.962,
+            "translation": 10.956,
+            "rigid": 11.692
+          }
+        },
+        {
+          "neighbor": "g02629190101:02629_01_1901-0063:",
+          "feature": "Clark / 13th SW",
+          "kind": "point",
+          "uv": [
+            0.9111111111111111,
+            0.9118572927597062
+          ],
+          "neighborUV": [
+            0.05797101449275366,
+            0.029629629629629672
+          ],
+          "neighborAnchors": [
+            [
+              41.6059915,
+              -93.6341687
+            ],
+            [
+              41.603046,
+              -93.6341432
+            ],
+            [
+              41.605973,
+              -93.6390616
+            ]
+          ],
+          "neighborRotationCW": 90,
+          "errors_m": {
+            "original": 17.026,
+            "translation": 5.961,
+            "rigid": 6.726
+          }
+        }
+      ],
+      "seamMethod": "Approximate visual picks from north-up render at width 810. UV on original requested images. Point distances in EPSG:26915. Horizontal and vertical line checks are absolute perpendicular components against neighbor display axis. 63 displayed clockwise. Sampling uncertainty about 1–2 m. The southern mismatch persists in both tested models."
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0074:",
+      "status": "retained_original",
+      "decision": "Original Clark checks beat both models fitted to Washington and College. Preserve 13th seam until 73 is resolved.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0074/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "921e782a14cf5733c447214191fb254f8d5005885665140a31f9624196584eb6",
+      "anchorBefore": [
+        [
+          41.60918,
+          -93.6344202
+        ],
+        [
+          41.6091641,
+          -93.6303838
+        ],
+        [
+          41.6056708,
+          -93.6344178
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "13th / Washington SE",
+          "role": "fit",
+          "uv": [
+            0.075625,
+            0.08339235127478753
+          ],
+          "parcelOID": 1745116,
+          "lonLat": [
+            -93.63413195319629,
+            41.6088914770982
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "12th / Washington SW",
+          "role": "fit",
+          "uv": [
+            0.3285416666666667,
+            0.08445467422096317
+          ],
+          "parcelOID": 1737256,
+          "lonLat": [
+            -93.6330962783187,
+            41.6088893835155
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "12th / Washington SE",
+          "role": "fit",
+          "uv": [
+            0.37354166666666666,
+            0.08445467422096317
+          ],
+          "parcelOID": 1741977,
+          "lonLat": [
+            -93.63291343881909,
+            41.6088890140993
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Washington SW",
+          "role": "fit",
+          "uv": [
+            0.6264583333333333,
+            0.08445467422096317
+          ],
+          "parcelOID": 1737255,
+          "lonLat": [
+            -93.6318954580576,
+            41.6088869467116
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Washington SE",
+          "role": "fit",
+          "uv": [
+            0.6710416666666666,
+            0.08480878186968839
+          ],
+          "parcelOID": 1745115,
+          "lonLat": [
+            -93.6317126257445,
+            41.608886575952006
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / College NE",
+          "role": "fit",
+          "uv": [
+            0.074375,
+            0.3996104815864023
+          ],
+          "parcelOID": 1737079,
+          "lonLat": [
+            -93.63412766284249,
+            41.6077751573859
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "12th / College NW",
+          "role": "fit",
+          "uv": [
+            0.32729166666666665,
+            0.3996104815864023
+          ],
+          "parcelOID": 1739904,
+          "lonLat": [
+            -93.6330901311472,
+            41.60777196557431
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "12th / College NE",
+          "role": "fit",
+          "uv": [
+            0.3727083333333333,
+            0.39890226628895187
+          ],
+          "parcelOID": 1731859,
+          "lonLat": [
+            -93.63290729793579,
+            41.60777140136519
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / College NW",
+          "role": "fit",
+          "uv": [
+            0.6252083333333334,
+            0.39925637393767704
+          ],
+          "parcelOID": 1732041,
+          "lonLat": [
+            -93.63189074459729,
+            41.607768265302596
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / Clark NE",
+          "role": "holdout",
+          "uv": [
+            0.07395833333333333,
+            0.9137747875354107
+          ],
+          "parcelOID": 1731319,
+          "lonLat": [
+            -93.63412240500318,
+            41.60595808829589
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "12th / Clark NW",
+          "role": "holdout",
+          "uv": [
+            0.32645833333333335,
+            0.9137747875354107
+          ],
+          "parcelOID": 1732954,
+          "lonLat": [
+            -93.6330994089475,
+            41.60595542569119
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "12th / Clark NE",
+          "role": "holdout",
+          "uv": [
+            0.371875,
+            0.9137747875354107
+          ],
+          "parcelOID": 1724975,
+          "lonLat": [
+            -93.6329165811259,
+            41.60595494945851
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Clark NW",
+          "role": "holdout",
+          "uv": [
+            0.6239583333333333,
+            0.9137747875354107
+          ],
+          "parcelOID": 1724754,
+          "lonLat": [
+            -93.6318935922568,
+            41.605952275434795
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Clark NE",
+          "role": "holdout",
+          "uv": [
+            0.6689583333333333,
+            0.914128895184136
+          ],
+          "parcelOID": 1731467,
+          "lonLat": [
+            -93.63171076713019,
+            41.6059517978586
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Clark NW",
+          "role": "holdout",
+          "uv": [
+            0.9210416666666666,
+            0.9130665722379604
+          ],
+          "parcelOID": 1724931,
+          "lonLat": [
+            -93.6307024010372,
+            41.605949152046
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.60918,
+              -93.6344202
+            ],
+            [
+              41.6091641,
+              -93.6303838
+            ],
+            [
+              41.6056708,
+              -93.6344178
+            ]
+          ],
+          "fitRMSE_m": 1.163886070071247,
+          "holdoutRMSE_m": 1.389826559800842,
+          "errors_m": [
+            1.5503,
+            1.2342,
+            1.2602,
+            1.5122,
+            1.6518,
+            0.735,
+            0.6718,
+            0.7047,
+            0.4171,
+            1.587,
+            1.42,
+            1.3911,
+            1.3354,
+            1.2281,
+            1.3521
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.609185401261044,
+              -93.63442134742934
+            ],
+            [
+              41.609169501303676,
+              -93.63038494709286
+            ],
+            [
+              41.60567620126479,
+              -93.6344189473633
+            ]
+          ],
+          "fitRMSE_m": 0.9775072414677012,
+          "holdoutRMSE_m": 1.9828360999506967,
+          "errors_m": [
+            1.3381,
+            0.6269,
+            0.6565,
+            0.9074,
+            1.049,
+            0.9766,
+            1.0099,
+            1.1694,
+            0.8487,
+            2.1729,
+            2.0248,
+            1.9945,
+            1.9328,
+            1.8118,
+            1.9421
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.60917984335874,
+              -93.63442693983457
+            ],
+            [
+              41.60917876349038,
+              -93.63039048404431
+            ],
+            [
+              41.60567069415905,
+              -93.63440166676007
+            ]
+          ],
+          "fitRMSE_m": 0.8625741748134778,
+          "holdoutRMSE_m": 2.438707828981969,
+          "errors_m": [
+            1.1386,
+            0.7219,
+            0.723,
+            0.4627,
+            0.6342,
+            0.9553,
+            0.7476,
+            1.0116,
+            1.1157,
+            2.2005,
+            2.2368,
+            2.2984,
+            2.3613,
+            2.2472,
+            3.1512
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0075:",
+      "status": "retained_original",
+      "decision": "Both fits worsen held-out Clark checks. Recheck the west end at 10th before any future adjustment.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0075/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "117b40bdc64c503b563d4872a9145a7c6ce70c12714e17ecaf35a7092c122338",
+      "anchorBefore": [
+        [
+          41.6091599,
+          -93.6307677
+        ],
+        [
+          41.6091537,
+          -93.6267136
+        ],
+        [
+          41.6056589,
+          -93.6307547
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "9th / Washington SW",
+          "role": "fit",
+          "uv": [
+            0.30645833333333333,
+            0.0826841359773371
+          ],
+          "parcelOID": 1737318,
+          "lonLat": [
+            -93.6295229966125,
+            41.6088820945967
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Washington SE",
+          "role": "fit",
+          "uv": [
+            0.365625,
+            0.08197592067988668
+          ],
+          "parcelOID": 1745277,
+          "lonLat": [
+            -93.6292816525333,
+            41.608881548532196
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / Washington SW",
+          "role": "fit",
+          "uv": [
+            0.6072916666666667,
+            0.0826841359773371
+          ],
+          "parcelOID": 1742148,
+          "lonLat": [
+            -93.62829389469128,
+            41.6088791204596
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / Washington SE",
+          "role": "fit",
+          "uv": [
+            0.651875,
+            0.08339235127478753
+          ],
+          "parcelOID": 1737112,
+          "lonLat": [
+            -93.62811106237808,
+            41.608878666413396
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Washington SW",
+          "role": "fit",
+          "uv": [
+            0.9060416666666666,
+            0.0851628895184136
+          ],
+          "parcelOID": 1737317,
+          "lonLat": [
+            -93.62709409132309,
+            41.60887615841239
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / College NW",
+          "role": "fit",
+          "uv": [
+            0.3072916666666667,
+            0.39890226628895187
+          ],
+          "parcelOID": 1754377,
+          "lonLat": [
+            -93.62952100953912,
+            41.6077609144627
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / College NE",
+          "role": "fit",
+          "uv": [
+            0.365625,
+            0.39925637393767704
+          ],
+          "parcelOID": 1739903,
+          "lonLat": [
+            -93.6292796699515,
+            41.6077603119678
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / College NW",
+          "role": "fit",
+          "uv": [
+            0.608125,
+            0.39996458923512745
+          ],
+          "parcelOID": 1736998,
+          "lonLat": [
+            -93.62829176927728,
+            41.60775847022771
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / College NE",
+          "role": "fit",
+          "uv": [
+            0.653125,
+            0.4006728045325779
+          ],
+          "parcelOID": 1736927,
+          "lonLat": [
+            -93.62810893965909,
+            41.6077581290154
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / College NW",
+          "role": "fit",
+          "uv": [
+            0.908125,
+            0.40138101983002833
+          ],
+          "parcelOID": 1781367,
+          "lonLat": [
+            -93.62709181948368,
+            41.607756218764
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Clark NE",
+          "role": "holdout",
+          "uv": [
+            0.06604166666666667,
+            0.9137747875354107
+          ],
+          "parcelOID": 1724792,
+          "lonLat": [
+            -93.6305195768089,
+            41.60594867178299
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Clark NW",
+          "role": "holdout",
+          "uv": [
+            0.3072916666666667,
+            0.9144830028328612
+          ],
+          "parcelOID": 1725178,
+          "lonLat": [
+            -93.6295112152075,
+            41.6059460158949
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Clark NE",
+          "role": "holdout",
+          "uv": [
+            0.36645833333333333,
+            0.9144830028328612
+          ],
+          "parcelOID": 1732953,
+          "lonLat": [
+            -93.62926995287499,
+            41.6059590387464
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / Clark NW",
+          "role": "holdout",
+          "uv": [
+            0.6085416666666666,
+            0.9155453257790368
+          ],
+          "parcelOID": 1725120,
+          "lonLat": [
+            -93.6282993798044,
+            41.6059559509579
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / Clark NE",
+          "role": "holdout",
+          "uv": [
+            0.6539583333333333,
+            0.9155453257790368
+          ],
+          "parcelOID": 1725034,
+          "lonLat": [
+            -93.62809826497859,
+            41.605955308816
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Clark NW",
+          "role": "holdout",
+          "uv": [
+            0.9072916666666667,
+            0.9148371104815864
+          ],
+          "parcelOID": 1725034,
+          "lonLat": [
+            -93.62708017821599,
+            41.605952057805105
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6091599,
+              -93.6307677
+            ],
+            [
+              41.6091537,
+              -93.6267136
+            ],
+            [
+              41.6056589,
+              -93.6307547
+            ]
+          ],
+          "fitRMSE_m": 1.3300082842312895,
+          "holdoutRMSE_m": 1.3996268321096113,
+          "errors_m": [
+            1.5094,
+            1.2316,
+            1.6458,
+            1.9544,
+            2.2239,
+            0.3623,
+            0.0685,
+            0.5294,
+            0.7325,
+            1.2113,
+            2.9284,
+            1.1569,
+            0.3344,
+            1.0566,
+            0.7477,
+            0.2291
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.60916896710772,
+              -93.6307657107699
+            ],
+            [
+              41.60916276704149,
+              -93.62671161020151
+            ],
+            [
+              41.605667967112254,
+              -93.63075271086953
+            ]
+          ],
+          "fitRMSE_m": 0.9028515757121576,
+          "holdoutRMSE_m": 1.8706597826854219,
+          "errors_m": [
+            0.5035,
+            0.2126,
+            0.8182,
+            1.0994,
+            1.2367,
+            1.1885,
+            0.9638,
+            0.7708,
+            0.5471,
+            1.1002,
+            3.6197,
+            2.1755,
+            0.689,
+            1.1415,
+            0.5973,
+            1.0135
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.60916742883415,
+              -93.63076611649466
+            ],
+            [
+              41.609163178809936,
+              -93.62671201149976
+            ],
+            [
+              41.60566643580934,
+              -93.63075012704692
+            ]
+          ],
+          "fitRMSE_m": 0.8991166157306381,
+          "holdoutRMSE_m": 1.8987816551569108,
+          "errors_m": [
+            0.6059,
+            0.3045,
+            0.8483,
+            1.127,
+            1.2095,
+            1.129,
+            0.8846,
+            0.7123,
+            0.487,
+            1.1706,
+            3.6779,
+            2.1064,
+            0.6756,
+            1.3112,
+            0.4774,
+            1.1245
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0076:",
+      "status": "retained_original",
+      "decision": "Translation gain at Clark is below picking precision. Rotation worsens Clark. Preserve through the bend near 5th.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0076/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "ad15bc16e089ece1b3a5b9ccdc05fa585dfd846c0ea7a5f3733c9938a8f943ad",
+      "anchorBefore": [
+        [
+          41.609154,
+          -93.6272424
+        ],
+        [
+          41.60916,
+          -93.6232384
+        ],
+        [
+          41.6056147,
+          -93.6271983
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "7th / Washington SE",
+          "role": "fit",
+          "uv": [
+            0.07645833333333334,
+            0.07985127478753541
+          ],
+          "parcelOID": 1736973,
+          "lonLat": [
+            -93.6269112626032,
+            41.608875702351106
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "6th / Washington SW",
+          "role": "fit",
+          "uv": [
+            0.32895833333333335,
+            0.08091359773371105
+          ],
+          "parcelOID": 1769601,
+          "lonLat": [
+            -93.62592350476119,
+            41.6088732534567
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / College NE",
+          "role": "fit",
+          "uv": [
+            0.07520833333333334,
+            0.39571529745042494
+          ],
+          "parcelOID": 1736902,
+          "lonLat": [
+            -93.6269089907639,
+            41.60775587352159
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "6th / College NW",
+          "role": "fit",
+          "uv": [
+            0.32729166666666665,
+            0.3960694050991501
+          ],
+          "parcelOID": 1769601,
+          "lonLat": [
+            -93.62592108649649,
+            41.607754011630995
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "6th / College NE",
+          "role": "fit",
+          "uv": [
+            0.38229166666666664,
+            0.3932365439093484
+          ],
+          "parcelOID": 1736994,
+          "lonLat": [
+            -93.62567978104488,
+            41.6077672732348
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "5th / College SW",
+          "role": "fit",
+          "uv": [
+            0.6335416666666667,
+            0.4360835694050991
+          ],
+          "parcelOID": 1739886,
+          "lonLat": [
+            -93.62469111231108,
+            41.6076007325752
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "5th / College SE",
+          "role": "fit",
+          "uv": [
+            0.678125,
+            0.4367917847025496
+          ],
+          "parcelOID": 1736888,
+          "lonLat": [
+            -93.6245082755064,
+            41.607600374570104
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "4th / College SW",
+          "role": "fit",
+          "uv": [
+            0.919375,
+            0.4382082152974504
+          ],
+          "parcelOID": 1763126,
+          "lonLat": [
+            -93.62352189568,
+            41.60759837901069
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Clark NE",
+          "role": "holdout",
+          "uv": [
+            0.075625,
+            0.9088172804532578
+          ],
+          "parcelOID": 1724791,
+          "lonLat": [
+            -93.6268973503944,
+            41.605951473429094
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "6th / Clark NW",
+          "role": "holdout",
+          "uv": [
+            0.328125,
+            0.9098796033994334
+          ],
+          "parcelOID": 1732963,
+          "lonLat": [
+            -93.62589772311259,
+            41.605948271451794
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "6th / Clark NE",
+          "role": "holdout",
+          "uv": [
+            0.381875,
+            0.9102337110481586
+          ],
+          "parcelOID": 1724864,
+          "lonLat": [
+            -93.6256673510563,
+            41.60594753325739
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "5th / Clark NW",
+          "role": "holdout",
+          "uv": [
+            0.6310416666666666,
+            0.9109419263456091
+          ],
+          "parcelOID": 1731468,
+          "lonLat": [
+            -93.62467869400069,
+            41.60594435814769
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "5th / Clark NE",
+          "role": "holdout",
+          "uv": [
+            0.675625,
+            0.9105878186968839
+          ],
+          "parcelOID": 1725122,
+          "lonLat": [
+            -93.62449593355268,
+            41.60595274696569
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "4th / Clark NW",
+          "role": "holdout",
+          "uv": [
+            0.9164583333333334,
+            0.9102337110481586
+          ],
+          "parcelOID": 1763061,
+          "lonLat": [
+            -93.6235083553737,
+            41.6059517011342
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.609154,
+              -93.6272424
+            ],
+            [
+              41.60916,
+              -93.6232384
+            ],
+            [
+              41.6056147,
+              -93.6271983
+            ]
+          ],
+          "fitRMSE_m": 1.380457610122474,
+          "holdoutRMSE_m": 1.7739759041698921,
+          "errors_m": [
+            1.84,
+            0.4328,
+            1.2542,
+            0.5527,
+            1.2525,
+            1.5654,
+            1.3083,
+            2.0157,
+            1.5195,
+            1.6007,
+            1.5058,
+            1.2125,
+            1.9483,
+            2.5451
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.60915490979466,
+              -93.62723533680678
+            ],
+            [
+              41.609160909549026,
+              -93.62323133674687
+            ],
+            [
+              41.60561560978982,
+              -93.62719123719155
+            ]
+          ],
+          "fitRMSE_m": 1.274463204016103,
+          "holdoutRMSE_m": 1.6897193691584178,
+          "errors_m": [
+            1.2447,
+            0.8005,
+            0.657,
+            1.1472,
+            0.6586,
+            1.8892,
+            1.5385,
+            1.6391,
+            1.4656,
+            1.8826,
+            1.3265,
+            1.3774,
+            1.9107,
+            2.0326
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.60915859550985,
+              -93.62722606552957
+            ],
+            [
+              41.60914704778843,
+              -93.6232220873634
+            ],
+            [
+              41.60561916258216,
+              -93.62720950258687
+            ]
+          ],
+          "fitRMSE_m": 1.016274742825673,
+          "holdoutRMSE_m": 2.470615041054339,
+          "errors_m": [
+            0.6156,
+            1.4313,
+            0.7949,
+            1.0106,
+            0.9324,
+            1.0841,
+            0.6247,
+            1.3217,
+            1.4707,
+            1.5456,
+            2.0679,
+            1.9724,
+            2.8852,
+            3.9472
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0079:",
+      "status": "retained_original",
+      "decision": "Jefferson already aligns closely and the tiny gain farther south is below precision. Verify the Spring Creek edge separately.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0079/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "104d82a00f63502848a992f1328f32c2d772038e4d0b9b40deddd32cfcb06f1e",
+      "anchorBefore": [
+        [
+          41.6119372,
+          -93.6379563
+        ],
+        [
+          41.6119354,
+          -93.6339352
+        ],
+        [
+          41.6084165,
+          -93.6379462
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "15th / Jefferson SW",
+          "role": "fit",
+          "uv": [
+            0.29770833333333335,
+            0.4077549575070821
+          ],
+          "parcelOID": 1742642,
+          "lonLat": [
+            -93.6367551362339,
+            41.6105027350893
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "15th / Jefferson SE",
+          "role": "fit",
+          "uv": [
+            0.343125,
+            0.4077549575070821
+          ],
+          "parcelOID": 1742435,
+          "lonLat": [
+            -93.6365722940393,
+            41.61050193246861
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / Jefferson SW",
+          "role": "fit",
+          "uv": [
+            0.903125,
+            0.4098796033994334
+          ],
+          "parcelOID": 1742560,
+          "lonLat": [
+            -93.6343209416641,
+            41.610491993404096
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / Jefferson NW",
+          "role": "fit",
+          "uv": [
+            0.9022916666666667,
+            0.37057365439093487
+          ],
+          "parcelOID": 1742608,
+          "lonLat": [
+            -93.6343214689752,
+            41.6106292219417
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "15th / N Washington NW",
+          "role": "holdout",
+          "uv": [
+            0.29854166666666665,
+            0.6648371104815864
+          ],
+          "parcelOID": 1742015,
+          "lonLat": [
+            -93.63675229935419,
+            41.609602766684
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "15th / N Washington NE",
+          "role": "holdout",
+          "uv": [
+            0.343125,
+            0.6651912181303116
+          ],
+          "parcelOID": 1743177,
+          "lonLat": [
+            -93.6365694643461,
+            41.6096021339817
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / N Washington NW",
+          "role": "holdout",
+          "uv": [
+            0.901875,
+            0.665899433427762
+          ],
+          "parcelOID": 1742294,
+          "lonLat": [
+            -93.6343174894385,
+            41.6095942930399
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / May NW",
+          "role": "holdout",
+          "uv": [
+            0.8989583333333333,
+            0.9233356940509915
+          ],
+          "parcelOID": 1737325,
+          "lonLat": [
+            -93.63431396894089,
+            41.60867937137779
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6119372,
+              -93.6379563
+            ],
+            [
+              41.6119354,
+              -93.6339352
+            ],
+            [
+              41.6084165,
+              -93.6379462
+            ]
+          ],
+          "fitRMSE_m": 0.18761885037595358,
+          "holdoutRMSE_m": 1.0396693560844754,
+          "errors_m": [
+            0.1811,
+            0.1018,
+            0.0663,
+            0.3054,
+            0.7975,
+            0.8298,
+            0.5786,
+            1.6322
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.61193738516449,
+              -93.63795625025323
+            ],
+            [
+              41.61193558516282,
+              -93.63393515024171
+            ],
+            [
+              41.608416685164556,
+              -93.63794615025576
+            ]
+          ],
+          "fitRMSE_m": 0.18666292783031502,
+          "holdoutRMSE_m": 1.0315542927724164,
+          "errors_m": [
+            0.1608,
+            0.0809,
+            0.0868,
+            0.3153,
+            0.7795,
+            0.8091,
+            0.5632,
+            1.6361
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.61193992965148,
+              -93.63795295048594
+            ],
+            [
+              41.611933794339066,
+              -93.6339318580447
+            ],
+            [
+              41.608419222396805,
+              -93.63794958967173
+            ]
+          ],
+          "fitRMSE_m": 0.11115102558566473,
+          "holdoutRMSE_m": 1.0869999417729344,
+          "errors_m": [
+            0.0598,
+            0.0524,
+            0.105,
+            0.1791,
+            0.6174,
+            0.7033,
+            0.7355,
+            1.8192
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0080:",
+      "status": "deferred",
+      "decision": "Opposing offsets from 13th to 10th and latitude-dependent residuals. Both models worsen Washington. Verify former street widths near the present ball field and the 73 seam before considering scale.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0080/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "87d98e636dc419ad40f00df9c21a032ab6c65416758cfa3d0ebb69b02d68da12",
+      "anchorBefore": [
+        [
+          41.612354,
+          -93.6343619
+        ],
+        [
+          41.6123478,
+          -93.6305244
+        ],
+        [
+          41.6089457,
+          -93.6343445
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "11th / Franklin SE",
+          "role": "fit",
+          "uv": [
+            0.6772916666666666,
+            0.3061260623229462
+          ],
+          "parcelOID": 1747832,
+          "lonLat": [
+            -93.6317225826711,
+            41.6112511325664
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Franklin SW",
+          "role": "fit",
+          "uv": [
+            0.931875,
+            0.307542492917847
+          ],
+          "parcelOID": 1747682,
+          "lonLat": [
+            -93.6307015665023,
+            41.6112508672681
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / Jefferson NE",
+          "role": "fit",
+          "uv": [
+            0.07895833333333334,
+            0.5876416430594901
+          ],
+          "parcelOID": 1747597,
+          "lonLat": [
+            -93.6341372155273,
+            41.61026014303239
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "12th / Jefferson NW",
+          "role": "fit",
+          "uv": [
+            0.333125,
+            0.5879957507082153
+          ],
+          "parcelOID": 1742351,
+          "lonLat": [
+            -93.63310380350589,
+            41.6102591691375
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "12th / Jefferson NE",
+          "role": "fit",
+          "uv": [
+            0.3777083333333333,
+            0.5879957507082153
+          ],
+          "parcelOID": 1742091,
+          "lonLat": [
+            -93.63292096759949,
+            41.6102589971947
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Jefferson NW",
+          "role": "fit",
+          "uv": [
+            0.633125,
+            0.5883498583569405
+          ],
+          "parcelOID": 1742216,
+          "lonLat": [
+            -93.6319012351232,
+            41.61025802732971
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Jefferson NE",
+          "role": "fit",
+          "uv": [
+            0.6777083333333334,
+            0.5879957507082153
+          ],
+          "parcelOID": 1747588,
+          "lonLat": [
+            -93.63171840281008,
+            41.6102578506853
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Jefferson NW",
+          "role": "fit",
+          "uv": [
+            0.9310416666666667,
+            0.5883498583569405
+          ],
+          "parcelOID": 1742412,
+          "lonLat": [
+            -93.6306986550625,
+            41.61025687007389
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "13th / Washington NE",
+          "role": "holdout",
+          "uv": [
+            0.08145833333333333,
+            0.9364376770538244
+          ],
+          "parcelOID": 1742275,
+          "lonLat": [
+            -93.6341330051235,
+            41.60916547388489
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "12th / Washington NW",
+          "role": "holdout",
+          "uv": [
+            0.33479166666666665,
+            0.9364376770538244
+          ],
+          "parcelOID": 1737454,
+          "lonLat": [
+            -93.6330978395907,
+            41.6091745003639
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "12th / Washington NE",
+          "role": "holdout",
+          "uv": [
+            0.37895833333333334,
+            0.9360835694050992
+          ],
+          "parcelOID": 1737286,
+          "lonLat": [
+            -93.63291494709038,
+            41.609163175454
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Washington NW",
+          "role": "holdout",
+          "uv": [
+            0.6322916666666667,
+            0.9360835694050992
+          ],
+          "parcelOID": 1737453,
+          "lonLat": [
+            -93.63189661598608,
+            41.6091612484526
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.612354,
+              -93.6343619
+            ],
+            [
+              41.6123478,
+              -93.6305244
+            ],
+            [
+              41.6089457,
+              -93.6343445
+            ]
+          ],
+          "fitRMSE_m": 10.073806552269057,
+          "holdoutRMSE_m": 4.718838071291565,
+          "errors_m": [
+            6.7947,
+            8.5465,
+            12.4682,
+            10.1729,
+            9.962,
+            9.7913,
+            10.1296,
+            11.6609,
+            8.3419,
+            3.4641,
+            1.9776,
+            1.8898
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.6122666509284,
+              -93.63433521036971
+            ],
+            [
+              41.612260450001195,
+              -93.63049771553864
+            ],
+            [
+              41.60885835086268,
+              -93.63431781185533
+            ]
+          ],
+          "fitRMSE_m": 4.996954252874242,
+          "holdoutRMSE_m": 12.066465368019747,
+          "errors_m": [
+            3.6214,
+            6.0745,
+            9.608,
+            4.7676,
+            3.789,
+            0.4934,
+            0.4934,
+            4.4559,
+            14.6105,
+            12.464,
+            10.7655,
+            9.8835
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.61227643248233,
+              -93.63434599117
+            ],
+            [
+              41.61226752177155,
+              -93.63050850531721
+            ],
+            [
+              41.60886812165015,
+              -93.63433286565585
+            ]
+          ],
+          "fitRMSE_m": 4.791402666394072,
+          "holdoutRMSE_m": 10.74138167939022,
+          "errors_m": [
+            3.1642,
+            6.3653,
+            8.611,
+            3.8301,
+            2.9002,
+            1.0379,
+            1.8552,
+            5.6021,
+            12.9877,
+            11.0709,
+            9.4223,
+            9.0269
+          ]
+        }
+      },
+      "discardedScreen": {
+        "reason": "Automatic nearest orientation-compatible vertex selected internal lot subdivisions or the wrong street side. These are invalid diagnostic associations. Do not reuse as controls.",
+        "trial": {
+          "key": "g02629190101:02629_01_1901-0080:",
+          "anchorBefore": [
+            [
+              41.612354,
+              -93.6343619
+            ],
+            [
+              41.6123478,
+              -93.6305244
+            ],
+            [
+              41.6089457,
+              -93.6343445
+            ]
+          ],
+          "observations": [
+            {
+              "feature": "11th / Franklin SE",
+              "role": "fit",
+              "uv": [
+                0.6772916666666666,
+                0.3061260623229462
+              ],
+              "parcelOID": 1747832,
+              "lonLat": [
+                -93.6317225826711,
+                41.6112511325664
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "10th / Franklin SW",
+              "role": "fit",
+              "uv": [
+                0.931875,
+                0.307542492917847
+              ],
+              "parcelOID": 1747682,
+              "lonLat": [
+                -93.6307015665023,
+                41.6112508672681
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "13th / Jefferson NE",
+              "role": "fit",
+              "uv": [
+                0.07895833333333334,
+                0.5876416430594901
+              ],
+              "parcelOID": 1747597,
+              "lonLat": [
+                -93.6341372155273,
+                41.61026014303239
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "12th / Jefferson NW",
+              "role": "fit",
+              "uv": [
+                0.333125,
+                0.5879957507082153
+              ],
+              "parcelOID": 1742351,
+              "lonLat": [
+                -93.63310380350589,
+                41.6102591691375
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "12th / Jefferson NE",
+              "role": "fit",
+              "uv": [
+                0.3777083333333333,
+                0.5879957507082153
+              ],
+              "parcelOID": 1742225,
+              "lonLat": [
+                -93.6329217176927,
+                41.610395884358
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "11th / Jefferson NW",
+              "role": "fit",
+              "uv": [
+                0.633125,
+                0.5883498583569405
+              ],
+              "parcelOID": 1750527,
+              "lonLat": [
+                -93.6319018118416,
+                41.6103950132276
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "11th / Jefferson NE",
+              "role": "fit",
+              "uv": [
+                0.6777083333333334,
+                0.5879957507082153
+              ],
+              "parcelOID": 1742438,
+              "lonLat": [
+                -93.6317189786302,
+                41.6103948533749
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "10th / Jefferson NW",
+              "role": "fit",
+              "uv": [
+                0.9310416666666667,
+                0.5883498583569405
+              ],
+              "parcelOID": 1742643,
+              "lonLat": [
+                -93.6306990575077,
+                41.610393971498105
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "13th / Washington NE",
+              "role": "holdout",
+              "uv": [
+                0.08145833333333333,
+                0.9364376770538244
+              ],
+              "parcelOID": 1742275,
+              "lonLat": [
+                -93.6341330051235,
+                41.60916547388489
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "12th / Washington NW",
+              "role": "holdout",
+              "uv": [
+                0.33479166666666665,
+                0.9364376770538244
+              ],
+              "parcelOID": 1737454,
+              "lonLat": [
+                -93.6330978395907,
+                41.6091745003639
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "12th / Washington NE",
+              "role": "holdout",
+              "uv": [
+                0.37895833333333334,
+                0.9360835694050992
+              ],
+              "parcelOID": 1737286,
+              "lonLat": [
+                -93.63291494709038,
+                41.609163175454
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "11th / Washington NW",
+              "role": "holdout",
+              "uv": [
+                0.6322916666666667,
+                0.9360835694050992
+              ],
+              "parcelOID": 1737453,
+              "lonLat": [
+                -93.63189661598608,
+                41.6091612484526
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "11th / Washington NE",
+              "role": "holdout",
+              "uv": [
+                0.6772916666666666,
+                0.9364376770538244
+              ],
+              "parcelOID": 1742084,
+              "lonLat": [
+                -93.6317132069545,
+                41.6090237924564
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "10th / Washington NW",
+              "role": "holdout",
+              "uv": [
+                0.9297916666666667,
+                0.935729461756374
+              ],
+              "parcelOID": 1742084,
+              "lonLat": [
+                -93.6306950429367,
+                41.60902171768469
+              ],
+              "uncertainty_m": 1.5
+            }
+          ],
+          "models": {
+            "original": {
+              "anchors": [
+                [
+                  41.612354,
+                  -93.6343619
+                ],
+                [
+                  41.6123478,
+                  -93.6305244
+                ],
+                [
+                  41.6089457,
+                  -93.6343445
+                ]
+              ],
+              "fitRMSE_m": 8.339838631084287,
+              "holdoutRMSE_m": 9.990123800741793,
+              "errors_m": [
+                6.7947,
+                8.5465,
+                12.4682,
+                10.1729,
+                5.6002,
+                5.8218,
+                6.0679,
+                8.7289,
+                8.3419,
+                3.4641,
+                1.9776,
+                1.8898,
+                15.1723,
+                16.7197
+              ]
+            },
+            "translation": {
+              "anchors": [
+                [
+                  41.61235353059171,
+                  -93.63433530106674
+                ],
+                [
+                  41.61234732970358,
+                  -93.63049780108611
+                ],
+                [
+                  41.60894523057759,
+                  -93.63431790246723
+                ]
+              ],
+              "fitRMSE_m": 8.330387228688798,
+              "holdoutRMSE_m": 10.276234071994029,
+              "errors_m": [
+                6.1285,
+                6.9457,
+                13.8573,
+                10.8922,
+                6.6362,
+                5.6494,
+                5.5217,
+                7.2285,
+                10.5582,
+                5.5447,
+                4.1905,
+                0.4074,
+                14.8748,
+                15.8871
+              ]
+            },
+            "rigid": {
+              "anchors": [
+                [
+                  41.61231509129863,
+                  -93.63438753584367
+                ],
+                [
+                  41.612356988299425,
+                  -93.63055043394978
+                ],
+                [
+                  41.6089074846513,
+                  -93.634294296639
+                ]
+              ],
+              "fitRMSE_m": 8.001850155686245,
+              "holdoutRMSE_m": 11.110854926903398,
+              "errors_m": [
+                6.2958,
+                9.1609,
+                10.8887,
+                8.4252,
+                8.2587,
+                6.4671,
+                6.2065,
+                7.112,
+                12.8239,
+                7.9553,
+                6.2311,
+                2.1512,
+                14.3196,
+                16.2623
+              ]
+            }
+          }
+        }
+      },
+      "exclusions": "Exclude the southeast ball field with changed frontage. Use northern Jefferson block faces and opposing frontages at Washington. Initial orientation-only matches at different lot depths were invalid."
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0081:",
+      "status": "retained_original",
+      "decision": "Franklin and Jefferson fit worsens the withheld Washington blocks. Keep original street grid.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0081/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "5c8df240feb10f4ed0df00f07b9a6823ee815ab6204f1178a060fe20f0f391b6",
+      "anchorBefore": [
+        [
+          41.6123417,
+          -93.6307664
+        ],
+        [
+          41.6123305,
+          -93.6267138
+        ],
+        [
+          41.6087864,
+          -93.6307559
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "10th / Franklin SE",
+          "role": "fit",
+          "uv": [
+            0.06104166666666667,
+            0.3047096317280453
+          ],
+          "parcelOID": 1747701,
+          "lonLat": [
+            -93.6305187287993,
+            41.61125081823829
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Franklin SW",
+          "role": "fit",
+          "uv": [
+            0.304375,
+            0.3043555240793201
+          ],
+          "parcelOID": 1747700,
+          "lonLat": [
+            -93.6295271872533,
+            41.611250549581705
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Franklin SE",
+          "role": "fit",
+          "uv": [
+            0.3622916666666667,
+            0.31143767705382436
+          ],
+          "parcelOID": 1748002,
+          "lonLat": [
+            -93.6292857982584,
+            41.611228125488694
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / Franklin SW",
+          "role": "fit",
+          "uv": [
+            0.6047916666666666,
+            0.31143767705382436
+          ],
+          "parcelOID": 1747698,
+          "lonLat": [
+            -93.62829835123338,
+            41.61122459063909
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / Franklin SE",
+          "role": "fit",
+          "uv": [
+            0.649375,
+            0.31143767705382436
+          ],
+          "parcelOID": 1747831,
+          "lonLat": [
+            -93.6281155117337,
+            41.6112239364602
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Franklin SW",
+          "role": "fit",
+          "uv": [
+            0.903125,
+            0.31285410764872523
+          ],
+          "parcelOID": 1747680,
+          "lonLat": [
+            -93.62709885239408,
+            41.6112202887745
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Jefferson NE",
+          "role": "fit",
+          "uv": [
+            0.06145833333333333,
+            0.5851628895184136
+          ],
+          "parcelOID": 1742090,
+          "lonLat": [
+            -93.63051582005438,
+            41.6102566920862
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Jefferson NW",
+          "role": "fit",
+          "uv": [
+            0.305625,
+            0.5851628895184136
+          ],
+          "parcelOID": 1750521,
+          "lonLat": [
+            -93.6295254265553,
+            41.61025572826599
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Jefferson NE",
+          "role": "fit",
+          "uv": [
+            0.363125,
+            0.5855169971671388
+          ],
+          "parcelOID": 1742638,
+          "lonLat": [
+            -93.6292840770863,
+            41.6102552460201
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / Jefferson NW",
+          "role": "fit",
+          "uv": [
+            0.6047916666666666,
+            0.5855169971671388
+          ],
+          "parcelOID": 1742411,
+          "lonLat": [
+            -93.62829650160229,
+            41.6102522370205
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / Jefferson NE",
+          "role": "fit",
+          "uv": [
+            0.6489583333333333,
+            0.5851628895184136
+          ],
+          "parcelOID": 1747592,
+          "lonLat": [
+            -93.6281136647975,
+            41.6102516822362
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Jefferson NW",
+          "role": "fit",
+          "uv": [
+            0.904375,
+            0.585871104815864
+          ],
+          "parcelOID": 1750510,
+          "lonLat": [
+            -93.62709687699879,
+            41.6102485724886
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Washington NE",
+          "role": "holdout",
+          "uv": [
+            0.06354166666666666,
+            0.9328966005665722
+          ],
+          "parcelOID": 1737331,
+          "lonLat": [
+            -93.630512208827,
+            41.609021342224196
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Washington NW",
+          "role": "holdout",
+          "uv": [
+            0.305625,
+            0.9336048158640227
+          ],
+          "parcelOID": 1745503,
+          "lonLat": [
+            -93.62952323915759,
+            41.609019314468895
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Washington NE",
+          "role": "holdout",
+          "uv": [
+            0.36395833333333333,
+            0.9339589235127479
+          ],
+          "parcelOID": 1737280,
+          "lonLat": [
+            -93.6292818950784,
+            41.60901877176389
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / Washington NW",
+          "role": "holdout",
+          "uv": [
+            0.605625,
+            0.9339589235127479
+          ],
+          "parcelOID": 1742110,
+          "lonLat": [
+            -93.62829415699939,
+            41.6090163396665
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / Washington NE",
+          "role": "holdout",
+          "uv": [
+            0.649375,
+            0.9336048158640227
+          ],
+          "parcelOID": 1737274,
+          "lonLat": [
+            -93.6281113201946,
+            41.60901588965119
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Washington NW",
+          "role": "holdout",
+          "uv": [
+            0.9035416666666667,
+            0.9332507082152974
+          ],
+          "parcelOID": 1737447,
+          "lonLat": [
+            -93.6270943689025,
+            41.609013377625594
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6123417,
+              -93.6307664
+            ],
+            [
+              41.6123305,
+              -93.6267138
+            ],
+            [
+              41.6087864,
+              -93.6307559
+            ]
+          ],
+          "fitRMSE_m": 0.8659405145490967,
+          "holdoutRMSE_m": 0.7437299025083783,
+          "errors_m": [
+            0.8018,
+            0.665,
+            0.8002,
+            1.2003,
+            1.3782,
+            0.3709,
+            0.5811,
+            0.3925,
+            0.3895,
+            1.0703,
+            1.4093,
+            0.1418,
+            1.1399,
+            0.4359,
+            0.1843,
+            0.7063,
+            1.1376,
+            0.0512
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.61233934064146,
+              -93.63076195926446
+            ],
+            [
+              41.61232814048387,
+              -93.626709359411
+            ],
+            [
+              41.60878404063792,
+              -93.6307514595103
+            ]
+          ],
+          "fitRMSE_m": 0.682202048527837,
+          "holdoutRMSE_m": 0.857282040673848,
+          "errors_m": [
+            0.7919,
+            0.403,
+            0.389,
+            0.7842,
+            0.9651,
+            0.3703,
+            0.7753,
+            0.6826,
+            0.1821,
+            0.7098,
+            1.015,
+            0.571,
+            1.464,
+            0.8564,
+            0.5937,
+            0.5638,
+            0.837,
+            0.4025
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.61233794176332,
+              -93.63076261511998
+            ],
+            [
+              41.612329269889976,
+              -93.62671000426909
+            ],
+            [
+              41.60878264953725,
+              -93.6307481773761
+            ]
+          ],
+          "fitRMSE_m": 0.6697305560553188,
+          "holdoutRMSE_m": 0.981635898609841,
+          "errors_m": [
+            0.7518,
+            0.3641,
+            0.3466,
+            0.7382,
+            0.9206,
+            0.279,
+            0.8939,
+            0.8251,
+            0.2667,
+            0.5719,
+            0.8775,
+            0.6681,
+            1.7158,
+            1.1169,
+            0.8146,
+            0.4626,
+            0.6001,
+            0.5938
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0082:",
+      "status": "retained_original",
+      "decision": "Small translation gain near 7th is below precision. Rotation regresses southern frontage. Verify the former 6th right-of-way before moving.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0082/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "da3faf1315999014ed0fbe71865b3ec7224bdead8c342900ad585bba592e4887",
+      "anchorBefore": [
+        [
+          41.6123569,
+          -93.6272972
+        ],
+        [
+          41.612333,
+          -93.6232783
+        ],
+        [
+          41.6088233,
+          -93.6273104
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "7th / Franklin NE",
+          "role": "fit",
+          "uv": [
+            0.09604166666666666,
+            0.27071529745042494
+          ],
+          "parcelOID": 1747751,
+          "lonLat": [
+            -93.62691637940709,
+            41.6114007626618
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "6th / Franklin NW",
+          "role": "fit",
+          "uv": [
+            0.3485416666666667,
+            0.2703611898016997
+          ],
+          "parcelOID": 1747708,
+          "lonLat": [
+            -93.6259290859941,
+            41.6113780014578
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Franklin SE",
+          "role": "fit",
+          "uv": [
+            0.09645833333333333,
+            0.3213526912181303
+          ],
+          "parcelOID": 1747772,
+          "lonLat": [
+            -93.6269160128944,
+            41.611219629894094
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "6th / Franklin SW",
+          "role": "fit",
+          "uv": [
+            0.349375,
+            0.3202903682719547
+          ],
+          "parcelOID": 1750547,
+          "lonLat": [
+            -93.6259285685644,
+            41.611216074894706
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "6th / Franklin SE",
+          "role": "fit",
+          "uv": [
+            0.40229166666666666,
+            0.3185198300283286
+          ],
+          "parcelOID": 1742541,
+          "lonLat": [
+            -93.62568721999368,
+            41.6112152057904
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "4th / Franklin SW",
+          "role": "fit",
+          "uv": [
+            0.8922916666666667,
+            0.31958215297450426
+          ],
+          "parcelOID": 1747742,
+          "lonLat": [
+            -93.6236996570034,
+            41.6112312331742
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Jefferson NE",
+          "role": "holdout",
+          "uv": [
+            0.09729166666666667,
+            0.59578611898017
+          ],
+          "parcelOID": 1742215,
+          "lonLat": [
+            -93.6269140437873,
+            41.6102480156893
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "6th / Jefferson NW",
+          "role": "holdout",
+          "uv": [
+            0.34979166666666667,
+            0.59578611898017
+          ],
+          "parcelOID": 1750513,
+          "lonLat": [
+            -93.6259264718966,
+            41.6102449872114
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Washington NE",
+          "role": "holdout",
+          "uv": [
+            0.098125,
+            0.9449362606232294
+          ],
+          "parcelOID": 1742161,
+          "lonLat": [
+            -93.6269115401826,
+            41.609012924923604
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "6th / Washington NW",
+          "role": "holdout",
+          "uv": [
+            0.3514583333333333,
+            0.9449362606232294
+          ],
+          "parcelOID": 1737414,
+          "lonLat": [
+            -93.6259238021036,
+            41.6090104760343
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6123569,
+              -93.6272972
+            ],
+            [
+              41.612333,
+              -93.6232783
+            ],
+            [
+              41.6088233,
+              -93.6273104
+            ]
+          ],
+          "fitRMSE_m": 2.066022042965414,
+          "holdoutRMSE_m": 1.6044751566158173,
+          "errors_m": [
+            0.3316,
+            2.9547,
+            0.1952,
+            2.6045,
+            0.7615,
+            3.0609,
+            0.1457,
+            2.273,
+            0.4277,
+            2.2196
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.61235689190416,
+              -93.62729963557916
+            ],
+            [
+              41.6123329919893,
+              -93.62328073557981
+            ],
+            [
+              41.60882329190478,
+              -93.62731283544626
+            ]
+          ],
+          "fitRMSE_m": 2.0056024951737528,
+          "holdoutRMSE_m": 1.480795080139713,
+          "errors_m": [
+            0.313,
+            2.7902,
+            0.0639,
+            2.4017,
+            0.7296,
+            3.1539,
+            0.2503,
+            2.0709,
+            0.5928,
+            2.017
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.61234691384242,
+              -93.62731992903228
+            ],
+            [
+              41.61235296440183,
+              -93.62330091064118
+            ],
+            [
+              41.608813389675454,
+              -93.62728637580204
+            ]
+          ],
+          "fitRMSE_m": 1.7208678332596048,
+          "holdoutRMSE_m": 2.5659997656834515,
+          "errors_m": [
+            1.2996,
+            2.3571,
+            0.9607,
+            1.9653,
+            1.0553,
+            2.1504,
+            0.7647,
+            2.6988,
+            1.5512,
+            4.0079
+          ]
+        }
+      }
+    }
+  ]
+}
