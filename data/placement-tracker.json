@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "58cfeb143202d66490f76fd8eb73de362c788212",
+  "reviewBlob": "7bf06210e198b0c6c93ca94ddfa660a86dc10e0c",
   "approvedCount": 9,
   "entries": [
     {
@@ -8252,7 +8252,7 @@
       "key": "g02629190101:02629_01_1901-0049:",
       "sheet": 49,
       "part": null,
-      "status": "unexamined",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.599683793740844,
@@ -8269,20 +8269,20 @@
       ],
       "currentAnchors": [
         [
-          41.599683793740844,
-          -93.62929276336244
+          41.599686155574105,
+          -93.62942016713453
         ],
         [
-          41.599641400339856,
-          -93.62523707941841
+          41.59964376666934,
+          -93.6253644830145
         ],
         [
-          41.5961271887675,
-          -93.62935909787483
+          41.59612955057745,
+          -93.62948649465189
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/sheet49-translation-01.json",
+      "note": "Medium confidence. Westward translation improves withheld comparisons and sampled seams. Inspect remaining 6th and Laurel offset to 50 and north join with 67."
     },
     {
       "key": "g02629190101:02629_01_1901-0050:",

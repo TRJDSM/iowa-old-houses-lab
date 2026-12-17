@@ -1,0 +1,1022 @@
+{
+  "key": "g02629190101:02629_01_1901-0049:",
+  "anchorBefore": [
+    [
+      41.599683793740844,
+      -93.62929276336244
+    ],
+    [
+      41.599641400339856,
+      -93.62523707941841
+    ],
+    [
+      41.5961271887675,
+      -93.62935909787483
+    ]
+  ],
+  "observations": [
+    {
+      "feature": "7th / Laurel NE",
+      "role": "fit",
+      "uv": [
+        0.6572916666666667,
+        0.6063678406261117
+      ],
+      "parcelOID": 1727532,
+      "lonLat": [
+        -93.6267636496391,
+        41.597515393970895
+      ],
+      "uncertainty_m": 5
+    },
+    {
+      "feature": "6th / Laurel NW",
+      "role": "fit",
+      "uv": [
+        0.909375,
+        0.6056563500533618
+      ],
+      "parcelOID": 1745275,
+      "lonLat": [
+        -93.6258034062959,
+        41.5975042940777
+      ],
+      "uncertainty_m": 4
+    },
+    {
+      "feature": "8th / Day NE",
+      "role": "fit",
+      "uv": [
+        0.35770833333333335,
+        0.29722518676627535
+      ],
+      "parcelOID": 1727589,
+      "lonLat": [
+        -93.6280535962511,
+        41.59860263414029
+      ],
+      "uncertainty_m": 6
+    },
+    {
+      "feature": "7th / Day NW",
+      "role": "fit",
+      "uv": [
+        0.6110416666666667,
+        0.2965136961935254
+      ],
+      "parcelOID": 1749544,
+      "lonLat": [
+        -93.6269149465942,
+        41.5985899483777
+      ],
+      "uncertainty_m": 6
+    },
+    {
+      "feature": "9th / block 7 alley NE",
+      "role": "holdout",
+      "uv": [
+        0.05979166666666667,
+        0.5608324439701174
+      ],
+      "parcelOID": 1727590,
+      "lonLat": [
+        -93.62923903825289,
+        41.5977180676221
+      ],
+      "uncertainty_m": 5
+    },
+    {
+      "feature": "8th / block 7 alley NW",
+      "role": "holdout",
+      "uv": [
+        0.31854166666666667,
+        0.5615439345428673
+      ],
+      "parcelOID": 1727590,
+      "lonLat": [
+        -93.6281991619547,
+        41.59771111333229
+      ],
+      "uncertainty_m": 5
+    },
+    {
+      "feature": "7th / Laurel SE",
+      "role": "holdout",
+      "uv": [
+        0.6722916666666666,
+        0.6529704731412309
+      ],
+      "parcelOID": 1733891,
+      "lonLat": [
+        -93.6267628986475,
+        41.5973506997894
+      ],
+      "uncertainty_m": 4
+    },
+    {
+      "feature": "6th / Laurel SW",
+      "role": "holdout",
+      "uv": [
+        0.9089583333333333,
+        0.652614727854856
+      ],
+      "parcelOID": 1745180,
+      "lonLat": [
+        -93.6258019034144,
+        41.5973395944936
+      ],
+      "uncertainty_m": 4
+    }
+  ],
+  "models": {
+    "original": {
+      "anchors": [
+        [
+          41.599683793740844,
+          -93.62929276336244
+        ],
+        [
+          41.599641400339856,
+          -93.62523707941841
+        ],
+        [
+          41.5961271887675,
+          -93.62935909787483
+        ]
+      ],
+      "fitRMSE_m": 11.712236573979366,
+      "holdoutRMSE_m": 13.23905291965634,
+      "errors_m": [
+        8.2318,
+        13.298,
+        16.0206,
+        6.888,
+        13.1053,
+        14.0693,
+        12.9372,
+        12.8072
+      ]
+    },
+    "translation": {
+      "anchors": [
+        [
+          41.599686155574105,
+          -93.62942016713453
+        ],
+        [
+          41.59964376666934,
+          -93.6253644830145
+        ],
+        [
+          41.59612955057745,
+          -93.62948649465189
+        ]
+      ],
+      "fitRMSE_m": 4.055439496023811,
+      "holdoutRMSE_m": 3.606077627033014,
+      "errors_m": [
+        2.9952,
+        2.8612,
+        5.5163,
+        4.2661,
+        3.8056,
+        4.8489,
+        2.7603,
+        2.5302
+      ]
+    },
+    "rigid": {
+      "anchors": [
+        [
+          41.5996653179175,
+          -93.6294474507756
+        ],
+        [
+          41.59965502023227,
+          -93.62539139702702
+        ],
+        [
+          41.59610838569649,
+          -93.62946383311947
+        ]
+      ],
+      "fitRMSE_m": 3.924690588674757,
+      "holdoutRMSE_m": 4.588497082909483,
+      "errors_m": [
+        2.7621,
+        2.8903,
+        4.3516,
+        5.1666,
+        5.7386,
+        5.9034,
+        3.1075,
+        2.6036
+      ]
+    }
+  },
+  "status": "candidate_pending_review",
+  "confidence": "medium",
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0049/full/2400,/0/default.jpg",
+  "sourcePixels": [
+    2400,
+    2811
+  ],
+  "sourceSHA256": "53067de06e9b9e358bf855276d6f7e4273f71ba37c87942f9cd4976a466ce2cf",
+  "sourceRegion": "full",
+  "mask": null,
+  "sources": {
+    "central": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.634%2C41.583%2C-93.618%2C41.6&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 894,
+      "bboxLonLat": [
+        -93.634,
+        41.583,
+        -93.618,
+        41.6
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10423289.200937377%2C5098718.099857604%2C-10421508.089084685%2C5101248.438166104&bboxSR=3857&imageSR=3857&size=2534%2C3600&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423289.200937375,
+            "ymin": 5098718.075114914,
+            "xmax": -10421508.089084683,
+            "ymax": 5101248.462908794,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 2534,
+          "height": 3600,
+          "sha256": "d5e51bc10a6778dffd660bdeff1a8b27071d477b055fb470c83cdf65c7a958c0"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10423289.200937377%2C5098718.099857604%2C-10421508.089084685%2C5101248.438166104&bboxSR=3857&imageSR=3857&size=2534%2C3600&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423289.200937375,
+            "ymin": 5098718.075114914,
+            "xmax": -10421508.089084683,
+            "ymax": 5101248.462908794,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 2534,
+          "height": 3600,
+          "sha256": "29fc666d997a36496c8ac427ed07a9a8d5d8f702c66dd7d98bda2532e923b31c"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10423289.200937377%2C5098718.099857604%2C-10421508.089084685%2C5101248.438166104&bboxSR=3857&imageSR=3857&size=2534%2C3600&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423289.200937375,
+            "ymin": 5098718.075114914,
+            "xmax": -10421508.089084683,
+            "ymax": 5101248.462908794,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 2534,
+          "height": 3600,
+          "sha256": "d06b8d4745725a7cf47b1f23d7b3e5e43ef697074d3c96211ac2bc90816e7270"
+        }
+      }
+    }
+  },
+  "anchorAfter": [
+    [
+      41.599686155574105,
+      -93.62942016713453
+    ],
+    [
+      41.59964376666934,
+      -93.6253644830145
+    ],
+    [
+      41.59612955057745,
+      -93.62948649465189
+    ]
+  ],
+  "model": "translation",
+  "eastNorth_m": [
+    -10.615314250229858,
+    0.3396470993757248
+  ],
+  "method": "Visual identification of block corners on the viewer crop. Refine each side with darkest median luminance in an inward strip (about 2–11 px from corner, ±3 px search at 540 px display width, original resolution). Coordinates uv normalized to the unrotated requested image, origin upper left. Compare with selected 2017 parcel vertices by OBJECTID (longitude, latitude). Interpolate the three viewer anchors in EPSG:3857 and transform to EPSG:26915. Fit component-wise median translation first, then proper least-squares rigid rotation about fit centroid with no scale. Convert three transformed anchors back through EPSG:3857 for evaluation. Euclidean point errors in metres in observation order. ",
+  "continuity": "1930s and 1950s imagery shows the numbered streets, alleys and Laurel through the residential grid. In the modern aerial several streets and alleys have been absorbed by parking, campus or road changes. Compared apparent remnants of former right-of-way boundaries in 2017 geometry with ink, not pavement. Day is a former boundary, not a current intersection. The west alley checks are at the northern boundary of the cross-alley through block 7. The 7th frontage changes width at Laurel. The small strip at 6th is a possible older edge. Exact continuity is uncertain. Interpret comparisons as evidence of a common westward offset, not precise recovery of historic corners.",
+  "uncertainty": "Individual estimates in metres allow several metres for changed right-of-way and line identification. They are judgment estimates, not surveyed bounds. Component medians give each fit corner equal influence. Two holdouts on a separate western block share one polygon. The other two are on a separate block across Laurel and share intersection geography with fit points. No holdout used to select shift magnitude. Residuals cannot be treated as independent survey samples.",
+  "exclusions": "No fit from modern curb centers, individual building corners, redrawn northern campus interior, demolished structures, or the southern freeway approach. No other map years used as control.",
+  "seamMethod": "Visually picked from LOC scans, displayed north-up with quarter turns, 49 at 720 x 844. UV refers to unrotated requested region. Point checks use Euclidean UTM metres. Line checks use absolute cross-track separation projected on the normal to the neighbor display vertical through the named street or lot edge. Along-line position is unconstrained. These approximate checks share features and are independent of the fit, not of one another. Allow about 1–3 m for picking and local slope. All seven intersecting neighbors included. 48 from original JP2 at https://tile.loc.gov/storage-services/service/gmd/gmd415m/g4154m/g4154dm/g02629190101/02629_01_1901-0048.jp2, 6756 x 7914. Others from viewer IIIF full regions. Only 39 rotates 90 degrees clockwise.",
+  "seams": [
+    {
+      "neighbor": "g02629190101:02629_01_1901-0048:",
+      "feature": "9th pipe north",
+      "kind": "line",
+      "uv": [
+        0.0375,
+        0.11862396204033215
+      ],
+      "neighborUV": [
+        0.9722222222222222,
+        0.11075949367088607
+      ],
+      "neighborAnchors": [
+        [
+          41.5997789,
+          -93.633369
+        ],
+        [
+          41.5997115,
+          -93.6292758
+        ],
+        [
+          41.5962248,
+          -93.6333328
+        ]
+      ],
+      "errors_m": {
+        "original": 19.7,
+        "translation": 9.08,
+        "rigid": 7.28
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        540,
+        632
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0048:",
+      "feature": "9th pipe at Charles",
+      "kind": "line",
+      "uv": [
+        0.03888888888888889,
+        0.6405693950177936
+      ],
+      "neighborUV": [
+        0.9722222222222222,
+        0.6439873417721519
+      ],
+      "neighborAnchors": [
+        [
+          41.5997789,
+          -93.633369
+        ],
+        [
+          41.5997115,
+          -93.6292758
+        ],
+        [
+          41.5962248,
+          -93.6333328
+        ]
+      ],
+      "errors_m": {
+        "original": 15.7,
+        "translation": 5.09,
+        "rigid": 5.47
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        540,
+        632
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0048:",
+      "feature": "9th pipe south",
+      "kind": "line",
+      "uv": [
+        0.04027777777777778,
+        0.9549228944246738
+      ],
+      "neighborUV": [
+        0.9722222222222222,
+        0.9335443037974683
+      ],
+      "neighborAnchors": [
+        [
+          41.5997789,
+          -93.633369
+        ],
+        [
+          41.5997115,
+          -93.6292758
+        ],
+        [
+          41.5962248,
+          -93.6333328
+        ]
+      ],
+      "errors_m": {
+        "original": 13.49,
+        "translation": 2.87,
+        "rigid": 4.56
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        540,
+        632
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0039:",
+      "feature": "9th pipe continuing south",
+      "kind": "line",
+      "uv": [
+        0.04027777777777778,
+        0.9549228944246738
+      ],
+      "neighborUV": [
+        0.14146341463414636,
+        0.025000000000000022
+      ],
+      "neighborAnchors": [
+        [
+          41.5964118,
+          -93.6291921
+        ],
+        [
+          41.5934053,
+          -93.6292095
+        ],
+        [
+          41.596427,
+          -93.6338962
+        ]
+      ],
+      "errors_m": {
+        "original": 9.81,
+        "translation": 0.81,
+        "rigid": 0.9
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        615
+      ],
+      "neighborRotationCW": 90
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0041:",
+      "feature": "block 7 west frontage at transverse lot line",
+      "kind": "point",
+      "uv": [
+        0.06388888888888888,
+        0.9430604982206405
+      ],
+      "neighborUV": [
+        0.06527777777777778,
+        0.11743772241992882
+      ],
+      "neighborAnchors": [
+        [
+          41.5967615,
+          -93.6294679
+        ],
+        [
+          41.5967458,
+          -93.6254521
+        ],
+        [
+          41.5932398,
+          -93.6294927
+        ]
+      ],
+      "errors_m": {
+        "original": 9.63,
+        "translation": 2.31,
+        "rigid": 4.09
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        843
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0041:",
+      "feature": "block 6 west frontage at transverse lot line",
+      "kind": "point",
+      "uv": [
+        0.3736111111111111,
+        0.9454329774614472
+      ],
+      "neighborUV": [
+        0.3819444444444444,
+        0.12336892052194544
+      ],
+      "neighborAnchors": [
+        [
+          41.5967615,
+          -93.6294679
+        ],
+        [
+          41.5967458,
+          -93.6254521
+        ],
+        [
+          41.5932398,
+          -93.6294927
+        ]
+      ],
+      "errors_m": {
+        "original": 8.26,
+        "translation": 2.94,
+        "rigid": 2.63
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        843
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0041:",
+      "feature": "block 6 east frontage at transverse lot line",
+      "kind": "point",
+      "uv": [
+        0.6138888888888889,
+        0.9454329774614472
+      ],
+      "neighborUV": [
+        0.625,
+        0.12336892052194544
+      ],
+      "neighborAnchors": [
+        [
+          41.5967615,
+          -93.6294679
+        ],
+        [
+          41.5967458,
+          -93.6254521
+        ],
+        [
+          41.5932398,
+          -93.6294927
+        ]
+      ],
+      "errors_m": {
+        "original": 8.31,
+        "translation": 3.45,
+        "rigid": 2.54
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        843
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0041:",
+      "feature": "block 5 west frontage at transverse lot line",
+      "kind": "point",
+      "uv": [
+        0.6722222222222223,
+        0.9311981020166074
+      ],
+      "neighborUV": [
+        0.6819444444444445,
+        0.11269276393831554
+      ],
+      "neighborAnchors": [
+        [
+          41.5967615,
+          -93.6294679
+        ],
+        [
+          41.5967458,
+          -93.6254521
+        ],
+        [
+          41.5932398,
+          -93.6294927
+        ]
+      ],
+      "errors_m": {
+        "original": 8.74,
+        "translation": 2.16,
+        "rigid": 0.92
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        843
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0041:",
+      "feature": "block 5 east frontage at transverse lot line",
+      "kind": "point",
+      "uv": [
+        0.9111111111111111,
+        0.9311981020166074
+      ],
+      "neighborUV": [
+        0.9222222222222223,
+        0.11269276393831554
+      ],
+      "neighborAnchors": [
+        [
+          41.5967615,
+          -93.6294679
+        ],
+        [
+          41.5967458,
+          -93.6254521
+        ],
+        [
+          41.5932398,
+          -93.6294927
+        ]
+      ],
+      "errors_m": {
+        "original": 9.18,
+        "translation": 2.29,
+        "rigid": 0.71
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        843
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0042:",
+      "feature": "6th pipe continuing south",
+      "kind": "line",
+      "uv": [
+        0.9444444444444444,
+        0.9608540925266904
+      ],
+      "neighborUV": [
+        0.15555555555555556,
+        0.10083036773428232
+      ],
+      "neighborAnchors": [
+        [
+          41.5967421,
+          -93.6262459
+        ],
+        [
+          41.5967421,
+          -93.62221
+        ],
+        [
+          41.5932028,
+          -93.6262459
+        ]
+      ],
+      "errors_m": {
+        "original": 7.66,
+        "translation": 2.95,
+        "rigid": 1.2
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        843
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0050:",
+      "feature": "6th and Laurel water junction",
+      "kind": "point",
+      "uv": [
+        0.9430555555555555,
+        0.6346381969157769
+      ],
+      "neighborUV": [
+        0.12222222222222222,
+        0.6413301662707839
+      ],
+      "neighborAnchors": [
+        [
+          41.5997931,
+          -93.6261998
+        ],
+        [
+          41.5997508,
+          -93.6221441
+        ],
+        [
+          41.5962365,
+          -93.6262661
+        ]
+      ],
+      "errors_m": {
+        "original": 23.81,
+        "translation": 15.94,
+        "rigid": 15.36
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        842
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0050:",
+      "feature": "6th water line north",
+      "kind": "line",
+      "uv": [
+        0.9388888888888889,
+        0.09015421115065243
+      ],
+      "neighborUV": [
+        0.12222222222222222,
+        0.09026128266033254
+      ],
+      "neighborAnchors": [
+        [
+          41.5997931,
+          -93.6261998
+        ],
+        [
+          41.5997508,
+          -93.6221441
+        ],
+        [
+          41.5962365,
+          -93.6262661
+        ]
+      ],
+      "errors_m": {
+        "original": 18.49,
+        "translation": 7.87,
+        "rigid": 5.98
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        842
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0050:",
+      "feature": "6th water line south",
+      "kind": "line",
+      "uv": [
+        0.9444444444444444,
+        0.9549228944246738
+      ],
+      "neighborUV": [
+        0.13472222222222222,
+        0.9560570071258907
+      ],
+      "neighborAnchors": [
+        [
+          41.5997931,
+          -93.6261998
+        ],
+        [
+          41.5997508,
+          -93.6221441
+        ],
+        [
+          41.5962365,
+          -93.6262661
+        ]
+      ],
+      "errors_m": {
+        "original": 16.14,
+        "translation": 5.52,
+        "rigid": 7.23
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        842
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0066:",
+      "feature": "block 7 west frontage continuation",
+      "kind": "line",
+      "uv": [
+        0.05694444444444444,
+        0.09015421115065243
+      ],
+      "neighborUV": [
+        0.6763888888888889,
+        0.9704142011834319
+      ],
+      "neighborAnchors": [
+        [
+          41.6027651,
+          -93.63204
+        ],
+        [
+          41.6028181,
+          -93.6279912
+        ],
+        [
+          41.599224,
+          -93.6319996
+        ]
+      ],
+      "errors_m": {
+        "original": 16.2,
+        "translation": 5.58,
+        "rigid": 3.67
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        845
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0066:",
+      "feature": "block 7 east frontage continuation",
+      "kind": "line",
+      "uv": [
+        0.3111111111111111,
+        0.09015421115065243
+      ],
+      "neighborUV": [
+        0.9319444444444445,
+        0.9704142011834319
+      ],
+      "neighborAnchors": [
+        [
+          41.6027651,
+          -93.63204
+        ],
+        [
+          41.6028181,
+          -93.6279912
+        ],
+        [
+          41.599224,
+          -93.6319996
+        ]
+      ],
+      "errors_m": {
+        "original": 15.85,
+        "translation": 5.24,
+        "rigid": 3.34
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        845
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0067:",
+      "feature": "block 2 west frontage continuation",
+      "kind": "line",
+      "uv": [
+        0.35555555555555557,
+        0.04033214709371293
+      ],
+      "neighborUV": [
+        0.058333333333333334,
+        0.9289940828402367
+      ],
+      "neighborAnchors": [
+        [
+          41.6027971,
+          -93.6283598
+        ],
+        [
+          41.6027812,
+          -93.6243139
+        ],
+        [
+          41.5993775,
+          -93.6283426
+        ]
+      ],
+      "errors_m": {
+        "original": 21.16,
+        "translation": 10.54,
+        "rigid": 8.45
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        845
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0067:",
+      "feature": "block 2 east frontage continuation",
+      "kind": "line",
+      "uv": [
+        0.6097222222222223,
+        0.04033214709371293
+      ],
+      "neighborUV": [
+        0.3194444444444444,
+        0.9289940828402367
+      ],
+      "neighborAnchors": [
+        [
+          41.6027971,
+          -93.6283598
+        ],
+        [
+          41.6027812,
+          -93.6243139
+        ],
+        [
+          41.5993775,
+          -93.6283426
+        ]
+      ],
+      "errors_m": {
+        "original": 19.02,
+        "translation": 8.41,
+        "rigid": 6.32
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        845
+      ],
+      "neighborRotationCW": 0
+    },
+    {
+      "neighbor": "g02629190101:02629_01_1901-0067:",
+      "feature": "block 3 east frontage continuation",
+      "kind": "line",
+      "uv": [
+        0.9055555555555556,
+        0.04863582443653618
+      ],
+      "neighborUV": [
+        0.6194444444444445,
+        0.9289940828402367
+      ],
+      "neighborAnchors": [
+        [
+          41.6027971,
+          -93.6283598
+        ],
+        [
+          41.6027812,
+          -93.6243139
+        ],
+        [
+          41.5993775,
+          -93.6283426
+        ]
+      ],
+      "errors_m": {
+        "original": 17.8,
+        "translation": 7.18,
+        "rigid": 5.14
+      },
+      "neighborRegion": "full",
+      "neighborDisplayPixels": [
+        720,
+        845
+      ],
+      "neighborRotationCW": 0
+    }
+  ],
+  "renderer": {
+    "viewer": "58cfeb143202d66490f76fd8eb73de362c788212",
+    "zoom": 17,
+    "desktop": [
+      1280,
+      720
+    ],
+    "mobile": [
+      390,
+      844
+    ],
+    "desktopPBX": [
+      0.0125,
+      0.02491103202846975,
+      0.9708333333333333,
+      0.9644128113879004
+    ],
+    "method": "Local Leaflet 1.9.4 comparison using original SCV, PBX, darken and masks. Fixed cached source rasters rather than adaptive network widths. Visually inspected original and translated parcel overlays and eight-sheet joins on desktop, translated joins and parcel overlay at mobile size. Western gap closes and southern frontage lines are closer. No evident new building loss. Remaining double lines and overlap at north and east. PBX varies with canvas resampling."
+  },
+  "decision": "All eight cadastral residuals and 18 sampled seam discrepancies improve. Translation outperforms rigid on the held-out blocks. No scale change warranted. North join to 67 remains about 11 m off across the west frontage. The 6th and Laurel junction on 50 remains about 16 m off. Check those neighbors independently before further changes. Experimental review only.",
+  "rollback": "Restore anchorBefore on this specific full volume 1 entry and remove only 0049: from the volume 1 filter. Reconcile tracker and review blob."
+}
