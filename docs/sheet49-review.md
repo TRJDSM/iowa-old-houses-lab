@@ -1,0 +1,3 @@
+# Sheet 49 — visual review
+
+On December 17, 2026, Tyler reviewed the published experimental placement and reported: “49 looks great”. Record positive visual approval of volume 1 sheet 49 at its existing published anchors (publication commit 5fd54b71376d2fced49ae2c0ab0025a46f75ae48). The original candidate control report remains unchanged as historical evidence: data/controls/sheet49-translation-01.json. Its four holdout comparisons are partly correlated; remaining seams to 50 and 67 need investigation. Preserve the exact approved anchors. This is visual approval, not surveyed positional accuracy or permission to transfer to production.

@@ -18,9 +18,17 @@ assert.ok(scripts.length);
 scripts.forEach((s,i)=>new vm.Script(s,{filename:'inline-'+i}));
 const array = h => JSON.parse(h.match(/const SHEETS=(.*?);/)[1]);
 const sheets = array(html), prior = array(original);
+const lockedViewer = array(git('cat-file','blob','7bf06210e198b0c6c93ca94ddfa660a86dc10e0c'));
+const lock = JSON.parse(read('data/approved-anchors.json'));
+const locked = new Map(lock.approvals.map(a=>[a.key,a]));
+assert.equal(locked.size,lock.approvals.length);
 const key = s => s.id+':'+(s.part||'');
-const frozen = ['0011:','0019:','0020:','0021:','0022:','0024:','0026:a','0027:','0028:'].map(s=>'g02629190101:02629_01_1901-'+s);
-assert.equal(tracker.approvedCount,9);
+const frozen = ['0011:','0019:','0020:','0021:','0022:','0024:','0026:a','0027:','0028:','0049:'].map(s=>'g02629190101:02629_01_1901-'+s);
+assert.equal(tracker.approvedCount,locked.size);
+for (const k of frozen) {
+  assert.ok(locked.has(k));
+  assert.deepEqual(locked.get(k).anchors,lockedViewer.find(s=>key(s)===k).a);
+}
 assert.equal(sheets.length,260);
 assert.equal(base.sheets.length,260);
 assert.equal(tracker.entries.length,260);
@@ -35,7 +43,7 @@ sheets.forEach((s,i)=>{
   assert.deepEqual(e.originalAnchors,b.a);
   assert.deepEqual(e.currentAnchors,s.a);
   assert.deepEqual(s,{...b,a:s.a});
-  assert.equal(frozen.includes(e.key),e.status==='approved');
+  assert.equal(locked.has(e.key),e.status==='approved');
   assert.ok(['approved','unexamined','candidate_pending_review','retained_original','deferred','rejected'].includes(e.status));
   if(e.status==='candidate_pending_review') {
     assert.notDeepEqual(s.a,b.a);
@@ -43,7 +51,10 @@ sheets.forEach((s,i)=>{
     assert.equal(report.key,e.key);
     assert.deepEqual(report.anchorAfter,s.a);
     assert.deepEqual(report.anchorBefore,b.a);
-  } else assert.deepEqual(s,prior[i]);
+  } else if (e.status==='approved') {
+    assert.deepEqual(s.a,locked.get(e.key).anchors);
+    assert.equal(e.report,locked.get(e.key).report);
+  } else assert.deepEqual(s.a,b.a);
   if(e.status!=='unexamined') assert.ok(fs.existsSync(e.report));
   if(['approved','candidate_pending_review'].includes(e.status)) expected.push(e.key);
   counts[e.status]=(counts[e.status]||0)+1;

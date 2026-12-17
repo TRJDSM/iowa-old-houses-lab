@@ -2,7 +2,7 @@
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
   "reviewBlob": "7bf06210e198b0c6c93ca94ddfa660a86dc10e0c",
-  "approvedCount": 9,
+  "approvedCount": 10,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -8252,7 +8252,7 @@
       "key": "g02629190101:02629_01_1901-0049:",
       "sheet": 49,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.599683793740844,
@@ -8282,7 +8282,7 @@
         ]
       ],
       "report": "data/controls/sheet49-translation-01.json",
-      "note": "Medium confidence. Westward translation improves withheld comparisons and sampled seams. Inspect remaining 6th and Laurel offset to 50 and north join with 67."
+      "note": "Medium confidence. Westward translation improves withheld comparisons and sampled seams. Inspect remaining 6th and Laurel offset to 50 and north join with 67. Tyler visually approved the published placement on 2026-12-17; not survey certification."
     },
     {
       "key": "g02629190101:02629_01_1901-0050:",

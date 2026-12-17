@@ -1,0 +1,196 @@
+{
+  "schema": "oih-human-approval-lock-v1",
+  "note": "Agent must not add, remove, or change approvals without explicit human authorization. Visual approval is not survey certification.",
+  "approvals": [
+    {
+      "key": "g02629190101:02629_01_1901-0020:",
+      "anchors": [
+        [
+          41.59141500222411,
+          -93.64511869999998
+        ],
+        [
+          41.59140330222557,
+          -93.64110290000002
+        ],
+        [
+          41.58793190266126,
+          -93.6450979
+        ]
+      ],
+      "report": "data/controls/sherman-hill-line-test-01.json",
+      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0021:",
+      "anchors": [
+        [
+          41.59415365094005,
+          -93.64152429999999
+        ],
+        [
+          41.59414125094082,
+          -93.63752879999998
+        ],
+        [
+          41.5906520511598,
+          -93.6415441
+        ]
+      ],
+      "report": "data/controls/sherman-hill-line-test-01.json",
+      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0019:",
+      "anchors": [
+        [
+          41.59469090000001,
+          -93.64514966666665
+        ],
+        [
+          41.59467089999998,
+          -93.64109716666667
+        ],
+        [
+          41.5911512,
+          -93.64514936666669
+        ]
+      ],
+      "report": "data/controls/sherman-hill-line-test-01.json",
+      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0022:",
+      "anchors": [
+        [
+          41.59142795111109,
+          -93.64159150000002
+        ],
+        [
+          41.591391951113366,
+          -93.63757059999999
+        ],
+        [
+          41.58796015132874,
+          -93.6415729
+        ]
+      ],
+      "report": "data/controls/sherman-hill-line-test-01.json",
+      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0024:",
+      "anchors": [
+        [
+          41.590998020643546,
+          -93.63307357506613
+        ],
+        [
+          41.58793331551738,
+          -93.63306087506614
+        ],
+        [
+          41.59098682062481,
+          -93.63785997506614
+        ]
+      ],
+      "report": "data/controls/sheet24-boundary-test-01.json",
+      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0027:",
+      "anchors": [
+        [
+          41.593454116635264,
+          -93.62528635145495
+        ],
+        [
+          41.59043791615475,
+          -93.62532155145495
+        ],
+        [
+          41.593484916640165,
+          -93.62999705145494
+        ]
+      ],
+      "report": "data/controls/sheet27-corner-test-02.json",
+      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0028:",
+      "anchors": [
+        [
+          41.590631128638215,
+          -93.62522854511766
+        ],
+        [
+          41.58761472038682,
+          -93.62523574155276
+        ],
+        [
+          41.590637193313285,
+          -93.62993961813558
+        ]
+      ],
+      "report": "data/controls/sheet28-rigid-test-02.json",
+      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0011:",
+      "anchors": [
+        [
+          41.587621870116,
+          -93.63205470083616
+        ],
+        [
+          41.588527982385216,
+          -93.62803729076549
+        ],
+        [
+          41.58408678397377,
+          -93.63063203448282
+        ]
+      ],
+      "report": "data/controls/sheet11-26-absolute-diagnostic.json",
+      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0026:a",
+      "anchors": [
+        [
+          41.589506914218106,
+          -93.63410511199633
+        ],
+        [
+          41.59038207798744,
+          -93.63022492686149
+        ],
+        [
+          41.586101604615465,
+          -93.63273467214265
+        ]
+      ],
+      "report": "data/controls/sheet11-26-absolute-diagnostic.json",
+      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0049:",
+      "anchors": [
+        [
+          41.599686155574105,
+          -93.62942016713453
+        ],
+        [
+          41.59964376666934,
+          -93.6253644830145
+        ],
+        [
+          41.59612955057745,
+          -93.62948649465189
+        ]
+      ],
+      "report": "data/controls/sheet49-translation-01.json",
+      "approvalRecord": "docs/sheet49-review.md"
+    }
+  ]
+}
