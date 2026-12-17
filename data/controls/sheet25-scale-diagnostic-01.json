@@ -1,0 +1,150 @@
+{
+  "sheet": 25,
+  "status": "diagnostic only; no placement change",
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "frame": "oih-sheet28-study.json 2400 x 2042 EPSG:3857, pixel y down",
+  "method": "Reproject previously matched historical pipe junctions from sheet28_relative_checks.csv using baseline Sheet 25 and visually accepted revised anchors for 26a and 27. Fit translation, rigid, similarity and vertical-only transformations using those three points. Check approximate street right-of-way midpoint elevations at fixed x across Scott and Pleasant using rasterized 2017 parcel boundaries. Compare transformed line at fixed x using approximate historic local slopes 0.04 Scott, 0.11 Pleasant. Midpoints are not certified unchanged; street width differs notably at Scott; observations within same street correlated. The 1930 and 1950 aerials were inspected but insufficiently distinct for precise northern controls. No change to original or review map.",
+  "tieColumns": [
+    "feature",
+    "sheet25Pixel",
+    "revisedNeighborPixel"
+  ],
+  "ties": [
+    [
+      "9th / Center water-main junction",
+      [
+        1216.4705,
+        564.2341
+      ],
+      [
+        1216.9326,
+        565.9493
+      ]
+    ],
+    [
+      "Pleasant upper bend pipe",
+      [
+        862.3073,
+        941.9894
+      ],
+      [
+        853.7857,
+        963.4593
+      ]
+    ],
+    [
+      "Pleasant lower bend pipe",
+      [
+        886.5352,
+        1075.933
+      ],
+      [
+        886.5441,
+        1100.8451
+      ]
+    ]
+  ],
+  "checkColumns": [
+    "street",
+    "x",
+    "historicNorthY",
+    "historicSouthY",
+    "modernNorthY",
+    "modernSouthY"
+  ],
+  "checks": [
+    [
+      "Scott",
+      1135,
+      866,
+      886,
+      874,
+      905
+    ],
+    [
+      "Scott",
+      1160,
+      867,
+      887,
+      874,
+      906
+    ],
+    [
+      "Pleasant",
+      940,
+      1064,
+      1093,
+      1084,
+      1115
+    ],
+    [
+      "Pleasant",
+      1000,
+      1071,
+      1100,
+      1090,
+      1121
+    ],
+    [
+      "Pleasant",
+      1100,
+      1083,
+      1114,
+      1101,
+      1132
+    ],
+    [
+      "Pleasant",
+      1160,
+      1089,
+      1118,
+      1107,
+      1138
+    ]
+  ],
+  "results": [
+    {
+      "model": "baseline",
+      "tieRMSE": 19.6413,
+      "checkMidpointRMSE": 17.6883
+    },
+    {
+      "model": "translation",
+      "tieRMSE": 11.0246,
+      "checkMidpointRMSE": 3.2167
+    },
+    {
+      "model": "rigid",
+      "tieRMSE": 9.8848,
+      "checkMidpointRMSE": 3.921
+    },
+    {
+      "model": "uniform similarity",
+      "scale": 1.035655920167351,
+      "rotationDegrees": -1.01698,
+      "transformRowVector": [
+        [
+          1.03549277,
+          -0.01838214
+        ],
+        [
+          0.01838214,
+          1.03549277
+        ]
+      ],
+      "translationPx": [
+        -53.58778252,
+        3.65270404
+      ],
+      "tieRMSE": 2.2026,
+      "checkMidpointRMSE": 2.7496
+    },
+    {
+      "model": "vertical scale",
+      "scaleY": 1.04685081,
+      "tieRMSE": 5.0701,
+      "checkMidpointRMSE": 6.4583
+    }
+  ],
+  "decision": "Preserve baseline pending independent northern and western control points. The best mathematical fit enlarges the entire sheet ~3.6%; existing checks concentrated along southern streets, not sufficient to authorize rescaling."
+}
