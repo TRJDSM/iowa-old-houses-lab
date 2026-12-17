@@ -1,0 +1,226 @@
+{
+  "sheet": 28,
+  "status": "candidate awaiting visual review",
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "reference": "oih-sheet28-study.json, 2400x2042 EPSG:3857 reference frame, 2017 parcels",
+  "anchorBefore": [
+    [
+      41.5906196,
+      -93.625242
+    ],
+    [
+      41.5876033,
+      -93.625207
+    ],
+    [
+      41.5905888,
+      -93.6299529
+    ]
+  ],
+  "anchorAfter": [
+    [
+      41.590631128638215,
+      -93.62522854511766
+    ],
+    [
+      41.58761472038682,
+      -93.62523574155276
+    ],
+    [
+      41.590637193313285,
+      -93.62993961813558
+    ]
+  ],
+  "rotationDegreesClockwiseImage": 0.5994730738685782,
+  "scale": 1,
+  "transformRowVector": [
+    [
+      0.9999452656279928,
+      0.010462588024150166
+    ],
+    [
+      -0.010462588024150168,
+      0.9999452656279928
+    ]
+  ],
+  "translationPx": [
+    9.95457451908328,
+    -21.616239957669222
+  ],
+  "method": "Fit rigid transformation by SVD to two previously identified Park Street parcel corner candidates and two newly picked southwest block corners in a raw source JP2 render; compare withheld approximate points. Existing observations from sheet28-candidates.json are unverified, correlated within blocks; new points picked manually in 2000 px longest-edge source warped to full reference frame. Do not interpret the result as surveyed positional accuracy. Local rendering omits PBX border clipping but PBX does not rescale the image. Approximate independent seam check uses pre-existing manual matching points in sheet28_relative_checks.csv with the approved 11,26a,27 anchors held fixed. No scale, shear or mask changes; preserve original sheet proportions. A single fit point at 6th/Park worsens by 1.76 px; all withheld points improve, one by only 0.16 px. Some seam offsets remain 11–34 ft; not certified, need user review and additional historical controls.",
+  "pointColumns": [
+    "feature",
+    "historic_reference_px_approx",
+    "modern_reference_px_approx",
+    "partition"
+  ],
+  "points": [
+    [
+      "7th/Park SE",
+      [
+        1639.5,
+        795.5
+      ],
+      [
+        1639.2,
+        792.1
+      ],
+      "fit"
+    ],
+    [
+      "6th/Park SW",
+      [
+        1776.5,
+        794.7
+      ],
+      [
+        1775.8,
+        793.7
+      ],
+      "fit"
+    ],
+    [
+      "7th/Chestnut NE",
+      [
+        1640.1,
+        936.6
+      ],
+      [
+        1639.8,
+        933.1
+      ],
+      "check"
+    ],
+    [
+      "6th/Chestnut NW",
+      [
+        1776.7,
+        936.4
+      ],
+      [
+        1776.5,
+        934.7
+      ],
+      "check"
+    ],
+    [
+      "6th/High NW",
+      [
+        1812.2,
+        1163.4
+      ],
+      [
+        1806.7,
+        1158.9
+      ],
+      "check"
+    ],
+    [
+      "9th/Pleasant NE",
+      [
+        1238.4,
+        1128.4
+      ],
+      [
+        1235.7,
+        1115.1
+      ],
+      "check"
+    ],
+    [
+      "9th/Pleasant SE",
+      [
+        1239,
+        1156
+      ],
+      [
+        1241,
+        1146
+      ],
+      "fit"
+    ],
+    [
+      "8th/Pleasant SW",
+      [
+        1409,
+        1165
+      ],
+      [
+        1403,
+        1163
+      ],
+      "check"
+    ],
+    [
+      "9th/High NE",
+      [
+        1290,
+        1316
+      ],
+      [
+        1286,
+        1306
+      ],
+      "fit"
+    ]
+  ],
+  "models": [
+    {
+      "type": "baseline",
+      "fitRMSE": 7.640245612763312,
+      "checkRMSE": 7.603390552682168
+    },
+    {
+      "type": "translation",
+      "fitRMSE": 4.509022192982663,
+      "checkRMSE": 5.494821985528879
+    },
+    {
+      "type": "rigid",
+      "fitRMSE": 3.012879481023356,
+      "checkRMSE": 3.8863140667739056
+    },
+    {
+      "type": "similarity",
+      "fitRMSE": 1.5146582807950428,
+      "checkRMSE": 4.088806409784769
+    }
+  ],
+  "seamColumns": [
+    "feature",
+    "before_ft",
+    "after_ft"
+  ],
+  "seams": [
+    [
+      "9th/Pleasant SW block corner",
+      31.7,
+      15.4
+    ],
+    [
+      "9th/High NW block corner",
+      28.5,
+      10.8
+    ],
+    [
+      "9th/Pleasant pipe junction",
+      35.9,
+      22.9
+    ],
+    [
+      "8th/Park pipe junction",
+      43.4,
+      31.6
+    ],
+    [
+      "7th/Park pipe junction",
+      37.6,
+      29.1
+    ],
+    [
+      "8th/High pipe junction",
+      46.7,
+      33.8
+    ]
+  ]
+}
