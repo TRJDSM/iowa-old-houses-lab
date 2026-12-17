@@ -1,0 +1,917 @@
+{
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "sources": {
+    "central": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.634%2C41.583%2C-93.618%2C41.6&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 894,
+      "bboxLonLat": [
+        -93.634,
+        41.583,
+        -93.618,
+        41.6
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10423289.200937377%2C5098718.099857604%2C-10421508.089084685%2C5101248.438166104&bboxSR=3857&imageSR=3857&size=2534%2C3600&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423289.200937375,
+            "ymin": 5098718.075114914,
+            "xmax": -10421508.089084683,
+            "ymax": 5101248.462908794,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 2534,
+          "height": 3600,
+          "sha256": "d5e51bc10a6778dffd660bdeff1a8b27071d477b055fb470c83cdf65c7a958c0"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10423289.200937377%2C5098718.099857604%2C-10421508.089084685%2C5101248.438166104&bboxSR=3857&imageSR=3857&size=2534%2C3600&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423289.200937375,
+            "ymin": 5098718.075114914,
+            "xmax": -10421508.089084683,
+            "ymax": 5101248.462908794,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 2534,
+          "height": 3600,
+          "sha256": "29fc666d997a36496c8ac427ed07a9a8d5d8f702c66dd7d98bda2532e923b31c"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10423289.200937377%2C5098718.099857604%2C-10421508.089084685%2C5101248.438166104&bboxSR=3857&imageSR=3857&size=2534%2C3600&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423289.200937375,
+            "ymin": 5098718.075114914,
+            "xmax": -10421508.089084683,
+            "ymax": 5101248.462908794,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 2534,
+          "height": 3600,
+          "sha256": "d06b8d4745725a7cf47b1f23d7b3e5e43ef697074d3c96211ac2bc90816e7270"
+        }
+      }
+    },
+    "west": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.656%2C41.587%2C-93.628%2C41.602&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 2659,
+      "bboxLonLat": [
+        -93.656,
+        41.587,
+        -93.628,
+        41.602
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "56a91e8f6d682f7c0b2daf4aa26fde3f1a40d8f5d84dbe83ef1ea08ef70b25ba"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "64aa897464fb44ba31fef23c0fb6a31c6418fbbf1ae7a24a94218e3d112986f0"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "79d502d819cab646521d28f938f0fcb85bb3280f1a66aaac152b601b03b5f8e2"
+        }
+      }
+    }
+  },
+  "notes": "12 and 13 quantified after historical or modern aerial inspection. Remaining entries visually screened against parcels. Some observations share intersections or blocks. Neither test is eligible, so no seam certification. 49 is assessed separately.",
+  "method": "Visual identification of block corners on the viewer crop. Refine each side with darkest median luminance in an inward strip (about 2–11 px from corner, ±3 px search at 540 px display width, original resolution). Coordinates uv normalized to the unrotated requested image, origin upper left. Compare with selected 2017 parcel vertices by OBJECTID (longitude, latitude). Interpolate the three viewer anchors in EPSG:3857 and transform to EPSG:26915. Fit component-wise median translation first, then proper least-squares rigid rotation about fit centroid with no scale. Convert three transformed anchors back through EPSG:3857 for evaluation. Euclidean point errors in metres in observation order. Uncertainty is nominal identification tolerance, not a survey bound or allowance for changed streets. Shared blocks correlate. Holdouts excluded from fitting. No PBX or seam certification for failed screens. All masks and anchors preserved.",
+  "entries": [
+    {
+      "key": "g02629190101:02629_01_1901-0012:",
+      "status": "rejected",
+      "decision": "Reject translation and rigid models. Both worsen 6th and Walnut while improving the west. Need independent evidence of historic block dimensions and the 11, 28 and 13 joins before any scale test.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0012/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2820
+      ],
+      "sha256": "ecc6ec84bcd7d8174551595862bb442a6a195d9b0dfb79c0209d7a1022833b99",
+      "anchorBefore": [
+        [
+          41.5883567,
+          -93.6289582
+        ],
+        [
+          41.5891385,
+          -93.624874
+        ],
+        [
+          41.5848706,
+          -93.6277414
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "8th / High SE",
+          "role": "fit",
+          "uv": [
+            0.19729166666666667,
+            0.1696808510638298
+          ],
+          "parcelOID": 1793853,
+          "lonLat": [
+            -93.62786229102818,
+            41.5878684361113
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / High SW",
+          "role": "fit",
+          "uv": [
+            0.45395833333333335,
+            0.1675531914893617
+          ],
+          "parcelOID": 1793853,
+          "lonLat": [
+            -93.6268666351982,
+            41.5880796649001
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / High SE",
+          "role": "fit",
+          "uv": [
+            0.513125,
+            0.1671985815602837
+          ],
+          "parcelOID": 1807365,
+          "lonLat": [
+            -93.6266344584265,
+            41.5881289219329
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Grand NE",
+          "role": "fit",
+          "uv": [
+            0.5160416666666666,
+            0.32074468085106383
+          ],
+          "parcelOID": 1807365,
+          "lonLat": [
+            -93.6264483346862,
+            41.5876237432946
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / Walnut NE",
+          "role": "fit",
+          "uv": [
+            0.206875,
+            0.8629432624113476
+          ],
+          "parcelOID": 1781160,
+          "lonLat": [
+            -93.6269933776033,
+            41.585504629154
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Walnut NW",
+          "role": "fit",
+          "uv": [
+            0.4635416666666667,
+            0.8611702127659574
+          ],
+          "parcelOID": 1784714,
+          "lonLat": [
+            -93.6259958613624,
+            41.5857161357832
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / Grand SE",
+          "role": "holdout",
+          "uv": [
+            0.199375,
+            0.373936170212766
+          ],
+          "parcelOID": 1797895,
+          "lonLat": [
+            -93.6276055507234,
+            41.58717000682179
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Grand SW",
+          "role": "holdout",
+          "uv": [
+            0.456875,
+            0.3721631205673759
+          ],
+          "parcelOID": 1717147,
+          "lonLat": [
+            -93.6266093568025,
+            41.5873813494294
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Grand SE",
+          "role": "holdout",
+          "uv": [
+            0.516875,
+            0.37145390070921985
+          ],
+          "parcelOID": 1717158,
+          "lonLat": [
+            -93.6263771970988,
+            41.5874306506677
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "6th / Grand SW",
+          "role": "holdout",
+          "uv": [
+            0.7710416666666666,
+            0.3696808510638298
+          ],
+          "parcelOID": 1717303,
+          "lonLat": [
+            -93.6253811163657,
+            41.5876423760697
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "8th / Locust NE",
+          "role": "holdout",
+          "uv": [
+            0.20229166666666668,
+            0.5930851063829787
+          ],
+          "parcelOID": 1797895,
+          "lonLat": [
+            -93.62732971762549,
+            41.58641965297209
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Locust NW",
+          "role": "holdout",
+          "uv": [
+            0.45979166666666665,
+            0.5923758865248226
+          ],
+          "parcelOID": 1714904,
+          "lonLat": [
+            -93.62633271072929,
+            41.58663045984591
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Locust NE",
+          "role": "holdout",
+          "uv": [
+            0.523125,
+            0.5909574468085106
+          ],
+          "parcelOID": 1717158,
+          "lonLat": [
+            -93.6261006228908,
+            41.5866799444136
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "6th / Locust NW",
+          "role": "holdout",
+          "uv": [
+            0.7735416666666667,
+            0.5884751773049646
+          ],
+          "parcelOID": 1716997,
+          "lonLat": [
+            -93.62510332673709,
+            41.5868943578412
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "7th / Locust SE",
+          "role": "holdout",
+          "uv": [
+            0.5202083333333334,
+            0.6413120567375886
+          ],
+          "parcelOID": 1746732,
+          "lonLat": [
+            -93.6260363035165,
+            41.5865053651568
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "6th / Walnut NW",
+          "role": "holdout",
+          "uv": [
+            0.776875,
+            0.8590425531914894
+          ],
+          "parcelOID": 1746867,
+          "lonLat": [
+            -93.62476163095928,
+            41.58597782090311
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5883567,
+              -93.6289582
+            ],
+            [
+              41.5891385,
+              -93.624874
+            ],
+            [
+              41.5848706,
+              -93.6277414
+            ]
+          ],
+          "fitRMSE_m": 5.62308269290262,
+          "holdoutRMSE_m": 4.588878429579989,
+          "errors_m": [
+            8.9826,
+            6.0067,
+            5.5119,
+            2.2612,
+            5.8565,
+            1.7756,
+            8.1875,
+            4.6378,
+            4.1911,
+            3.642,
+            7.3888,
+            3.202,
+            2.8508,
+            2.4365,
+            2.858,
+            2.0311
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.58832457643071,
+              -93.62892923306813
+            ],
+            [
+              41.589106375394415,
+              -93.62484503472595
+            ],
+            [
+              41.584838476089644,
+              -93.62771243524712
+            ]
+          ],
+          "fitRMSE_m": 3.368783835376256,
+          "holdoutRMSE_m": 3.5622537061988133,
+          "errors_m": [
+            5.0176,
+            1.7887,
+            1.5925,
+            2.0906,
+            4.5115,
+            3.5293,
+            4.5977,
+            0.3493,
+            0.9778,
+            4.2541,
+            4.3337,
+            1.2856,
+            2.364,
+            4.5089,
+            1.4753,
+            6.1688
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.58831885839307,
+              -93.62892673501172
+            ],
+            [
+              41.58911907491714,
+              -93.62484887009737
+            ],
+            [
+              41.58483831234535,
+              -93.62768204791665
+            ]
+          ],
+          "fitRMSE_m": 3.0899968604584176,
+          "holdoutRMSE_m": 3.820451985277384,
+          "errors_m": [
+            4.5126,
+            2.1429,
+            2.18,
+            2.2908,
+            2.9391,
+            3.7005,
+            3.6433,
+            1.1422,
+            1.9826,
+            4.953,
+            2.8468,
+            1.6374,
+            3.5583,
+            5.3148,
+            2.4425,
+            6.7275
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0013:",
+      "status": "rejected",
+      "decision": "Opposite vectors on Grand and Walnut with an already skewed baseline. Neither simple model preserves 4th and Locust. Verify the historic aspect ratio and the 12 seam.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0013/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2820
+      ],
+      "sha256": "c33667c906d1cda68089e2fdfbc85ced8fd2c8d2f2484a80aed8a9bd2d6864ad",
+      "anchorBefore": [
+        [
+          41.5882929,
+          -93.6261235
+        ],
+        [
+          41.5890364,
+          -93.6220888
+        ],
+        [
+          41.5851821,
+          -93.6254503
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "6th / Grand SE",
+          "role": "fit",
+          "uv": [
+            0.20770833333333333,
+            0.2547872340425532
+          ],
+          "parcelOID": 1714908,
+          "lonLat": [
+            -93.6251489719333,
+            41.5876917214532
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "5th / Grand SW",
+          "role": "fit",
+          "uv": [
+            0.46520833333333333,
+            0.2526595744680851
+          ],
+          "parcelOID": 1714910,
+          "lonLat": [
+            -93.6241410325402,
+            41.5878859884253
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "5th / Locust SW",
+          "role": "fit",
+          "uv": [
+            0.470625,
+            0.523581560283688
+          ],
+          "parcelOID": 1714896,
+          "lonLat": [
+            -93.62380933051979,
+            41.58698414241681
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "5th / Locust SE",
+          "role": "fit",
+          "uv": [
+            0.5297916666666667,
+            0.5228723404255319
+          ],
+          "parcelOID": 1745434,
+          "lonLat": [
+            -93.62357737832689,
+            41.5870340096928
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "5th / Locust NW",
+          "role": "holdout",
+          "uv": [
+            0.4689583333333333,
+            0.4718085106382979
+          ],
+          "parcelOID": 1714910,
+          "lonLat": [
+            -93.6238735483845,
+            41.58715874523919
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "5th / Locust NE",
+          "role": "holdout",
+          "uv": [
+            0.5285416666666667,
+            0.47109929078014184
+          ],
+          "parcelOID": 1717001,
+          "lonLat": [
+            -93.6236415925984,
+            41.5872086043175
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "4th / Locust NW",
+          "role": "holdout",
+          "uv": [
+            0.785625,
+            0.46897163120567376
+          ],
+          "parcelOID": 1717336,
+          "lonLat": [
+            -93.62265312329069,
+            41.587421106479795
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "5th / Walnut NW",
+          "role": "holdout",
+          "uv": [
+            0.4735416666666667,
+            0.7437943262411347
+          ],
+          "parcelOID": 1754344,
+          "lonLat": [
+            -93.62353317762168,
+            41.58623826530379
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5882929,
+              -93.6261235
+            ],
+            [
+              41.5890364,
+              -93.6220888
+            ],
+            [
+              41.5851821,
+              -93.6254503
+            ]
+          ],
+          "fitRMSE_m": 5.855906451674932,
+          "holdoutRMSE_m": 9.405010417712107,
+          "errors_m": [
+            5.037,
+            6.5228,
+            6.2052,
+            5.5446,
+            3.7511,
+            2.9908,
+            1.2999,
+            18.1414
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.58829642624747,
+              -93.6261127127579
+            ],
+            [
+              41.589039925870836,
+              -93.6220780124104
+            ],
+            [
+              41.585185626182906,
+              -93.62543951323619
+            ]
+          ],
+          "fitRMSE_m": 5.848821596524679,
+          "holdoutRMSE_m": 9.115881307800123,
+          "errors_m": [
+            5.3265,
+            7.0929,
+            5.7137,
+            5.0505,
+            3.2125,
+            2.4693,
+            2.1585,
+            17.6443
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.58827429442121,
+              -93.62613628442433
+            ],
+            [
+              41.58906321200443,
+              -93.62211691608475
+            ],
+            [
+              41.58517143742239,
+              -93.62540092041259
+            ]
+          ],
+          "fitRMSE_m": 5.748005472063633,
+          "holdoutRMSE_m": 8.918407603532778,
+          "errors_m": [
+            5.6967,
+            5.9532,
+            5.8603,
+            5.4702,
+            3.5167,
+            3.0595,
+            2.56,
+            17.0256
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0029:",
+      "status": "deferred",
+      "decision": "6th to 5th retains much of the pattern, but displacement east of 5th differs and 4th is obscured. Need pre-redevelopment corners toward 42 and 30.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0029/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2811
+      ],
+      "sha256": "b04dbd66d99babee81d1b027d898addf41c9f985fa8c212acaa97b0f023a14fb",
+      "anchorBefore": [
+        [
+          41.5937349,
+          -93.626183
+        ],
+        [
+          41.5937172,
+          -93.6222302
+        ],
+        [
+          41.5901951,
+          -93.6261347
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0030:",
+      "status": "deferred",
+      "decision": "Park and Chestnut offsets differ from the diagonal at Grand. Confirm southern non-collinear checks and the 28 and 12 seams before moving.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0030/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2811
+      ],
+      "sha256": "0c1e3a9266100636dc364ce05f80612c9150b895324a79a8daf7a575b5e18c1f",
+      "anchorBefore": [
+        [
+          41.5909558,
+          -93.626245
+        ],
+        [
+          41.5909558,
+          -93.622245
+        ],
+        [
+          41.5874576,
+          -93.6260625
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0039:",
+      "status": "deferred",
+      "decision": "School corridor survives in part, while the northwest is cut by a diagonal and southern lot interiors have changed. Verify the 40 and 48 joins and controls west of 11th.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0039/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2811
+      ],
+      "sha256": "f51f47638fbe62f4c45d06c5b55a6364035e92d512d3866e38b605eee60472e8",
+      "anchorBefore": [
+        [
+          41.5964118,
+          -93.6291921
+        ],
+        [
+          41.5934053,
+          -93.6292095
+        ],
+        [
+          41.596427,
+          -93.6338962
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0040:",
+      "status": "deferred",
+      "decision": "Crocker frontage partially aligns. The Center area and the western blocks are affected by diagonal redevelopment. Seek historic ties to unresolved 25 before any movement.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0040/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2811
+      ],
+      "sha256": "601cfd01ed989876edf7d7f66f654eb5ab3579c13d022e24099a345063f42912",
+      "anchorBefore": [
+        [
+          41.5935515,
+          -93.6291629
+        ],
+        [
+          41.5905451,
+          -93.6291629
+        ],
+        [
+          41.5935513,
+          -93.6338671
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0041:",
+      "status": "deferred",
+      "decision": "School and Crocker look close, but the north edge borders a displaced grid on 49. Verify original lot continuations north of School and 27 seam.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0041/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2811
+      ],
+      "sha256": "660f72b69a887ee4434561578671a7965dddb5450b86a4ad78d426914d802290",
+      "anchorBefore": [
+        [
+          41.5967615,
+          -93.6294679
+        ],
+        [
+          41.5967458,
+          -93.6254521
+        ],
+        [
+          41.5932398,
+          -93.6294927
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0042:",
+      "status": "deferred",
+      "decision": "Crocker and 6th appear close. Most northeastern streets lack matching parcel support. Need independent northern references near 50.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0042/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2811
+      ],
+      "sha256": "d1773c65b0d92472d934e656cac6610fba107763eee0bf9d3187829ae246fd68",
+      "anchorBefore": [
+        [
+          41.5967421,
+          -93.6262459
+        ],
+        [
+          41.5967421,
+          -93.62221
+        ],
+        [
+          41.5932028,
+          -93.6262459
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0047:",
+      "status": "deferred",
+      "decision": "Cottage, Laurel and Day show differing residuals near the eastern diagonal. Check both sides of 12th and southern corners near the 38 join.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0047/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2811
+      ],
+      "sha256": "1774edaac4293a2872de31cb33cb41570cbe5d9cd40b7e75c12ddec375e68e24",
+      "anchorBefore": [
+        [
+          41.5998406,
+          -93.6362631
+        ],
+        [
+          41.5998128,
+          -93.6322152
+        ],
+        [
+          41.596312,
+          -93.6362428
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0050:",
+      "status": "deferred",
+      "decision": "Laurel suggests displacement, but the Mercy tract and altered 5th grid lack distributed checks. Verify pre-redevelopment alignments and 49 seam before extrapolating.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0050/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2807
+      ],
+      "sha256": "5eadfb8686b29a8658b1218be5fa429bf5493be35ae9830b9af06efbd0233810",
+      "anchorBefore": [
+        [
+          41.5997931,
+          -93.6261998
+        ],
+        [
+          41.5997508,
+          -93.6221441
+        ],
+        [
+          41.5962365,
+          -93.6262661
+        ]
+      ]
+    }
+  ]
+}

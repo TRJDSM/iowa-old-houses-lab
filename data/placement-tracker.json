@@ -1304,7 +1304,7 @@
       "key": "g02629190101:02629_01_1901-0054:b",
       "sheet": 54,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6004815,
@@ -1333,14 +1333,14 @@
           -93.6568398
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/university-screen-01.json",
+      "note": "Brattleboro and Cottage Grove look close, but the split at the western trim requires independent ties to 54a and 43. Verify opposing frontages before adjustment."
     },
     {
       "key": "g02629190101:02629_01_1901-0053:",
       "sheet": 53,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6037999,
@@ -1369,14 +1369,14 @@
           -93.6584966
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/university-screen-01.json",
+      "note": "Few surviving internal parcels in the large institutional tract. Verify Carpenter and historic frontage at both limits using pre-campus evidence."
     },
     {
       "key": "g02629190101:02629_01_1901-0055:",
       "sheet": 55,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6068634,
@@ -1405,8 +1405,8 @@
           -93.6547721
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/university-screen-01.json",
+      "note": "Clark and Forest appear close. Modern consolidated parcels give too few northern interior checks. Verify lots toward 27th and the 56 seam."
     },
     {
       "key": "g02629190101:02629_01_1901-0062:n",
@@ -1772,7 +1772,7 @@
       "key": "g02629190101:02629_01_1901-0044:",
       "sheet": 44,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6004487,
@@ -1801,14 +1801,14 @@
           -93.65112
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/university-screen-01.json",
+      "note": "University and Atkins agree vertically. Opposite frontages at 24th and 23rd do not shift together horizontally. Verify both historical street widths and original scan proportions before adjustment."
     },
     {
       "key": "g02629190101:02629_01_1901-0043:",
       "sheet": 43,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6003587,
@@ -1837,14 +1837,14 @@
           -93.6545859
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/university-screen-01.json",
+      "note": "University fit already within one metre per corner. Apparent improvement along Cottage Grove is smaller than diagonal picking uncertainty. Preserve seams with 33 and 34."
     },
     {
       "key": "g02629190101:02629_01_1901-0034:",
       "sheet": 34,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5980322,
@@ -1873,8 +1873,8 @@
           -93.6520522
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/university-screen-01.json",
+      "note": "Fitting Atkins makes the western School corner at 25th worse and gives little overall gain. Verify changes near the Cottage Grove diagonal and 23rd before moving."
     },
     {
       "key": "g02629190101:02629_01_1901-0035:",
@@ -1916,7 +1916,7 @@
       "key": "g02629190101:02629_01_1901-0056:",
       "sheet": 56,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6037377,
@@ -1945,14 +1945,14 @@
           -93.6548156
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/university-screen-01.json",
+      "note": "University and Carpenter are locally close but internal parcel evidence is sparse near the college. Verify historic lot subdivisions and the 55 interface."
     },
     {
       "key": "g02629190101:02629_01_1901-0058:a",
       "sheet": 58,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6037868,
@@ -1981,14 +1981,14 @@
           -93.6509943
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/university-screen-01.json",
+      "note": "Narrow strip with little independent parcel evidence north of Carpenter. Check continuity with 57a and 58b before adjusting."
     },
     {
       "key": "g02629190101:02629_01_1901-0058:b",
       "sheet": 58,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6037947,
@@ -2017,14 +2017,14 @@
           -93.6496603
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/university-screen-01.json",
+      "note": "Carpenter and the alley look close. Confirm opposing frontage across both split seams and obtain independent northern lot checks."
     },
     {
       "key": "g02629190101:02629_01_1901-0058:c",
       "sheet": 58,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6037924,
@@ -2053,14 +2053,14 @@
           -93.6481687
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/university-screen-01.json",
+      "note": "Mixed interior line support on either side of Carpenter. Check variable trim at 58b and the join to 60w before a fit."
     },
     {
       "key": "g02629190101:02629_01_1901-0060:w",
       "sheet": 60,
       "part": "w",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6035997,
@@ -2089,8 +2089,8 @@
           -93.6468347
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/university-screen-01.json",
+      "note": "Close western frontage and alley at Carpenter. Verify boundary with the eastern crop and continuity at University before a change."
     },
     {
       "key": "g02629190101:02629_01_1901-0060:e",
@@ -2168,7 +2168,7 @@
       "key": "g02629190101:02629_01_1901-0046:",
       "sheet": 46,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6004431,
@@ -2197,14 +2197,14 @@
           -93.6437597
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/university-screen-01.json",
+      "note": "University agrees closely. East and central lots diverge at different depths toward Atkins. Obtain more cross-block controls and check the 45 join before any scale experiment."
     },
     {
       "key": "g02629190101:02629_01_1901-0045:",
       "sheet": 45,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6005053,
@@ -2233,8 +2233,8 @@
           -93.6469609
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/university-screen-01.json",
+      "note": "West block at Atkins and University shows a southward offset while east block parcel divisions agree. Need independent controls on both sides of 21st and at the join with 46."
     },
     {
       "key": "g02629190101:02629_01_1901-0020:",
@@ -2960,7 +2960,7 @@
       "key": "g02629190101:02629_01_1901-0033:",
       "sheet": 33,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5985606,
@@ -2989,8 +2989,8 @@
           -93.6558138
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/university-screen-01.json",
+      "note": "Kingman fit worsens School. The east frontage of 28th is less consistent than 26th and 27th. Check historic widths along 28th before revisiting."
     },
     {
       "key": "g02629190102:02629_02_1901-0209:",
@@ -4040,7 +4040,7 @@
       "key": "g02629190101:02629_01_1901-0047:",
       "sheet": 47,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5998406,
@@ -4069,8 +4069,8 @@
           -93.6362428
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/central-screen-01.json",
+      "note": "Cottage, Laurel and Day show differing residuals near the eastern diagonal. Check both sides of 12th and southern corners near the 38 join."
     },
     {
       "key": "g02629190102:02629_02_1901-0153:",
@@ -6416,7 +6416,7 @@
       "key": "g02629190101:02629_01_1901-0013:",
       "sheet": 13,
       "part": null,
-      "status": "unexamined",
+      "status": "rejected",
       "originalAnchors": [
         [
           41.5882929,
@@ -6445,8 +6445,8 @@
           -93.6254503
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/central-screen-01.json",
+      "note": "Opposite vectors on Grand and Walnut with an already skewed baseline. Neither simple model preserves 4th and Locust. Verify the historic aspect ratio and the 12 seam."
     },
     {
       "key": "g02629190102:02629_02_1901-0161:",
@@ -7244,7 +7244,7 @@
       "key": "g02629190101:02629_01_1901-0029:",
       "sheet": 29,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5937349,
@@ -7273,14 +7273,14 @@
           -93.6261347
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/central-screen-01.json",
+      "note": "6th to 5th retains much of the pattern, but displacement east of 5th differs and 4th is obscured. Need pre-redevelopment corners toward 42 and 30."
     },
     {
       "key": "g02629190101:02629_01_1901-0030:",
       "sheet": 30,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5909558,
@@ -7309,8 +7309,8 @@
           -93.6260625
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/central-screen-01.json",
+      "note": "Park and Chestnut offsets differ from the diagonal at Grand. Confirm southern non-collinear checks and the 28 and 12 seams before moving."
     },
     {
       "key": "g02629190101:02629_01_1901-0032:",
@@ -7712,7 +7712,7 @@
       "key": "g02629190101:02629_01_1901-0012:",
       "sheet": 12,
       "part": null,
-      "status": "unexamined",
+      "status": "rejected",
       "originalAnchors": [
         [
           41.5883567,
@@ -7741,8 +7741,8 @@
           -93.6277414
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/central-screen-01.json",
+      "note": "Reject translation and rigid models. Both worsen 6th and Walnut while improving the west. Need independent evidence of historic block dimensions and the 11, 28 and 13 joins before any scale test."
     },
     {
       "key": "g02629190101:02629_01_1901-0010:a",
@@ -8108,7 +8108,7 @@
       "key": "g02629190101:02629_01_1901-0039:",
       "sheet": 39,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5964118,
@@ -8137,14 +8137,14 @@
           -93.6338962
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/central-screen-01.json",
+      "note": "School corridor survives in part, while the northwest is cut by a diagonal and southern lot interiors have changed. Verify the 40 and 48 joins and controls west of 11th."
     },
     {
       "key": "g02629190101:02629_01_1901-0040:",
       "sheet": 40,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5935515,
@@ -8173,14 +8173,14 @@
           -93.6338671
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/central-screen-01.json",
+      "note": "Crocker frontage partially aligns. The Center area and the western blocks are affected by diagonal redevelopment. Seek historic ties to unresolved 25 before any movement."
     },
     {
       "key": "g02629190101:02629_01_1901-0041:",
       "sheet": 41,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5967615,
@@ -8209,14 +8209,14 @@
           -93.6294927
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/central-screen-01.json",
+      "note": "School and Crocker look close, but the north edge borders a displaced grid on 49. Verify original lot continuations north of School and 27 seam."
     },
     {
       "key": "g02629190101:02629_01_1901-0042:",
       "sheet": 42,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5967421,
@@ -8245,8 +8245,8 @@
           -93.6262459
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/central-screen-01.json",
+      "note": "Crocker and 6th appear close. Most northeastern streets lack matching parcel support. Need independent northern references near 50."
     },
     {
       "key": "g02629190101:02629_01_1901-0049:",
@@ -8288,7 +8288,7 @@
       "key": "g02629190101:02629_01_1901-0050:",
       "sheet": 50,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5997931,
@@ -8317,8 +8317,8 @@
           -93.6262661
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/central-screen-01.json",
+      "note": "Laurel suggests displacement, but the Mercy tract and altered 5th grid lack distributed checks. Verify pre-redevelopment alignments and 49 seam before extrapolating."
     },
     {
       "key": "g02629190101:02629_01_1901-0051:",

@@ -1,0 +1,1166 @@
+{
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "sources": {
+    "west": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.656%2C41.587%2C-93.628%2C41.602&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 2659,
+      "bboxLonLat": [
+        -93.656,
+        41.587,
+        -93.628,
+        41.602
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "56a91e8f6d682f7c0b2daf4aa26fde3f1a40d8f5d84dbe83ef1ea08ef70b25ba"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "64aa897464fb44ba31fef23c0fb6a31c6418fbbf1ae7a24a94218e3d112986f0"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "79d502d819cab646521d28f938f0fcb85bb3280f1a66aaac152b601b03b5f8e2"
+        }
+      }
+    },
+    "north": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.66%2C41.599%2C-93.636%2C41.609&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 1705,
+      "bboxLonLat": [
+        -93.66,
+        41.599,
+        -93.636,
+        41.609
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10426183.507698003%2C5101099.576287834%2C-10423511.839918964%2C5102588.2988881&bboxSR=3857&imageSR=3857&size=3000%2C1672&format=jpg&f=json",
+          "extent": {
+            "xmin": -10426183.507698003,
+            "ymin": 5101099.432833542,
+            "xmax": -10423511.839918964,
+            "ymax": 5102588.442342393,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 1672,
+          "sha256": "5da2af856cd6c9a9b9ac29e432d02c05f48a22d7e49f8f27d3337cae4296dad5"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10426183.507698003%2C5101099.576287834%2C-10423511.839918964%2C5102588.2988881&bboxSR=3857&imageSR=3857&size=3000%2C1672&format=jpg&f=json",
+          "extent": {
+            "xmin": -10426183.507698003,
+            "ymin": 5101099.432833542,
+            "xmax": -10423511.839918964,
+            "ymax": 5102588.442342393,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 1672,
+          "sha256": "e118b55d6272196498bf75cc02ac1590bb41d99fa5c56122e42ea66e4f95c432"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10426183.507698003%2C5101099.576287834%2C-10423511.839918964%2C5102588.2988881&bboxSR=3857&imageSR=3857&size=3000%2C1672&format=jpg&f=json",
+          "extent": {
+            "xmin": -10426183.507698003,
+            "ymin": 5101099.432833542,
+            "xmax": -10423511.839918964,
+            "ymax": 5102588.442342393,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 1672,
+          "sha256": "26b7fdf4e42718569f6235d3f3342846d625c2c1a9c1e72cccbc95385371c3cc"
+        }
+      }
+    }
+  },
+  "notes": "33, 34 and 43 quantified. Remaining entries visually screened only. Modern aerials inspected on 33, 34, 43–46. Diagonal Cottage Grove picks on 43 are approximate strip samples, with extra uncertainty up to several metres. No accepted fit or outward seam certification.",
+  "method": "Visual identification of block corners on the viewer crop. Refine each side with darkest median luminance in an inward strip (about 2–11 px from corner, ±3 px search at 540 px display width, original resolution). Coordinates uv normalized to the unrotated requested image, origin upper left. Compare with selected 2017 parcel vertices by OBJECTID (longitude, latitude). Interpolate the three viewer anchors in EPSG:3857 and transform to EPSG:26915. Fit component-wise median translation first, then proper least-squares rigid rotation about fit centroid with no scale. Convert three transformed anchors back through EPSG:3857 for evaluation. Euclidean point errors in metres in observation order. Uncertainty is nominal identification tolerance, not a survey bound or allowance for changed streets. Shared blocks correlate. Holdouts excluded from fitting. No PBX or seam certification for failed screens. All masks and anchors preserved.",
+  "entries": [
+    {
+      "key": "g02629190101:02629_01_1901-0033:",
+      "status": "retained_original",
+      "decision": "Kingman fit worsens School. The east frontage of 28th is less consistent than 26th and 27th. Check historic widths along 28th before revisiting.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0033/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2811
+      ],
+      "sha256": "a5e18b2486bd6e66382a195f098f97a697dc0830fc7097360e793668010ff4c8",
+      "anchorBefore": [
+        [
+          41.5985606,
+          -93.6557997
+        ],
+        [
+          41.5986091,
+          -93.6517591
+        ],
+        [
+          41.5950308,
+          -93.6558138
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "28th / Kingman NW",
+          "role": "fit",
+          "uv": [
+            0.30104166666666665,
+            0.5462468872287443
+          ],
+          "parcelOID": 1731028,
+          "lonLat": [
+            -93.65459316159539,
+            41.59665727449241
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "28th / Kingman NE",
+          "role": "fit",
+          "uv": [
+            0.36020833333333335,
+            0.5462468872287443
+          ],
+          "parcelOID": 1731215,
+          "lonLat": [
+            -93.65438110978099,
+            41.5966592885285
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "27th / Kingman NW",
+          "role": "fit",
+          "uv": [
+            0.561875,
+            0.5451796513696193
+          ],
+          "parcelOID": 1728373,
+          "lonLat": [
+            -93.65353841009438,
+            41.596672854047696
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "27th / Kingman NE",
+          "role": "fit",
+          "uv": [
+            0.621875,
+            0.5455353966559943
+          ],
+          "parcelOID": 1728248,
+          "lonLat": [
+            -93.65329713608389,
+            41.59667680687811
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "26th / Kingman NW",
+          "role": "fit",
+          "uv": [
+            0.875625,
+            0.5441124155104945
+          ],
+          "parcelOID": 1731017,
+          "lonLat": [
+            -93.65227353725858,
+            41.596693572143195
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "28th / School NW",
+          "role": "holdout",
+          "uv": [
+            0.304375,
+            0.924759871931697
+          ],
+          "parcelOID": 1728155,
+          "lonLat": [
+            -93.65459259026692,
+            41.595313406630595
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "28th / School NE",
+          "role": "holdout",
+          "uv": [
+            0.36354166666666665,
+            0.9244041266453219
+          ],
+          "parcelOID": 1728220,
+          "lonLat": [
+            -93.654380545639,
+            41.5953151271289
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "27th / School NW",
+          "role": "holdout",
+          "uv": [
+            0.5639583333333333,
+            0.923692636072572
+          ],
+          "parcelOID": 1728129,
+          "lonLat": [
+            -93.6535307124308,
+            41.595328850805195
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "27th / School NE",
+          "role": "holdout",
+          "uv": [
+            0.6239583333333333,
+            0.9229811454998221
+          ],
+          "parcelOID": 1728221,
+          "lonLat": [
+            -93.65328944381008,
+            41.5953327432553
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "26th / School NW",
+          "role": "holdout",
+          "uv": [
+            0.8772916666666667,
+            0.9212024190679473
+          ],
+          "parcelOID": 1728555,
+          "lonLat": [
+            -93.6522658647478,
+            41.59534925559839
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5985606,
+              -93.6557997
+            ],
+            [
+              41.5986091,
+              -93.6517591
+            ],
+            [
+              41.5950308,
+              -93.6558138
+            ]
+          ],
+          "fitRMSE_m": 1.5963329428439519,
+          "holdoutRMSE_m": 1.4360851364814553,
+          "errors_m": [
+            1.1456,
+            2.6425,
+            1.0444,
+            1.3102,
+            1.2801,
+            0.847,
+            3.0619,
+            0.3114,
+            0.1766,
+            0.3014
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.59857078996418,
+              -93.65580217788657
+            ],
+            [
+              41.598619290055744,
+              -93.65176157725402
+            ],
+            [
+              41.595040989971075,
+              -93.65581627774664
+            ]
+          ],
+          "fitRMSE_m": 1.0031755438277512,
+          "holdoutRMSE_m": 1.7508089991050775,
+          "errors_m": [
+            0.0274,
+            2.2262,
+            0.133,
+            0.1623,
+            0.1758,
+            1.0675,
+            3.0775,
+            1.0934,
+            1.2139,
+            1.4307
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.59856967255832,
+              -93.65580949551584
+            ],
+            [
+              41.59862047981561,
+              -93.65176894520334
+            ],
+            [
+              41.59503986553692,
+              -93.65582001847582
+            ]
+          ],
+          "fitRMSE_m": 0.8951505900724636,
+          "holdoutRMSE_m": 1.7124936200871723,
+          "errors_m": [
+            0.4781,
+            1.7768,
+            0.5564,
+            0.4664,
+            0.3065,
+            0.876,
+            2.7558,
+            1.2929,
+            1.3881,
+            1.644
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0034:",
+      "status": "retained_original",
+      "decision": "Fitting Atkins makes the western School corner at 25th worse and gives little overall gain. Verify changes near the Cottage Grove diagonal and 23rd before moving.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0034/pct:3.24,5.25,96.76,94.75/2322,/0/default.jpg",
+      "sourcePixels": [
+        2322,
+        2663
+      ],
+      "sha256": "53683a65b81e38808617f06e7be8d1a22d9ef0ac014e7e4b2e88a4820de66771",
+      "anchorBefore": [
+        [
+          41.5980322,
+          -93.6520928
+        ],
+        [
+          41.5980924,
+          -93.648173
+        ],
+        [
+          41.5947122,
+          -93.6520522
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "25th / Atkins SE",
+          "role": "fit",
+          "uv": [
+            0.32795004306632214,
+            0.02684941794968081
+          ],
+          "parcelOID": 1730956,
+          "lonLat": [
+            -93.65080787209219,
+            41.5979738831232
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "24th / Atkins SW",
+          "role": "fit",
+          "uv": [
+            0.5798880275624462,
+            0.028351483289523093
+          ],
+          "parcelOID": 1731362,
+          "lonLat": [
+            -93.64981811370208,
+            41.59798247585469
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "24th / Atkins SE",
+          "role": "fit",
+          "uv": [
+            0.642334194659776,
+            0.029853548629365376
+          ],
+          "parcelOID": 1731046,
+          "lonLat": [
+            -93.64957682262349,
+            41.5979841700825
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "23rd / Atkins SW",
+          "role": "fit",
+          "uv": [
+            0.9575796726959518,
+            0.032857679309049946
+          ],
+          "parcelOID": 1731046,
+          "lonLat": [
+            -93.6483292118142,
+            41.5979868854149
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "25th / School NW",
+          "role": "holdout",
+          "uv": [
+            0.2620585701981051,
+            0.8049192639879835
+          ],
+          "parcelOID": 1728132,
+          "lonLat": [
+            -93.6510371347291,
+            41.595369070538695
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "25th / School NE",
+          "role": "holdout",
+          "uv": [
+            0.32235142118863047,
+            0.8113030416823132
+          ],
+          "parcelOID": 1728156,
+          "lonLat": [
+            -93.6507958652101,
+            41.5953729602992
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "24th / School NW",
+          "role": "holdout",
+          "uv": [
+            0.5755813953488372,
+            0.8128051070221555
+          ],
+          "parcelOID": 1728415,
+          "lonLat": [
+            -93.6498083570997,
+            41.5953888720369
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "23rd / School NW",
+          "role": "holdout",
+          "uv": [
+            0.952411714039621,
+            0.8135561396920766
+          ],
+          "parcelOID": 1754739,
+          "lonLat": [
+            -93.6483072327341,
+            41.5953884454398
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5980322,
+              -93.6520928
+            ],
+            [
+              41.5980924,
+              -93.648173
+            ],
+            [
+              41.5947122,
+              -93.6520522
+            ]
+          ],
+          "fitRMSE_m": 1.1832349545360625,
+          "holdoutRMSE_m": 1.6815866879465342,
+          "errors_m": [
+            1.2377,
+            1.0545,
+            1.4015,
+            0.996,
+            0.812,
+            1.651,
+            2.312,
+            1.6063
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.59804248471521,
+              -93.65209338558739
+            ],
+            [
+              41.59810268473954,
+              -93.64817358496596
+            ],
+            [
+              41.59472248472162,
+              -93.65205278554417
+            ]
+          ],
+          "fitRMSE_m": 0.48639792039264873,
+          "holdoutRMSE_m": 1.5285658059870895,
+          "errors_m": [
+            0.1257,
+            0.1257,
+            0.3134,
+            0.9036,
+            1.8977,
+            0.5159,
+            1.1876,
+            2.017
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.59804683962657,
+              -93.65209145423343
+            ],
+            [
+              41.59809928597565,
+              -93.64817145585893
+            ],
+            [
+              41.594726770855196,
+              -93.65206250859625
+            ]
+          ],
+          "fitRMSE_m": 0.4190596983959757,
+          "holdoutRMSE_m": 1.762157708901659,
+          "errors_m": [
+            0.2561,
+            0.0898,
+            0.4637,
+            0.6432,
+            2.1479,
+            0.772,
+            1.1868,
+            2.409
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0043:",
+      "status": "retained_original",
+      "decision": "University fit already within one metre per corner. Apparent improvement along Cottage Grove is smaller than diagonal picking uncertainty. Preserve seams with 33 and 34.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0043/pct:2.529,5.78,97.263,87.92/2334,/0/default.jpg",
+      "sourcePixels": [
+        2334,
+        2471
+      ],
+      "sha256": "84f0b7a704f999a272c57b4b1a809306a624ea257ebe3ccc812b24d67d3bdc76",
+      "anchorBefore": [
+        [
+          41.6003587,
+          -93.6546008
+        ],
+        [
+          41.6004169,
+          -93.6506848
+        ],
+        [
+          41.5972394,
+          -93.6545859
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "28th / University SE",
+          "role": "fit",
+          "uv": [
+            0.06191088260497001,
+            0.027316875758802105
+          ],
+          "parcelOID": 1739026,
+          "lonLat": [
+            -93.6543600047617,
+            41.6002831323598
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "27th / University SW",
+          "role": "fit",
+          "uv": [
+            0.29841473864610113,
+            0.028530959125859977
+          ],
+          "parcelOID": 1733828,
+          "lonLat": [
+            -93.6534396088879,
+            41.60029114908961
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "27th / University SE",
+          "role": "fit",
+          "uv": [
+            0.35411311053984573,
+            0.02893565358154593
+          ],
+          "parcelOID": 1739027,
+          "lonLat": [
+            -93.65322024299049,
+            41.6002930588902
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "26th / University SW",
+          "role": "fit",
+          "uv": [
+            0.5893316195372751,
+            0.02934034803723189
+          ],
+          "parcelOID": 1739155,
+          "lonLat": [
+            -93.6522926489163,
+            41.600301126000296
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "26th / University SE",
+          "role": "fit",
+          "uv": [
+            0.6505998286203942,
+            0.030149736948603803
+          ],
+          "parcelOID": 1733761,
+          "lonLat": [
+            -93.6520513461596,
+            41.600303224563895
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "25th / University SW",
+          "role": "fit",
+          "uv": [
+            0.9033847472150814,
+            0.03217320922703359
+          ],
+          "parcelOID": 1739156,
+          "lonLat": [
+            -93.651058013373,
+            41.6003118532601
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "28th / Cottage Grove NE",
+          "role": "holdout",
+          "uv": [
+            0.05934018851756641,
+            0.5635370295426952
+          ],
+          "parcelOID": 1733573,
+          "lonLat": [
+            -93.65436130462389,
+            41.59861209673411
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "27th / Cottage Grove NW",
+          "role": "holdout",
+          "uv": [
+            0.29670094258783203,
+            0.6825171995143666
+          ],
+          "parcelOID": 1731304,
+          "lonLat": [
+            -93.6534317665955,
+            41.5982345908328
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "27th / Cottage Grove NE",
+          "role": "holdout",
+          "uv": [
+            0.35197086546700945,
+            0.7221772561715905
+          ],
+          "parcelOID": 1731057,
+          "lonLat": [
+            -93.65321206293149,
+            41.5981453647007
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "26th / Cottage Grove NW",
+          "role": "holdout",
+          "uv": [
+            0.5889031705227078,
+            0.8419668150546338
+          ],
+          "parcelOID": 1731044,
+          "lonLat": [
+            -93.65228303245118,
+            41.59776805021429
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "26th / Cottage Grove NE",
+          "role": "holdout",
+          "uv": [
+            0.6493144815766924,
+            0.8779846216106839
+          ],
+          "parcelOID": 1730908,
+          "lonLat": [
+            -93.65204136408022,
+            41.59766989746089
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6003587,
+              -93.6546008
+            ],
+            [
+              41.6004169,
+              -93.6506848
+            ],
+            [
+              41.5972394,
+              -93.6545859
+            ]
+          ],
+          "fitRMSE_m": 0.5457449487978763,
+          "holdoutRMSE_m": 1.34357568100733,
+          "errors_m": [
+            0.6918,
+            0.7938,
+            0.7061,
+            0.0403,
+            0.1306,
+            0.4013,
+            0.8687,
+            1.4015,
+            2.0932,
+            0.1746,
+            1.3767
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.600361168417436,
+              -93.65460187799191
+            ],
+            [
+              41.60041936845518,
+              -93.65068587784415
+            ],
+            [
+              41.59724186841929,
+              -93.65458697793791
+            ]
+          ],
+          "fitRMSE_m": 0.4452098901095502,
+          "holdoutRMSE_m": 1.2431479930451368,
+          "errors_m": [
+            0.4044,
+            0.59,
+            0.4894,
+            0.3236,
+            0.2761,
+            0.5071,
+            0.5884,
+            1.6607,
+            1.82,
+            0.118,
+            1.1388
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.60036478756248,
+              -93.65460235686483
+            ],
+            [
+              41.600415596487515,
+              -93.65068617413964
+            ],
+            [
+              41.59724546930665,
+              -93.65459790553243
+            ]
+          ],
+          "fitRMSE_m": 0.3804286221879108,
+          "holdoutRMSE_m": 1.4637874302935068,
+          "errors_m": [
+            0.0489,
+            0.5026,
+            0.4033,
+            0.2691,
+            0.2587,
+            0.5579,
+            0.5648,
+            1.8693,
+            1.8549,
+            0.7778,
+            1.6895
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0044:",
+      "status": "deferred",
+      "decision": "University and Atkins agree vertically. Opposite frontages at 24th and 23rd do not shift together horizontally. Verify both historical street widths and original scan proportions before adjustment.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0044/pct:0,6.655,100,93.345/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2624
+      ],
+      "sha256": "11a2168dd70439f76404d5e7f01687c93fda0280c692481ef35ab461155ed89d",
+      "anchorBefore": [
+        [
+          41.6004487,
+          -93.651136
+        ],
+        [
+          41.6004682,
+          -93.6467624
+        ],
+        [
+          41.5971435,
+          -93.65112
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0045:",
+      "status": "deferred",
+      "decision": "West block at Atkins and University shows a southward offset while east block parcel divisions agree. Need independent controls on both sides of 21st and at the join with 46.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0045/pct:7.192,9.11,82.169,83.19/1972,/0/default.jpg",
+      "sourcePixels": [
+        1972,
+        2338
+      ],
+      "sha256": "a140301568dc1aa5bfc771eda8033c6560b61cf20a267a344c08e0e6c4500bca",
+      "anchorBefore": [
+        [
+          41.6005053,
+          -93.646969
+        ],
+        [
+          41.6005081,
+          -93.6436171
+        ],
+        [
+          41.5975619,
+          -93.6469609
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0046:",
+      "status": "deferred",
+      "decision": "University agrees closely. East and central lots diverge at different depths toward Atkins. Obtain more cross-block controls and check the 45 join before any scale experiment.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0046/pct:6.341,8.93,88.799,83.37/2131,/0/default.jpg",
+      "sourcePixels": [
+        2131,
+        2343
+      ],
+      "sha256": "4757aa83c63c8678a3d64a0f9d1385f4fe9554edf9277d7c64e436286a037880",
+      "anchorBefore": [
+        [
+          41.6004431,
+          -93.6437651
+        ],
+        [
+          41.6004431,
+          -93.6401927
+        ],
+        [
+          41.5973339,
+          -93.6437597
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0053:",
+      "status": "deferred",
+      "decision": "Few surviving internal parcels in the large institutional tract. Verify Carpenter and historic frontage at both limits using pre-campus evidence.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0053/pct:2,0,91,96.5/2184,/0/default.jpg",
+      "sourcePixels": [
+        2184,
+        2708
+      ],
+      "sha256": "1256f9a17db572348d7bb67700786bf419ff0ce84c17a73ef094721c0272f7e0",
+      "anchorBefore": [
+        [
+          41.6037999,
+          -93.6585566
+        ],
+        [
+          41.6038379,
+          -93.6546851
+        ],
+        [
+          41.6003528,
+          -93.6584966
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0054:b",
+      "status": "deferred",
+      "decision": "Brattleboro and Cottage Grove look close, but the split at the western trim requires independent ties to 54a and 43. Verify opposing frontages before adjustment.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0054/pct:38.881,0,61.119,82/1467,/0/default.jpg",
+      "sourcePixels": [
+        1467,
+        2302
+      ],
+      "sha256": "323bb86db635358d8e401afa9e34bbf6dce9a47e3eefc7aa4bb03fa4c19ac0ae",
+      "anchorBefore": [
+        [
+          41.6004815,
+          -93.6568353
+        ],
+        [
+          41.6005037,
+          -93.6544162
+        ],
+        [
+          41.5975855,
+          -93.6568398
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0055:",
+      "status": "deferred",
+      "decision": "Clark and Forest appear close. Modern consolidated parcels give too few northern interior checks. Verify lots toward 27th and the 56 seam.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0055/pct:1,0,98.309,89.167/2359,/0/default.jpg",
+      "sourcePixels": [
+        2359,
+        2502
+      ],
+      "sha256": "ada20b6d04f225adc6d9cbdd141e22ac0990d772d67fecd82fda78148d0d0cbc",
+      "anchorBefore": [
+        [
+          41.6068634,
+          -93.6548084
+        ],
+        [
+          41.6068897,
+          -93.6507895
+        ],
+        [
+          41.6037389,
+          -93.6547721
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0056:",
+      "status": "deferred",
+      "decision": "University and Carpenter are locally close but internal parcel evidence is sparse near the college. Verify historic lot subdivisions and the 55 interface.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0056/pct:5.55,0,94.45,95.1/2267,/0/default.jpg",
+      "sourcePixels": [
+        2267,
+        2670
+      ],
+      "sha256": "d9729ecfe34bfed429a4e063fcec2c0831c5383ad07870e258a7848419a358a1",
+      "anchorBefore": [
+        [
+          41.6037377,
+          -93.6548943
+        ],
+        [
+          41.6037908,
+          -93.6508425
+        ],
+        [
+          41.6003526,
+          -93.6548156
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0058:a",
+      "status": "deferred",
+      "decision": "Narrow strip with little independent parcel evidence north of Carpenter. Check continuity with 57a and 58b before adjusting.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0058/pct:0,0,32.971,96.335/791,/0/default.jpg",
+      "sourcePixels": [
+        791,
+        2702
+      ],
+      "sha256": "c6f7d4f91e6cdd997b2052f449840750ec16349fdb45cd5eff665eacd5823ad8",
+      "anchorBefore": [
+        [
+          41.6037868,
+          -93.6509943
+        ],
+        [
+          41.6037868,
+          -93.6496545
+        ],
+        [
+          41.6003572,
+          -93.6509943
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0058:b",
+      "status": "deferred",
+      "decision": "Carpenter and the alley look close. Confirm opposing frontage across both split seams and obtain independent northern lot checks.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0058/pct:30.507,0,36.048,96.643/865,/0/default.jpg",
+      "sourcePixels": [
+        865,
+        2712
+      ],
+      "sha256": "6506bb32973094ff1a3d843fb9334ec9badff43b4fbd577ba1e64ef1decfe754",
+      "anchorBefore": [
+        [
+          41.6037947,
+          -93.6496603
+        ],
+        [
+          41.6037947,
+          -93.6481666
+        ],
+        [
+          41.6003542,
+          -93.6496603
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0058:c",
+      "status": "deferred",
+      "decision": "Mixed interior line support on either side of Carpenter. Check variable trim at 58b and the join to 60w before a fit.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0058/pct:64.228,0,35.772,95.1/859,/0/default.jpg",
+      "sourcePixels": [
+        859,
+        2672
+      ],
+      "sha256": "231646531c0339df09d23642dc484417ace6e8830f3e982f591f587a596daae8",
+      "anchorBefore": [
+        [
+          41.6037924,
+          -93.6481687
+        ],
+        [
+          41.6037924,
+          -93.6467
+        ],
+        [
+          41.6004237,
+          -93.6481687
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0060:w",
+      "status": "deferred",
+      "decision": "Close western frontage and alley at Carpenter. Verify boundary with the eastern crop and continuity at University before a change.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0060/pct:0,0,39.037,89.8/937,/0/default.jpg",
+      "sourcePixels": [
+        937,
+        2529
+      ],
+      "sha256": "72fa1f4806682ad631bfcf38dbe5377b9adbe94ee6e28db754fe70173f64c9e5",
+      "anchorBefore": [
+        [
+          41.6035997,
+          -93.6468347
+        ],
+        [
+          41.6035997,
+          -93.6452445
+        ],
+        [
+          41.6004187,
+          -93.6468347
+        ]
+      ]
+    }
+  ]
+}
