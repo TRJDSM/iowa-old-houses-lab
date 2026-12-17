@@ -1,0 +1,2356 @@
+{
+  "source": {
+    "repository": "TRJDSM/iowa-old-houses",
+    "commit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+    "blob": "e879d2575dd64c9d68e050f62e9c6624d2e5e477"
+  },
+  "boundsWgs84": [
+    -93.65,
+    41.584,
+    -93.6215,
+    41.598
+  ],
+  "notes": "Assessor-derived pins, not verified building corners or independent surveyed controls. 1900 may indicate unknown build year. Multiple records can refer to the same building.",
+  "records": [
+    {
+      "lat": 41.597858,
+      "lon": -93.645915,
+      "year": 1853,
+      "address": "2124 DRAKE PARK AVE",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000880000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.593828,
+      "lon": -93.641045,
+      "year": 1863,
+      "address": "911 18TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000409000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592848,
+      "lon": -93.641601,
+      "year": 1868,
+      "address": "840 18TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000391000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.594855,
+      "lon": -93.629483,
+      "year": 1869,
+      "address": "944 9TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001695098000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591359,
+      "lon": -93.642229,
+      "year": 1872,
+      "address": "753 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000362000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597299,
+      "lon": -93.647092,
+      "year": 1873,
+      "address": "1064 22ND ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000884000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.596572,
+      "lon": -93.647011,
+      "year": 1873,
+      "address": "1036 22ND ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000606000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597507,
+      "lon": -93.647905,
+      "year": 1875,
+      "address": "1073 23RD ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000897000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588595,
+      "lon": -93.640992,
+      "year": 1878,
+      "address": "655 18TH ST",
+      "type": "R",
+      "description": "1s Unf Attic",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004200000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592383,
+      "lon": -93.64166,
+      "year": 1878,
+      "address": "822 18TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000394000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591871,
+      "lon": -93.642253,
+      "year": 1878,
+      "address": "1821 CENTER ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000364000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597506,
+      "lon": -93.645264,
+      "year": 1880,
+      "address": "1070 21ST ST",
+      "type": "R",
+      "description": "1s Fin Attic",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000858000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591406,
+      "lon": -93.640626,
+      "year": 1880,
+      "address": "756 17TH ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000318001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587841,
+      "lon": -93.641158,
+      "year": 1880,
+      "address": "1726 WOODLAND AVE",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004571000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588315,
+      "lon": -93.639599,
+      "year": 1880,
+      "address": "1617 WOODLAND AVE",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003022000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588606,
+      "lon": -93.641607,
+      "year": 1880,
+      "address": "658 18TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004205000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588442,
+      "lon": -93.641578,
+      "year": 1880,
+      "address": "650 18TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004204000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591173,
+      "lon": -93.639803,
+      "year": 1880,
+      "address": "743 17TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000316002000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.593703,
+      "lon": -93.641032,
+      "year": 1880,
+      "address": "905 18TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000408000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588799,
+      "lon": -93.641601,
+      "year": 1880,
+      "address": "664 18TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004206000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591215,
+      "lon": -93.641666,
+      "year": 1880,
+      "address": "744 18TH ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000341000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588935,
+      "lon": -93.641582,
+      "year": 1880,
+      "address": "670 18TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004207000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597458,
+      "lon": -93.634698,
+      "year": 1880,
+      "address": "1309 LAUREL ST",
+      "type": "R",
+      "description": "1s Fin Attic",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004526000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587893,
+      "lon": -93.641602,
+      "year": 1880,
+      "address": "1802 WOODLAND AVE",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004574000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597886,
+      "lon": -93.645244,
+      "year": 1880,
+      "address": "1082 21ST ST",
+      "type": "R",
+      "description": "",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000853000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59076,
+      "lon": -93.639255,
+      "year": 1880,
+      "address": "730 16TH ST",
+      "type": "R",
+      "description": "",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000305003000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588229,
+      "lon": -93.641593,
+      "year": 1880,
+      "address": "644 18TH ST",
+      "type": "C",
+      "description": "Retail & Apartment",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004203000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590375,
+      "lon": -93.640427,
+      "year": 1881,
+      "address": "716 17TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000325000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589455,
+      "lon": -93.637998,
+      "year": 1881,
+      "address": "682 BRIDAL ROW",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004676000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591943,
+      "lon": -93.639869,
+      "year": 1882,
+      "address": "1623 CENTER ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001071000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59055,
+      "lon": -93.638632,
+      "year": 1882,
+      "address": "721 16TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003548000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591943,
+      "lon": -93.638011,
+      "year": 1882,
+      "address": "1503 CENTER ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001048000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592445,
+      "lon": -93.639205,
+      "year": 1882,
+      "address": "822 16TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001090001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59792,
+      "lon": -93.646434,
+      "year": 1882,
+      "address": "1083 22ND ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000877000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591867,
+      "lon": -93.642087,
+      "year": 1882,
+      "address": "1815 CENTER ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000365000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.596408,
+      "lon": -93.646386,
+      "year": 1882,
+      "address": "1031 22ND ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000865000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59754,
+      "lon": -93.646432,
+      "year": 1882,
+      "address": "1071 22ND ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000873000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589018,
+      "lon": -93.640961,
+      "year": 1882,
+      "address": "675 18TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004197000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59785,
+      "lon": -93.646091,
+      "year": 1882,
+      "address": "2130 DRAKE PARK AVE",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000879000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592667,
+      "lon": -93.639227,
+      "year": 1882,
+      "address": "830 16TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001088000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591428,
+      "lon": -93.638234,
+      "year": 1883,
+      "address": "1510 CENTER ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003532001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591962,
+      "lon": -93.638336,
+      "year": 1883,
+      "address": "1511 CENTER ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001049000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588339,
+      "lon": -93.639165,
+      "year": 1883,
+      "address": "1605 WOODLAND AVE",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003020000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591847,
+      "lon": -93.640421,
+      "year": 1883,
+      "address": "804 17TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000426000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588631,
+      "lon": -93.640389,
+      "year": 1883,
+      "address": "658 17TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004185001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587827,
+      "lon": -93.640725,
+      "year": 1883,
+      "address": "1716 WOODLAND AVE",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004569000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590237,
+      "lon": -93.641609,
+      "year": 1883,
+      "address": "710 18TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000347000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59251,
+      "lon": -93.640472,
+      "year": 1883,
+      "address": "828 17TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000421000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588762,
+      "lon": -93.640967,
+      "year": 1883,
+      "address": "657 18TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004199000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592044,
+      "lon": -93.640816,
+      "year": 1883,
+      "address": "805 18TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000398001001&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589254,
+      "lon": -93.642177,
+      "year": 1883,
+      "address": "681 19TH ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004216000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590739,
+      "lon": -93.641624,
+      "year": 1883,
+      "address": "726 18TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000344000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589061,
+      "lon": -93.642186,
+      "year": 1883,
+      "address": "673 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004217000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597981,
+      "lon": -93.635053,
+      "year": 1883,
+      "address": "1318 ASCENSION ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03005997000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597984,
+      "lon": -93.634899,
+      "year": 1883,
+      "address": "1310 ASCENSION ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03005998000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588643,
+      "lon": -93.642181,
+      "year": 1883,
+      "address": "661 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004220000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597887,
+      "lon": -93.649935,
+      "year": 1883,
+      "address": "1090 24TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03006151000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590003,
+      "lon": -93.641835,
+      "year": 1883,
+      "address": "1811 PLEASANT ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000349000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591523,
+      "lon": -93.63985,
+      "year": 1884,
+      "address": "757 17TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000317002000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591319,
+      "lon": -93.639769,
+      "year": 1884,
+      "address": "751 17TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000317006000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591469,
+      "lon": -93.639608,
+      "year": 1884,
+      "address": "1614 CENTER ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000317004000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.5878,
+      "lon": -93.64209,
+      "year": 1885,
+      "address": "1818 WOODLAND AVE",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004577001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591434,
+      "lon": -93.641606,
+      "year": 1885,
+      "address": "1800 CENTER ST",
+      "type": "R",
+      "description": "1s Fin Attic",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000339001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590911,
+      "lon": -93.638029,
+      "year": 1885,
+      "address": "720 15TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003540001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591983,
+      "lon": -93.638541,
+      "year": 1885,
+      "address": "1521 CENTER ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001050002000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589355,
+      "lon": -93.641601,
+      "year": 1885,
+      "address": "686 18TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004210000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589261,
+      "lon": -93.641696,
+      "year": 1885,
+      "address": "680 18TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004209000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591111,
+      "lon": -93.637998,
+      "year": 1885,
+      "address": "726 15TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003539001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589664,
+      "lon": -93.640935,
+      "year": 1885,
+      "address": "697 18TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004192000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588916,
+      "lon": -93.642168,
+      "year": 1885,
+      "address": "669 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004218000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588441,
+      "lon": -93.640868,
+      "year": 1885,
+      "address": "649 18TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004201000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597085,
+      "lon": -93.634867,
+      "year": 1885,
+      "address": "1312 LAUREL ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004534002000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597044,
+      "lon": -93.634563,
+      "year": 1885,
+      "address": "1304 LAUREL ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004536000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587835,
+      "lon": -93.640913,
+      "year": 1885,
+      "address": "1720 WOODLAND AVE",
+      "type": "R",
+      "description": "1s Fin Attic",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004570000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587837,
+      "lon": -93.641451,
+      "year": 1885,
+      "address": "1730 WOODLAND AVE",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004573000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588755,
+      "lon": -93.642208,
+      "year": 1885,
+      "address": "663 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004219000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592977,
+      "lon": -93.638707,
+      "year": 1885,
+      "address": "841 16TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001056000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587849,
+      "lon": -93.640401,
+      "year": 1885,
+      "address": "1706 WOODLAND AVE",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004567002000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587858,
+      "lon": -93.641725,
+      "year": 1885,
+      "address": "1804 WOODLAND AVE",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004575000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590504,
+      "lon": -93.642241,
+      "year": 1885,
+      "address": "719 19TH ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000355000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590586,
+      "lon": -93.64228,
+      "year": 1885,
+      "address": "723 19TH ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000354000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590868,
+      "lon": -93.642225,
+      "year": 1885,
+      "address": "731 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000358000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.596672,
+      "lon": -93.647781,
+      "year": 1885,
+      "address": "1031 23RD ST",
+      "type": "P",
+      "description": "Church",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000889003000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590907,
+      "lon": -93.642217,
+      "year": 1885,
+      "address": "733 19TH ST",
+      "type": "R",
+      "description": "",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000357001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591969,
+      "lon": -93.639276,
+      "year": 1888,
+      "address": "1605 CENTER ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001069000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.596655,
+      "lon": -93.64286,
+      "year": 1888,
+      "address": "1044 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004801003000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.594061,
+      "lon": -93.641046,
+      "year": 1888,
+      "address": "919 18TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000410000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588317,
+      "lon": -93.639866,
+      "year": 1888,
+      "address": "1623 WOODLAND AVE",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003023000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588324,
+      "lon": -93.639434,
+      "year": 1888,
+      "address": "1611 WOODLAND AVE",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003021000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592678,
+      "lon": -93.64165,
+      "year": 1888,
+      "address": "826 18TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000392000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590711,
+      "lon": -93.642228,
+      "year": 1888,
+      "address": "727 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000356000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597477,
+      "lon": -93.649973,
+      "year": 1888,
+      "address": "1076 24TH ST",
+      "type": "P",
+      "description": "Single Fam",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03006147000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597412,
+      "lon": -93.635675,
+      "year": 1888,
+      "address": "1072 14TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03006103000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597005,
+      "lon": -93.635629,
+      "year": 1888,
+      "address": "1054 14TH ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03006099000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589552,
+      "lon": -93.637992,
+      "year": 1888,
+      "address": "684 BRIDAL ROW",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004677000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.58973,
+      "lon": -93.637996,
+      "year": 1888,
+      "address": "692 BRIDAL ROW",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004680000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589639,
+      "lon": -93.637998,
+      "year": 1888,
+      "address": "688 BRIDAL ROW",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004678000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589573,
+      "lon": -93.642201,
+      "year": 1889,
+      "address": "693 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004214000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592577,
+      "lon": -93.639842,
+      "year": 1889,
+      "address": "829 17TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001074000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597075,
+      "lon": -93.647067,
+      "year": 1890,
+      "address": "1058 22ND ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000885000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59367,
+      "lon": -93.64166,
+      "year": 1890,
+      "address": "900 18TH ST",
+      "type": "P",
+      "description": "Single Fam",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000385003000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597635,
+      "lon": -93.647878,
+      "year": 1890,
+      "address": "1075 23RD ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000895001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588251,
+      "lon": -93.640404,
+      "year": 1890,
+      "address": "1701 WOODLAND AVE",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004183000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.58844,
+      "lon": -93.640387,
+      "year": 1890,
+      "address": "650 17TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004184000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592515,
+      "lon": -93.640996,
+      "year": 1890,
+      "address": "829 18TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000402000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591467,
+      "lon": -93.638604,
+      "year": 1890,
+      "address": "1520 CENTER ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003535004000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592513,
+      "lon": -93.642222,
+      "year": 1890,
+      "address": "829 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000368002000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.596688,
+      "lon": -93.646417,
+      "year": 1890,
+      "address": "1041 22ND ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000864002000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590398,
+      "lon": -93.64213,
+      "year": 1890,
+      "address": "717 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000353000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59247,
+      "lon": -93.639879,
+      "year": 1890,
+      "address": "825 17TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001073000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597602,
+      "lon": -93.630373,
+      "year": 1890,
+      "address": "925 LAUREL ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001695093000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.593071,
+      "lon": -93.639884,
+      "year": 1890,
+      "address": "845 17TH ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001079000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.593167,
+      "lon": -93.639903,
+      "year": 1890,
+      "address": "847 17TH ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001080000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591553,
+      "lon": -93.640822,
+      "year": 1890,
+      "address": "1710 CENTER ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000338000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591169,
+      "lon": -93.642175,
+      "year": 1890,
+      "address": "743 19TH ST",
+      "type": "R",
+      "description": "",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000359001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592525,
+      "lon": -93.638654,
+      "year": 1891,
+      "address": "829 16TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001053000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597824,
+      "lon": -93.644641,
+      "year": 1891,
+      "address": "1113 21ST ST",
+      "type": "R",
+      "description": "",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000772000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597686,
+      "lon": -93.646415,
+      "year": 1892,
+      "address": "1079 22ND ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000878000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.596688,
+      "lon": -93.647117,
+      "year": 1892,
+      "address": "1040 22ND ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000607000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597518,
+      "lon": -93.647064,
+      "year": 1892,
+      "address": "1070 22ND ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000881000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597715,
+      "lon": -93.630787,
+      "year": 1892,
+      "address": "1108 10TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001695071000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589636,
+      "lon": -93.640436,
+      "year": 1893,
+      "address": "692 17TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004191000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.593106,
+      "lon": -93.638674,
+      "year": 1893,
+      "address": "849 16TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03032405279021&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597758,
+      "lon": -93.649938,
+      "year": 1893,
+      "address": "1084 24TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03006149000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597576,
+      "lon": -93.642843,
+      "year": 1893,
+      "address": "1102 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000747000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592189,
+      "lon": -93.640431,
+      "year": 1893,
+      "address": "814 17TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000423000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.594124,
+      "lon": -93.64163,
+      "year": 1893,
+      "address": "920 18TH ST",
+      "type": "P",
+      "description": "Single Fam",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000383000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.5889,
+      "lon": -93.640975,
+      "year": 1893,
+      "address": "671 18TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004198000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592915,
+      "lon": -93.639267,
+      "year": 1893,
+      "address": "834 16TH ST",
+      "type": "R",
+      "description": "1s Fin Attic",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001086000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592795,
+      "lon": -93.639261,
+      "year": 1893,
+      "address": "832 16TH ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001087000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.593012,
+      "lon": -93.639247,
+      "year": 1893,
+      "address": "842 16TH ST",
+      "type": "R",
+      "description": "",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001085000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.595075,
+      "lon": -93.631489,
+      "year": 1894,
+      "address": "1100 SCHOOL ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001695096000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.596931,
+      "lon": -93.645349,
+      "year": 1895,
+      "address": "1050 21ST ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000859000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592326,
+      "lon": -93.638024,
+      "year": 1895,
+      "address": "818 15TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001068000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597588,
+      "lon": -93.629972,
+      "year": 1895,
+      "address": "913 LAUREL ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001695091000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587889,
+      "lon": -93.639856,
+      "year": 1895,
+      "address": "1620 WOODLAND AVE",
+      "type": "C",
+      "description": "Restaurant Tavern",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004064001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597636,
+      "lon": -93.640431,
+      "year": 1896,
+      "address": "1104 17TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003674000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591862,
+      "lon": -93.64103,
+      "year": 1896,
+      "address": "801 18TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000398001002&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597654,
+      "lon": -93.643468,
+      "year": 1896,
+      "address": "1105 MARTIN LUTHER KING JR PKWY",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000749000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.593149,
+      "lon": -93.640993,
+      "year": 1898,
+      "address": "853 18TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000404001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59686,
+      "lon": -93.646393,
+      "year": 1898,
+      "address": "1045 22ND ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000871000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597711,
+      "lon": -93.645294,
+      "year": 1898,
+      "address": "1076 21ST ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000854000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.596844,
+      "lon": -93.647093,
+      "year": 1898,
+      "address": "1046 22ND ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000608000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589397,
+      "lon": -93.642168,
+      "year": 1898,
+      "address": "685 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004215000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597904,
+      "lon": -93.630292,
+      "year": 1898,
+      "address": "1113 10TH ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001695073000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597572,
+      "lon": -93.64225,
+      "year": 1898,
+      "address": "1105 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000159000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587877,
+      "lon": -93.641856,
+      "year": 1898,
+      "address": "1808 WOODLAND AVE",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004576000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597544,
+      "lon": -93.640422,
+      "year": 1898,
+      "address": "1070 17TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003675000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591345,
+      "lon": -93.639198,
+      "year": 1899,
+      "address": "750 16TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000303000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597845,
+      "lon": -93.647097,
+      "year": 1900,
+      "address": "1080 22ND ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000882000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.593182,
+      "lon": -93.639272,
+      "year": 1900,
+      "address": "844 16TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001083001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597767,
+      "lon": -93.635616,
+      "year": 1900,
+      "address": "1086 14TH ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003762000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592335,
+      "lon": -93.641041,
+      "year": 1900,
+      "address": "823 18TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000401000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597259,
+      "lon": -93.647908,
+      "year": 1900,
+      "address": "1067 23RD ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000890000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597169,
+      "lon": -93.644588,
+      "year": 1900,
+      "address": "1065 21ST ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004870003000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589704,
+      "lon": -93.641609,
+      "year": 1900,
+      "address": "696 18TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004212000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.593945,
+      "lon": -93.641657,
+      "year": 1900,
+      "address": "916 18TH ST",
+      "type": "P",
+      "description": "Single Fam",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000385004000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.593144,
+      "lon": -93.64042,
+      "year": 1900,
+      "address": "850 17TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000416000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592372,
+      "lon": -93.638627,
+      "year": 1900,
+      "address": "821 16TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001052000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592723,
+      "lon": -93.638629,
+      "year": 1900,
+      "address": "831 16TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001054000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.596527,
+      "lon": -93.646422,
+      "year": 1900,
+      "address": "1035 22ND ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000863000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597085,
+      "lon": -93.643456,
+      "year": 1900,
+      "address": "1051 MARTIN LUTHER KING JR PKWY",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004835000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.596673,
+      "lon": -93.643391,
+      "year": 1900,
+      "address": "1039 MARTIN LUTHER KING JR PKWY",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004832000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.596955,
+      "lon": -93.643456,
+      "year": 1900,
+      "address": "1047 MARTIN LUTHER KING JR PKWY",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004834000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597912,
+      "lon": -93.643459,
+      "year": 1900,
+      "address": "1111 MARTIN LUTHER KING JR PKWY",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000751000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.596844,
+      "lon": -93.642848,
+      "year": 1900,
+      "address": "1046 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004800001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.597,
+      "lon": -93.64284,
+      "year": 1900,
+      "address": "1048 19TH ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004799001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589267,
+      "lon": -93.641028,
+      "year": 1900,
+      "address": "681 18TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004195000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592914,
+      "lon": -93.640484,
+      "year": 1900,
+      "address": "840 17TH ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000418000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587899,
+      "lon": -93.640261,
+      "year": 1900,
+      "address": "1700 WOODLAND AVE",
+      "type": "R",
+      "description": "",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004566000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589589,
+      "lon": -93.64342,
+      "year": 1875,
+      "address": "1920 PLEASANT ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000472001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.5889,
+      "lon": -93.643365,
+      "year": 1875,
+      "address": "669 20TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000468000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588225,
+      "lon": -93.644017,
+      "year": 1878,
+      "address": "640 20TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000504001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589499,
+      "lon": -93.644001,
+      "year": 1880,
+      "address": "694 20TH ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000497001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588563,
+      "lon": -93.643995,
+      "year": 1880,
+      "address": "658 20TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000503000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588738,
+      "lon": -93.644009,
+      "year": 1880,
+      "address": "662 20TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000502000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588437,
+      "lon": -93.643391,
+      "year": 1880,
+      "address": "647 20TH ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000465000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592668,
+      "lon": -93.649399,
+      "year": 1880,
+      "address": "833 24TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001338000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587849,
+      "lon": -93.647925,
+      "year": 1881,
+      "address": "2214 WOODLAND AVE",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03005521000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.58836,
+      "lon": -93.642795,
+      "year": 1881,
+      "address": "648 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000432000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588754,
+      "lon": -93.642811,
+      "year": 1881,
+      "address": "666 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000434000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591183,
+      "lon": -93.642801,
+      "year": 1882,
+      "address": "744 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000450000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588566,
+      "lon": -93.643395,
+      "year": 1883,
+      "address": "649 20TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000466001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59058,
+      "lon": -93.642811,
+      "year": 1883,
+      "address": "730 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000447001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59138,
+      "lon": -93.64401,
+      "year": 1883,
+      "address": "752 20TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000485000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59378,
+      "lon": -93.649938,
+      "year": 1883,
+      "address": "922 24TH ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03005411001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592564,
+      "lon": -93.64993,
+      "year": 1883,
+      "address": "826 24TH ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03005357000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592666,
+      "lon": -93.642776,
+      "year": 1883,
+      "address": "834 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003251003000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591826,
+      "lon": -93.643798,
+      "year": 1883,
+      "address": "1929 CENTER ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003288000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590372,
+      "lon": -93.642846,
+      "year": 1884,
+      "address": "716 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000446001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590813,
+      "lon": -93.642813,
+      "year": 1885,
+      "address": "732 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000448000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591037,
+      "lon": -93.642805,
+      "year": 1885,
+      "address": "740 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000449000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591467,
+      "lon": -93.642795,
+      "year": 1885,
+      "address": "754 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000452000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590232,
+      "lon": -93.642791,
+      "year": 1885,
+      "address": "712 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000445000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591151,
+      "lon": -93.643427,
+      "year": 1885,
+      "address": "739 20TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000482000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589716,
+      "lon": -93.644018,
+      "year": 1885,
+      "address": "698 20TH ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000495000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591023,
+      "lon": -93.643431,
+      "year": 1885,
+      "address": "735 20TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000481000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589701,
+      "lon": -93.642818,
+      "year": 1885,
+      "address": "696 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000441000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591842,
+      "lon": -93.643624,
+      "year": 1888,
+      "address": "1925 CENTER ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003285000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.594316,
+      "lon": -93.647876,
+      "year": 1889,
+      "address": "955 23RD ST",
+      "type": "R",
+      "description": "1s Fin Attic",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000079002000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590194,
+      "lon": -93.643991,
+      "year": 1889,
+      "address": "708 20TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000493000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.593077,
+      "lon": -93.642743,
+      "year": 1889,
+      "address": "846 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003250000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591232,
+      "lon": -93.644006,
+      "year": 1889,
+      "address": "746 20TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000486000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592644,
+      "lon": -93.643293,
+      "year": 1889,
+      "address": "1919 LEYNER ST",
+      "type": "R",
+      "description": "Partial Cnst",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003260000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59215,
+      "lon": -93.643593,
+      "year": 1889,
+      "address": "1924 LEYNER ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003281000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587775,
+      "lon": -93.649346,
+      "year": 1890,
+      "address": "2316 WOODLAND AVE",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03005537000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592222,
+      "lon": -93.642783,
+      "year": 1890,
+      "address": "808 19TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003292000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.594165,
+      "lon": -93.648414,
+      "year": 1890,
+      "address": "954 23RD ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000036000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59409,
+      "lon": -93.646657,
+      "year": 1890,
+      "address": "955 22ND ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000058002000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.593748,
+      "lon": -93.648312,
+      "year": 1890,
+      "address": "934 23RD ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003515000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590558,
+      "lon": -93.644017,
+      "year": 1890,
+      "address": "720 20TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000491000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.5909,
+      "lon": -93.643382,
+      "year": 1890,
+      "address": "733 20TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000480000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592171,
+      "lon": -93.643841,
+      "year": 1890,
+      "address": "2000 LEYNER ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003291000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592555,
+      "lon": -93.643626,
+      "year": 1890,
+      "address": "1931 LEYNER ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003262001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591871,
+      "lon": -93.64347,
+      "year": 1890,
+      "address": "1921 CENTER ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003282001002&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.5915,
+      "lon": -93.644023,
+      "year": 1891,
+      "address": "756 20TH ST",
+      "type": "R",
+      "description": "1s Fin Attic",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000484000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592565,
+      "lon": -93.643438,
+      "year": 1891,
+      "address": "1925 LEYNER ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003261000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592422,
+      "lon": -93.649927,
+      "year": 1893,
+      "address": "824 24TH ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03005358000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.588565,
+      "lon": -93.642782,
+      "year": 1895,
+      "address": "654 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000433000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.59302,
+      "lon": -93.649933,
+      "year": 1895,
+      "address": "902 24TH ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03005355000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591995,
+      "lon": -93.649959,
+      "year": 1895,
+      "address": "806 24TH ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03005361000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590017,
+      "lon": -93.642758,
+      "year": 1895,
+      "address": "704 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000443000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.594216,
+      "lon": -93.646142,
+      "year": 1895,
+      "address": "2132 OLIVE AVE",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004777001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.593825,
+      "lon": -93.648799,
+      "year": 1895,
+      "address": "939 23RD PL",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003518000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590021,
+      "lon": -93.642995,
+      "year": 1895,
+      "address": "1909 PLEASANT ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000444000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592826,
+      "lon": -93.649401,
+      "year": 1896,
+      "address": "837 24TH ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004761000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.594312,
+      "lon": -93.648472,
+      "year": 1897,
+      "address": "960 23RD ST",
+      "type": "R",
+      "description": "1.5 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000037000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590971,
+      "lon": -93.644007,
+      "year": 1898,
+      "address": "736 20TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000487000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591072,
+      "lon": -93.644014,
+      "year": 1899,
+      "address": "738 20TH ST",
+      "type": "R",
+      "description": "1s Fin Attic",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000488000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.595695,
+      "lon": -93.649331,
+      "year": 1900,
+      "address": "1009 24TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000019000001&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.594454,
+      "lon": -93.648494,
+      "year": 1900,
+      "address": "964 23RD ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000038000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.593417,
+      "lon": -93.648314,
+      "year": 1900,
+      "address": "922 23RD ST",
+      "type": "R",
+      "description": "1 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003513001000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.595825,
+      "lon": -93.649374,
+      "year": 1900,
+      "address": "1011 24TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000020002000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589202,
+      "lon": -93.64341,
+      "year": 1900,
+      "address": "677 20TH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000470000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.592948,
+      "lon": -93.642716,
+      "year": 1900,
+      "address": "842 19TH ST",
+      "type": "R",
+      "description": "2 Story Plus",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003251004000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590066,
+      "lon": -93.643221,
+      "year": 1900,
+      "address": "1913 PLEASANT ST",
+      "type": "R",
+      "description": "",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000474000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590066,
+      "lon": -93.643446,
+      "year": 1900,
+      "address": "1917 PLEASANT ST",
+      "type": "R",
+      "description": "",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000475000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.590233,
+      "lon": -93.643445,
+      "year": 1900,
+      "address": "713 20TH ST",
+      "type": "R",
+      "description": "",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000476000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587854,
+      "lon": -93.648752,
+      "year": 1880,
+      "address": "628 23RD ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03005523000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587375,
+      "lon": -93.643184,
+      "year": 1885,
+      "address": "1915 HIGH ST",
+      "type": "R",
+      "description": "2 Story",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03005283000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587364,
+      "lon": -93.643007,
+      "year": 1885,
+      "address": "1907 HIGH ST",
+      "type": "R",
+      "description": "1s Fin Attic",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03005284000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.585334,
+      "lon": -93.637301,
+      "year": 1892,
+      "address": "1501 GRAND AVE",
+      "type": "C",
+      "description": "Retail & Apartment",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03003453000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.584786,
+      "lon": -93.647429,
+      "year": 1900,
+      "address": "2203 GRAND AVE",
+      "type": "C",
+      "description": "Office",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03006228000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.58876,
+      "lon": -93.625925,
+      "year": 1890,
+      "address": "607 HIGH ST",
+      "type": "P",
+      "description": "Church",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03001822000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.587802,
+      "lon": -93.62173,
+      "year": 1896,
+      "address": "307 LOCUST ST",
+      "type": "C",
+      "description": "Retail",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=02000071000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.589148,
+      "lon": -93.621841,
+      "year": 1900,
+      "address": "516 3RD ST",
+      "type": "C",
+      "description": "Office",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000251000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.585482,
+      "lon": -93.621574,
+      "year": 1870,
+      "address": "207 4TH ST",
+      "type": "C",
+      "description": "Office & Apartment",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=02001295003000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.585658,
+      "lon": -93.622263,
+      "year": 1880,
+      "address": "216 4TH ST / 214 4TH ST / 210 4TH ST +",
+      "type": "C",
+      "description": "Restaurant Tavern",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=02001263000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.58479,
+      "lon": -93.643185,
+      "year": 1896,
+      "address": "1915 GRAND AVE",
+      "type": "P",
+      "description": "Office",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000945000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.591501,
+      "lon": -93.639223,
+      "year": 1883,
+      "address": "756 16TH ST",
+      "type": "P",
+      "description": "Fraternal Organization",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03000302000000"
+    },
+    {
+      "lat": 41.58886,
+      "lon": -93.638243,
+      "year": 1877,
+      "address": "1501 WOODLAND AVE",
+      "type": "P",
+      "description": "Theatre",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=03004673000000"
+    },
+    {
+      "lat": 41.585811,
+      "lon": -93.621553,
+      "year": 1880,
+      "address": "217 4TH ST",
+      "type": "C",
+      "description": "Apartment High Rise",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=02001291001000"
+    },
+    {
+      "lat": 41.585736,
+      "lon": -93.626787,
+      "year": 1899,
+      "address": "713 WALNUT ST",
+      "type": "C",
+      "description": "Apartment High Rise",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=02001098003000"
+    },
+    {
+      "lat": 41.586322,
+      "lon": -93.625911,
+      "year": 1885,
+      "address": "319 7TH ST",
+      "type": "C",
+      "description": "Apartment High Rise",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=02001508000002"
+    },
+    {
+      "lat": 41.585268,
+      "lon": -93.622068,
+      "year": 1900,
+      "address": "202 4TH ST",
+      "type": "C",
+      "description": "Apartment High Rise",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=02001265000000"
+    },
+    {
+      "lat": 41.586391,
+      "lon": -93.625583,
+      "year": 1900,
+      "address": "612 LOCUST ST",
+      "type": "C",
+      "description": "Office - General",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=02001160001000"
+    },
+    {
+      "lat": 41.585573,
+      "lon": -93.622221,
+      "year": 1880,
+      "address": "214 4TH ST",
+      "type": "C",
+      "description": "Restaurant Tavern",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=02001264000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.585429,
+      "lon": -93.622084,
+      "year": 1880,
+      "address": "210 4TH ST",
+      "type": "C",
+      "description": "Restaurant Tavern",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=02001261000000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.585493,
+      "lon": -93.622191,
+      "year": 1884,
+      "address": "212 4TH ST",
+      "type": "C",
+      "description": "Restaurant Tavern",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=02001265002000&format=codeDescrOnly&level=1&"
+    },
+    {
+      "lat": 41.58634,
+      "lon": -93.62587,
+      "year": 1885,
+      "address": "319 7TH ST",
+      "type": "C",
+      "description": "Shopping Center / Office",
+      "assessor": "https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp=02001508000001"
+    }
+  ]
+}
