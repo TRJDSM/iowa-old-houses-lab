@@ -2528,7 +2528,7 @@
       "key": "g02629190102:02629_02_1901-0160:a",
       "sheet": 160,
       "part": "a",
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5961953,
@@ -2557,8 +2557,8 @@
           -93.5891951
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "Most Des Moines, Grand and Capitol frontages agree. Verify the eastern diagonal with 160b and the west join with 159 before adjusting."
     },
     {
       "key": "g02629190101:02629_01_1901-0021:",
@@ -2924,7 +2924,7 @@
       "key": "g02629190102:02629_02_1901-0168:",
       "sheet": 168,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5924372,
@@ -2953,8 +2953,8 @@
           -93.5946038
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "Walnut and the two street grids above Court agree in the overlay. Verify their junction with 167 before changing either."
     },
     {
       "key": "g02629190101:02629_01_1901-0033:",
@@ -3176,7 +3176,7 @@
       "key": "g02629190102:02629_02_1901-0167:",
       "sheet": 167,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5918624,
@@ -3205,8 +3205,8 @@
           -93.5975749
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "Court and Vine block edges and the bend below Walnut look close. Preserve them. Check the changed diagonal frontage separately."
     },
     {
       "key": "g02629190101:02629_01_1901-0074:",
@@ -3284,7 +3284,7 @@
       "key": "g02629190102:02629_02_1901-0178:",
       "sheet": 178,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5812144,
@@ -3313,14 +3313,14 @@
           -93.6034591
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Maury through Railroad grid looks close. Check the apparent one-lot offset in the north against Shaw."
     },
     {
       "key": "g02629190102:02629_02_1901-0187:",
       "sheet": 187,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5987291,
@@ -3349,8 +3349,8 @@
           -93.5934338
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/source-187-01.json",
+      "note": "One LOC timeout after 80,691 of 446,002 bytes. No retry. The Library was unavailable in this session. Obtain the original volume 2 image before comparing 186 and 188."
     },
     {
       "key": "g02629190102:02629_02_1901-0200:",
@@ -3572,7 +3572,7 @@
       "key": "g02629190102:02629_02_1901-0175:",
       "sheet": 175,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5843856,
@@ -3601,8 +3601,8 @@
           -93.6027973
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "The central grid from Raccoon to Shaw agrees. Keep the original while resolving the east join to 176."
     },
     {
       "key": "g02629190101:02629_01_1901-0082:",
@@ -4076,7 +4076,7 @@
       "key": "g02629190102:02629_02_1901-0153:",
       "sheet": 153,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5918155,
@@ -4105,14 +4105,14 @@
           -93.610809
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "Grand, Locust and central block sides align well. Preserve them and check the oblique eastern street before any change."
     },
     {
       "key": "g02629190102:02629_02_1901-0186:",
       "sheet": 186,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5981772,
@@ -4141,14 +4141,14 @@
           -93.5962446
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Walker through Des Moines fronts agree. Check the eastern join when 187 is available."
     },
     {
       "key": "g02629190102:02629_02_1901-0188:",
       "sheet": 188,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5993365,
@@ -4177,8 +4177,8 @@
           -93.5904141
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Regular Maple and Lyon rows agree. Verify the diagonal east edge and 187 before any shift."
     },
     {
       "key": "g02629190101:02629_01_1901-0048:",
@@ -4688,7 +4688,7 @@
       "key": "g02629190102:02629_02_1901-0158:",
       "sheet": 158,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5949994,
@@ -4717,14 +4717,14 @@
           -93.5950621
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "The original E 15th to E 16th comparison at Capitol and Walnut is close. A 0.07 m gain is below picking precision. Check 159 when available."
     },
     {
       "key": "g02629190102:02629_02_1901-0177:a",
       "sheet": 177,
       "part": "a",
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5805031,
@@ -4753,14 +4753,14 @@
           -93.6073461
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Shaw, Maury and Vale rows are close across the main grid. Check the separate fragments first."
     },
     {
       "key": "g02629190102:02629_02_1901-0177:b",
       "sheet": 177,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5788174,
@@ -4789,14 +4789,14 @@
           -93.6054678
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Short fragment by the angled boundary. Confirm matching lot ends with 177a and 177c."
     },
     {
       "key": "g02629190102:02629_02_1901-0177:c",
       "sheet": 177,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5783342,
@@ -4825,14 +4825,14 @@
           -93.6047683
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Railroad Avenue remnant lacks a second confirmed intersection. Need historical railway geometry."
     },
     {
       "key": "g02629190102:02629_02_1901-0182:",
       "sheet": 182,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5957633,
@@ -4861,14 +4861,14 @@
           -93.6085393
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Diagonal and regular blocks give conflicting shifts. Check older Pennsylvania corners and the 183 split."
     },
     {
       "key": "g02629190102:02629_02_1901-0190:",
       "sheet": 190,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5977864,
@@ -4897,8 +4897,8 @@
           -93.6123014
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Buchanan and Walker differ across former lots. Verify old alignment at Pennsylvania and the southern boundary."
     },
     {
       "key": "g02629190102:02629_02_1901-0205:",
@@ -5264,7 +5264,7 @@
       "key": "g02629190102:02629_02_1901-0174:",
       "sheet": 174,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5839064,
@@ -5293,14 +5293,14 @@
           -93.6058906
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Allen, Scott and Shaw edges agree across multiple blocks. Preserve while checking Raccoon with 172."
     },
     {
       "key": "g02629190102:02629_02_1901-0176:",
       "sheet": 176,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.584285,
@@ -5329,14 +5329,14 @@
           -93.5994768
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Uniform scale improves all 12 western join samples and lowers Shaw RMSE from 11.40 to 5.07 m. SE 13th and Shaw SW worsens from 4.83 to 7.01 m. Verify unequal scales and the SE 14th diagonal."
     },
     {
       "key": "g02629190102:02629_02_1901-0183:",
       "sheet": 183,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5963239,
@@ -5365,8 +5365,8 @@
           -93.6058467
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Translation improves pooled checks but the E 12th and Des Moines corner regresses. Freeway crosses former blocks. Verify pre-freeway Maple and Lyon boundaries."
     },
     {
       "key": "g02629190102:02629_02_1901-0225:",
@@ -6092,7 +6092,7 @@
       "key": "g02629190102:02629_02_1901-0152:",
       "sheet": 152,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5910799,
@@ -6121,14 +6121,14 @@
           -93.6142901
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "Grand and Locust are close but the northern cross streets have lost continuity. Resolve the E 4th to E 5th Walnut seam with 162."
     },
     {
       "key": "g02629190102:02629_02_1901-0157:",
       "sheet": 157,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.594493,
@@ -6157,8 +6157,8 @@
           -93.5977314
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "Des Moines and Grand fit worsens Capitol and Walnut checks. Keep the Franklin Square block and verify its former edges before moving."
     },
     {
       "key": "g02629190101:02629_01_1901-0088:",
@@ -6200,7 +6200,7 @@
       "key": "g02629190102:02629_02_1901-0173:",
       "sheet": 173,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5830854,
@@ -6229,8 +6229,8 @@
           -93.6093349
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Raccoon through Shaw aligns well along both block sides. Preserve pending resolution of 172."
     },
     {
       "key": "g02629190102:02629_02_1901-0227:",
@@ -6452,7 +6452,7 @@
       "key": "g02629190102:02629_02_1901-0161:",
       "sheet": 161,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5879343,
@@ -6481,14 +6481,14 @@
           -93.6155125
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "Court and the southern streets are close. The upper blocks and E 4th rail approach need surviving controls before resolving 162."
     },
     {
       "key": "g02629190102:02629_02_1901-0162:",
       "sheet": 162,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5886488,
@@ -6517,14 +6517,14 @@
           -93.6120529
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "A small southwest translation helps the held-out row and west join but worsens checks toward 153, 163 and 172. Resolve the eastern grid and Vine rail alignment first."
     },
     {
       "key": "g02629190102:02629_02_1901-0171:",
       "sheet": 171,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5856999,
@@ -6553,14 +6553,14 @@
           -93.6116987
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Cross streets agree better than the Market and Elm rows. Verify the Vine rail alignment with 162 and 172."
     },
     {
       "key": "g02629190102:02629_02_1901-0170:a",
       "sheet": 170,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5822752,
@@ -6589,14 +6589,14 @@
           -93.6134262
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "The diagonal at Allen introduces a possible one-lot alias. Check both angled frontages against 170b."
     },
     {
       "key": "g02629190102:02629_02_1901-0170:b",
       "sheet": 170,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5807673,
@@ -6625,14 +6625,14 @@
           -93.6107853
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Small Shaw riverside fragment with little support across the width. Need earlier river and street evidence."
     },
     {
       "key": "g02629190102:02629_02_1901-0185:",
       "sheet": 185,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5975977,
@@ -6661,8 +6661,8 @@
           -93.5991301
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "The Walker and Maple translation worsens withheld Lyon and Des Moines checks. Preserve the original and verify the eastern frontage separately."
     },
     {
       "key": "g02629190101:02629_01_1901-0089:",
@@ -6704,7 +6704,7 @@
       "key": "g02629190102:02629_02_1901-0156:",
       "sheet": 156,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5938439,
@@ -6733,14 +6733,14 @@
           -93.6008443
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "Grand, Capitol and Walnut frontages are close. Preserve the E 13th join until the 165 conflict is understood."
     },
     {
       "key": "g02629190102:02629_02_1901-0155:",
       "sheet": 155,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5931984,
@@ -6769,14 +6769,14 @@
           -93.6041209
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "The Capitol footprint is distinctive but the surrounding smaller blocks have changed. Check the original building sections and eastern street rights-of-way before relying on them."
     },
     {
       "key": "g02629190102:02629_02_1901-0154:",
       "sheet": 154,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5924131,
@@ -6805,14 +6805,14 @@
           -93.6076263
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "The diagonal west of E 9th and the changed Capitol grounds interrupt the Walnut approach. Need pre-expansion street and lot limits."
     },
     {
       "key": "g02629190102:02629_02_1901-0163:",
       "sheet": 163,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5893179,
@@ -6841,14 +6841,14 @@
           -93.6084671
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "Northern fit at Walnut and Court degrades the lower alley checks. Confirm the rail approach, eastern clearance and alley identity before shifting near 162."
     },
     {
       "key": "g02629190102:02629_02_1901-0164:",
       "sheet": 164,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5900909,
@@ -6877,14 +6877,14 @@
           -93.605077
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "The Capitol approach had replaced much of the street grid by the 1930s. Need earlier controls on both sides of Court and a check against 165."
     },
     {
       "key": "g02629190102:02629_02_1901-0169:",
       "sheet": 169,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.585053,
@@ -6913,14 +6913,14 @@
           -93.6147748
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Vine and Raccoon appear closer than the intervening Market and Elm rows. Verify the old gas works and river edge before using interior divisions."
     },
     {
       "key": "g02629190102:02629_02_1901-0172:",
       "sheet": 172,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5865512,
@@ -6949,14 +6949,14 @@
           -93.6082062
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "A uniform scale test lowers withheld error from 8.52 to 2.33 m but the Vine hydrant discrepancy with 163 rises from 2.31 to 11.20 m. Resolve the symbol drawn on opposite sides of the water pipe."
     },
     {
       "key": "g02629190102:02629_02_1901-0184:",
       "sheet": 184,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5968705,
@@ -6985,8 +6985,8 @@
           -93.6027994
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "State Square and the southern Lyon rows show different shifts. Verify the former square and freeway limits."
     },
     {
       "key": "g02629190102:02629_02_1901-0194:",
@@ -7388,7 +7388,7 @@
       "key": "g02629190102:02629_02_1901-0160:b",
       "sheet": 160,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5961843,
@@ -7417,8 +7417,8 @@
           -93.589419
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "The narrow diagonal strip contains little independent street evidence. Check oblique lot endpoints on both sides of Grand and the split with 160a."
     },
     {
       "key": "g02629190101:02629_01_1901-0001:",
@@ -8792,7 +8792,7 @@
       "key": "g02629190102:02629_02_1901-0151:",
       "sheet": 151,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5906751,
@@ -8821,14 +8821,14 @@
           -93.6172287
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "Grand and Locust approach the former river frontage at different offsets. Check pre-levee boundaries west of Front and the 152 join."
     },
     {
       "key": "g02629190102:02629_02_1901-0179:",
       "sheet": 179,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.593978,
@@ -8857,14 +8857,14 @@
           -93.6175178
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Curved river and Maple frontages disrupted by redevelopment. Need independent former blocks on each side."
     },
     {
       "key": "g02629190102:02629_02_1901-0180:",
       "sheet": 180,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5945531,
@@ -8893,14 +8893,14 @@
           -93.6140667
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Maple and Lyon west of E 6th lack continuous former lots. Verify older rights-of-way before accepting a repeated-lot peak."
     },
     {
       "key": "g02629190102:02629_02_1901-0181:",
       "sheet": 181,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5951612,
@@ -8929,14 +8929,14 @@
           -93.6107881
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Maple and Lyon differ near Pennsylvania. Seek historic intersections on each side of the current freeway."
     },
     {
       "key": "g02629190102:02629_02_1901-0189:a",
       "sheet": 189,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5979693,
@@ -8965,14 +8965,14 @@
           -93.6160902
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Riverside industrial land and former street curves have changed. Need earlier industrial plans and evidence at the river."
     },
     {
       "key": "g02629190102:02629_02_1901-0189:b",
       "sheet": 189,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5947892,
@@ -9001,8 +9001,8 @@
           -93.6165423
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-02.json",
+      "note": "Very small masked riverside fragment. Need unique surviving features to distinguish from 189a."
     },
     {
       "key": "g02629190102:02629_02_1901-0195:a",
@@ -9260,7 +9260,7 @@
       "key": "g02629190102:02629_02_1901-0165:",
       "sheet": 165,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5903418,
@@ -9289,14 +9289,14 @@
           -93.6017483
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "Large absolute gain conflicts with the E 13th and Walnut join to 156. Rotation leaves that conflict. Verify historic lot continuity after Capitol expansion and resolve the northern seam."
     },
     {
       "key": "g02629190102:02629_02_1901-0166:",
       "sheet": 166,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5907991,
@@ -9325,8 +9325,8 @@
           -93.5993823
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/east-screen-01.json",
+      "note": "E 13th street edges appear closer than the east side, where Vine and the former streets change angle. Confirm the approach to 167 before addressing 165."
     },
     {
       "key": "g02629190102:02629_02_1901-0220:",

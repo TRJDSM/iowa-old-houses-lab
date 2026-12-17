@@ -1,0 +1,4522 @@
+{
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "sources": {
+    "east": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.619%2C41.584%2C-93.596%2C41.602&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 1491,
+      "bboxLonLat": [
+        -93.619,
+        41.584,
+        -93.596,
+        41.602
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10421619.408575479%2C5098866.924843829%2C-10419059.060287233%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C3139&format=jpg&f=json",
+          "extent": {
+            "xmin": -10421619.53580082,
+            "ymin": 5098866.924843829,
+            "xmax": -10419058.93306189,
+            "ymax": 5101546.168842996,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 3139,
+          "sha256": "fccb6cfc07bd1c11f78d92964525914fa8a4ba247bae22b18a191f481451d86e"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10421619.408575479%2C5098866.924843829%2C-10419059.060287233%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C3139&format=jpg&f=json",
+          "extent": {
+            "xmin": -10421619.53580082,
+            "ymin": 5098866.924843829,
+            "xmax": -10419058.93306189,
+            "ymax": 5101546.168842996,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 3139,
+          "sha256": "97c82aaa893b62a7c5bef6b0d6658cefd52e260ae93cff5ec0dc9d7dd18b3e3c"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10421619.408575479%2C5098866.924843829%2C-10419059.060287233%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C3139&format=jpg&f=json",
+          "extent": {
+            "xmin": -10421619.53580082,
+            "ymin": 5098866.924843829,
+            "xmax": -10419058.93306189,
+            "ymax": 5101546.168842996,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 3139,
+          "sha256": "2c9bc46b70c5262e46dbf0547b6a62b0b0aa61a55865b46ba71f7680e383dea3"
+        }
+      }
+    },
+    "capitol": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.598%2C41.582%2C-93.584%2C41.601&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 1482,
+      "bboxLonLat": [
+        -93.598,
+        41.582,
+        -93.584,
+        41.601
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10419281.69926882%2C5098569.277176141%2C-10417723.226397714%2C5101397.302351118&bboxSR=3857&imageSR=3857&size=1983%2C3598&format=jpg&f=json",
+          "extent": {
+            "xmin": -10419281.781054776,
+            "ymin": 5098569.277176141,
+            "xmax": -10417723.144611757,
+            "ymax": 5101397.302351118,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 1983,
+          "height": 3598,
+          "sha256": "b5782945419b644f8f998fc2b162c1720d4736e2d8736766b8b1b80ca794c9bb"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10419281.69926882%2C5098569.277176141%2C-10417723.226397714%2C5101397.302351118&bboxSR=3857&imageSR=3857&size=1983%2C3598&format=jpg&f=json",
+          "extent": {
+            "xmin": -10419281.781054776,
+            "ymin": 5098569.277176141,
+            "xmax": -10417723.144611757,
+            "ymax": 5101397.302351118,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 1983,
+          "height": 3598,
+          "sha256": "6852b0b8e338b977a8a51611170305d2ddd8e7f669d313a614509ff8891d3391"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10419281.69926882%2C5098569.277176141%2C-10417723.226397714%2C5101397.302351118&bboxSR=3857&imageSR=3857&size=1983%2C3598&format=jpg&f=json",
+          "extent": {
+            "xmin": -10419281.781054776,
+            "ymin": 5098569.277176141,
+            "xmax": -10417723.144611757,
+            "ymax": 5101397.302351118,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 1983,
+          "height": 3598,
+          "sha256": "07d24fcbc5b6c7c7fb26df49c086b0c096ea751389751f39f94da6a6ed6a95eb"
+        }
+      }
+    }
+  },
+  "notes": "2017 parcels screened over the LOC source. On 163 through 165 the 1930s aerial shows early redevelopment and clearance. Modern aerial on 165 shows parking lots where houses stood, and a curve at the former northwest corner of Court and E 12th. Aerials provide context only. On 162 automatic matches on the east side of E 5th north of Court fell one street width away and were excluded. On 163 an uncertain alley edge was excluded. On 165 a vertex inside a changed right-of-way was excluded. Remaining 165 controls occupy two adjacent rows and largely the eastern portion, with limited evidence in the west. Nominal 1.5 m tolerances cover picking only. No placement changes.",
+  "method": "Visual identification of block corners on the viewer crop. Refine each side with darkest median luminance in an inward strip (about 2–11 px from corner, ±3 px search at 540 px display width, original resolution). Coordinates uv normalized to the unrotated requested image, origin upper left. Compare with selected 2017 parcel vertices by OBJECTID (longitude, latitude). Interpolate the three viewer anchors in EPSG:3857 and transform to EPSG:26915. Fit component-wise median translation first, then proper least-squares rigid rotation about fit centroid with no scale. Convert three transformed anchors back through EPSG:3857 for evaluation. Euclidean point errors in metres in observation order. Uncertainty is nominal identification tolerance, not a survey bound or allowance for changed streets. Shared blocks correlate. Holdouts excluded from fitting. No PBX or seam certification for failed screens. All masks and anchors preserved. Only entries with observations received metric tests. All others stopped after visual comparison and directional screening.",
+  "entries": [
+    {
+      "key": "g02629190102:02629_02_1901-0151:",
+      "status": "deferred",
+      "decision": "Grand and Locust approach the former river frontage at different offsets. Check pre-levee boundaries west of Front and the 152 join.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0151/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "a6cbea15825aa8096b947b9c6f5ad041617322bfa8d2399c0ab0a700036cda30",
+      "anchorBefore": [
+        [
+          41.5906751,
+          -93.6183447
+        ],
+        [
+          41.5913834,
+          -93.6144444
+        ],
+        [
+          41.5872268,
+          -93.6172287
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            703,
+            2.4,
+            0.106,
+            0.194
+          ],
+          [
+            906,
+            5.6,
+            0.095,
+            0.229
+          ]
+        ],
+        [
+          [
+            653,
+            1.2,
+            0.154,
+            0.253
+          ],
+          [
+            1094,
+            -0.8,
+            0.2,
+            0.221
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0152:",
+      "status": "deferred",
+      "decision": "Grand and Locust are close but the northern cross streets have lost continuity. Resolve the E 4th to E 5th Walnut seam with 162.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0152/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "fe4021523aecf1965ce6f323ee8674f705df5b76fcbbb169fd8053cf58288852",
+      "anchorBefore": [
+        [
+          41.5910799,
+          -93.6155685
+        ],
+        [
+          41.5918493,
+          -93.6118081
+        ],
+        [
+          41.5876101,
+          -93.6142901
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            1196,
+            -9.2,
+            0.069,
+            0.26
+          ],
+          [
+            1730,
+            0.4,
+            0.241,
+            0.241
+          ]
+        ],
+        [
+          [
+            1046,
+            -0.4,
+            0.301,
+            0.319
+          ],
+          [
+            1317,
+            1.2,
+            0.21,
+            0.324
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0153:",
+      "status": "retained_original",
+      "decision": "Grand, Locust and central block sides align well. Preserve them and check the oblique eastern street before any change.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0153/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "0948138bb97e2d0d51b5f67b171c2540c3292951b1eeb45af1a72522e3fe310b",
+      "anchorBefore": [
+        [
+          41.5918155,
+          -93.6120171
+        ],
+        [
+          41.5925936,
+          -93.608168
+        ],
+        [
+          41.5883761,
+          -93.610809
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            1450,
+            -2.8,
+            0.068,
+            0.359
+          ],
+          [
+            1296,
+            0.0,
+            0.404,
+            0.404
+          ]
+        ],
+        [
+          [
+            1597,
+            -0.8,
+            0.363,
+            0.451
+          ],
+          [
+            996,
+            -1.2,
+            0.253,
+            0.317
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0154:",
+      "status": "deferred",
+      "decision": "The diagonal west of E 9th and the changed Capitol grounds interrupt the Walnut approach. Need pre-expansion street and lot limits.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0154/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "cf200e6e186533db09cb134b44d8003440c681a73ba2b7068e69c2e86656be54",
+      "anchorBefore": [
+        [
+          41.5924131,
+          -93.6089117
+        ],
+        [
+          41.5932399,
+          -93.6049143
+        ],
+        [
+          41.5890661,
+          -93.6076263
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            396,
+            -4.0,
+            0.057,
+            0.278
+          ],
+          [
+            780,
+            -5.6,
+            0.137,
+            0.157
+          ]
+        ],
+        [
+          [
+            591,
+            0.4,
+            0.186,
+            0.201
+          ],
+          [
+            528,
+            7.6,
+            0.088,
+            0.294
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0155:",
+      "status": "deferred",
+      "decision": "The Capitol footprint is distinctive but the surrounding smaller blocks have changed. Check the original building sections and eastern street rights-of-way before relying on them.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0155/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "ea3fbe607cb067b1e45d87ee049abc440cd0b8d81aa391c3fc1b7f92ab338440",
+      "anchorBefore": [
+        [
+          41.5931984,
+          -93.6053631
+        ],
+        [
+          41.5939579,
+          -93.6015053
+        ],
+        [
+          41.5897584,
+          -93.6041209
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            385,
+            1.2,
+            0.143,
+            0.434
+          ],
+          [
+            338,
+            1.6,
+            0.078,
+            0.318
+          ]
+        ],
+        [
+          [
+            517,
+            12.0,
+            0.038,
+            0.189
+          ],
+          [
+            284,
+            1.6,
+            0.12,
+            0.3
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0156:",
+      "status": "retained_original",
+      "decision": "Grand, Capitol and Walnut frontages are close. Preserve the E 13th join until the 165 conflict is understood.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0156/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "b11bab3f852ee74e9e7ab9dea025b9bea6e490ec44b935a0076a366e9e1801bc",
+      "anchorBefore": [
+        [
+          41.5938439,
+          -93.602073
+        ],
+        [
+          41.5946246,
+          -93.5981954
+        ],
+        [
+          41.5904134,
+          -93.6008443
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            322,
+            -1.2,
+            0.07,
+            0.4
+          ],
+          [
+            325,
+            -2.8,
+            0.031,
+            0.329
+          ]
+        ],
+        [
+          [
+            696,
+            -0.4,
+            0.37,
+            0.388
+          ],
+          [
+            633,
+            0.0,
+            0.447,
+            0.447
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0157:",
+      "status": "retained_original",
+      "decision": "Des Moines and Grand fit worsens Capitol and Walnut checks. Keep the Franklin Square block and verify its former edges before moving.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0157/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "437f0f0ecb6f8eae0871df04288df2690229129dfcb6dc3b5a12b03ff25d2b18",
+      "anchorBefore": [
+        [
+          41.594493,
+          -93.5989834
+        ],
+        [
+          41.5952778,
+          -93.5951331
+        ],
+        [
+          41.5910448,
+          -93.5977314
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "E 14th / Des Moines SE",
+          "role": "fit",
+          "uv": [
+            0.18270833333333333,
+            0.07039520112914609
+          ],
+          "parcelOID": 1723172,
+          "lonLat": [
+            -93.5981973394868,
+            41.5943759620205
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 15th / Des Moines SW",
+          "role": "fit",
+          "uv": [
+            0.8202083333333333,
+            0.07427664079040226
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.59572210807819,
+            41.5948753176294
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 14th / Grand NE",
+          "role": "fit",
+          "uv": [
+            0.18145833333333333,
+            0.3145730416372618
+          ],
+          "parcelOID": 1723083,
+          "lonLat": [
+            -93.59789702011089,
+            41.59353309357329
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 15th / Grand NW",
+          "role": "fit",
+          "uv": [
+            0.8189583333333333,
+            0.3181016231474947
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.59542000913969,
+            41.5940325846925
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 14th / Grand SE",
+          "role": "fit",
+          "uv": [
+            0.180625,
+            0.37808750882145375
+          ],
+          "parcelOID": 1723074,
+          "lonLat": [
+            -93.59782144664258,
+            41.593320992455695
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 15th / Grand SW",
+          "role": "fit",
+          "uv": [
+            0.8189583333333333,
+            0.38091037402964006
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.5953440080734,
+            41.593820573225
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 14th / Capitol NE",
+          "role": "holdout",
+          "uv": [
+            0.17979166666666666,
+            0.5954481298517996
+          ],
+          "parcelOID": 1723074,
+          "lonLat": [
+            -93.59755469910549,
+            41.5925723272056
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 15th / Capitol NW",
+          "role": "holdout",
+          "uv": [
+            0.8185416666666666,
+            0.5982709950599859
+          ],
+          "parcelOID": 1719693,
+          "lonLat": [
+            -93.59508317324749,
+            41.593071763279205
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 14th / Capitol SE",
+          "role": "holdout",
+          "uv": [
+            0.17979166666666666,
+            0.6575511644318984
+          ],
+          "parcelOID": 1719673,
+          "lonLat": [
+            -93.59747913192548,
+            41.5923602283058
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 15th / Capitol SW",
+          "role": "holdout",
+          "uv": [
+            0.818125,
+            0.6603740296400847
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.5950000988467,
+            41.5928611810033
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 14th / Walnut NE",
+          "role": "holdout",
+          "uv": [
+            0.179375,
+            0.9377205363443896
+          ],
+          "parcelOID": 1717485,
+          "lonLat": [
+            -93.5971371576699,
+            41.591400398505094
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 15th / Walnut NW",
+          "role": "holdout",
+          "uv": [
+            0.8160416666666667,
+            0.9387791107974595
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.59465803835279,
+            41.59190690672871
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.594493,
+              -93.5989834
+            ],
+            [
+              41.5952778,
+              -93.5951331
+            ],
+            [
+              41.5910448,
+              -93.5977314
+            ]
+          ],
+          "fitRMSE_m": 1.4672841522822755,
+          "holdoutRMSE_m": 1.1162967603213962,
+          "errors_m": [
+            2.0187,
+            1.0354,
+            2.0227,
+            1.2123,
+            1.2558,
+            0.7949,
+            1.2149,
+            0.0873,
+            1.1845,
+            0.6453,
+            1.5362,
+            1.3468
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.594484819982384,
+              -93.59898156361642
+            ],
+            [
+              41.59526961991892,
+              -93.59513126407845
+            ],
+            [
+              41.59103661995581,
+              -93.59772956387711
+            ]
+          ],
+          "fitRMSE_m": 0.9871777914634282,
+          "holdoutRMSE_m": 1.4595738722559406,
+          "errors_m": [
+            1.2232,
+            0.772,
+            1.2415,
+            0.8641,
+            0.7554,
+            0.9466,
+            0.9086,
+            0.8504,
+            1.105,
+            1.3188,
+            1.9211,
+            2.1407
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.59447801910094,
+              -93.59898326187827
+            ],
+            [
+              41.59527172251848,
+              -93.59513620257879
+            ],
+            [
+              41.59103273179439,
+              -93.59771711333302
+            ]
+          ],
+          "fitRMSE_m": 0.8992292119655837,
+          "holdoutRMSE_m": 1.7353575404798407,
+          "errors_m": [
+            0.7165,
+            1.0065,
+            1.0218,
+            0.8274,
+            1.0115,
+            0.7573,
+            1.4599,
+            0.7884,
+            1.7623,
+            0.9938,
+            2.8637,
+            1.7383
+          ]
+        }
+      },
+      "directionalScreen": [
+        [
+          [
+            2133,
+            -0.4,
+            0.133,
+            0.134
+          ],
+          [
+            1396,
+            0.4,
+            0.209,
+            0.216
+          ]
+        ],
+        [
+          [
+            1254,
+            1.6,
+            0.184,
+            0.206
+          ],
+          [
+            1652,
+            0.4,
+            0.246,
+            0.259
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0158:",
+      "status": "retained_original",
+      "decision": "The original E 15th to E 16th comparison at Capitol and Walnut is close. A 0.07 m gain is below picking precision. Check 159 when available.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0158/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "7593e637fefa5e055ef1e9ef623d555f10e55c9ff34381d5b73b3ef3badb1928",
+      "anchorBefore": [
+        [
+          41.5949994,
+          -93.5963305
+        ],
+        [
+          41.5957955,
+          -93.5924687
+        ],
+        [
+          41.5915545,
+          -93.5950621
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "E 15th / Des Moines SE",
+          "role": "fit",
+          "uv": [
+            0.190625,
+            0.0668666196189132
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.59551029880889,
+            41.59491814628899
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 16th / Des Moines SW",
+          "role": "fit",
+          "uv": [
+            0.8264583333333333,
+            0.06968948482709951
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.59303958772279,
+            41.5954188104127
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 15th / Grand NE",
+          "role": "fit",
+          "uv": [
+            0.18854166666666666,
+            0.3117501764290755
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.5952081989721,
+            41.59407539913129
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 16th / Grand NW",
+          "role": "fit",
+          "uv": [
+            0.8264583333333333,
+            0.30998588567395907
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.59273751393718,
+            41.59457605501199
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 15th / Grand SE",
+          "role": "fit",
+          "uv": [
+            0.188125,
+            0.3742060691601976
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.5951321952109,
+            41.5938633925072
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 16th / Grand SW",
+          "role": "fit",
+          "uv": [
+            0.8264583333333333,
+            0.3766760762173606
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.592661524549,
+            41.5943640439859
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 15th / Capitol NE",
+          "role": "holdout",
+          "uv": [
+            0.18604166666666666,
+            0.5919195483415667
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.59486430861,
+            41.59311605100691
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 16th / Capitol NW",
+          "role": "holdout",
+          "uv": [
+            0.825625,
+            0.5943895553987297
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.5923936639993,
+            41.5936166961893
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 15th / Capitol SE",
+          "role": "holdout",
+          "uv": [
+            0.185625,
+            0.6554340155257586
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.59478830934032,
+            41.59290404056
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 16th / Capitol SW",
+          "role": "holdout",
+          "uv": [
+            0.8252083333333333,
+            0.6579040225829217
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.5923176728144,
+            41.5934046873868
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 15th / Walnut NE",
+          "role": "holdout",
+          "uv": [
+            0.18520833333333334,
+            0.9278405081157375
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.5944463225083,
+            41.5919499886269
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 16th / Walnut NW",
+          "role": "holdout",
+          "uv": [
+            0.8214583333333333,
+            0.9306633733239238
+          ],
+          "parcelOID": 1767199,
+          "lonLat": [
+            -93.5919757335931,
+            41.592450625385496
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5949994,
+              -93.5963305
+            ],
+            [
+              41.5957955,
+              -93.5924687
+            ],
+            [
+              41.5915545,
+              -93.5950621
+            ]
+          ],
+          "fitRMSE_m": 0.8235196198013257,
+          "holdoutRMSE_m": 1.182587153323267,
+          "errors_m": [
+            0.3031,
+            0.9243,
+            0.1046,
+            1.6416,
+            0.4365,
+            0.4761,
+            0.8834,
+            0.9583,
+            1.7117,
+            1.7783,
+            0.664,
+            0.3992
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.59500005073308,
+              -93.59633109136152
+            ],
+            [
+              41.59579615075308,
+              -93.59246929133033
+            ],
+            [
+              41.591555150740305,
+              -93.59506269131701
+            ]
+          ],
+          "fitRMSE_m": 0.8508602423649637,
+          "holdoutRMSE_m": 1.113509582099058,
+          "errors_m": [
+            0.3688,
+            0.9628,
+            0.106,
+            1.7278,
+            0.3491,
+            0.4028,
+            0.8005,
+            0.8713,
+            1.6284,
+            1.6925,
+            0.6263,
+            0.3621
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.59500229278256,
+              -93.59632671734482
+            ],
+            [
+              41.59579146150099,
+              -93.59246239356877
+            ],
+            [
+              41.59155512680542,
+              -93.59506928901918
+            ]
+          ],
+          "fitRMSE_m": 0.7369824199550699,
+          "holdoutRMSE_m": 1.3653079509752488,
+          "errors_m": [
+            0.5782,
+            0.697,
+            0.2085,
+            1.1991,
+            0.3783,
+            0.9024,
+            0.8196,
+            1.3665,
+            1.6434,
+            2.1936,
+            0.1671,
+            1.0512
+          ]
+        }
+      },
+      "directionalScreen": [
+        [
+          [
+            2919,
+            0.0,
+            0.26,
+            0.26
+          ],
+          [
+            1423,
+            0.0,
+            0.216,
+            0.216
+          ]
+        ],
+        [
+          [
+            1555,
+            0.0,
+            0.225,
+            0.225
+          ],
+          [
+            1726,
+            -0.4,
+            0.246,
+            0.254
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0160:a",
+      "status": "retained_original",
+      "decision": "Most Des Moines, Grand and Capitol frontages agree. Verify the eastern diagonal with 160b and the west join with 159 before adjusting.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0160/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "deffadd077ec0d4924e84dcb5c41a1f5877428e6c4c19c6bb702d5cba88d900b",
+      "anchorBefore": [
+        [
+          41.5961953,
+          -93.5904975
+        ],
+        [
+          41.5969701,
+          -93.5865313
+        ],
+        [
+          41.5927856,
+          -93.5891951
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            2810,
+            0.0,
+            0.143,
+            0.143
+          ],
+          [
+            1703,
+            17.6,
+            0.04,
+            0.114
+          ]
+        ],
+        [
+          [
+            2265,
+            0.0,
+            0.399,
+            0.399
+          ],
+          [
+            879,
+            -0.4,
+            0.331,
+            0.348
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0160:b",
+      "status": "deferred",
+      "decision": "The narrow diagonal strip contains little independent street evidence. Check oblique lot endpoints on both sides of Grand and the split with 160a.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0160/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "deffadd077ec0d4924e84dcb5c41a1f5877428e6c4c19c6bb702d5cba88d900b",
+      "anchorBefore": [
+        [
+          41.5961843,
+          -93.5906195
+        ],
+        [
+          41.5969449,
+          -93.5866952
+        ],
+        [
+          41.5927146,
+          -93.589419
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            2,
+            null,
+            null,
+            null
+          ]
+        ],
+        [
+          [
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            52,
+            -2.8,
+            0.0,
+            0.739
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0161:",
+      "status": "deferred",
+      "decision": "Court and the southern streets are close. The upper blocks and E 4th rail approach need surviving controls before resolving 162.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0161/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "f3eb9dbec69c6d524b4ed81d5cc9bbd00feb78eb0bfd114dec5ca79241822ce0",
+      "anchorBefore": [
+        [
+          41.5879343,
+          -93.6167253
+        ],
+        [
+          41.5887171,
+          -93.6128559
+        ],
+        [
+          41.5845155,
+          -93.6155125
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            1992,
+            1.2,
+            0.186,
+            0.291
+          ],
+          [
+            1422,
+            1.2,
+            0.095,
+            0.203
+          ]
+        ],
+        [
+          [
+            1333,
+            -0.8,
+            0.183,
+            0.258
+          ],
+          [
+            1682,
+            -0.8,
+            0.285,
+            0.35
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0162:",
+      "status": "deferred",
+      "decision": "A small southwest translation helps the held-out row and west join but worsens checks toward 153, 163 and 172. Resolve the eastern grid and Vine rail alignment first.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0162/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "9ec29384e8d7ce0f9500bb555a81bac752414d2e2412ae7efe7ce6073a2677ed",
+      "anchorBefore": [
+        [
+          41.5886488,
+          -93.6133103
+        ],
+        [
+          41.5894357,
+          -93.6093627
+        ],
+        [
+          41.5852297,
+          -93.6120529
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "E 4th / Walnut SE",
+          "role": "fit",
+          "uv": [
+            0.256875,
+            0.19142554693013408
+          ],
+          "parcelOID": 1717315,
+          "lonLat": [
+            -93.6120340430957,
+            41.5881774109675
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 5th / Walnut SW",
+          "role": "fit",
+          "uv": [
+            0.548125,
+            0.1907198306280875
+          ],
+          "parcelOID": 1717315,
+          "lonLat": [
+            -93.61091097381899,
+            41.588402707224695
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 6th / Walnut SW",
+          "role": "fit",
+          "uv": [
+            0.9097916666666667,
+            0.19001411432604093
+          ],
+          "parcelOID": 1717529,
+          "lonLat": [
+            -93.6095065495005,
+            41.5886844268861
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 4th / Court NE",
+          "role": "fit",
+          "uv": [
+            0.25895833333333335,
+            0.4701834862385321
+          ],
+          "parcelOID": 1717315,
+          "lonLat": [
+            -93.6116895966764,
+            41.58722067081741
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 5th / Court NW",
+          "role": "fit",
+          "uv": [
+            0.5485416666666667,
+            0.46912491178546223
+          ],
+          "parcelOID": 1717315,
+          "lonLat": [
+            -93.6105668292337,
+            41.5874467578674
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 6th / Court NW",
+          "role": "fit",
+          "uv": [
+            0.910625,
+            0.46841919548341565
+          ],
+          "parcelOID": 1717529,
+          "lonLat": [
+            -93.60916267081649,
+            41.5877294854982
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 4th / Court SE",
+          "role": "holdout",
+          "uv": [
+            0.2602083333333333,
+            0.5474594213126324
+          ],
+          "parcelOID": 1717028,
+          "lonLat": [
+            -93.611595169367,
+            41.586958392749
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 5th / Court SW",
+          "role": "holdout",
+          "uv": [
+            0.5477083333333334,
+            0.5460479887085392
+          ],
+          "parcelOID": 1714901,
+          "lonLat": [
+            -93.6104724064159,
+            41.587184472654684
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 5th / Court SE",
+          "role": "holdout",
+          "uv": [
+            0.6210416666666667,
+            0.5456951305575158
+          ],
+          "parcelOID": 1716999,
+          "lonLat": [
+            -93.61018994824269,
+            41.58724134558629
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 6th / Court SW",
+          "role": "holdout",
+          "uv": [
+            0.910625,
+            0.5449894142554693
+          ],
+          "parcelOID": 1716999,
+          "lonLat": [
+            -93.6090682228458,
+            41.58746720210599
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 4th / first alley below Court NE",
+          "role": "holdout",
+          "uv": [
+            0.256875,
+            0.649788285109386
+          ],
+          "parcelOID": 1717028,
+          "lonLat": [
+            -93.6114694276851,
+            41.5866091163431
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 5th / first alley below Court NW",
+          "role": "holdout",
+          "uv": [
+            0.5477083333333334,
+            0.6487297106563161
+          ],
+          "parcelOID": 1714901,
+          "lonLat": [
+            -93.6103466701238,
+            41.586835195456196
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 5th / first alley below Court NE",
+          "role": "holdout",
+          "uv": [
+            0.620625,
+            0.6483768525052929
+          ],
+          "parcelOID": 1716999,
+          "lonLat": [
+            -93.6100642128491,
+            41.5868920680235
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 6th / first alley below Court NW",
+          "role": "holdout",
+          "uv": [
+            0.910625,
+            0.6466125617501765
+          ],
+          "parcelOID": 1716999,
+          "lonLat": [
+            -93.60894245062119,
+            41.5871179311402
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5886488,
+              -93.6133103
+            ],
+            [
+              41.5894357,
+              -93.6093627
+            ],
+            [
+              41.5852297,
+              -93.6120529
+            ]
+          ],
+          "fitRMSE_m": 3.544724546101514,
+          "holdoutRMSE_m": 3.738339518330195,
+          "errors_m": [
+            2.7721,
+            2.8359,
+            4.0629,
+            2.7674,
+            3.4459,
+            4.8605,
+            2.5956,
+            3.276,
+            3.6749,
+            4.9981,
+            2.3819,
+            3.1781,
+            3.5222,
+            5.2599
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.58862125946122,
+              -93.6133183455887
+            ],
+            [
+              41.58940815972923,
+              -93.60937074736354
+            ],
+            [
+              41.58520215953212,
+              -93.61206094571715
+            ]
+          ],
+          "fitRMSE_m": 1.7133868081347736,
+          "holdoutRMSE_m": 1.597026821789281,
+          "errors_m": [
+            2.6389,
+            0.3988,
+            1.5895,
+            1.3224,
+            0.3988,
+            2.4611,
+            0.7845,
+            0.2501,
+            0.8442,
+            2.6229,
+            1.6977,
+            0.5256,
+            0.93,
+            2.8478
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.58862747513519,
+              -93.61331598425856
+            ],
+            [
+              41.5894056349784,
+              -93.60936531303182
+            ],
+            [
+              41.58520560713174,
+              -93.61207201518468
+            ]
+          ],
+          "fitRMSE_m": 1.6844230644413933,
+          "holdoutRMSE_m": 1.4743392104458337,
+          "errors_m": [
+            2.4805,
+            0.24,
+            1.7715,
+            1.5379,
+            0.2875,
+            2.2864,
+            1.0019,
+            0.0918,
+            0.5781,
+            2.3578,
+            2.0354,
+            0.195,
+            0.5572,
+            2.4479
+          ]
+        }
+      },
+      "directionalScreen": [
+        [
+          [
+            1292,
+            0.4,
+            0.241,
+            0.246
+          ],
+          [
+            916,
+            -0.4,
+            0.158,
+            0.179
+          ]
+        ],
+        [
+          [
+            1538,
+            2.4,
+            0.106,
+            0.348
+          ],
+          [
+            1319,
+            2.8,
+            0.124,
+            0.353
+          ]
+        ]
+      ],
+      "discardedScreen": {
+        "reason": "Initial seeds include internal divisions, changed parcel corners or inaccurate street picks. Diagnostic only. Excluded or corrected in observations.",
+        "trial": {
+          "key": "g02629190102:02629_02_1901-0162:",
+          "anchorBefore": [
+            [
+              41.5886488,
+              -93.6133103
+            ],
+            [
+              41.5894357,
+              -93.6093627
+            ],
+            [
+              41.5852297,
+              -93.6120529
+            ]
+          ],
+          "observations": [
+            {
+              "feature": "E 4th / Walnut SE",
+              "role": "fit",
+              "uv": [
+                0.256875,
+                0.19142554693013408
+              ],
+              "parcelOID": 1717315,
+              "lonLat": [
+                -93.6120340430957,
+                41.5881774109675
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 5th / Walnut SW",
+              "role": "fit",
+              "uv": [
+                0.548125,
+                0.1907198306280875
+              ],
+              "parcelOID": 1717315,
+              "lonLat": [
+                -93.61091097381899,
+                41.588402707224695
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 5th / Walnut SE",
+              "role": "fit",
+              "uv": [
+                0.6172916666666667,
+                0.19036697247706422
+              ],
+              "parcelOID": 1717529,
+              "lonLat": [
+                -93.61091097381899,
+                41.588402707224695
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 6th / Walnut SW",
+              "role": "fit",
+              "uv": [
+                0.9097916666666667,
+                0.19001411432604093
+              ],
+              "parcelOID": 1717529,
+              "lonLat": [
+                -93.6095065495005,
+                41.5886844268861
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 4th / Court NE",
+              "role": "fit",
+              "uv": [
+                0.25895833333333335,
+                0.4701834862385321
+              ],
+              "parcelOID": 1717315,
+              "lonLat": [
+                -93.6116895966764,
+                41.58722067081741
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 5th / Court NW",
+              "role": "fit",
+              "uv": [
+                0.5485416666666667,
+                0.46912491178546223
+              ],
+              "parcelOID": 1717315,
+              "lonLat": [
+                -93.6105668292337,
+                41.5874467578674
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 5th / Court NE",
+              "role": "fit",
+              "uv": [
+                0.6214583333333333,
+                0.46877205363443897
+              ],
+              "parcelOID": 1717529,
+              "lonLat": [
+                -93.6105668292337,
+                41.5874467578674
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 6th / Court NW",
+              "role": "fit",
+              "uv": [
+                0.910625,
+                0.46841919548341565
+              ],
+              "parcelOID": 1717529,
+              "lonLat": [
+                -93.60916267081649,
+                41.5877294854982
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 4th / Court SE",
+              "role": "holdout",
+              "uv": [
+                0.2602083333333333,
+                0.5474594213126324
+              ],
+              "parcelOID": 1717028,
+              "lonLat": [
+                -93.611595169367,
+                41.586958392749
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 5th / Court SW",
+              "role": "holdout",
+              "uv": [
+                0.5477083333333334,
+                0.5460479887085392
+              ],
+              "parcelOID": 1714901,
+              "lonLat": [
+                -93.6104724064159,
+                41.587184472654684
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 5th / Court SE",
+              "role": "holdout",
+              "uv": [
+                0.6210416666666667,
+                0.5456951305575158
+              ],
+              "parcelOID": 1716999,
+              "lonLat": [
+                -93.61018994824269,
+                41.58724134558629
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 6th / Court SW",
+              "role": "holdout",
+              "uv": [
+                0.910625,
+                0.5449894142554693
+              ],
+              "parcelOID": 1716999,
+              "lonLat": [
+                -93.6090682228458,
+                41.58746720210599
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 4th / first alley below Court NE",
+              "role": "holdout",
+              "uv": [
+                0.256875,
+                0.649788285109386
+              ],
+              "parcelOID": 1717028,
+              "lonLat": [
+                -93.6114694276851,
+                41.5866091163431
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 5th / first alley below Court NW",
+              "role": "holdout",
+              "uv": [
+                0.5477083333333334,
+                0.6487297106563161
+              ],
+              "parcelOID": 1714901,
+              "lonLat": [
+                -93.6103466701238,
+                41.586835195456196
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 5th / first alley below Court NE",
+              "role": "holdout",
+              "uv": [
+                0.620625,
+                0.6483768525052929
+              ],
+              "parcelOID": 1716999,
+              "lonLat": [
+                -93.6100642128491,
+                41.5868920680235
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 6th / first alley below Court NW",
+              "role": "holdout",
+              "uv": [
+                0.910625,
+                0.6466125617501765
+              ],
+              "parcelOID": 1716999,
+              "lonLat": [
+                -93.60894245062119,
+                41.5871179311402
+              ],
+              "uncertainty_m": 1.5
+            }
+          ],
+          "models": {
+            "original": {
+              "anchors": [
+                [
+                  41.5886488,
+                  -93.6133103
+                ],
+                [
+                  41.5894357,
+                  -93.6093627
+                ],
+                [
+                  41.5852297,
+                  -93.6120529
+                ]
+              ],
+              "fitRMSE_m": 13.261884114406943,
+              "holdoutRMSE_m": 3.738339518330195,
+              "errors_m": [
+                2.7721,
+                2.8359,
+                24.7663,
+                4.0629,
+                2.7674,
+                3.4459,
+                26.8004,
+                4.8605,
+                2.5956,
+                3.276,
+                3.6749,
+                4.9981,
+                2.3819,
+                3.1781,
+                3.5222,
+                5.2599
+              ]
+            },
+            "translation": {
+              "anchors": [
+                [
+                  41.58861861368057,
+                  -93.61332954695179
+                ],
+                [
+                  41.589405514331546,
+                  -93.6093819490281
+                ],
+                [
+                  41.58519951387607,
+                  -93.61207214654377
+                ]
+              ],
+              "fitRMSE_m": 11.738620751671897,
+              "holdoutRMSE_m": 1.469313739844137,
+              "errors_m": [
+                3.6163,
+                1.3599,
+                22.2006,
+                0.6203,
+                2.3009,
+                0.6203,
+                24.2137,
+                1.4824,
+                1.7402,
+                0.7294,
+                0.1535,
+                1.6442,
+                2.6642,
+                0.5812,
+                0.2123,
+                1.8716
+              ]
+            },
+            "rigid": {
+              "anchors": [
+                [
+                  41.588615807819004,
+                  -93.61338480375483
+                ],
+                [
+                  41.58939021141965,
+                  -93.60943282406552
+                ],
+                [
+                  41.58519276002609,
+                  -93.61214660704198
+                ]
+              ],
+              "fitRMSE_m": 10.574437802562107,
+              "holdoutRMSE_m": 5.984349989891733,
+              "errors_m": [
+                8.4538,
+                6.1958,
+                17.3514,
+                4.2732,
+                7.6254,
+                5.9254,
+                18.9025,
+                3.8473,
+                7.1519,
+                6.1691,
+                5.5796,
+                3.8121,
+                8.2359,
+                6.1216,
+                5.6752,
+                3.7572
+              ]
+            }
+          }
+        }
+      },
+      "seams": [
+        {
+          "neighbor": "g02629190102:02629_02_1901-0152:",
+          "feature": "Walnut / E 4th hydrant NW",
+          "kind": "point",
+          "uv": [
+            0.1765432098765432,
+            0.12447698744769875
+          ],
+          "neighborUV": [
+            0.519753086419753,
+            0.9089958158995816
+          ],
+          "neighborAnchors": [
+            [
+              41.5910799,
+              -93.6155685
+            ],
+            [
+              41.5918493,
+              -93.6118081
+            ],
+            [
+              41.5876101,
+              -93.6142901
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 4.055,
+            "translation": 1.456,
+            "rigid": 1.754
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0152:",
+          "feature": "Walnut red symbol west of E 5th",
+          "kind": "point",
+          "uv": [
+            0.3962962962962963,
+            0.1809623430962343
+          ],
+          "neighborUV": [
+            0.7345679012345679,
+            0.9612970711297071
+          ],
+          "neighborAnchors": [
+            [
+              41.5910799,
+              -93.6155685
+            ],
+            [
+              41.5918493,
+              -93.6118081
+            ],
+            [
+              41.5876101,
+              -93.6142901
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 6.087,
+            "translation": 4.278,
+            "rigid": 4.41
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0152:",
+          "feature": "E 5th / Walnut mains",
+          "kind": "point",
+          "uv": [
+            0.5901234567901235,
+            0.1684100418410042
+          ],
+          "neighborUV": [
+            0.928395061728395,
+            0.946652719665272
+          ],
+          "neighborAnchors": [
+            [
+              41.5910799,
+              -93.6155685
+            ],
+            [
+              41.5918493,
+              -93.6118081
+            ],
+            [
+              41.5876101,
+              -93.6142901
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 8.748,
+            "translation": 7.514,
+            "rigid": 7.674
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0153:",
+          "feature": "E 5th / Walnut NE hydrant",
+          "kind": "point",
+          "uv": [
+            0.6098765432098765,
+            0.13807531380753138
+          ],
+          "neighborUV": [
+            0.04567901234567901,
+            0.9288702928870293
+          ],
+          "neighborAnchors": [
+            [
+              41.5918155,
+              -93.6120171
+            ],
+            [
+              41.5925936,
+              -93.608168
+            ],
+            [
+              41.5883761,
+              -93.610809
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 0.837,
+            "translation": 3.375,
+            "rigid": 3.24
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0153:",
+          "feature": "E 6th / Walnut mains",
+          "kind": "point",
+          "uv": [
+            0.9506172839506173,
+            0.16736401673640167
+          ],
+          "neighborUV": [
+            0.3728395061728395,
+            0.9654811715481172
+          ],
+          "neighborAnchors": [
+            [
+              41.5918155,
+              -93.6120171
+            ],
+            [
+              41.5925936,
+              -93.608168
+            ],
+            [
+              41.5883761,
+              -93.610809
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 7.205,
+            "translation": 5.208,
+            "rigid": 5.39
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0153:",
+          "feature": "E 6th / Walnut SE hydrant",
+          "kind": "point",
+          "uv": [
+            0.9691358024691358,
+            0.18828451882845187
+          ],
+          "neighborUV": [
+            0.4160493827160494,
+            0.9759414225941423
+          ],
+          "neighborAnchors": [
+            [
+              41.5918155,
+              -93.6120171
+            ],
+            [
+              41.5925936,
+              -93.608168
+            ],
+            [
+              41.5883761,
+              -93.610809
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 1.899,
+            "translation": 4.979,
+            "rigid": 5.205
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0161:",
+          "feature": "Walnut south edge at alley",
+          "kind": "horizontal",
+          "uv": [
+            0.06296296296296296,
+            0.16736401673640167
+          ],
+          "neighborUV": [
+            0.9333333333333333,
+            0.17154811715481172
+          ],
+          "neighborAnchors": [
+            [
+              41.5879343,
+              -93.6167253
+            ],
+            [
+              41.5887171,
+              -93.6128559
+            ],
+            [
+              41.5845155,
+              -93.6155125
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 3.929,
+            "translation": 1.151,
+            "rigid": 1.702
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0161:",
+          "feature": "Court north edge at alley",
+          "kind": "horizontal",
+          "uv": [
+            0.06296296296296296,
+            0.4707112970711297
+          ],
+          "neighborUV": [
+            0.9345679012345679,
+            0.47280334728033474
+          ],
+          "neighborAnchors": [
+            [
+              41.5879343,
+              -93.6167253
+            ],
+            [
+              41.5887171,
+              -93.6128559
+            ],
+            [
+              41.5845155,
+              -93.6155125
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 2.803,
+            "translation": 0.025,
+            "rigid": 0.575
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0161:",
+          "feature": "Court south edge at alley",
+          "kind": "horizontal",
+          "uv": [
+            0.06296296296296296,
+            0.5481171548117155
+          ],
+          "neighborUV": [
+            0.9345679012345679,
+            0.549163179916318
+          ],
+          "neighborAnchors": [
+            [
+              41.5879343,
+              -93.6167253
+            ],
+            [
+              41.5887171,
+              -93.6128559
+            ],
+            [
+              41.5845155,
+              -93.6155125
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 2.315,
+            "translation": 0.463,
+            "rigid": 0.086
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0161:",
+          "feature": "Vine north edge at alley",
+          "kind": "horizontal",
+          "uv": [
+            0.06296296296296296,
+            0.8786610878661087
+          ],
+          "neighborUV": [
+            0.9333333333333333,
+            0.8797071129707112
+          ],
+          "neighborAnchors": [
+            [
+              41.5879343,
+              -93.6167253
+            ],
+            [
+              41.5887171,
+              -93.6128559
+            ],
+            [
+              41.5845155,
+              -93.6155125
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 1.983,
+            "translation": 0.795,
+            "rigid": 0.248
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0163:",
+          "feature": "Court main westward continuation",
+          "kind": "horizontal",
+          "uv": [
+            0.9111111111111111,
+            0.5125523012552301
+          ],
+          "neighborUV": [
+            0.04938271604938271,
+            0.49267782426778245
+          ],
+          "neighborAnchors": [
+            [
+              41.5893179,
+              -93.6097455
+            ],
+            [
+              41.5901069,
+              -93.6058638
+            ],
+            [
+              41.5859153,
+              -93.6084671
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 4.037,
+            "translation": 6.813,
+            "rigid": 7.115
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0163:",
+          "feature": "Court hydrant west of E 6th, south side",
+          "kind": "point",
+          "uv": [
+            0.9135802469135802,
+            0.5334728033472803
+          ],
+          "neighborUV": [
+            0.014814814814814815,
+            0.5261506276150628
+          ],
+          "neighborAnchors": [
+            [
+              41.5893179,
+              -93.6097455
+            ],
+            [
+              41.5901069,
+              -93.6058638
+            ],
+            [
+              41.5859153,
+              -93.6084671
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 1.554,
+            "translation": 3.347,
+            "rigid": 3.731
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0163:",
+          "feature": "E 6th / Walnut hydrant SE",
+          "kind": "point",
+          "uv": [
+            0.9691358024691358,
+            0.18828451882845187
+          ],
+          "neighborUV": [
+            0.05555555555555555,
+            0.1705020920502092
+          ],
+          "neighborAnchors": [
+            [
+              41.5893179,
+              -93.6097455
+            ],
+            [
+              41.5901069,
+              -93.6058638
+            ],
+            [
+              41.5859153,
+              -93.6084671
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 5.561,
+            "translation": 6.559,
+            "rigid": 6.942
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0163:",
+          "feature": "E 6th and Walnut approximate crossing",
+          "kind": "point",
+          "uv": [
+            0.9506172839506173,
+            0.16736401673640167
+          ],
+          "neighborUV": [
+            0.04567901234567901,
+            0.14748953974895398
+          ],
+          "neighborAnchors": [
+            [
+              41.5893179,
+              -93.6097455
+            ],
+            [
+              41.5901069,
+              -93.6058638
+            ],
+            [
+              41.5859153,
+              -93.6084671
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 4.076,
+            "translation": 6.438,
+            "rigid": 6.789
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0171:",
+          "feature": "Vine hydrant NW of E 5th",
+          "kind": "point",
+          "uv": [
+            0.5592592592592592,
+            0.8723849372384938
+          ],
+          "neighborUV": [
+            0.7185185185185186,
+            0.07635983263598327
+          ],
+          "neighborAnchors": [
+            [
+              41.5856999,
+              -93.6129375
+            ],
+            [
+              41.5864992,
+              -93.6090348
+            ],
+            [
+              41.5822718,
+              -93.6116987
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 10.762,
+            "translation": 7.636,
+            "rigid": 7.368
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0171:",
+          "feature": "E 5th / Vine mains",
+          "kind": "point",
+          "uv": [
+            0.591358024691358,
+            0.9079497907949791
+          ],
+          "neighborUV": [
+            0.7580246913580246,
+            0.10251046025104603
+          ],
+          "neighborAnchors": [
+            [
+              41.5856999,
+              -93.6129375
+            ],
+            [
+              41.5864992,
+              -93.6090348
+            ],
+            [
+              41.5822718,
+              -93.6116987
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 6.332,
+            "translation": 3.203,
+            "rigid": 2.936
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0171:",
+          "feature": "E 4th / Vine hydrant SE",
+          "kind": "point",
+          "uv": [
+            0.26049382716049385,
+            0.9341004184100419
+          ],
+          "neighborUV": [
+            0.41728395061728396,
+            0.1307531380753138
+          ],
+          "neighborAnchors": [
+            [
+              41.5856999,
+              -93.6129375
+            ],
+            [
+              41.5864992,
+              -93.6090348
+            ],
+            [
+              41.5822718,
+              -93.6116987
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 8.935,
+            "translation": 5.868,
+            "rigid": 5.704
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0172:",
+          "feature": "Vine water main at east edge",
+          "kind": "horizontal",
+          "uv": [
+            0.8888888888888888,
+            0.9079497907949791
+          ],
+          "neighborUV": [
+            0.23580246913580247,
+            0.100418410041841
+          ],
+          "neighborAnchors": [
+            [
+              41.5865512,
+              -93.6094645
+            ],
+            [
+              41.5873446,
+              -93.6055512
+            ],
+            [
+              41.5829993,
+              -93.6082062
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 9.449,
+            "translation": 12.226,
+            "rigid": 12.507
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0169:",
+          "feature": "Vine water main west",
+          "kind": "horizontal",
+          "uv": [
+            0.05185185185185185,
+            0.9079497907949791
+          ],
+          "neighborUV": [
+            0.9246913580246914,
+            0.08891213389121339
+          ],
+          "neighborAnchors": [
+            [
+              41.585053,
+              -93.6159656
+            ],
+            [
+              41.5858156,
+              -93.6121042
+            ],
+            [
+              41.5816733,
+              -93.6147748
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 6.801,
+            "translation": 4.014,
+            "rigid": 4.568
+          }
+        }
+      ],
+      "seamMethod": "Approximate same-feature diagnostics from full source scans at 810 × 956 before viewer mask. Includes features just outside clipping to constrain implied grid continuity. Points use Euclidean EPSG:26915 distances. Horizontal checks use absolute normal distance to adjacent sheet horizontal and allow displacement along it. Hydrant and main symbol locations can vary by several metres. No surveyed or independent absolute information."
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0163:",
+      "status": "deferred",
+      "decision": "Northern fit at Walnut and Court degrades the lower alley checks. Confirm the rail approach, eastern clearance and alley identity before shifting near 162.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0163/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "012bb676e0d265db900b4f97ce33ded201c4980ba4ab0f86b07751a85c1d8d68",
+      "anchorBefore": [
+        [
+          41.5893179,
+          -93.6097455
+        ],
+        [
+          41.5901069,
+          -93.6058638
+        ],
+        [
+          41.5859153,
+          -93.6084671
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "E 6th / Walnut SE",
+          "role": "fit",
+          "uv": [
+            0.06770833333333333,
+            0.16990119971771347
+          ],
+          "parcelOID": 1717322,
+          "lonLat": [
+            -93.6092240131739,
+            41.5887411049962
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 7th / Walnut SW",
+          "role": "fit",
+          "uv": [
+            0.35854166666666665,
+            0.16990119971771347
+          ],
+          "parcelOID": 1717322,
+          "lonLat": [
+            -93.608102102724,
+            41.58896613389639
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 7th / Walnut SE",
+          "role": "fit",
+          "uv": [
+            0.431875,
+            0.16954834156669019
+          ],
+          "parcelOID": 1818011,
+          "lonLat": [
+            -93.60781957088909,
+            41.5890228043685
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 6th / Court NE",
+          "role": "fit",
+          "uv": [
+            0.066875,
+            0.4483062808750882
+          ],
+          "parcelOID": 1717322,
+          "lonLat": [
+            -93.60888021174499,
+            41.5877863545902
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 7th / Court NW",
+          "role": "fit",
+          "uv": [
+            0.3589583333333333,
+            0.4483062808750882
+          ],
+          "parcelOID": 1717322,
+          "lonLat": [
+            -93.60775848904298,
+            41.5880121957657
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 7th / Court NE",
+          "role": "fit",
+          "uv": [
+            0.43145833333333333,
+            0.4483062808750882
+          ],
+          "parcelOID": 1717313,
+          "lonLat": [
+            -93.6074760353615,
+            41.5880690619211
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 6th / Court SE",
+          "role": "holdout",
+          "uv": [
+            0.06729166666666667,
+            0.5252293577981652
+          ],
+          "parcelOID": 1717036,
+          "lonLat": [
+            -93.60879051496389,
+            41.5875373210651
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 7th / Court SW",
+          "role": "holdout",
+          "uv": [
+            0.35854166666666665,
+            0.5245236414961185
+          ],
+          "parcelOID": 1722938,
+          "lonLat": [
+            -93.60767348955248,
+            41.58777642546439
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 7th / Court SE",
+          "role": "holdout",
+          "uv": [
+            0.43104166666666666,
+            0.5252293577981652
+          ],
+          "parcelOID": 1818010,
+          "lonLat": [
+            -93.607381564933,
+            41.5878067859555
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 6th / alley south of Court NE",
+          "role": "holdout",
+          "uv": [
+            0.068125,
+            0.6836626676076217
+          ],
+          "parcelOID": 1717036,
+          "lonLat": [
+            -93.6086075676664,
+            41.5870292110299
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 7th / alley south of Court NW",
+          "role": "holdout",
+          "uv": [
+            0.35854166666666665,
+            0.6833098094565985
+          ],
+          "parcelOID": 1722938,
+          "lonLat": [
+            -93.60746105775078,
+            41.5872600375981
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5893179,
+              -93.6097455
+            ],
+            [
+              41.5901069,
+              -93.6058638
+            ],
+            [
+              41.5859153,
+              -93.6084671
+            ]
+          ],
+          "fitRMSE_m": 7.0691392155819415,
+          "holdoutRMSE_m": 4.738985893639368,
+          "errors_m": [
+            6.7404,
+            6.9053,
+            7.0926,
+            7.0837,
+            7.2596,
+            7.3167,
+            5.4931,
+            4.476,
+            7.2956,
+            1.8025,
+            2.3677
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.58925895879304,
+              -93.60971282125469
+            ],
+            [
+              41.5900479576767,
+              -93.60583112436595
+            ],
+            [
+              41.585856358375445,
+              -93.60843442416602
+            ]
+          ],
+          "fitRMSE_m": 0.7795945838782644,
+          "holdoutRMSE_m": 3.6566862178325943,
+          "errors_m": [
+            1.053,
+            0.3021,
+            0.0079,
+            0.0079,
+            1.1343,
+            1.0769,
+            1.6239,
+            2.8727,
+            1.2525,
+            5.4895,
+            4.9259
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.58926653356021,
+              -93.60970745414177
+            ],
+            [
+              41.59003577541781,
+              -93.60581872771432
+            ],
+            [
+              41.58585751038582,
+              -93.60845978416756
+            ]
+          ],
+          "fitRMSE_m": 0.55877970815779,
+          "holdoutRMSE_m": 3.4377983256800433,
+          "errors_m": [
+            0.7051,
+            0.3388,
+            0.3431,
+            0.7528,
+            0.5767,
+            0.4944,
+            1.0568,
+            2.7508,
+            0.4781,
+            4.78,
+            5.228
+          ]
+        }
+      },
+      "directionalScreen": [
+        [
+          [
+            1060,
+            0.8,
+            0.15,
+            0.205
+          ],
+          [
+            776,
+            -1.2,
+            0.109,
+            0.213
+          ]
+        ],
+        [
+          [
+            1485,
+            6.8,
+            0.12,
+            0.257
+          ],
+          [
+            1119,
+            7.6,
+            0.065,
+            0.271
+          ]
+        ]
+      ],
+      "discardedScreen": {
+        "reason": "Initial seeds include internal divisions, changed parcel corners or inaccurate street picks. Diagnostic only. Excluded or corrected in observations.",
+        "trial": {
+          "key": "g02629190102:02629_02_1901-0163:",
+          "anchorBefore": [
+            [
+              41.5893179,
+              -93.6097455
+            ],
+            [
+              41.5901069,
+              -93.6058638
+            ],
+            [
+              41.5859153,
+              -93.6084671
+            ]
+          ],
+          "observations": [
+            {
+              "feature": "E 6th / Walnut SE",
+              "role": "fit",
+              "uv": [
+                0.06770833333333333,
+                0.16990119971771347
+              ],
+              "parcelOID": 1717322,
+              "lonLat": [
+                -93.6092240131739,
+                41.5887411049962
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 7th / Walnut SW",
+              "role": "fit",
+              "uv": [
+                0.35854166666666665,
+                0.16990119971771347
+              ],
+              "parcelOID": 1717322,
+              "lonLat": [
+                -93.608102102724,
+                41.58896613389639
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 7th / Walnut SE",
+              "role": "fit",
+              "uv": [
+                0.431875,
+                0.16954834156669019
+              ],
+              "parcelOID": 1818011,
+              "lonLat": [
+                -93.60781957088909,
+                41.5890228043685
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 6th / Court NE",
+              "role": "fit",
+              "uv": [
+                0.066875,
+                0.4483062808750882
+              ],
+              "parcelOID": 1717322,
+              "lonLat": [
+                -93.60888021174499,
+                41.5877863545902
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 7th / Court NW",
+              "role": "fit",
+              "uv": [
+                0.3589583333333333,
+                0.4483062808750882
+              ],
+              "parcelOID": 1717322,
+              "lonLat": [
+                -93.60775848904298,
+                41.5880121957657
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 7th / Court NE",
+              "role": "fit",
+              "uv": [
+                0.43145833333333333,
+                0.4483062808750882
+              ],
+              "parcelOID": 1717313,
+              "lonLat": [
+                -93.6074760353615,
+                41.5880690619211
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 6th / Court SE",
+              "role": "holdout",
+              "uv": [
+                0.06729166666666667,
+                0.5252293577981652
+              ],
+              "parcelOID": 1717036,
+              "lonLat": [
+                -93.60879051496389,
+                41.5875373210651
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 7th / Court SW",
+              "role": "holdout",
+              "uv": [
+                0.35854166666666665,
+                0.5245236414961185
+              ],
+              "parcelOID": 1722938,
+              "lonLat": [
+                -93.60767348955248,
+                41.58777642546439
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 7th / Court SE",
+              "role": "holdout",
+              "uv": [
+                0.43104166666666666,
+                0.5252293577981652
+              ],
+              "parcelOID": 1818010,
+              "lonLat": [
+                -93.607381564933,
+                41.5878067859555
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 6th / alley south of Court NE",
+              "role": "holdout",
+              "uv": [
+                0.068125,
+                0.6836626676076217
+              ],
+              "parcelOID": 1717036,
+              "lonLat": [
+                -93.6086075676664,
+                41.5870292110299
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 7th / alley south of Court NW",
+              "role": "holdout",
+              "uv": [
+                0.35854166666666665,
+                0.6833098094565985
+              ],
+              "parcelOID": 1722938,
+              "lonLat": [
+                -93.60746105775078,
+                41.5872600375981
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 7th / alley south of Court NE",
+              "role": "holdout",
+              "uv": [
+                0.43104166666666666,
+                0.686485532815808
+              ],
+              "parcelOID": 1818010,
+              "lonLat": [
+                -93.60720334277379,
+                41.58731179670458
+              ],
+              "uncertainty_m": 1.5
+            }
+          ],
+          "models": {
+            "original": {
+              "anchors": [
+                [
+                  41.5893179,
+                  -93.6097455
+                ],
+                [
+                  41.5901069,
+                  -93.6058638
+                ],
+                [
+                  41.5859153,
+                  -93.6084671
+                ]
+              ],
+              "fitRMSE_m": 7.0691392155819415,
+              "holdoutRMSE_m": 4.361526282432603,
+              "errors_m": [
+                6.7404,
+                6.9053,
+                7.0926,
+                7.0837,
+                7.2596,
+                7.3167,
+                5.4931,
+                4.476,
+                7.2956,
+                1.8025,
+                2.3677,
+                1.3592
+              ]
+            },
+            "translation": {
+              "anchors": [
+                [
+                  41.58925895879304,
+                  -93.60971282125469
+                ],
+                [
+                  41.5900479576767,
+                  -93.60583112436595
+                ],
+                [
+                  41.585856358375445,
+                  -93.60843442416602
+                ]
+              ],
+              "fitRMSE_m": 0.7795945838782644,
+              "holdoutRMSE_m": 4.2379098365096874,
+              "errors_m": [
+                1.053,
+                0.3021,
+                0.0079,
+                0.0079,
+                1.1343,
+                1.0769,
+                1.6239,
+                2.8727,
+                1.2525,
+                5.4895,
+                4.9259,
+                6.3955
+              ]
+            },
+            "rigid": {
+              "anchors": [
+                [
+                  41.58926653356021,
+                  -93.60970745414177
+                ],
+                [
+                  41.59003577541781,
+                  -93.60581872771432
+                ],
+                [
+                  41.58585751038582,
+                  -93.60845978416756
+                ]
+              ],
+              "fitRMSE_m": 0.55877970815779,
+              "holdoutRMSE_m": 4.094433302168023,
+              "errors_m": [
+                0.7051,
+                0.3388,
+                0.3431,
+                0.7528,
+                0.5767,
+                0.4944,
+                1.0568,
+                2.7508,
+                0.4781,
+                4.78,
+                5.228,
+                6.4416
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0164:",
+      "status": "deferred",
+      "decision": "The Capitol approach had replaced much of the street grid by the 1930s. Need earlier controls on both sides of Court and a check against 165.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0164/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "a9522aa930113d1f06f1d43f32d9dd13776e697592103c42a650823bacef2c4d",
+      "anchorBefore": [
+        [
+          41.5900909,
+          -93.6062011
+        ],
+        [
+          41.5908189,
+          -93.6024239
+        ],
+        [
+          41.5865796,
+          -93.605077
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            158,
+            2.8,
+            0.008,
+            0.198
+          ],
+          [
+            699,
+            2.0,
+            0.044,
+            0.085
+          ]
+        ],
+        [
+          [
+            954,
+            7.6,
+            0.032,
+            0.188
+          ],
+          [
+            873,
+            6.8,
+            0.005,
+            0.217
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0165:",
+      "status": "deferred",
+      "decision": "Large absolute gain conflicts with the E 13th and Walnut join to 156. Rotation leaves that conflict. Verify historic lot continuity after Capitol expansion and resolve the northern seam.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0165/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "1ea334c8c7c01a515b2bcde38ef35921d8286d7c5c43bc27927acd20c5b7cfaf",
+      "anchorBefore": [
+        [
+          41.5903418,
+          -93.6030671
+        ],
+        [
+          41.5911068,
+          -93.5992264
+        ],
+        [
+          41.5869209,
+          -93.6017483
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "E 12th / Walnut SW",
+          "role": "fit",
+          "uv": [
+            0.43854166666666666,
+            0.08697953422724065
+          ],
+          "parcelOID": 1818012,
+          "lonLat": [
+            -93.60133549343908,
+            41.590328206248195
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 12th / Walnut SE",
+          "role": "fit",
+          "uv": [
+            0.511875,
+            0.08733239237826394
+          ],
+          "parcelOID": 1719602,
+          "lonLat": [
+            -93.60105303167269,
+            41.5903851093315
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 13th / Walnut SW",
+          "role": "fit",
+          "uv": [
+            0.784375,
+            0.08909668313338039
+          ],
+          "parcelOID": 1719602,
+          "lonLat": [
+            -93.59999696863139,
+            41.590597850297
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 12th / Court NE",
+          "role": "fit",
+          "uv": [
+            0.5122916666666667,
+            0.3650317572335921
+          ],
+          "parcelOID": 1719602,
+          "lonLat": [
+            -93.6007089957835,
+            41.589431213667794
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 13th / Court NW",
+          "role": "fit",
+          "uv": [
+            0.784375,
+            0.36609033168666194
+          ],
+          "parcelOID": 1719602,
+          "lonLat": [
+            -93.59965287704668,
+            41.58964375957629
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 12th / Court SW",
+          "role": "holdout",
+          "uv": [
+            0.4372916666666667,
+            0.4423076923076923
+          ],
+          "parcelOID": 1717357,
+          "lonLat": [
+            -93.6008968829167,
+            41.5891121022365
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 12th / Court SE",
+          "role": "holdout",
+          "uv": [
+            0.510625,
+            0.4426605504587156
+          ],
+          "parcelOID": 1717551,
+          "lonLat": [
+            -93.60061440857399,
+            41.5891689539858
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 13th / Court SW",
+          "role": "holdout",
+          "uv": [
+            0.7835416666666667,
+            0.44371912491178545
+          ],
+          "parcelOID": 1717551,
+          "lonLat": [
+            -93.5995582961254,
+            41.5893814960547
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 12th / Vine NW",
+          "role": "holdout",
+          "uv": [
+            0.435625,
+            0.7743472124206069
+          ],
+          "parcelOID": 1717357,
+          "lonLat": [
+            -93.60048845219468,
+            41.5879796463746
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 12th / Vine NE",
+          "role": "holdout",
+          "uv": [
+            0.5097916666666666,
+            0.7739943542695836
+          ],
+          "parcelOID": 1717523,
+          "lonLat": [
+            -93.60020598144519,
+            41.588036495089796
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "E 13th / Vine NW",
+          "role": "holdout",
+          "uv": [
+            0.7827083333333333,
+            0.7739943542695836
+          ],
+          "parcelOID": 1717551,
+          "lonLat": [
+            -93.5991498905562,
+            41.5882490361838
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5903418,
+              -93.6030671
+            ],
+            [
+              41.5911068,
+              -93.5992264
+            ],
+            [
+              41.5869209,
+              -93.6017483
+            ]
+          ],
+          "fitRMSE_m": 8.176010405430093,
+          "holdoutRMSE_m": 10.034979424579229,
+          "errors_m": [
+            8.0194,
+            7.8412,
+            6.6256,
+            9.6439,
+            8.4579,
+            9.5838,
+            9.4322,
+            8.5217,
+            10.9349,
+            11.1332,
+            10.3561
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.590292267055816,
+              -93.60313452623416
+            ],
+            [
+              41.59105726929008,
+              -93.59929382998598
+            ],
+            [
+              41.58687136781689,
+              -93.60181572372288
+            ]
+          ],
+          "fitRMSE_m": 1.2057598705759414,
+          "holdoutRMSE_m": 3.119516119877228,
+          "errors_m": [
+            0.2229,
+            0.0303,
+            1.3051,
+            2.0092,
+            1.216,
+            2.1064,
+            2.0691,
+            1.748,
+            4.0353,
+            4.1863,
+            3.5787
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.59030313228881,
+              -93.60313896421626
+            ],
+            [
+              41.59105433609954,
+              -93.59929343812115
+            ],
+            [
+              41.58687753713854,
+              -93.60184196844257
+            ]
+          ],
+          "fitRMSE_m": 1.031633083344126,
+          "holdoutRMSE_m": 1.929438463728005,
+          "errors_m": [
+            0.7947,
+            0.516,
+            1.4553,
+            1.3273,
+            0.7374,
+            1.2038,
+            1.111,
+            1.2678,
+            2.4275,
+            2.6164,
+            2.3037
+          ]
+        }
+      },
+      "directionalScreen": [
+        [
+          [
+            485,
+            -7.6,
+            0.092,
+            0.267
+          ],
+          [
+            954,
+            -10.0,
+            0.039,
+            0.193
+          ]
+        ],
+        [
+          [
+            633,
+            4.0,
+            0.005,
+            0.183
+          ],
+          [
+            655,
+            2.8,
+            0.01,
+            0.219
+          ]
+        ]
+      ],
+      "discardedScreen": {
+        "reason": "Initial seeds include internal divisions, changed parcel corners or inaccurate street picks. Diagnostic only. Excluded or corrected in observations.",
+        "trial": {
+          "key": "g02629190102:02629_02_1901-0165:",
+          "anchorBefore": [
+            [
+              41.5903418,
+              -93.6030671
+            ],
+            [
+              41.5911068,
+              -93.5992264
+            ],
+            [
+              41.5869209,
+              -93.6017483
+            ]
+          ],
+          "observations": [
+            {
+              "feature": "E 12th / Walnut SW",
+              "role": "fit",
+              "uv": [
+                0.43854166666666666,
+                0.08697953422724065
+              ],
+              "parcelOID": 1818012,
+              "lonLat": [
+                -93.60133549343908,
+                41.590328206248195
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 12th / Walnut SE",
+              "role": "fit",
+              "uv": [
+                0.511875,
+                0.08733239237826394
+              ],
+              "parcelOID": 1719602,
+              "lonLat": [
+                -93.60105303167269,
+                41.5903851093315
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 13th / Walnut SW",
+              "role": "fit",
+              "uv": [
+                0.784375,
+                0.08909668313338039
+              ],
+              "parcelOID": 1719602,
+              "lonLat": [
+                -93.59999696863139,
+                41.590597850297
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 12th / Court NW",
+              "role": "fit",
+              "uv": [
+                0.438125,
+                0.3646788990825688
+              ],
+              "parcelOID": 1814127,
+              "lonLat": [
+                -93.60087364439869,
+                41.589398076435096
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 12th / Court NE",
+              "role": "fit",
+              "uv": [
+                0.5122916666666667,
+                0.3650317572335921
+              ],
+              "parcelOID": 1719602,
+              "lonLat": [
+                -93.6007089957835,
+                41.589431213667794
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 13th / Court NW",
+              "role": "fit",
+              "uv": [
+                0.784375,
+                0.36609033168666194
+              ],
+              "parcelOID": 1719602,
+              "lonLat": [
+                -93.59965287704668,
+                41.58964375957629
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 12th / Court SW",
+              "role": "holdout",
+              "uv": [
+                0.4372916666666667,
+                0.4423076923076923
+              ],
+              "parcelOID": 1717357,
+              "lonLat": [
+                -93.6008968829167,
+                41.5891121022365
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 12th / Court SE",
+              "role": "holdout",
+              "uv": [
+                0.510625,
+                0.4426605504587156
+              ],
+              "parcelOID": 1717551,
+              "lonLat": [
+                -93.60061440857399,
+                41.5891689539858
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 13th / Court SW",
+              "role": "holdout",
+              "uv": [
+                0.7835416666666667,
+                0.44371912491178545
+              ],
+              "parcelOID": 1717551,
+              "lonLat": [
+                -93.5995582961254,
+                41.5893814960547
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 12th / Vine NW",
+              "role": "holdout",
+              "uv": [
+                0.435625,
+                0.7743472124206069
+              ],
+              "parcelOID": 1717357,
+              "lonLat": [
+                -93.60048845219468,
+                41.5879796463746
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 12th / Vine NE",
+              "role": "holdout",
+              "uv": [
+                0.5097916666666666,
+                0.7739943542695836
+              ],
+              "parcelOID": 1717523,
+              "lonLat": [
+                -93.60020598144519,
+                41.588036495089796
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "E 13th / Vine NW",
+              "role": "holdout",
+              "uv": [
+                0.7827083333333333,
+                0.7739943542695836
+              ],
+              "parcelOID": 1717551,
+              "lonLat": [
+                -93.5991498905562,
+                41.5882490361838
+              ],
+              "uncertainty_m": 1.5
+            }
+          ],
+          "models": {
+            "original": {
+              "anchors": [
+                [
+                  41.5903418,
+                  -93.6030671
+                ],
+                [
+                  41.5911068,
+                  -93.5992264
+                ],
+                [
+                  41.5869209,
+                  -93.6017483
+                ]
+              ],
+              "fitRMSE_m": 7.665434884075698,
+              "holdoutRMSE_m": 10.034979424579229,
+              "errors_m": [
+                8.0194,
+                7.8412,
+                6.6256,
+                4.2799,
+                9.6439,
+                8.4579,
+                9.5838,
+                9.4322,
+                8.5217,
+                10.9349,
+                11.1332,
+                10.3561
+              ]
+            },
+            "translation": {
+              "anchors": [
+                [
+                  41.59029418793269,
+                  -93.6031343621098
+                ],
+                [
+                  41.59105919016201,
+                  -93.59929366574603
+                ],
+                [
+                  41.58687328869321,
+                  -93.60181555956684
+                ]
+              ],
+              "fitRMSE_m": 3.556769600669904,
+              "holdoutRMSE_m": 3.1179197554366302,
+              "errors_m": [
+                0.4363,
+                0.2137,
+                1.1151,
+                8.2891,
+                2.0826,
+                1.1735,
+                2.1488,
+                2.09,
+                1.6668,
+                4.0366,
+                4.1943,
+                3.5607
+              ]
+            },
+            "rigid": {
+              "anchors": [
+                [
+                  41.5902748430275,
+                  -93.60312811486634
+                ],
+                [
+                  41.591072917923555,
+                  -93.59929937846842
+                ],
+                [
+                  41.586865543184395,
+                  -93.6017570551129
+                ]
+              ],
+              "fitRMSE_m": 3.3169291598962656,
+              "holdoutRMSE_m": 5.8369485918856086,
+              "errors_m": [
+                0.4746,
+                0.3785,
+                0.4928,
+                6.6857,
+                3.6757,
+                2.6817,
+                4.1452,
+                4.0501,
+                3.2777,
+                7.5009,
+                7.6119,
+                6.7739
+              ]
+            }
+          }
+        }
+      },
+      "seams": [
+        {
+          "neighbor": "g02629190102:02629_02_1901-0155:",
+          "feature": "E 11th / Walnut water mains",
+          "kind": "point",
+          "uv": [
+            0.1345679012345679,
+            0.06799163179916318
+          ],
+          "neighborUV": [
+            0.41728395061728396,
+            0.9665271966527197
+          ],
+          "neighborAnchors": [
+            [
+              41.5931984,
+              -93.6053631
+            ],
+            [
+              41.5939579,
+              -93.6015053
+            ],
+            [
+              41.5897584,
+              -93.6041209
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 8.043,
+            "translation": 3.714,
+            "rigid": 2.673
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0155:",
+          "feature": "E 11th / Walnut hydrant NE",
+          "kind": "point",
+          "uv": [
+            0.16666666666666666,
+            0.0397489539748954
+          ],
+          "neighborUV": [
+            0.44814814814814813,
+            0.9403765690376569
+          ],
+          "neighborAnchors": [
+            [
+              41.5931984,
+              -93.6053631
+            ],
+            [
+              41.5939579,
+              -93.6015053
+            ],
+            [
+              41.5897584,
+              -93.6041209
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 8.3,
+            "translation": 3.003,
+            "rigid": 2.089
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0155:",
+          "feature": "E 12th / Walnut hydrant NE",
+          "kind": "point",
+          "uv": [
+            0.5135802469135803,
+            0.0397489539748954
+          ],
+          "neighborUV": [
+            0.7913580246913581,
+            0.9403765690376569
+          ],
+          "neighborAnchors": [
+            [
+              41.5931984,
+              -93.6053631
+            ],
+            [
+              41.5939579,
+              -93.6015053
+            ],
+            [
+              41.5897584,
+              -93.6041209
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 9.148,
+            "translation": 3.2,
+            "rigid": 2.796
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0155:",
+          "feature": "E 12th / Walnut property NW",
+          "kind": "point",
+          "uv": [
+            0.4382716049382716,
+            0.03347280334728033
+          ],
+          "neighborUV": [
+            0.7185185185185186,
+            0.9309623430962343
+          ],
+          "neighborAnchors": [
+            [
+              41.5931984,
+              -93.6053631
+            ],
+            [
+              41.5939579,
+              -93.6015053
+            ],
+            [
+              41.5897584,
+              -93.6041209
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 8.258,
+            "translation": 3.923,
+            "rigid": 3.356
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0156:",
+          "feature": "E 13th / Walnut red symbol",
+          "kind": "point",
+          "uv": [
+            0.8432098765432099,
+            0.08891213389121339
+          ],
+          "neighborUV": [
+            0.28271604938271605,
+            0.9780334728033473
+          ],
+          "neighborAnchors": [
+            [
+              41.5938439,
+              -93.602073
+            ],
+            [
+              41.5946246,
+              -93.5981954
+            ],
+            [
+              41.5904134,
+              -93.6008443
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 6.085,
+            "translation": 8.478,
+            "rigid": 8.619
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0156:",
+          "feature": "E 13th / Walnut NW, north block limit at east end",
+          "kind": "point",
+          "uv": [
+            0.782716049382716,
+            0.03556485355648536
+          ],
+          "neighborUV": [
+            0.23580246913580247,
+            0.9351464435146444
+          ],
+          "neighborAnchors": [
+            [
+              41.5938439,
+              -93.602073
+            ],
+            [
+              41.5946246,
+              -93.5981954
+            ],
+            [
+              41.5904134,
+              -93.6008443
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 0.384,
+            "translation": 8.209,
+            "rigid": 8.304
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0164:",
+          "feature": "E 11th / Court red symbol",
+          "kind": "point",
+          "uv": [
+            0.09506172839506173,
+            0.4225941422594142
+          ],
+          "neighborUV": [
+            0.9037037037037037,
+            0.5135983263598326
+          ],
+          "neighborAnchors": [
+            [
+              41.5900909,
+              -93.6062011
+            ],
+            [
+              41.5908189,
+              -93.6024239
+            ],
+            [
+              41.5865796,
+              -93.605077
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 6.057,
+            "translation": 2.899,
+            "rigid": 2.406
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0164:",
+          "feature": "E 11th / Court hydrant NW",
+          "kind": "point",
+          "uv": [
+            0.08888888888888889,
+            0.3713389121338912
+          ],
+          "neighborUV": [
+            0.8987654320987655,
+            0.4571129707112971
+          ],
+          "neighborAnchors": [
+            [
+              41.5900909,
+              -93.6062011
+            ],
+            [
+              41.5908189,
+              -93.6024239
+            ],
+            [
+              41.5865796,
+              -93.605077
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 4.707,
+            "translation": 5.648,
+            "rigid": 5.076
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0164:",
+          "feature": "E 11th / Vine hydrant NE",
+          "kind": "point",
+          "uv": [
+            0.14938271604938272,
+            0.7698744769874477
+          ],
+          "neighborUV": [
+            0.9555555555555556,
+            0.8535564853556485
+          ],
+          "neighborAnchors": [
+            [
+              41.5900909,
+              -93.6062011
+            ],
+            [
+              41.5908189,
+              -93.6024239
+            ],
+            [
+              41.5865796,
+              -93.605077
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 13.366,
+            "translation": 7.467,
+            "rigid": 5.67
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0164:",
+          "feature": "E 11th / Walnut hydrant NE",
+          "kind": "point",
+          "uv": [
+            0.16666666666666666,
+            0.0397489539748954
+          ],
+          "neighborUV": [
+            0.9629629629629629,
+            0.12656903765690378
+          ],
+          "neighborAnchors": [
+            [
+              41.5900909,
+              -93.6062011
+            ],
+            [
+              41.5908189,
+              -93.6024239
+            ],
+            [
+              41.5865796,
+              -93.605077
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 4.22,
+            "translation": 7.279,
+            "rigid": 6.489
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0166:",
+          "feature": "E 13th / Walnut red symbol",
+          "kind": "point",
+          "uv": [
+            0.8432098765432099,
+            0.08891213389121339
+          ],
+          "neighborUV": [
+            0.18518518518518517,
+            0.08054393305439331
+          ],
+          "neighborAnchors": [
+            [
+              41.5907991,
+              -93.6006292
+            ],
+            [
+              41.5916019,
+              -93.5966985
+            ],
+            [
+              41.5873437,
+              -93.5993823
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 7.606,
+            "translation": 4.43,
+            "rigid": 4.476
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0166:",
+          "feature": "E 13th / Walnut SW",
+          "kind": "point",
+          "uv": [
+            0.7851851851851852,
+            0.08891213389121339
+          ],
+          "neighborUV": [
+            0.1271604938271605,
+            0.08158995815899582
+          ],
+          "neighborAnchors": [
+            [
+              41.5907991,
+              -93.6006292
+            ],
+            [
+              41.5916019,
+              -93.5966985
+            ],
+            [
+              41.5873437,
+              -93.5993823
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 8.071,
+            "translation": 4.019,
+            "rigid": 3.945
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0166:",
+          "feature": "E 13th / Court NW",
+          "kind": "point",
+          "uv": [
+            0.7839506172839507,
+            0.36610878661087864
+          ],
+          "neighborUV": [
+            0.1259259259259259,
+            0.3598326359832636
+          ],
+          "neighborAnchors": [
+            [
+              41.5907991,
+              -93.6006292
+            ],
+            [
+              41.5916019,
+              -93.5966985
+            ],
+            [
+              41.5873437,
+              -93.5993823
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 10.014,
+            "translation": 4.194,
+            "rigid": 3.671
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0166:",
+          "feature": "E 13th / Court hydrant SE",
+          "kind": "point",
+          "uv": [
+            0.8555555555555555,
+            0.42782426778242677
+          ],
+          "neighborUV": [
+            0.19382716049382717,
+            0.42573221757322177
+          ],
+          "neighborAnchors": [
+            [
+              41.5907991,
+              -93.6006292
+            ],
+            [
+              41.5916019,
+              -93.5966985
+            ],
+            [
+              41.5873437,
+              -93.5993823
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 11.358,
+            "translation": 4.342,
+            "rigid": 3.559
+          }
+        },
+        {
+          "neighbor": "g02629190102:02629_02_1901-0166:",
+          "feature": "E 13th / Vine NW",
+          "kind": "point",
+          "uv": [
+            0.782716049382716,
+            0.7740585774058577
+          ],
+          "neighborUV": [
+            0.1259259259259259,
+            0.7688284518828452
+          ],
+          "neighborAnchors": [
+            [
+              41.5907991,
+              -93.6006292
+            ],
+            [
+              41.5916019,
+              -93.5966985
+            ],
+            [
+              41.5873437,
+              -93.5993823
+            ]
+          ],
+          "neighborRotationCW": 0,
+          "errors_m": {
+            "original": 12.536,
+            "translation": 5.672,
+            "rigid": 4.234
+          }
+        }
+      ],
+      "seamMethod": "Approximate same-feature diagnostics from full source scans at 810 × 956 before viewer mask. Includes features just outside clipping to constrain implied grid continuity. Points use Euclidean EPSG:26915 distances. Horizontal checks use absolute normal distance to adjacent sheet horizontal and allow displacement along it. Hydrant and main symbol locations can vary by several metres. No surveyed or independent absolute information."
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0166:",
+      "status": "deferred",
+      "decision": "E 13th street edges appear closer than the east side, where Vine and the former streets change angle. Confirm the approach to 167 before addressing 165.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0166/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "89b1a9579711d336634af19d4385e7d7c8d7e224cf8e2e5a60d6719cfeab5c23",
+      "anchorBefore": [
+        [
+          41.5907991,
+          -93.6006292
+        ],
+        [
+          41.5916019,
+          -93.5966985
+        ],
+        [
+          41.5873437,
+          -93.5993823
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            610,
+            0.8,
+            0.196,
+            0.214
+          ],
+          [
+            1040,
+            -11.2,
+            0.094,
+            0.16
+          ]
+        ],
+        [
+          [
+            721,
+            3.2,
+            0.188,
+            0.234
+          ],
+          [
+            494,
+            16.0,
+            0.123,
+            0.233
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0167:",
+      "status": "retained_original",
+      "decision": "Court and Vine block edges and the bend below Walnut look close. Preserve them. Check the changed diagonal frontage separately.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0167/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "13ccee04e06dfb0f27230718268ce15fd2a5a298436a411755d4481b72393ddf",
+      "anchorBefore": [
+        [
+          41.5918624,
+          -93.5975749
+        ],
+        [
+          41.5918743,
+          -93.5935796
+        ],
+        [
+          41.5883384,
+          -93.5975749
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            982,
+            -1.2,
+            0.13,
+            0.178
+          ],
+          [
+            1820,
+            -0.4,
+            0.17,
+            0.19
+          ]
+        ],
+        [
+          [
+            658,
+            -1.6,
+            0.087,
+            0.288
+          ],
+          [
+            2226,
+            -0.4,
+            0.139,
+            0.142
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0168:",
+      "status": "retained_original",
+      "decision": "Walnut and the two street grids above Court agree in the overlay. Verify their junction with 167 before changing either.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0168/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2834
+      ],
+      "sha256": "09f50e0cacd2de993dda86fed9f071bb6824db871eaf59ced929e66c3301df56",
+      "anchorBefore": [
+        [
+          41.5924372,
+          -93.5945584
+        ],
+        [
+          41.5924174,
+          -93.590529
+        ],
+        [
+          41.5889045,
+          -93.5946038
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            1046,
+            -0.8,
+            0.088,
+            0.114
+          ],
+          [
+            3342,
+            0.8,
+            0.113,
+            0.141
+          ]
+        ],
+        [
+          [
+            2464,
+            -0.4,
+            0.157,
+            0.16
+          ],
+          [
+            3273,
+            0.0,
+            0.078,
+            0.078
+          ]
+        ]
+      ]
+    }
+  ],
+  "directionalScreen": "Triage only. Original crop axes, positive right and down before viewer rotation. Array [x splits by top/bottom, y splits by left/right]. Each half gives [sample pixel count, peak offset in approximate metres, mean ink score at zero, highest score]. Project parcel segments into masked image resampled at roughly 0.4 m/px. Sample segments within slope 0.085 of axial and over 20 px long at 3 px intervals with ends omitted. Search ±50 px for dark strokes supported along 13 px, with Gaussian smoothing. Null below 25 samples. Repeated lots, text, different epochs and cropped coverage can create spurious peaks. Neither an error measurement nor an instruction to shift."
+}
