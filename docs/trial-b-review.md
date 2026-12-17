@@ -1,0 +1,3 @@
+# Trial B — user review
+
+Tyler reviewed the Sherman Hill comparison (sheets 19–22, lab commit 296abfd9600c1966b3ec1a6816814dc75edc0efc) and stated: “I approve it”. Record this as positive visual acceptance of the experimental comparison. The automated block-level test still reports regressions in individual held-out zones; see data/controls/sherman-hill-line-test-01.json. Keep both versions and the measurements. Do not infer survey-grade accuracy or authorization to change the production site. Trial A is separately visually approved. Neither experimental placement should be silently discarded or altered.
