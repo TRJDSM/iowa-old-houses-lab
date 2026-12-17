@@ -1268,7 +1268,7 @@
       "key": "g02629190101:02629_01_1901-0054:a",
       "sheet": 54,
       "part": "a",
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6004853,
@@ -1297,8 +1297,8 @@
           -93.6584172
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "University, Brattleboro and Cottage Grove edges agree across the split. Keep this placement. Verify a continuous shared line with 54b before changing either."
     },
     {
       "key": "g02629190101:02629_01_1901-0054:b",
@@ -1412,7 +1412,7 @@
       "key": "g02629190101:02629_01_1901-0062:n",
       "sheet": 62,
       "part": "n",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6032005,
@@ -1441,14 +1441,14 @@
           -93.6426732
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Gillett and Carpenter dominate. The halves disagree by about one lot. Verify which subdivisions persist on both rows."
     },
     {
       "key": "g02629190101:02629_01_1901-0062:o",
       "sheet": 62,
       "part": "o",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6022128,
@@ -1477,14 +1477,14 @@
           -93.6426566
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Sparse diagonal intersection. Need oblique controls on both sides of the crossing independent of 62n."
     },
     {
       "key": "g02629190101:02629_01_1901-0061:a",
       "sheet": 61,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6065386,
@@ -1513,14 +1513,14 @@
           -93.642741
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Clark to Forest block widths disagree where modern lots are consolidated. Need pre-consolidation corners independently on each side."
     },
     {
       "key": "g02629190101:02629_01_1901-0061:b",
       "sheet": 61,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6065202,
@@ -1549,14 +1549,14 @@
           -93.6402806
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "The short strip looks close but has limited support across its width. Need independent east and west boundaries plus the 61a join."
     },
     {
       "key": "g02629190101:02629_01_1901-0059:a",
       "sheet": 59,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.606464,
@@ -1585,14 +1585,14 @@
           -93.6468651
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "East and west limits disagree along the Clark to Forest grid. Verify street width and the independent ends of the strip."
     },
     {
       "key": "g02629190101:02629_01_1901-0059:b",
       "sheet": 59,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6064663,
@@ -1621,14 +1621,14 @@
           -93.64526
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "The two sides suggest different offsets along the strip. Identify full-width corners instead of repeated lot divisions."
     },
     {
       "key": "g02629190101:02629_01_1901-0059:c",
       "sheet": 59,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6064712,
@@ -1657,14 +1657,14 @@
           -93.6438223
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Most axial lines agree but the east end peaks one lot away. Need named intersections at both ends and a check against 59b."
     },
     {
       "key": "g02629190101:02629_01_1901-0057:a",
       "sheet": 57,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6068993,
@@ -1693,14 +1693,14 @@
           -93.6509653
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Clark and Forest strip has west-side drift. Check both ends against the adjoining strip and identify surviving corners."
     },
     {
       "key": "g02629190101:02629_01_1901-0057:b",
       "sheet": 57,
       "part": "b",
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6069039,
@@ -1729,14 +1729,14 @@
           -93.6496504
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "The straight Clark and Forest frontages align closely. Confirm continuity at the altered bend to the north before fitting."
     },
     {
       "key": "g02629190101:02629_01_1901-0057:c",
       "sheet": 57,
       "part": "c",
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6069402,
@@ -1765,8 +1765,8 @@
           -93.6481737
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Both sides of this narrow strip agree across the Clark and Forest blocks. Check the 57b boundary before adjusting either."
     },
     {
       "key": "g02629190101:02629_01_1901-0044:",
@@ -2096,7 +2096,7 @@
       "key": "g02629190101:02629_01_1901-0060:e",
       "sheet": 60,
       "part": "e",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6035971,
@@ -2125,8 +2125,8 @@
           -93.6452225
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Carpenter frontages differ near the split and the east end has little independent support. Check the join with 60w and a surviving eastern lot."
     },
     {
       "key": "g02629190101:02629_01_1901-0036:",
@@ -2420,7 +2420,7 @@
       "key": "g02629190102:02629_02_1901-0159:",
       "sheet": 159,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5955395,
@@ -2449,14 +2449,14 @@
           -93.5923617
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/source-159-01.json",
+      "note": "LOC timed out after 76,559 of 506,146 bytes. No retry. The Library was inaccessible in the signed-out session. Obtain the original volume 2 scan from the ZIP before examining corners."
     },
     {
       "key": "g02629190101:02629_01_1901-0070:a",
       "sheet": 70,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6060216,
@@ -2485,14 +2485,14 @@
           -93.6307821
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "The Clark, Forest and Mary frontages give inconsistent directions between halves. Need specific surviving cross-street corners."
     },
     {
       "key": "g02629190101:02629_01_1901-0070:b",
       "sheet": 70,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6060181,
@@ -2521,8 +2521,8 @@
           -93.6293632
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "The short crop shows a possible one-lot alias on one side. Verify street width and shared boundaries with 70a."
     },
     {
       "key": "g02629190102:02629_02_1901-0160:a",
@@ -2780,7 +2780,7 @@
       "key": "g02629190101:02629_01_1901-0071:a",
       "sheet": 71,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6059632,
@@ -2809,14 +2809,14 @@
           -93.6270455
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Clark to Forest street limits look close despite peaks about a lot apart along repeated rows. Check the orchard and join with 71b first."
     },
     {
       "key": "g02629190101:02629_01_1901-0071:b",
       "sheet": 71,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6039314,
@@ -2845,8 +2845,8 @@
           -93.6272618
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Forest fits locally but Indiana offsets are much larger across the entire southern edge. Check historical width and the skew against 67, 68 and 71a. No common translation."
     },
     {
       "key": "g02629190101:02629_01_1901-0019:",
@@ -3068,7 +3068,7 @@
       "key": "g02629190101:02629_01_1901-0065:a",
       "sheet": 65,
       "part": "a",
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6028957,
@@ -3097,14 +3097,14 @@
           -93.6344297
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Carpenter and University frontages agree on the main crop. Preserve while checking 65c independently."
     },
     {
       "key": "g02629190101:02629_01_1901-0065:b",
       "sheet": 65,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6029109,
@@ -3133,14 +3133,14 @@
           -93.6356379
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "The small crop is dominated by blank space and compass detail. Need confirmation of geographic content and its intended placement."
     },
     {
       "key": "g02629190101:02629_01_1901-0065:c",
       "sheet": 65,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6006195,
@@ -3169,8 +3169,8 @@
           -93.6355746
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Single block south of University near 13th. Small northward signal, little cross-block support. Resolve the 65a edge and compare 47 before fitting."
     },
     {
       "key": "g02629190102:02629_02_1901-0167:",
@@ -3464,7 +3464,7 @@
       "key": "g02629190101:02629_01_1901-0086:",
       "sheet": 86,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6092538,
@@ -3493,8 +3493,8 @@
           -93.6464379
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "The Meek area and diagonal give inconsistent offsets at the northern edge. Need independent historic controls beyond the bend."
     },
     {
       "key": "g02629190102:02629_02_1901-0193:",
@@ -3644,7 +3644,7 @@
       "key": "g02629190101:02629_01_1901-0083:",
       "sheet": 83,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6122418,
@@ -3673,8 +3673,8 @@
           -93.6237283
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Franklin aligns but large eastern holdings and a modified diagonal obscure the rest. Need surviving corners away from Franklin."
     },
     {
       "key": "g02629190102:02629_02_1901-0207:",
@@ -3860,7 +3860,7 @@
       "key": "g02629190101:02629_01_1901-0064:s",
       "sheet": 64,
       "part": "s",
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6033665,
@@ -3889,14 +3889,14 @@
           -93.6390582
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "South strip grid aligns through the rotated mask. Keep the orientation and verify the join with 64n before any movement."
     },
     {
       "key": "g02629190101:02629_01_1901-0064:n",
       "sheet": 64,
       "part": "n",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6033507,
@@ -3925,8 +3925,8 @@
           -93.6391668
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Few independent lines in the northern Carpenter mask. Verify the common edge with 64s and a separate north control."
     },
     {
       "key": "g02629190102:02629_02_1901-0229:p1",
@@ -4292,7 +4292,7 @@
       "key": "g02629190101:02629_01_1901-0077:",
       "sheet": 77,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6092264,
@@ -4321,8 +4321,8 @@
           -93.623636
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "College shows drift near the bend while Clark is closer. Need corner controls on each side of the bend."
     },
     {
       "key": "g02629190101:02629_01_1901-0079:",
@@ -4364,7 +4364,7 @@
       "key": "g02629190101:02629_01_1901-0085:",
       "sheet": 85,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6120251,
@@ -4393,8 +4393,8 @@
           -93.6450963
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Western diagonal near Franklin and Jefferson conflicts with more regular Washington blocks. Trace both sides of the diagonal in earlier imagery."
     },
     {
       "key": "g02629190102:02629_02_1901-0204:",
@@ -4652,7 +4652,7 @@
       "key": "g02629190101:02629_01_1901-0090:",
       "sheet": 90,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5857814,
@@ -4681,8 +4681,8 @@
           -93.6546768
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Grand and the curving park edge give conflicting signals. Need independent historic controls away from the curve."
     },
     {
       "key": "g02629190102:02629_02_1901-0158:",
@@ -5120,7 +5120,7 @@
       "key": "g02629190101:02629_01_1901-0015:",
       "sheet": 15,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5881569,
@@ -5149,14 +5149,14 @@
           -93.6448047
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Woodland and High agree across the 19th and 20th area. Preserve both. Check the altered park edge near Ingersoll separately."
     },
     {
       "key": "g02629190101:02629_01_1901-0009:",
       "sheet": 9,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5866511,
@@ -5185,8 +5185,8 @@
           -93.6218042
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Walnut and Court agree well. The gain on south Court and Vine is below corner-picking precision. Verify changed railway boundaries separately."
     },
     {
       "key": "g02629190101:02629_01_1901-0067:",
@@ -5480,7 +5480,7 @@
       "key": "g02629190101:02629_01_1901-0008:",
       "sheet": 8,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5862421,
@@ -5509,8 +5509,8 @@
           -93.6243339
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Court and the railway zone give conflicting offsets. Need persistent full-width corners on either side of the tracks."
     },
     {
       "key": "g02629190102:02629_02_1901-0211:",
@@ -5588,7 +5588,7 @@
       "key": "g02629190101:02629_01_1901-0091:",
       "sheet": 91,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5857408,
@@ -5617,8 +5617,8 @@
           -93.651313
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "The apparent southward signal conflicts with the northern frontage. Check continuity of the park boundary and curved drive before fitting."
     },
     {
       "key": "g02629190101:02629_01_1901-0080:",
@@ -6164,7 +6164,7 @@
       "key": "g02629190101:02629_01_1901-0088:",
       "sheet": 88,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5869866,
@@ -6193,8 +6193,8 @@
           -93.6680608
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Grand appears close but cross-street offsets disagree near Ingersoll. Verify historic width and independent northern corners."
     },
     {
       "key": "g02629190102:02629_02_1901-0173:",
@@ -6668,7 +6668,7 @@
       "key": "g02629190101:02629_01_1901-0089:",
       "sheet": 89,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5863793,
@@ -6697,8 +6697,8 @@
           -93.6644397
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Grand is close while former lots to the south have been consolidated. Check campus boundary history before relying on either edge."
     },
     {
       "key": "g02629190102:02629_02_1901-0156:",
@@ -7316,7 +7316,7 @@
       "key": "g02629190101:02629_01_1901-0032:",
       "sheet": 32,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.592654983245325,
@@ -7345,14 +7345,14 @@
           -93.62327425032267
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Center and Chestnut appear offset in the same direction but width changes at 2nd and the river complicate matching. Verify 2nd and Commercial at larger scale."
     },
     {
       "key": "g02629190101:02629_01_1901-0031:",
       "sheet": 31,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.595522,
@@ -7381,8 +7381,8 @@
           -93.6227185
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Riverside consolidation leaves sparse cross-block evidence. Recover historic frontage on both sides of the former streets before measuring."
     },
     {
       "key": "g02629190102:02629_02_1901-0160:b",
@@ -7424,7 +7424,7 @@
       "key": "g02629190101:02629_01_1901-0001:",
       "sheet": 1,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5817686,
@@ -7453,14 +7453,14 @@
           -93.629755
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Rail yards divide Vine and Tuttle. Few old industrial lot boundaries remain. Verify pre-clearance corners on both sides of the tracks."
     },
     {
       "key": "g02629190101:02629_01_1901-0002:",
       "sheet": 2,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.58240698811891,
@@ -7489,14 +7489,14 @@
           -93.62612165220617
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Market, Elm and Tuttle give mixed directions across the rail corridor. Need historic widths and surviving corners north and south."
     },
     {
       "key": "g02629190101:02629_01_1901-0003:",
       "sheet": 3,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.58327715791747,
@@ -7525,14 +7525,14 @@
           -93.62274934720298
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Elm to Raccoon blocks have a different subdivision pattern from Vine and Market. Verify former rights-of-way across the tracks."
     },
     {
       "key": "g02629190101:02629_01_1901-0004:",
       "sheet": 4,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5838704796826,
@@ -7561,14 +7561,14 @@
           -93.61966448355511
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Market and Elm meet substantial riverfront changes. Need earlier bank and street evidence away from the levee."
     },
     {
       "key": "g02629190101:02629_01_1901-0005:",
       "sheet": 5,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.582923182592786,
@@ -7597,14 +7597,14 @@
           -93.63399185517451
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "The Cherry and Mulberry blocks cover only the northeast of the sheet and the rail fan has changed. Need controls beyond the tracks."
     },
     {
       "key": "g02629190101:02629_01_1901-0006:",
       "sheet": 6,
       "part": null,
-      "status": "unexamined",
+      "status": "rejected",
       "originalAnchors": [
         [
           41.5847675,
@@ -7633,14 +7633,14 @@
           -93.6310512
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "The Mulberry translation pulls Cherry and Vine out of place. Opposing cross-street residuals also suggest a size mismatch. Verify scale against independent Walnut and Vine controls before fitting again."
     },
     {
       "key": "g02629190101:02629_01_1901-0007:",
       "sheet": 7,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5854701,
@@ -7669,8 +7669,8 @@
           -93.6271463
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Walnut street edges look close but the southern railway frontage diverges. Check early maps of the rail right-of-way and Cherry width."
     },
     {
       "key": "g02629190101:02629_01_1901-0011:",
@@ -7748,7 +7748,7 @@
       "key": "g02629190101:02629_01_1901-0010:a",
       "sheet": 10,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.59016772781707,
@@ -7777,14 +7777,14 @@
           -93.61999908869487
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "The Chestnut and Grand bend differs from the Locust and Walnut grid. Verify river alignment and the split with 10b."
     },
     {
       "key": "g02629190101:02629_01_1901-0010:b",
       "sheet": 10,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5871968575139,
@@ -7813,14 +7813,14 @@
           -93.62179534574419
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "The narrow Walnut to Vine mask has oblique edges and little axial support. Need corners on both sides of Court and a join check with 9."
     },
     {
       "key": "g02629190101:02629_01_1901-0018:",
       "sheet": 18,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.586542,
@@ -7849,14 +7849,14 @@
           -93.6359526
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Grand, Locust and Walnut edges agree. Keep them and verify the western Mulberry gaps against earlier block records."
     },
     {
       "key": "g02629190101:02629_01_1901-0017:",
       "sheet": 17,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5882018,
@@ -7885,14 +7885,14 @@
           -93.6372782
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Woodland looks close but the Linden redevelopment interrupts the approach to Grand. Confirm corners at the diagonal and west side."
     },
     {
       "key": "g02629190101:02629_01_1901-0016:",
       "sheet": 16,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5881508,
@@ -7921,14 +7921,14 @@
           -93.6410774
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "High and Linden frontages line up. Keep the regular grid and review the Grand diagonal against earlier imagery."
     },
     {
       "key": "g02629190101:02629_01_1901-0014:",
       "sheet": 14,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.589912456530485,
@@ -7957,8 +7957,8 @@
           -93.62285152242828
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Oblique downtown grid in a clipped mask gives weak support. Identify west and east street corners independently of 10a."
     },
     {
       "key": "g02629190101:02629_01_1901-0026:a",
@@ -8000,7 +8000,7 @@
       "key": "g02629190101:02629_01_1901-0026:b",
       "sheet": 26,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5888605,
@@ -8029,8 +8029,8 @@
           -93.6484204
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Two small Woodland fragments give limited independent evidence. Verify the intervening block and joins with 15 and 20. Approved 26a untouched."
     },
     {
       "key": "g02629190101:02629_01_1901-0037:",
@@ -8324,7 +8324,7 @@
       "key": "g02629190101:02629_01_1901-0051:",
       "sheet": 51,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.60031507767421,
@@ -8353,14 +8353,14 @@
           -93.62273084843001
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Ridge and University area has few unchanged interior lots. Seek a pre-redevelopment block plan and independent inland corners."
     },
     {
       "key": "g02629190101:02629_01_1901-0052:",
       "sheet": 52,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.597882713212215,
@@ -8389,14 +8389,14 @@
           -93.62275403054743
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Northern and southern rows give conflicting offsets on the river side. Verify original rights-of-way and the joins with 51 and 31."
     },
     {
       "key": "g02629190101:02629_01_1901-0068:",
       "sheet": 68,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6026915,
@@ -8425,14 +8425,14 @@
           -93.624726
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Indiana, Creighton and University grid matches well in the north. Keep it fixed and verify former divisions in the redeveloped south."
     },
     {
       "key": "g02629190101:02629_01_1901-0072:",
       "sheet": 72,
       "part": null,
-      "status": "unexamined",
+      "status": "rejected",
       "originalAnchors": [
         [
           41.6059623,
@@ -8461,14 +8461,14 @@
           -93.6236083
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Clark fit worsens agreement at Indiana, especially 4th. Confirm the intermediate row and the former eastern boundary before any further fit."
     },
     {
       "key": "g02629190101:02629_01_1901-0078:",
       "sheet": 78,
       "part": null,
-      "status": "unexamined",
+      "status": "rejected",
       "originalAnchors": [
         [
           41.6092621,
@@ -8497,14 +8497,14 @@
           -93.6199546
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Washington and College fit shifts the well-aligned Clarkson row away. Verify changed alignment at Main and northern street widths before a scale test."
     },
     {
       "key": "g02629190101:02629_01_1901-0084:a",
       "sheet": 84,
       "part": "a",
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6124552,
@@ -8533,14 +8533,14 @@
           -93.6200426
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Franklin and Jefferson agree along the main mask. Preserve the grid while checking 84b separately."
     },
     {
       "key": "g02629190101:02629_01_1901-0084:b",
       "sheet": 84,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.611073,
@@ -8569,14 +8569,14 @@
           -93.6182187
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/north-screen-02.json",
+      "note": "Short Jefferson river-side inset. Need a second inland alignment and evidence for the earlier shoreline."
     },
     {
       "key": "g02629190101:02629_01_1901-0087:",
       "sheet": 87,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.586930905240486,
@@ -8605,14 +8605,14 @@
           -93.66983918372756
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Sparse Ingersoll frontage and a different grid around Clover Lane suggest repeated-lot ambiguity. Verify the west end and a separate Grand corner."
     },
     {
       "key": "g02629190101:02629_01_1901-0092:",
       "sheet": 92,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5858028,
@@ -8641,14 +8641,14 @@
           -93.6481198
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "The curve and adjacent park limit corner coverage. Need an earlier road plan and support on the opposite boundary."
     },
     {
       "key": "g02629190101:02629_01_1901-0093:",
       "sheet": 93,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5856036,
@@ -8677,14 +8677,14 @@
           -93.6401181
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Locust and Walnut align better than the altered rail corridor. Check southern row limits and the join toward 18."
     },
     {
       "key": "g02629190101:02629_01_1901-0094:a",
       "sheet": 94,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.578892029710154,
@@ -8713,14 +8713,14 @@
           -93.62784267292446
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Tuttle is visible but the main industrial parcel and railway frontage have changed. Verify a separate southern anchor before fitting the L-shaped mask."
     },
     {
       "key": "g02629190101:02629_01_1901-0094:c",
       "sheet": 94,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5759692,
@@ -8749,14 +8749,14 @@
           -93.6249181
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Small isolated south inset lacks a second reliable street crossing. Need independent industrial or railway survey evidence."
     },
     {
       "key": "g02629190101:02629_01_1901-0094:b",
       "sheet": 94,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5811005,
@@ -8785,8 +8785,8 @@
           -93.6232444
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/south-screen-01.json",
+      "note": "Raccoon and Murphy follow different angles within the inset. Check historic street orientation and widths against surviving corners on both sides."
     },
     {
       "key": "g02629190102:02629_02_1901-0151:",

@@ -1,0 +1,21 @@
+{
+  "key": "g02629190102:02629_02_1901-0159:",
+  "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0159/full/2400,/0/default.jpg",
+  "status": "deferred",
+  "anchorBefore": [
+    [
+      41.5955395,
+      -93.5936104
+    ],
+    [
+      41.596326,
+      -93.5897947
+    ],
+    [
+      41.5921147,
+      -93.5923617
+    ]
+  ],
+  "decision": "LOC timed out after 76,559 of 506,146 bytes. No retry. The Library was inaccessible in the signed-out session. Obtain the original volume 2 scan from the ZIP before examining corners.",
+  "verification": "No complete source image. No observations or placement change."
+}

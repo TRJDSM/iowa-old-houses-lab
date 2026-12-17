@@ -1,0 +1,3224 @@
+{
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "sources": {
+    "south": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.646%2C41.571%2C-93.615%2C41.591&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 1645,
+      "bboxLonLat": [
+        -93.646,
+        41.571,
+        -93.615,
+        41.591
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10424625.034826897%2C5096932.37976083%2C-10421174.130612304%2C5099908.764290501&bboxSR=3857&imageSR=3857&size=3000%2C2587&format=jpg&f=json",
+          "extent": {
+            "xmin": -10424625.356509516,
+            "ymin": 5096932.379760831,
+            "xmax": -10421173.808929687,
+            "ymax": 5099908.764290502,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2587,
+          "sha256": "18ccbc3a9b6602e93e88b21fd459e81edc48a2d51fee3a7298b7febcfae271bf"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10424625.034826897%2C5096932.37976083%2C-10421174.130612304%2C5099908.764290501&bboxSR=3857&imageSR=3857&size=3000%2C2587&format=jpg&f=json",
+          "extent": {
+            "xmin": -10424625.356509516,
+            "ymin": 5096932.379760831,
+            "xmax": -10421173.808929687,
+            "ymax": 5099908.764290502,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2587,
+          "sha256": "f0a1d06f043f2b700a104d3ff26546937b9d9a0708cd7f2e28658b33d5be4774"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10424625.034826897%2C5096932.37976083%2C-10421174.130612304%2C5099908.764290501&bboxSR=3857&imageSR=3857&size=3000%2C2587&format=jpg&f=json",
+          "extent": {
+            "xmin": -10424625.356509516,
+            "ymin": 5096932.379760831,
+            "xmax": -10421173.808929687,
+            "ymax": 5099908.764290502,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2587,
+          "sha256": "2cd4d2dd2136941840e6303fd68a9f6e6a5b01ff4fdc08e99d85faab532ea674"
+        }
+      }
+    },
+    "sw": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.671%2C41.579%2C-93.643%2C41.59&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 1473,
+      "bboxLonLat": [
+        -93.671,
+        41.579,
+        -93.643,
+        41.59
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10427408.022096729%2C5098122.822959139%2C-10424291.076354517%2C5099759.923167685&bboxSR=3857&imageSR=3857&size=3000%2C1576&format=jpg&f=json",
+          "extent": {
+            "xmin": -10427408.022096729,
+            "ymin": 5098122.655315124,
+            "xmax": -10424291.076354517,
+            "ymax": 5099760.0908117,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 1576,
+          "sha256": "d141d1ab626a22f819a886256a8c80cb6cd1b323daf9e26b6d50a21a72a4b379"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10427408.022096729%2C5098122.822959139%2C-10424291.076354517%2C5099759.923167685&bboxSR=3857&imageSR=3857&size=3000%2C1576&format=jpg&f=json",
+          "extent": {
+            "xmin": -10427408.022096729,
+            "ymin": 5098122.655315124,
+            "xmax": -10424291.076354517,
+            "ymax": 5099760.0908117,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 1576,
+          "sha256": "a80039f3f1ed48345b4164a00aa1d12fc5f21a91993bc493413a36b463a295f1"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10427408.022096729%2C5098122.822959139%2C-10424291.076354517%2C5099759.923167685&bboxSR=3857&imageSR=3857&size=3000%2C1576&format=jpg&f=json",
+          "extent": {
+            "xmin": -10427408.022096729,
+            "ymin": 5098122.655315124,
+            "xmax": -10424291.076354517,
+            "ymax": 5099760.0908117,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 1576,
+          "sha256": "85096bf4a379e1a20734537517202fd10bb2a423f89bca998e21ca6fa394aa66"
+        }
+      }
+    },
+    "central": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.634%2C41.583%2C-93.618%2C41.6&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 894,
+      "bboxLonLat": [
+        -93.634,
+        41.583,
+        -93.618,
+        41.6
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10423289.200937377%2C5098718.099857604%2C-10421508.089084685%2C5101248.438166104&bboxSR=3857&imageSR=3857&size=2534%2C3600&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423289.200937375,
+            "ymin": 5098718.075114914,
+            "xmax": -10421508.089084683,
+            "ymax": 5101248.462908794,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 2534,
+          "height": 3600,
+          "sha256": "d5e51bc10a6778dffd660bdeff1a8b27071d477b055fb470c83cdf65c7a958c0"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10423289.200937377%2C5098718.099857604%2C-10421508.089084685%2C5101248.438166104&bboxSR=3857&imageSR=3857&size=2534%2C3600&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423289.200937375,
+            "ymin": 5098718.075114914,
+            "xmax": -10421508.089084683,
+            "ymax": 5101248.462908794,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 2534,
+          "height": 3600,
+          "sha256": "29fc666d997a36496c8ac427ed07a9a8d5d8f702c66dd7d98bda2532e923b31c"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10423289.200937377%2C5098718.099857604%2C-10421508.089084685%2C5101248.438166104&bboxSR=3857&imageSR=3857&size=2534%2C3600&format=jpg&f=json",
+          "extent": {
+            "xmin": -10423289.200937375,
+            "ymin": 5098718.075114914,
+            "xmax": -10421508.089084683,
+            "ymax": 5101248.462908794,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 2534,
+          "height": 3600,
+          "sha256": "d06b8d4745725a7cf47b1f23d7b3e5e43ef697074d3c96211ac2bc90816e7270"
+        }
+      }
+    },
+    "west": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.656%2C41.587%2C-93.628%2C41.602&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 2659,
+      "bboxLonLat": [
+        -93.656,
+        41.587,
+        -93.628,
+        41.602
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "56a91e8f6d682f7c0b2daf4aa26fde3f1a40d8f5d84dbe83ef1ea08ef70b25ba"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "64aa897464fb44ba31fef23c0fb6a31c6418fbbf1ae7a24a94218e3d112986f0"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "79d502d819cab646521d28f938f0fcb85bb3280f1a66aaac152b601b03b5f8e2"
+        }
+      }
+    }
+  },
+  "notes": "South and southwest parcel overlays with central and west near their margins. 6 excludes the uncertain corner near 12th at Cherry. 9 excludes failed automatic matches at Court and Vine. Shared and opposite corners are correlated. No published changes.",
+  "method": "Visual identification of block corners on the viewer crop. Refine each side with darkest median luminance in an inward strip (about 2–11 px from corner, ±3 px search at 540 px display width, original resolution). Coordinates uv normalized to the unrotated requested image, origin upper left. Compare with selected 2017 parcel vertices by OBJECTID (longitude, latitude). Interpolate the three viewer anchors in EPSG:3857 and transform to EPSG:26915. Fit component-wise median translation first, then proper least-squares rigid rotation about fit centroid with no scale. Convert three transformed anchors back through EPSG:3857 for evaluation. Euclidean point errors in metres in observation order. Uncertainty is nominal identification tolerance, not a survey bound or allowance for changed streets. Shared blocks correlate. Holdouts excluded from fitting. No PBX or seam certification for failed screens. All masks and anchors preserved. Only entries with observations received metric tests. All others stopped after visual comparison and directional screening.",
+  "entries": [
+    {
+      "key": "g02629190101:02629_01_1901-0001:",
+      "status": "deferred",
+      "decision": "Rail yards divide Vine and Tuttle. Few old industrial lot boundaries remain. Verify pre-clearance corners on both sides of the tracks.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0001/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2820
+      ],
+      "sha256": "a5df7d2b4979108f77350b424da251a6e914d710a3fa3240b8188a2a7bde86d7",
+      "anchorBefore": [
+        [
+          41.5817686,
+          -93.6309261
+        ],
+        [
+          41.5825146,
+          -93.6270404
+        ],
+        [
+          41.5783494,
+          -93.629755
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            855,
+            -9.6,
+            0.025,
+            0.171
+          ],
+          [
+            1254,
+            -2.8,
+            0.066,
+            0.123
+          ]
+        ],
+        [
+          [
+            597,
+            9.2,
+            0.099,
+            0.195
+          ],
+          [
+            845,
+            3.6,
+            0.129,
+            0.216
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0002:",
+      "status": "deferred",
+      "decision": "Market, Elm and Tuttle give mixed directions across the rail corridor. Need historic widths and surviving corners north and south.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0002/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2820
+      ],
+      "sha256": "f0b885be0130e54be6f4b995a2314dcb692ca76cd119f3b9890f3e406d819a3e",
+      "anchorBefore": [
+        [
+          41.58240698811891,
+          -93.62719169608809
+        ],
+        [
+          41.58308850917737,
+          -93.62332590912693
+        ],
+        [
+          41.579005331501484,
+          -93.62612165220617
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            1328,
+            -9.6,
+            0.084,
+            0.159
+          ],
+          [
+            2843,
+            -4.8,
+            0.075,
+            0.106
+          ]
+        ],
+        [
+          [
+            1176,
+            9.6,
+            0.137,
+            0.176
+          ],
+          [
+            1512,
+            -2.8,
+            0.167,
+            0.179
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0003:",
+      "status": "deferred",
+      "decision": "Elm to Raccoon blocks have a different subdivision pattern from Vine and Market. Verify former rights-of-way across the tracks.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0003/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2820
+      ],
+      "sha256": "0352762d27446b4fcd97bc88c8e9ef9b932381954f9144acd05790990cef68bc",
+      "anchorBefore": [
+        [
+          41.58327715791747,
+          -93.62365512279324
+        ],
+        [
+          41.58385405494892,
+          -93.61973035688646
+        ],
+        [
+          41.579823603427066,
+          -93.62274934720298
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            906,
+            3.6,
+            0.095,
+            0.117
+          ],
+          [
+            1728,
+            14.0,
+            0.092,
+            0.126
+          ]
+        ],
+        [
+          [
+            1317,
+            -14.4,
+            0.116,
+            0.155
+          ],
+          [
+            1272,
+            -4.8,
+            0.116,
+            0.148
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0004:",
+      "status": "deferred",
+      "decision": "Market and Elm meet substantial riverfront changes. Need earlier bank and street evidence away from the levee.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0004/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2820
+      ],
+      "sha256": "e20ec47018e6b074fb5e5e223ef99011706705a54253ad676e4f37e4cb4cca69",
+      "anchorBefore": [
+        [
+          41.5838704796826,
+          -93.62057025914537
+        ],
+        [
+          41.58444737671405,
+          -93.6166454932386
+        ],
+        [
+          41.580416925192196,
+          -93.61966448355511
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            1423,
+            14.0,
+            0.062,
+            0.124
+          ],
+          [
+            897,
+            2.0,
+            0.026,
+            0.074
+          ]
+        ],
+        [
+          [
+            1318,
+            -20.0,
+            0.12,
+            0.148
+          ],
+          [
+            897,
+            -9.2,
+            0.074,
+            0.16
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0005:",
+      "status": "deferred",
+      "decision": "The Cherry and Mulberry blocks cover only the northeast of the sheet and the rail fan has changed. Need controls beyond the tracks.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0005/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2820
+      ],
+      "sha256": "5ca86dd78d6e691fee17dc6dce7504b28794752256e32ee6a51db386772ca711",
+      "anchorBefore": [
+        [
+          41.582923182592786,
+          -93.63541453786543
+        ],
+        [
+          41.583829302640524,
+          -93.63139711930796
+        ],
+        [
+          41.579388099423866,
+          -93.63399185517451
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            1028,
+            -18.8,
+            0.057,
+            0.154
+          ],
+          [
+            43,
+            -15.6,
+            0.0,
+            0.255
+          ]
+        ],
+        [
+          [
+            518,
+            4.8,
+            0.125,
+            0.291
+          ],
+          [
+            915,
+            -13.6,
+            0.065,
+            0.167
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0006:",
+      "status": "rejected",
+      "decision": "The Mulberry translation pulls Cherry and Vine out of place. Opposing cross-street residuals also suggest a size mismatch. Verify scale against independent Walnut and Vine controls before fitting again.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0006/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2820
+      ],
+      "sha256": "e809ad3ab6cadfa54f4859c2dbf70b64b8ae83184eaf39de9975722c7a0e0dd3",
+      "anchorBefore": [
+        [
+          41.5847675,
+          -93.6323708
+        ],
+        [
+          41.5856076,
+          -93.6283281
+        ],
+        [
+          41.5812099,
+          -93.6310512
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "10th / Mulberry NW",
+          "role": "fit",
+          "uv": [
+            0.6360416666666666,
+            0.3406028368794326
+          ],
+          "parcelOID": 1781784,
+          "lonLat": [
+            -93.6293356727229,
+            41.58400832283969
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Mulberry NE",
+          "role": "fit",
+          "uv": [
+            0.696875,
+            0.3402482269503546
+          ],
+          "parcelOID": 1750986,
+          "lonLat": [
+            -93.6291036100373,
+            41.5840577287861
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Mulberry NW",
+          "role": "fit",
+          "uv": [
+            0.9514583333333333,
+            0.3406028368794326
+          ],
+          "parcelOID": 1732503,
+          "lonLat": [
+            -93.6281103634888,
+            41.58426917833809
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Mulberry SE",
+          "role": "fit",
+          "uv": [
+            0.38104166666666667,
+            0.3923758865248227
+          ],
+          "parcelOID": 1730686,
+          "lonLat": [
+            -93.63026354617318,
+            41.5836225044299
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Mulberry SW",
+          "role": "fit",
+          "uv": [
+            0.6372916666666667,
+            0.39166666666666666
+          ],
+          "parcelOID": 1751038,
+          "lonLat": [
+            -93.62927109912529,
+            41.583833797504305
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Mulberry SE",
+          "role": "fit",
+          "uv": [
+            0.700625,
+            0.39166666666666666
+          ],
+          "parcelOID": 1732524,
+          "lonLat": [
+            -93.6290420125582,
+            41.58388448225989
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Mulberry SW",
+          "role": "fit",
+          "uv": [
+            0.951875,
+            0.3913120567375887
+          ],
+          "parcelOID": 1730831,
+          "lonLat": [
+            -93.6280457243143,
+            41.5840946658025
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Cherry NE",
+          "role": "holdout",
+          "uv": [
+            0.38104166666666667,
+            0.625
+          ],
+          "parcelOID": 1752026,
+          "lonLat": [
+            -93.6299708642738,
+            41.582833312386995
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Cherry NW",
+          "role": "holdout",
+          "uv": [
+            0.6385416666666667,
+            0.624290780141844
+          ],
+          "parcelOID": 1730926,
+          "lonLat": [
+            -93.62897890411288,
+            41.583044503222006
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Cherry NE",
+          "role": "holdout",
+          "uv": [
+            0.6977083333333334,
+            0.6239361702127659
+          ],
+          "parcelOID": 1730942,
+          "lonLat": [
+            -93.6287468045963,
+            41.5830939146095
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Cherry NW",
+          "role": "holdout",
+          "uv": [
+            0.9527083333333334,
+            0.6235815602836879
+          ],
+          "parcelOID": 1730831,
+          "lonLat": [
+            -93.627753418809,
+            41.5833053962107
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "11th / Vine NE",
+          "role": "holdout",
+          "uv": [
+            0.3827083333333333,
+            0.8937943262411348
+          ],
+          "parcelOID": 1799384,
+          "lonLat": [
+            -93.6296298143846,
+            41.581913661788
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Vine NW",
+          "role": "holdout",
+          "uv": [
+            0.6389583333333333,
+            0.8930851063829788
+          ],
+          "parcelOID": 1799384,
+          "lonLat": [
+            -93.62863842824719,
+            41.5821247783572
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "10th / Vine NE",
+          "role": "holdout",
+          "uv": [
+            0.6985416666666666,
+            0.8930851063829788
+          ],
+          "parcelOID": 1761966,
+          "lonLat": [
+            -93.6284063395103,
+            41.58217420187151
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "9th / Vine NW",
+          "role": "holdout",
+          "uv": [
+            0.956875,
+            0.8966312056737589
+          ],
+          "parcelOID": 1761966,
+          "lonLat": [
+            -93.62741283155219,
+            41.582385755022884
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5847675,
+              -93.6323708
+            ],
+            [
+              41.5856076,
+              -93.6283281
+            ],
+            [
+              41.5812099,
+              -93.6310512
+            ]
+          ],
+          "fitRMSE_m": 9.165597060825638,
+          "holdoutRMSE_m": 4.842883207889562,
+          "errors_m": [
+            9.1624,
+            9.4133,
+            9.9905,
+            8.705,
+            8.4257,
+            8.8544,
+            9.5141,
+            4.4845,
+            4.4171,
+            4.7491,
+            6.821,
+            1.2922,
+            2.4526,
+            3.1885,
+            7.8151
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.58468730699018,
+              -93.63236989865327
+            ],
+            [
+              41.585527406935384,
+              -93.62832720363087
+            ],
+            [
+              41.58112970691858,
+              -93.63105030039006
+            ]
+          ],
+          "fitRMSE_m": 2.4993599794965915,
+          "holdoutRMSE_m": 8.120345269919328,
+          "errors_m": [
+            1.1352,
+            0.5096,
+            3.0991,
+            4.1935,
+            0.6793,
+            1.7943,
+            3.3628,
+            6.1637,
+            4.7787,
+            4.7835,
+            6.2756,
+            9.457,
+            9.0052,
+            9.1706,
+            12.2393
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.58467840681932,
+              -93.63237796267587
+            ],
+            [
+              41.58553012668917,
+              -93.62833958354206
+            ],
+            [
+              41.58112462777574,
+              -93.63104022526149
+            ]
+          ],
+          "fitRMSE_m": 2.4586682680649266,
+          "holdoutRMSE_m": 8.021509830513635,
+          "errors_m": [
+            1.5149,
+            0.6992,
+            2.7318,
+            4.5032,
+            0.9191,
+            1.4554,
+            2.9711,
+            6.3113,
+            4.6923,
+            4.627,
+            5.9071,
+            9.5231,
+            8.9372,
+            9.0626,
+            11.9962
+          ]
+        }
+      },
+      "directionalScreen": [
+        [
+          [
+            2189,
+            -0.4,
+            0.141,
+            0.156
+          ],
+          [
+            2085,
+            4.8,
+            0.14,
+            0.175
+          ]
+        ],
+        [
+          [
+            1699,
+            0.0,
+            0.172,
+            0.172
+          ],
+          [
+            1321,
+            -0.4,
+            0.17,
+            0.179
+          ]
+        ]
+      ],
+      "discardedScreen": {
+        "reason": "Initial seeds include internal divisions, changed parcel corners or inaccurate street picks. Diagnostic only. Excluded or corrected in observations.",
+        "trial": {
+          "key": "g02629190101:02629_01_1901-0006:",
+          "anchorBefore": [
+            [
+              41.5847675,
+              -93.6323708
+            ],
+            [
+              41.5856076,
+              -93.6283281
+            ],
+            [
+              41.5812099,
+              -93.6310512
+            ]
+          ],
+          "observations": [
+            {
+              "feature": "10th / Mulberry NW",
+              "role": "fit",
+              "uv": [
+                0.6360416666666666,
+                0.3406028368794326
+              ],
+              "parcelOID": 1781784,
+              "lonLat": [
+                -93.6293356727229,
+                41.58400832283969
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "10th / Mulberry NE",
+              "role": "fit",
+              "uv": [
+                0.696875,
+                0.3402482269503546
+              ],
+              "parcelOID": 1750986,
+              "lonLat": [
+                -93.6291036100373,
+                41.5840577287861
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "9th / Mulberry NW",
+              "role": "fit",
+              "uv": [
+                0.9514583333333333,
+                0.3406028368794326
+              ],
+              "parcelOID": 1732503,
+              "lonLat": [
+                -93.6281103634888,
+                41.58426917833809
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "11th / Mulberry SE",
+              "role": "fit",
+              "uv": [
+                0.38104166666666667,
+                0.3923758865248227
+              ],
+              "parcelOID": 1730686,
+              "lonLat": [
+                -93.63026354617318,
+                41.5836225044299
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "10th / Mulberry SW",
+              "role": "fit",
+              "uv": [
+                0.6372916666666667,
+                0.39166666666666666
+              ],
+              "parcelOID": 1751038,
+              "lonLat": [
+                -93.62927109912529,
+                41.583833797504305
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "10th / Mulberry SE",
+              "role": "fit",
+              "uv": [
+                0.700625,
+                0.39166666666666666
+              ],
+              "parcelOID": 1732524,
+              "lonLat": [
+                -93.6290420125582,
+                41.58388448225989
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "9th / Mulberry SW",
+              "role": "fit",
+              "uv": [
+                0.951875,
+                0.3913120567375887
+              ],
+              "parcelOID": 1730831,
+              "lonLat": [
+                -93.6280457243143,
+                41.5840946658025
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "12th / Cherry NE",
+              "role": "holdout",
+              "uv": [
+                0.06479166666666666,
+                0.6225177304964539
+              ],
+              "parcelOID": 1730674,
+              "lonLat": [
+                -93.6312067880013,
+                41.5826172392219
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "11th / Cherry NE",
+              "role": "holdout",
+              "uv": [
+                0.38104166666666667,
+                0.625
+              ],
+              "parcelOID": 1752026,
+              "lonLat": [
+                -93.6299708642738,
+                41.582833312386995
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "10th / Cherry NW",
+              "role": "holdout",
+              "uv": [
+                0.6385416666666667,
+                0.624290780141844
+              ],
+              "parcelOID": 1730926,
+              "lonLat": [
+                -93.62897890411288,
+                41.583044503222006
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "10th / Cherry NE",
+              "role": "holdout",
+              "uv": [
+                0.6977083333333334,
+                0.6239361702127659
+              ],
+              "parcelOID": 1730942,
+              "lonLat": [
+                -93.6287468045963,
+                41.5830939146095
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "9th / Cherry NW",
+              "role": "holdout",
+              "uv": [
+                0.9527083333333334,
+                0.6235815602836879
+              ],
+              "parcelOID": 1730831,
+              "lonLat": [
+                -93.627753418809,
+                41.5833053962107
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "11th / Vine NE",
+              "role": "holdout",
+              "uv": [
+                0.3827083333333333,
+                0.8937943262411348
+              ],
+              "parcelOID": 1799384,
+              "lonLat": [
+                -93.6296298143846,
+                41.581913661788
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "10th / Vine NW",
+              "role": "holdout",
+              "uv": [
+                0.6389583333333333,
+                0.8930851063829788
+              ],
+              "parcelOID": 1799384,
+              "lonLat": [
+                -93.62863842824719,
+                41.5821247783572
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "10th / Vine NE",
+              "role": "holdout",
+              "uv": [
+                0.6985416666666666,
+                0.8930851063829788
+              ],
+              "parcelOID": 1761966,
+              "lonLat": [
+                -93.6284063395103,
+                41.58217420187151
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "9th / Vine NW",
+              "role": "holdout",
+              "uv": [
+                0.956875,
+                0.8966312056737589
+              ],
+              "parcelOID": 1761966,
+              "lonLat": [
+                -93.62741283155219,
+                41.582385755022884
+              ],
+              "uncertainty_m": 1.5
+            }
+          ],
+          "models": {
+            "original": {
+              "anchors": [
+                [
+                  41.5847675,
+                  -93.6323708
+                ],
+                [
+                  41.5856076,
+                  -93.6283281
+                ],
+                [
+                  41.5812099,
+                  -93.6310512
+                ]
+              ],
+              "fitRMSE_m": 9.165597060825638,
+              "holdoutRMSE_m": 5.098971932534411,
+              "errors_m": [
+                9.1624,
+                9.4133,
+                9.9905,
+                8.705,
+                8.4257,
+                8.8544,
+                9.5141,
+                6.8094,
+                4.4845,
+                4.4171,
+                4.7491,
+                6.821,
+                1.2922,
+                2.4526,
+                3.1885,
+                7.8151
+              ]
+            },
+            "translation": {
+              "anchors": [
+                [
+                  41.58468730699018,
+                  -93.63236989865327
+                ],
+                [
+                  41.585527406935384,
+                  -93.62832720363087
+                ],
+                [
+                  41.58112970691858,
+                  -93.63105030039006
+                ]
+              ],
+              "fitRMSE_m": 2.4993599794965915,
+              "holdoutRMSE_m": 8.639893335813303,
+              "errors_m": [
+                1.1352,
+                0.5096,
+                3.0991,
+                4.1935,
+                0.6793,
+                1.7943,
+                3.3628,
+                12.0129,
+                6.1637,
+                4.7787,
+                4.7835,
+                6.2756,
+                9.457,
+                9.0052,
+                9.1706,
+                12.2393
+              ]
+            },
+            "rigid": {
+              "anchors": [
+                [
+                  41.58467840681932,
+                  -93.63237796267587
+                ],
+                [
+                  41.58553012668917,
+                  -93.62833958354206
+                ],
+                [
+                  41.58112462777574,
+                  -93.63104022526149
+                ]
+              ],
+              "fitRMSE_m": 2.4586682680649266,
+              "holdoutRMSE_m": 8.622266575147211,
+              "errors_m": [
+                1.5149,
+                0.6992,
+                2.7318,
+                4.5032,
+                0.9191,
+                1.4554,
+                2.9711,
+                12.4231,
+                6.3113,
+                4.6923,
+                4.627,
+                5.9071,
+                9.5231,
+                8.9372,
+                9.0626,
+                11.9962
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0007:",
+      "status": "deferred",
+      "decision": "Walnut street edges look close but the southern railway frontage diverges. Check early maps of the rail right-of-way and Cherry width.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0007/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2820
+      ],
+      "sha256": "9da83b59bf106b92e2b1edb660298fc81ca4112ebf2c98e3fff9ba221d1878f4",
+      "anchorBefore": [
+        [
+          41.5854701,
+          -93.6284941
+        ],
+        [
+          41.5863284,
+          -93.6245649
+        ],
+        [
+          41.5820127,
+          -93.6271463
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            1940,
+            -0.4,
+            0.234,
+            0.262
+          ],
+          [
+            1425,
+            -3.6,
+            0.102,
+            0.167
+          ]
+        ],
+        [
+          [
+            1480,
+            -0.4,
+            0.253,
+            0.257
+          ],
+          [
+            1683,
+            0.0,
+            0.265,
+            0.265
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0008:",
+      "status": "deferred",
+      "decision": "Court and the railway zone give conflicting offsets. Need persistent full-width corners on either side of the tracks.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0008/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2820
+      ],
+      "sha256": "fd7659df66953f37734b22fccc92e529be3b2fb9074b2a6e8ca6f8d280ff4e86",
+      "anchorBefore": [
+        [
+          41.5862421,
+          -93.6256452
+        ],
+        [
+          41.5870817,
+          -93.6214719
+        ],
+        [
+          41.5825892,
+          -93.6243339
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            2288,
+            14.4,
+            0.113,
+            0.132
+          ],
+          [
+            1174,
+            -20.0,
+            0.153,
+            0.163
+          ]
+        ],
+        [
+          [
+            2557,
+            3.2,
+            0.145,
+            0.187
+          ],
+          [
+            2364,
+            15.2,
+            0.148,
+            0.154
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0009:",
+      "status": "retained_original",
+      "decision": "Walnut and Court agree well. The gain on south Court and Vine is below corner-picking precision. Verify changed railway boundaries separately.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0009/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2820
+      ],
+      "sha256": "370b7d6c7f993a102ec6a3645462211e79e4ec8d88cbead93c28010c4c7c8462",
+      "anchorBefore": [
+        [
+          41.5866511,
+          -93.6229927
+        ],
+        [
+          41.5874829,
+          -93.6190375
+        ],
+        [
+          41.5832177,
+          -93.6218042
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "4th / Walnut SE",
+          "role": "fit",
+          "uv": [
+            0.20479166666666668,
+            0.14343971631205674
+          ],
+          "parcelOID": 1770092,
+          "lonLat": [
+            -93.62199633983359,
+            41.586332067414396
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "3rd / Walnut SW",
+          "role": "fit",
+          "uv": [
+            0.460625,
+            0.1423758865248227
+          ],
+          "parcelOID": 1770092,
+          "lonLat": [
+            -93.6210020018322,
+            41.5865452678767
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "3rd / Walnut SE",
+          "role": "fit",
+          "uv": [
+            0.5202083333333334,
+            0.1423758865248227
+          ],
+          "parcelOID": 1771768,
+          "lonLat": [
+            -93.62077000472348,
+            41.586595011190404
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "2nd / Walnut SW",
+          "role": "fit",
+          "uv": [
+            0.7739583333333333,
+            0.14095744680851063
+          ],
+          "parcelOID": 1771686,
+          "lonLat": [
+            -93.6197757385873,
+            41.5868081839086
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "4th / Court NE",
+          "role": "fit",
+          "uv": [
+            0.206875,
+            0.47925531914893615
+          ],
+          "parcelOID": 1732663,
+          "lonLat": [
+            -93.62157767460559,
+            41.5851892509463
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "3rd / Court NE",
+          "role": "fit",
+          "uv": [
+            0.5227083333333333,
+            0.47712765957446807
+          ],
+          "parcelOID": 1771656,
+          "lonLat": [
+            -93.6203514454967,
+            41.585451190839805
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "4th / Court SE",
+          "role": "holdout",
+          "uv": [
+            0.208125,
+            0.5554964539007092
+          ],
+          "parcelOID": 1771851,
+          "lonLat": [
+            -93.62148170129558,
+            41.58492727303489
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "3rd / Court SW",
+          "role": "holdout",
+          "uv": [
+            0.463125,
+            0.5537234042553192
+          ],
+          "parcelOID": 1771914,
+          "lonLat": [
+            -93.620487633687,
+            41.5851396180871
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "3rd / Court SE",
+          "role": "holdout",
+          "uv": [
+            0.5235416666666667,
+            0.5537234042553192
+          ],
+          "parcelOID": 1778020,
+          "lonLat": [
+            -93.6202555718996,
+            41.58518918711469
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "2nd / Court SW",
+          "role": "holdout",
+          "uv": [
+            0.7810416666666666,
+            0.5523049645390071
+          ],
+          "parcelOID": 1801177,
+          "lonLat": [
+            -93.6192615393254,
+            41.58540151585161
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "3rd / Vine NE",
+          "role": "holdout",
+          "uv": [
+            0.525625,
+            0.8891843971631206
+          ],
+          "parcelOID": 1811399,
+          "lonLat": [
+            -93.6198370306391,
+            41.584045361344906
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5866511,
+              -93.6229927
+            ],
+            [
+              41.5874829,
+              -93.6190375
+            ],
+            [
+              41.5832177,
+              -93.6218042
+            ]
+          ],
+          "fitRMSE_m": 1.3086837186454374,
+          "holdoutRMSE_m": 1.710673335016572,
+          "errors_m": [
+            1.3683,
+            0.0364,
+            0.3373,
+            1.024,
+            2.603,
+            0.6814,
+            2.5687,
+            1.3594,
+            0.807,
+            1.2485,
+            1.994
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.58665264213969,
+              -93.62298950273546
+            ],
+            [
+              41.587484442030394,
+              -93.6190343025992
+            ],
+            [
+              41.58321924210657,
+              -93.62180100287515
+            ]
+          ],
+          "fitRMSE_m": 1.2113321421440297,
+          "holdoutRMSE_m": 1.5267241856736604,
+          "errors_m": [
+            1.0719,
+            0.3531,
+            0.627,
+            1.332,
+            2.2868,
+            0.3648,
+            2.2542,
+            1.051,
+            0.4905,
+            1.5539,
+            1.6772
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.5866463406622,
+              -93.62299017249511
+            ],
+            [
+              41.587492009880606,
+              -93.61904019372082
+            ],
+            [
+              41.58321714845151,
+              -93.62178031317968
+            ]
+          ],
+          "fitRMSE_m": 1.1092406978891411,
+          "holdoutRMSE_m": 1.3255874653097852,
+          "errors_m": [
+            1.0666,
+            0.3971,
+            0.6665,
+            1.5116,
+            1.809,
+            0.2929,
+            1.6147,
+            0.2771,
+            0.3018,
+            2.4157,
+            0.4184
+          ]
+        }
+      },
+      "directionalScreen": [
+        [
+          [
+            1995,
+            1.6,
+            0.164,
+            0.235
+          ],
+          [
+            1669,
+            0.4,
+            0.208,
+            0.212
+          ]
+        ],
+        [
+          [
+            2672,
+            -0.4,
+            0.252,
+            0.268
+          ],
+          [
+            1961,
+            0.0,
+            0.318,
+            0.318
+          ]
+        ]
+      ],
+      "discardedScreen": {
+        "reason": "Initial seeds include internal divisions, changed parcel corners or inaccurate street picks. Diagnostic only. Excluded or corrected in observations.",
+        "trial": {
+          "key": "g02629190101:02629_01_1901-0009:",
+          "anchorBefore": [
+            [
+              41.5866511,
+              -93.6229927
+            ],
+            [
+              41.5874829,
+              -93.6190375
+            ],
+            [
+              41.5832177,
+              -93.6218042
+            ]
+          ],
+          "observations": [
+            {
+              "feature": "4th / Walnut SE",
+              "role": "fit",
+              "uv": [
+                0.20479166666666668,
+                0.14343971631205674
+              ],
+              "parcelOID": 1770092,
+              "lonLat": [
+                -93.62199633983359,
+                41.586332067414396
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "3rd / Walnut SW",
+              "role": "fit",
+              "uv": [
+                0.460625,
+                0.1423758865248227
+              ],
+              "parcelOID": 1770092,
+              "lonLat": [
+                -93.6210020018322,
+                41.5865452678767
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "3rd / Walnut SE",
+              "role": "fit",
+              "uv": [
+                0.5202083333333334,
+                0.1423758865248227
+              ],
+              "parcelOID": 1771768,
+              "lonLat": [
+                -93.62077000472348,
+                41.586595011190404
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "2nd / Walnut SW",
+              "role": "fit",
+              "uv": [
+                0.7739583333333333,
+                0.14095744680851063
+              ],
+              "parcelOID": 1771686,
+              "lonLat": [
+                -93.6197757385873,
+                41.5868081839086
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "4th / Court NE",
+              "role": "fit",
+              "uv": [
+                0.206875,
+                0.47925531914893615
+              ],
+              "parcelOID": 1732663,
+              "lonLat": [
+                -93.62157767460559,
+                41.5851892509463
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "3rd / Court NW",
+              "role": "fit",
+              "uv": [
+                0.463125,
+                0.4774822695035461
+              ],
+              "parcelOID": 1771660,
+              "lonLat": [
+                -93.62081402756229,
+                41.585352377010096
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "3rd / Court NE",
+              "role": "fit",
+              "uv": [
+                0.5227083333333333,
+                0.47712765957446807
+              ],
+              "parcelOID": 1771656,
+              "lonLat": [
+                -93.6203514454967,
+                41.585451190839805
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "2nd / Court NW",
+              "role": "fit",
+              "uv": [
+                0.7797916666666667,
+                0.475709219858156
+              ],
+              "parcelOID": 1800696,
+              "lonLat": [
+                -93.61943226055179,
+                41.58536504924851
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "4th / Court SE",
+              "role": "holdout",
+              "uv": [
+                0.208125,
+                0.5554964539007092
+              ],
+              "parcelOID": 1771851,
+              "lonLat": [
+                -93.62148170129558,
+                41.58492727303489
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "3rd / Court SW",
+              "role": "holdout",
+              "uv": [
+                0.463125,
+                0.5537234042553192
+              ],
+              "parcelOID": 1771914,
+              "lonLat": [
+                -93.620487633687,
+                41.5851396180871
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "3rd / Court SE",
+              "role": "holdout",
+              "uv": [
+                0.5235416666666667,
+                0.5537234042553192
+              ],
+              "parcelOID": 1778020,
+              "lonLat": [
+                -93.6202555718996,
+                41.58518918711469
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "2nd / Court SW",
+              "role": "holdout",
+              "uv": [
+                0.7810416666666666,
+                0.5523049645390071
+              ],
+              "parcelOID": 1801177,
+              "lonLat": [
+                -93.6192615393254,
+                41.58540151585161
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "3rd / Vine NW",
+              "role": "holdout",
+              "uv": [
+                0.4664583333333333,
+                0.8895390070921986
+              ],
+              "parcelOID": 1799704,
+              "lonLat": [
+                -93.6200251163,
+                41.5838756141775
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "3rd / Vine NE",
+              "role": "holdout",
+              "uv": [
+                0.525625,
+                0.8891843971631206
+              ],
+              "parcelOID": 1811399,
+              "lonLat": [
+                -93.6198370306391,
+                41.584045361344906
+              ],
+              "uncertainty_m": 1.5
+            },
+            {
+              "feature": "2nd / Vine NW",
+              "role": "holdout",
+              "uv": [
+                0.7810416666666666,
+                0.8867021276595745
+              ],
+              "parcelOID": 1808016,
+              "lonLat": [
+                -93.61881741045228,
+                41.5841864734001
+              ],
+              "uncertainty_m": 1.5
+            }
+          ],
+          "models": {
+            "original": {
+              "anchors": [
+                [
+                  41.5866511,
+                  -93.6229927
+                ],
+                [
+                  41.5874829,
+                  -93.6190375
+                ],
+                [
+                  41.5832177,
+                  -93.6218042
+                ]
+              ],
+              "fitRMSE_m": 13.910372932655719,
+              "holdoutRMSE_m": 6.086883927270055,
+              "errors_m": [
+                1.3683,
+                0.0364,
+                0.3373,
+                1.024,
+                2.603,
+                19.0406,
+                0.6814,
+                34.2807,
+                2.5687,
+                1.3594,
+                0.807,
+                1.2485,
+                13.3115,
+                1.994,
+                8.2172
+              ]
+            },
+            "translation": {
+              "anchors": [
+                [
+                  41.58665102870733,
+                  -93.62299491301835
+                ],
+                [
+                  41.58748282878324,
+                  -93.61903971305203
+                ],
+                [
+                  41.58321762873097,
+                  -93.62180641290273
+                ]
+              ],
+              "fitRMSE_m": 13.870791878076952,
+              "holdoutRMSE_m": 6.141959104932032,
+              "errors_m": [
+                1.5494,
+                0.1532,
+                0.1532,
+                0.8469,
+                2.7688,
+                18.8605,
+                0.8442,
+                34.2335,
+                2.7385,
+                1.5355,
+                0.9735,
+                1.0694,
+                13.381,
+                2.1541,
+                8.272
+              ]
+            },
+            "rigid": {
+              "anchors": [
+                [
+                  41.586728427400764,
+                  -93.62296121880874
+                ],
+                [
+                  41.5873525240998,
+                  -93.6189387711444
+                ],
+                [
+                  41.583241462657774,
+                  -93.62209235549035
+                ]
+              ],
+              "fitRMSE_m": 10.948494418639003,
+              "holdoutRMSE_m": 17.642346402353816,
+              "errors_m": [
+                2.9994,
+                3.2091,
+                4.7423,
+                10.6519,
+                11.2569,
+                10.8839,
+                10.216,
+                21.3111,
+                13.3278,
+                12.2967,
+                12.2279,
+                13.9841,
+                24.37,
+                22.1331,
+                20.5202
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0010:a",
+      "status": "deferred",
+      "decision": "The Chestnut and Grand bend differs from the Locust and Walnut grid. Verify river alignment and the split with 10b.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0010/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2820
+      ],
+      "sha256": "5cc81dc37ac26168033f6c21a7008384ad255d08eae1a161a5042c371353e202",
+      "anchorBefore": [
+        [
+          41.59016772781707,
+          -93.62100928758223
+        ],
+        [
+          41.59081113303305,
+          -93.61705943909439
+        ],
+        [
+          41.586692102185985,
+          -93.61999908869487
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            386,
+            -11.2,
+            0.025,
+            0.116
+          ],
+          [
+            903,
+            14.8,
+            0.082,
+            0.11
+          ]
+        ],
+        [
+          [
+            1190,
+            10.4,
+            0.054,
+            0.154
+          ],
+          [
+            4,
+            null,
+            null,
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0010:b",
+      "status": "deferred",
+      "decision": "The narrow Walnut to Vine mask has oblique edges and little axial support. Need corners on both sides of Court and a join check with 9.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0010/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2820
+      ],
+      "sha256": "5cc81dc37ac26168033f6c21a7008384ad255d08eae1a161a5042c371353e202",
+      "anchorBefore": [
+        [
+          41.5871968575139,
+          -93.62236093467905
+        ],
+        [
+          41.587557086450346,
+          -93.61834740593997
+        ],
+        [
+          41.583665197147795,
+          -93.62179534574419
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            0,
+            null,
+            null,
+            null
+          ]
+        ],
+        [
+          [
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            0,
+            null,
+            null,
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0014:",
+      "status": "deferred",
+      "decision": "Oblique downtown grid in a clipped mask gives weak support. Identify west and east street corners independently of 10a.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0014/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2813
+      ],
+      "sha256": "20fb7d7c8c57b1d033da9f8e6a51f5a0a5d4e03380b7b53dcab52b1e96f6b211",
+      "anchorBefore": [
+        [
+          41.589912456530485,
+          -93.62371558718836
+        ],
+        [
+          41.590464246781785,
+          -93.61973070353166
+        ],
+        [
+          41.586415275113175,
+          -93.62285152242828
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            61,
+            9.2,
+            0.106,
+            0.21
+          ]
+        ],
+        [
+          [
+            52,
+            -12.8,
+            0.017,
+            0.191
+          ],
+          [
+            0,
+            null,
+            null,
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0015:",
+      "status": "retained_original",
+      "decision": "Woodland and High agree across the 19th and 20th area. Preserve both. Check the altered park edge near Ingersoll separately.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0015/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2813
+      ],
+      "sha256": "09719cbb0d66ba5cc5813d074fbf7d53492cfd7461c5aa8fec6c881490e83073",
+      "anchorBefore": [
+        [
+          41.5881569,
+          -93.6448666
+        ],
+        [
+          41.5881964,
+          -93.640851
+        ],
+        [
+          41.5846043,
+          -93.6448047
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            1839,
+            0.0,
+            0.214,
+            0.214
+          ],
+          [
+            1804,
+            0.0,
+            0.231,
+            0.231
+          ]
+        ],
+        [
+          [
+            2089,
+            -0.8,
+            0.127,
+            0.163
+          ],
+          [
+            1774,
+            -0.4,
+            0.245,
+            0.253
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0016:",
+      "status": "retained_original",
+      "decision": "High and Linden frontages line up. Keep the regular grid and review the Grand diagonal against earlier imagery.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0016/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2813
+      ],
+      "sha256": "dcaba8f95adac8216b8f8fb61a2d064c244c26e4aa0637836d042997a851c756",
+      "anchorBefore": [
+        [
+          41.5881508,
+          -93.6410795
+        ],
+        [
+          41.5881516,
+          -93.6370471
+        ],
+        [
+          41.5846118,
+          -93.6410774
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            1597,
+            -1.2,
+            0.138,
+            0.176
+          ],
+          [
+            751,
+            0.4,
+            0.211,
+            0.213
+          ]
+        ],
+        [
+          [
+            1625,
+            0.0,
+            0.287,
+            0.287
+          ],
+          [
+            1262,
+            0.0,
+            0.396,
+            0.396
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0017:",
+      "status": "deferred",
+      "decision": "Woodland looks close but the Linden redevelopment interrupts the approach to Grand. Confirm corners at the diagonal and west side.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0017/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2813
+      ],
+      "sha256": "3d80fdd93792f2a250f18b7a58580281e40d68eed0d0ad47ad794f04c1face13",
+      "anchorBefore": [
+        [
+          41.5882018,
+          -93.6325746
+        ],
+        [
+          41.5851981,
+          -93.6325553
+        ],
+        [
+          41.5881854,
+          -93.6372782
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            726,
+            4.8,
+            0.041,
+            0.266
+          ],
+          [
+            1558,
+            1.6,
+            0.157,
+            0.258
+          ]
+        ],
+        [
+          [
+            1241,
+            0.0,
+            0.275,
+            0.275
+          ],
+          [
+            920,
+            -0.4,
+            0.235,
+            0.245
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0018:",
+      "status": "retained_original",
+      "decision": "Grand, Locust and Walnut edges agree. Keep them and verify the western Mulberry gaps against earlier block records.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0018/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2813
+      ],
+      "sha256": "9bd45193461ccc7de3c8787218a5f508036b58c14bcbad1347a152fe6a369f88",
+      "anchorBefore": [
+        [
+          41.586542,
+          -93.6314021
+        ],
+        [
+          41.583636,
+          -93.6303104
+        ],
+        [
+          41.585584,
+          -93.6359526
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            1370,
+            0.0,
+            0.332,
+            0.332
+          ],
+          [
+            1847,
+            0.8,
+            0.253,
+            0.269
+          ]
+        ],
+        [
+          [
+            1621,
+            -0.4,
+            0.281,
+            0.287
+          ],
+          [
+            1456,
+            -0.4,
+            0.282,
+            0.32
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0026:b",
+      "status": "deferred",
+      "decision": "Two small Woodland fragments give limited independent evidence. Verify the intervening block and joins with 15 and 20. Approved 26a untouched.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0026/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2813
+      ],
+      "sha256": "bd0f8b5326f7eccd7304e9e91130a2ae4a08fe9e9b9ea7a7f7344a6df93d8b07",
+      "anchorBefore": [
+        [
+          41.5888605,
+          -93.6484204
+        ],
+        [
+          41.5888605,
+          -93.644368
+        ],
+        [
+          41.585304,
+          -93.6484204
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            585,
+            -6.0,
+            0.078,
+            0.209
+          ],
+          [
+            0,
+            null,
+            null,
+            null
+          ]
+        ],
+        [
+          [
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            302,
+            -9.2,
+            0.127,
+            0.296
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0031:",
+      "status": "deferred",
+      "decision": "Riverside consolidation leaves sparse cross-block evidence. Recover historic frontage on both sides of the former streets before measuring.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0031/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2811
+      ],
+      "sha256": "7c4c8f4f1e4fefdb9d639b1ca3bd19027ee4d40430c023b2f08e59cdd29fa9b1",
+      "anchorBefore": [
+        [
+          41.595522,
+          -93.6179742
+        ],
+        [
+          41.5924843,
+          -93.6179169
+        ],
+        [
+          41.5954718,
+          -93.6227185
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            270,
+            -10.0,
+            0.056,
+            0.338
+          ],
+          [
+            1161,
+            19.2,
+            0.117,
+            0.145
+          ]
+        ],
+        [
+          [
+            542,
+            1.6,
+            0.082,
+            0.193
+          ],
+          [
+            839,
+            0.0,
+            0.124,
+            0.124
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0032:",
+      "status": "deferred",
+      "decision": "Center and Chestnut appear offset in the same direction but width changes at 2nd and the river complicate matching. Verify 2nd and Commercial at larger scale.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0032/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2811
+      ],
+      "sha256": "112f172d19fe7252f48b159c1fe6e5f34d2a3e4078fcd32797784a4f1ae2d61c",
+      "anchorBefore": [
+        [
+          41.592654983245325,
+          -93.61852312285406
+        ],
+        [
+          41.589618608292554,
+          -93.61848813698809
+        ],
+        [
+          41.592624302623605,
+          -93.62327425032267
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            552,
+            7.2,
+            0.059,
+            0.226
+          ],
+          [
+            1883,
+            2.4,
+            0.106,
+            0.143
+          ]
+        ],
+        [
+          [
+            781,
+            13.6,
+            0.05,
+            0.203
+          ],
+          [
+            1546,
+            11.6,
+            0.083,
+            0.236
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0051:",
+      "status": "deferred",
+      "decision": "Ridge and University area has few unchanged interior lots. Seek a pre-redevelopment block plan and independent inland corners.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0051/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2807
+      ],
+      "sha256": "f079525d00bdeecc249aa89113186c0669d54997592df353824b6fb66e39a531",
+      "anchorBefore": [
+        [
+          41.60031507767421,
+          -93.61798026549468
+        ],
+        [
+          41.59727462209672,
+          -93.61800924314146
+        ],
+        [
+          41.60034045241426,
+          -93.62273084843001
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            312,
+            -13.2,
+            0.122,
+            0.43
+          ],
+          [
+            388,
+            16.8,
+            0.079,
+            0.235
+          ]
+        ],
+        [
+          [
+            955,
+            19.2,
+            0.065,
+            0.128
+          ],
+          [
+            563,
+            -8.4,
+            0.067,
+            0.155
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0052:",
+      "status": "deferred",
+      "decision": "Northern and southern rows give conflicting offsets on the river side. Verify original rights-of-way and the joins with 51 and 31.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0052/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2807
+      ],
+      "sha256": "0425fc7fd16a84c9bf62835769810b257d1af1873a483fba0bb5a83250373edb",
+      "anchorBefore": [
+        [
+          41.597882713212215,
+          -93.6180034476121
+        ],
+        [
+          41.594842257634724,
+          -93.61803242525887
+        ],
+        [
+          41.59790808795226,
+          -93.62275403054743
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            521,
+            0.4,
+            0.114,
+            0.117
+          ],
+          [
+            573,
+            3.6,
+            0.054,
+            0.201
+          ]
+        ],
+        [
+          [
+            210,
+            -18.8,
+            0.017,
+            0.343
+          ],
+          [
+            176,
+            -11.2,
+            0.034,
+            0.13
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0087:",
+      "status": "deferred",
+      "decision": "Sparse Ingersoll frontage and a different grid around Clover Lane suggest repeated-lot ambiguity. Verify the west end and a separate Grand corner.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0087/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "0c1e6bebb432a45d6d5c3b033eb553816ed2f5b4dbc39480717af25b8c2a643d",
+      "anchorBefore": [
+        [
+          41.586930905240486,
+          -93.66988089170246
+        ],
+        [
+          41.58695743334207,
+          -93.66584478010027
+        ],
+        [
+          41.583374540106796,
+          -93.66983918372756
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            2810,
+            18.0,
+            0.028,
+            0.066
+          ],
+          [
+            1926,
+            20.0,
+            0.029,
+            0.095
+          ]
+        ],
+        [
+          [
+            1533,
+            0.8,
+            0.09,
+            0.098
+          ],
+          [
+            1647,
+            17.6,
+            0.005,
+            0.082
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0088:",
+      "status": "deferred",
+      "decision": "Grand appears close but cross-street offsets disagree near Ingersoll. Verify historic width and independent northern corners.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0088/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "cfd990847aa5083dac3347fe11d820bcbcb90e3e11b52de8eff5e1da5d334f8f",
+      "anchorBefore": [
+        [
+          41.5869866,
+          -93.6680177
+        ],
+        [
+          41.586959,
+          -93.6638556
+        ],
+        [
+          41.5833436,
+          -93.6680608
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            2694,
+            -16.8,
+            0.053,
+            0.09
+          ],
+          [
+            2219,
+            -3.2,
+            0.027,
+            0.078
+          ]
+        ],
+        [
+          [
+            1827,
+            0.8,
+            0.077,
+            0.114
+          ],
+          [
+            2215,
+            0.8,
+            0.089,
+            0.115
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0089:",
+      "status": "deferred",
+      "decision": "Grand is close while former lots to the south have been consolidated. Check campus boundary history before relying on either edge.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0089/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "2cc521aa225a2ce798652ba4ceac407ec086242e2cd1a64129d269e15a7ab22d",
+      "anchorBefore": [
+        [
+          41.5863793,
+          -93.6643972
+        ],
+        [
+          41.5863521,
+          -93.6602968
+        ],
+        [
+          41.5827903,
+          -93.6644397
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            2243,
+            18.4,
+            0.091,
+            0.118
+          ],
+          [
+            319,
+            -2.4,
+            0.007,
+            0.277
+          ]
+        ],
+        [
+          [
+            1015,
+            -0.4,
+            0.156,
+            0.19
+          ],
+          [
+            1033,
+            19.6,
+            0.148,
+            0.177
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0090:",
+      "status": "deferred",
+      "decision": "Grand and the curving park edge give conflicting signals. Need independent historic controls away from the curve.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0090/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "9d89894eaf3e49ebb4aec58c84f34c0f8029a746c1b02c1255011c3dc95462d8",
+      "anchorBefore": [
+        [
+          41.5857814,
+          -93.6546039
+        ],
+        [
+          41.5857347,
+          -93.650695
+        ],
+        [
+          41.5823599,
+          -93.6546768
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            1809,
+            -8.8,
+            0.039,
+            0.149
+          ],
+          [
+            1193,
+            2.0,
+            0.073,
+            0.252
+          ]
+        ],
+        [
+          [
+            2637,
+            1.2,
+            0.079,
+            0.106
+          ],
+          [
+            1640,
+            -12.8,
+            0.055,
+            0.083
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0091:",
+      "status": "deferred",
+      "decision": "The apparent southward signal conflicts with the northern frontage. Check continuity of the park boundary and curved drive before fitting.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0091/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "82e9095a97deef65ab3d3a1c8e65638067dfde06336c45554b8ddb68cb49ff5b",
+      "anchorBefore": [
+        [
+          41.5857408,
+          -93.6513338
+        ],
+        [
+          41.585754,
+          -93.6472976
+        ],
+        [
+          41.5821844,
+          -93.651313
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            1620,
+            -0.4,
+            0.1,
+            0.106
+          ],
+          [
+            595,
+            0.8,
+            0.16,
+            0.328
+          ]
+        ],
+        [
+          [
+            1593,
+            -12.4,
+            0.129,
+            0.136
+          ],
+          [
+            1733,
+            -12.4,
+            0.12,
+            0.179
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0092:",
+      "status": "deferred",
+      "decision": "The curve and adjacent park limit corner coverage. Need an earlier road plan and support on the opposite boundary.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0092/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "362d24b653a758b979698eef1b6fc0aea8b1d1c8433ce22f17425acc67100663",
+      "anchorBefore": [
+        [
+          41.5858028,
+          -93.6481613
+        ],
+        [
+          41.5858291,
+          -93.6441252
+        ],
+        [
+          41.5822464,
+          -93.6481198
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            1848,
+            4.8,
+            0.022,
+            0.183
+          ],
+          [
+            1456,
+            2.4,
+            0.018,
+            0.078
+          ]
+        ],
+        [
+          [
+            2052,
+            3.6,
+            0.025,
+            0.2
+          ],
+          [
+            1816,
+            3.6,
+            0.061,
+            0.138
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0093:",
+      "status": "deferred",
+      "decision": "Locust and Walnut align better than the altered rail corridor. Check southern row limits and the join toward 18.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0093/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "eb94bd06363885cfef9e942bb0b94a9a8673bc0c65bef787a34a991e53ffda7a",
+      "anchorBefore": [
+        [
+          41.5856036,
+          -93.6355935
+        ],
+        [
+          41.5826612,
+          -93.6345001
+        ],
+        [
+          41.5846615,
+          -93.6401181
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            2276,
+            0.0,
+            0.268,
+            0.268
+          ],
+          [
+            881,
+            18.0,
+            0.171,
+            0.254
+          ]
+        ],
+        [
+          [
+            1012,
+            0.0,
+            0.197,
+            0.197
+          ],
+          [
+            1002,
+            0.0,
+            0.213,
+            0.213
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0094:a",
+      "status": "deferred",
+      "decision": "Tuttle is visible but the main industrial parcel and railway frontage have changed. Verify a separate southern anchor before fitting the L-shaped mask.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0094/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "e8f5a818bf1535dc39d2033ae1222c6918dd654fd2d7787fa43ab5f5a577196c",
+      "anchorBefore": [
+        [
+          41.578892029710154,
+          -93.6290138554062
+        ],
+        [
+          41.579637966898424,
+          -93.62512809106411
+        ],
+        [
+          41.575472794216616,
+          -93.62784267292446
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            458,
+            13.2,
+            0.117,
+            0.266
+          ],
+          [
+            852,
+            16.8,
+            0.06,
+            0.142
+          ]
+        ],
+        [
+          [
+            149,
+            20.0,
+            0.0,
+            0.127
+          ],
+          [
+            924,
+            -14.0,
+            0.014,
+            0.08
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0094:b",
+      "status": "deferred",
+      "decision": "Raccoon and Murphy follow different angles within the inset. Check historic street orientation and widths against surviving corners on both sides.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0094/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "e8f5a818bf1535dc39d2033ae1222c6918dd654fd2d7787fa43ab5f5a577196c",
+      "anchorBefore": [
+        [
+          41.5811005,
+          -93.6232444
+        ],
+        [
+          41.5811005,
+          -93.6192081
+        ],
+        [
+          41.577544,
+          -93.6232444
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            0,
+            null,
+            null,
+            null
+          ]
+        ],
+        [
+          [
+            405,
+            11.2,
+            0.124,
+            0.196
+          ],
+          [
+            8,
+            null,
+            null,
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0094:c",
+      "status": "deferred",
+      "decision": "Small isolated south inset lacks a second reliable street crossing. Need independent industrial or railway survey evidence.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0094/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2824
+      ],
+      "sha256": "e8f5a818bf1535dc39d2033ae1222c6918dd654fd2d7787fa43ab5f5a577196c",
+      "anchorBefore": [
+        [
+          41.5759692,
+          -93.6231692
+        ],
+        [
+          41.5748569,
+          -93.6194164
+        ],
+        [
+          41.5726625,
+          -93.6249181
+        ]
+      ],
+      "directionalScreen": [
+        [
+          [
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            0,
+            null,
+            null,
+            null
+          ]
+        ],
+        [
+          [
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            0,
+            null,
+            null,
+            null
+          ]
+        ]
+      ]
+    }
+  ],
+  "directionalScreen": "Triage only. Original crop axes, positive right and down before viewer rotation. Array [x splits by top/bottom, y splits by left/right]. Each half gives [sample pixel count, peak offset in approximate metres, mean ink score at zero, highest score]. Project parcel segments into masked image resampled at roughly 0.4 m/px. Sample segments within slope 0.085 of axial and over 20 px long at 3 px intervals with ends omitted. Search ±50 px for dark strokes supported along 13 px, with Gaussian smoothing. Null below 25 samples. Repeated lots, text, different epochs and cropped coverage can create spurious peaks. Neither an error measurement nor an instruction to shift."
+}
