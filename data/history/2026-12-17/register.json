@@ -1,0 +1,1776 @@
+{
+  "g02629190101:02629_01_1901-0012:": {
+    "statusAtCloseout": "rejected",
+    "fit": 6,
+    "holdout": 10,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/012.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0013:": {
+    "statusAtCloseout": "rejected",
+    "fit": 4,
+    "holdout": 4,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/013.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0029:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/029.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0030:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/030.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0039:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/039.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0040:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/040.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0041:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/041.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0042:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/042.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0047:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/047.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0050:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/050.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0151:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/151-158.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0152:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/151-158.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0153:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/151-158.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0154:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/151-158.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0155:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/151-158.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0156:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/151-158.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0157:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 6,
+    "holdout": 6,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/151-158.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0158:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 6,
+    "holdout": 6,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/151-158.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0160:a": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/160a-168.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0160:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/160a-168.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0161:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/160a-168.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0162:": {
+    "statusAtCloseout": "deferred",
+    "fit": 6,
+    "holdout": 8,
+    "relativeChecks": 19,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": true,
+    "comparisons": [
+      "previews/160a-168.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0163:": {
+    "statusAtCloseout": "deferred",
+    "fit": 6,
+    "holdout": 5,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": true,
+    "comparisons": [
+      "previews/160a-168.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0164:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/160a-168.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0165:": {
+    "statusAtCloseout": "deferred",
+    "fit": 5,
+    "holdout": 6,
+    "relativeChecks": 15,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": true,
+    "comparisons": [
+      "previews/160a-168.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0166:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/160a-168.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0167:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/160a-168.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0168:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/160a-168.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0169:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/169-178.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0170:a": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/169-178.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0170:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/169-178.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0171:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/169-178.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0172:": {
+    "statusAtCloseout": "deferred",
+    "fit": 4,
+    "holdout": 8,
+    "relativeChecks": 15,
+    "models": [
+      "original",
+      "translation",
+      "rigid",
+      "similarity"
+    ],
+    "hasDiscardedTrial": true,
+    "comparisons": [
+      "previews/169-178.jpg",
+      "previews/172-similarity.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0173:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/169-178.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0174:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/169-178.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0175:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/169-178.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0176:": {
+    "statusAtCloseout": "deferred",
+    "fit": 9,
+    "holdout": 8,
+    "relativeChecks": 12,
+    "models": [
+      "original",
+      "translation",
+      "rigid",
+      "similarity"
+    ],
+    "hasDiscardedTrial": true,
+    "comparisons": [
+      "previews/169-178.jpg",
+      "previews/176-similarity.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0177:a": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/169-178.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0177:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/169-178.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0177:c": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/169-178.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0178:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/169-178.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0179:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/179-190.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0180:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/179-190.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0181:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/179-190.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0182:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/179-190.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0183:": {
+    "statusAtCloseout": "deferred",
+    "fit": 9,
+    "holdout": 11,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid",
+      "similarity"
+    ],
+    "hasDiscardedTrial": true,
+    "comparisons": [
+      "previews/179-190.jpg",
+      "previews/183-similarity.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0184:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/179-190.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0185:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 6,
+    "holdout": 6,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/179-190.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0186:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/179-190.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0188:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/179-190.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0189:a": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/179-190.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0189:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/179-190.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0190:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/179-190.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0048:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/048.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0063:": {
+    "statusAtCloseout": "deferred",
+    "fit": 6,
+    "holdout": 3,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/063.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0066:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 5,
+    "holdout": 6,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/066.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0067:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/067.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0069:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 6,
+    "holdout": 8,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/069.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0073:": {
+    "statusAtCloseout": "deferred",
+    "fit": 4,
+    "holdout": 6,
+    "relativeChecks": 12,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": true,
+    "comparisons": [
+      "previews/073-082.jpg",
+      "previews/073-original.jpg",
+      "previews/073-translation.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0074:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 9,
+    "holdout": 6,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/073-082.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0075:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 10,
+    "holdout": 6,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/073-082.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0076:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 8,
+    "holdout": 6,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/073-082.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0079:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 4,
+    "holdout": 4,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/073-082.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0080:": {
+    "statusAtCloseout": "deferred",
+    "fit": 8,
+    "holdout": 4,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": true,
+    "comparisons": [
+      "previews/073-082.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0081:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 12,
+    "holdout": 6,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/073-082.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0082:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 6,
+    "holdout": 4,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/073-082.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0054:a": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0057:a": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0057:b": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0057:c": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0059:a": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0059:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0059:c": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0060:e": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0061:a": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0061:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0062:n": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0062:o": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0064:n": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0064:s": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0065:a": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/054a-065a.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0065:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/065b-065c-river.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0065:c": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/065b-065c-river.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0068:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/068-085.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0070:a": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/068-085.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0070:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/068-085.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0071:a": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/068-085.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0071:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 6,
+    "holdout": 6,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": true,
+    "comparisons": [
+      "previews/068-085.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0072:": {
+    "statusAtCloseout": "rejected",
+    "fit": 9,
+    "holdout": 2,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/068-085.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0077:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/068-085.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0078:": {
+    "statusAtCloseout": "rejected",
+    "fit": 10,
+    "holdout": 5,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/068-085.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0083:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/068-085.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0084:a": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/068-085.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0084:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/068-085.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0085:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/068-085.jpg",
+      "previews/085-086.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0086:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/085-086.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0001:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/001-010b.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0002:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/001-010b.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0003:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/001-010b.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0004:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/001-010b.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0005:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/001-010b.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0006:": {
+    "statusAtCloseout": "rejected",
+    "fit": 7,
+    "holdout": 8,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": true,
+    "comparisons": [
+      "previews/001-010b.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0007:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/015-018-and-west.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0008:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/015-018-and-west.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0009:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 6,
+    "holdout": 5,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": true,
+    "comparisons": [
+      "previews/001-010b.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0010:a": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/001-010b.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0010:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/001-010b.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0014:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/015-018-and-west.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0015:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/015-018-and-west.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0016:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/015-018-and-west.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0017:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/015-018-and-west.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0018:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/015-018-and-west.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0026:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/015-018-and-west.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0031:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/065b-065c-river.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0032:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/065b-065c-river.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0051:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/065b-065c-river.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0052:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/065b-065c-river.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0087:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/087-092.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0088:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/087-092.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0089:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/087-092.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0090:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/087-092.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0091:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/087-092.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0092:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/087-092.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0093:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/015-018-and-west.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0094:a": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/094.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0094:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/094.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0094:c": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/094.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0033:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 5,
+    "holdout": 5,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/033.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0034:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 4,
+    "holdout": 4,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/034.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0043:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 6,
+    "holdout": 5,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/043.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0044:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/044.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0045:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/045.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0046:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/046.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0053:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/053-060w.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0054:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/053-060w.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0055:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/053-060w.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0056:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/053-060w.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0058:a": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/053-060w.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0058:b": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/053-060w.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0058:c": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/053-060w.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0060:w": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/053-060w.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0023:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/023.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0035:": {
+    "statusAtCloseout": "deferred",
+    "fit": 3,
+    "holdout": 7,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/035.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0036:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/036.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0037:": {
+    "statusAtCloseout": "retained_original",
+    "fit": 4,
+    "holdout": 4,
+    "relativeChecks": 0,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/037.jpg"
+    ]
+  },
+  "g02629190101:02629_01_1901-0038:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "previews/038.jpg"
+    ]
+  },
+  "g02629190102:02629_02_1901-0159:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false
+  },
+  "g02629190102:02629_02_1901-0187:": {
+    "statusAtCloseout": "deferred",
+    "fit": 0,
+    "holdout": 0,
+    "relativeChecks": 0,
+    "models": [],
+    "hasDiscardedTrial": false
+  },
+  "g02629190101:02629_01_1901-0049:": {
+    "statusAtCloseout": "candidate_pending_review",
+    "fit": 4,
+    "holdout": 4,
+    "relativeChecks": 18,
+    "models": [
+      "original",
+      "translation",
+      "rigid"
+    ],
+    "hasDiscardedTrial": false,
+    "comparisons": [
+      "../../controls/sheet49-translation-01.jpg"
+    ]
+  }
+}
