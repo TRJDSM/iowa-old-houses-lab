@@ -1,0 +1,629 @@
+{
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "sources": {
+    "west": {
+      "parcelQuery": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.656%2C41.587%2C-93.628%2C41.602&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+      "count": 2659,
+      "bboxLonLat": [
+        -93.656,
+        41.587,
+        -93.628,
+        41.602
+      ],
+      "crs": 4326,
+      "aerials": {
+        "1930": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "56a91e8f6d682f7c0b2daf4aa26fde3f1a40d8f5d84dbe83ef1ea08ef70b25ba"
+        },
+        "1950": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "64aa897464fb44ba31fef23c0fb6a31c6418fbbf1ae7a24a94218e3d112986f0"
+        },
+        "2023_2025_nc": {
+          "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10425738.22973483%2C5099313.413632235%2C-10422621.283992618%2C5101546.168842996&bboxSR=3857&imageSR=3857&size=3000%2C2149&format=jpg&f=json",
+          "extent": {
+            "xmin": -10425738.22973483,
+            "ymin": 5099313.405170945,
+            "xmax": -10422621.283992618,
+            "ymax": 5101546.177304284,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          },
+          "width": 3000,
+          "height": 2149,
+          "sha256": "79d502d819cab646521d28f938f0fcb85bb3280f1a66aaac152b601b03b5f8e2"
+        }
+      }
+    }
+  },
+  "notes": "1930s and modern aerials inspected for continuity. Modern freeway and redevelopment cross historic blocks even where parcel polygons preserve old geometry. Corners are cadastral comparisons only. No new placement or seam claim. 23, 36 and 38 stopped at visual screening. 35 has one holdout on the opposite side of a fit intersection, with additional separate southern checks. 37 uses separate southern blocks.",
+  "method": "Visual identification of block corners on the viewer crop. Refine each side with darkest median luminance in an inward strip (about 2–11 px from corner, ±3 px search at 540 px display width, original resolution). Coordinates uv normalized to the unrotated requested image, origin upper left. Compare with selected 2017 parcel vertices by OBJECTID (longitude, latitude). Interpolate the three viewer anchors in EPSG:3857 and transform to EPSG:26915. Fit component-wise median translation first, then proper least-squares rigid rotation about fit centroid with no scale. Convert three transformed anchors back through EPSG:3857 for evaluation. Euclidean point errors in metres in observation order. Uncertainty is nominal identification tolerance, not a survey bound or allowance for changed streets. Shared blocks correlate. Holdouts excluded from fitting. No PBX or seam certification for failed screens. All masks and anchors preserved.",
+  "entries": [
+    {
+      "key": "g02629190101:02629_01_1901-0023:",
+      "status": "deferred",
+      "decision": "Center edges still agree in the overlay, but Davies, Park Alley and much of the 13th frontage have lost the original lot pattern. Need pre-redevelopment controls on both sides of Center before moving near 21 and 24.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0023/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2813
+      ],
+      "sha256": "817b800347cd52c430cf618e72f883556e929bd73b5baefb1569abe39294a79f",
+      "anchorBefore": [
+        [
+          41.5934448,
+          -93.6334369
+        ],
+        [
+          41.5905401,
+          -93.6334505
+        ],
+        [
+          41.5934566,
+          -93.6379652
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0035:",
+      "status": "deferred",
+      "decision": "School and the south edge suggest a southward correction, but the east side of block 2 already agrees. Translation gains less than the pick tolerance and rotation hurts Cottage Grove Ct. Verify pre-freeway corners and the diagonal join to 34 first.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0035/pct:3.922,0,85.478,100/2051,/0/default.jpg",
+      "sourcePixels": [
+        2051,
+        2810
+      ],
+      "sha256": "b10faa05770b41178ed85c22f8642aa5d6c6a1a7739802200df5df86320d3540",
+      "anchorBefore": [
+        [
+          41.5974907,
+          -93.6483605
+        ],
+        [
+          41.5974908,
+          -93.6449234
+        ],
+        [
+          41.5939699,
+          -93.6483495
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "23rd / School NE",
+          "role": "fit",
+          "uv": [
+            0.07971721111652852,
+            0.5927046263345196
+          ],
+          "parcelOID": 1763746,
+          "lonLat": [
+            -93.64806594075719,
+            41.59538846021961
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "22nd / block 2 south subdivision line, east side",
+          "role": "fit",
+          "uv": [
+            0.5170648464163823,
+            0.46352313167259784
+          ],
+          "parcelOID": 1767131,
+          "lonLat": [
+            -93.64659560974118,
+            41.5958549582491
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "block 2 east edge at south subdivision line",
+          "role": "fit",
+          "uv": [
+            0.9675767918088737,
+            0.46601423487544485
+          ],
+          "parcelOID": 1767131,
+          "lonLat": [
+            -93.64503020013719,
+            41.5958543079451
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "23rd / School SE",
+          "role": "holdout",
+          "uv": [
+            0.07922964407606045,
+            0.643594306049822
+          ],
+          "parcelOID": 1767305,
+          "lonLat": [
+            -93.6480653793102,
+            41.5952073328834
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "22nd / School SW",
+          "role": "holdout",
+          "uv": [
+            0.3678693320331546,
+            0.6439501779359431
+          ],
+          "parcelOID": 1800244,
+          "lonLat": [
+            -93.64707173570639,
+            41.59520738797159
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "22nd / School SE",
+          "role": "holdout",
+          "uv": [
+            0.4327157484154071,
+            0.6443060498220641
+          ],
+          "parcelOID": 1798537,
+          "lonLat": [
+            -93.64685237879209,
+            41.5952073993924
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "22nd / south sheet edge, west frontage",
+          "role": "holdout",
+          "uv": [
+            0.3698196001950268,
+            0.9798932384341636
+          ],
+          "parcelOID": 1751812,
+          "lonLat": [
+            -93.64706726748618,
+            41.5940207633367
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "22nd / south sheet edge, east frontage",
+          "role": "holdout",
+          "uv": [
+            0.4341784495368113,
+            0.9795373665480427
+          ],
+          "parcelOID": 1726030,
+          "lonLat": [
+            -93.6468479096736,
+            41.594020239988396
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "Cottage Grove Ct north edge at west end",
+          "role": "holdout",
+          "uv": [
+            0.5823988298391028,
+            0.8713523131672598
+          ],
+          "parcelOID": 1758665,
+          "lonLat": [
+            -93.64635179170169,
+            41.594404610978
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "Cottage Grove Ct north edge at east boundary",
+          "role": "holdout",
+          "uv": [
+            0.9612384202827888,
+            0.8713523131672598
+          ],
+          "parcelOID": 1798692,
+          "lonLat": [
+            -93.6450522043701,
+            41.5944023758438
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5974907,
+              -93.6483605
+            ],
+            [
+              41.5974908,
+              -93.6449234
+            ],
+            [
+              41.5939699,
+              -93.6483495
+            ]
+          ],
+          "fitRMSE_m": 1.5091625788901086,
+          "holdoutRMSE_m": 2.2879799322802525,
+          "errors_m": [
+            2.079,
+            1.5127,
+            0.4714,
+            2.337,
+            2.2998,
+            2.0116,
+            2.4102,
+            2.5413,
+            2.0437,
+            2.3244
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.5974869505493,
+              -93.64836090485026
+            ],
+            [
+              41.59748705055999,
+              -93.64492380504936
+            ],
+            [
+              41.59396615054722,
+              -93.6483499048315
+            ]
+          ],
+          "fitRMSE_m": 1.4070455652528098,
+          "holdoutRMSE_m": 1.937264360141757,
+          "errors_m": [
+            1.7735,
+            1.4175,
+            0.886,
+            2.0281,
+            2.0168,
+            1.7093,
+            2.0497,
+            2.1623,
+            1.6263,
+            1.9095
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.59747194266238,
+              -93.64838573711555
+            ],
+            [
+              41.597498110833605,
+              -93.6449488142195
+            ],
+            [
+              41.5939514057867,
+              -93.64832734996284
+            ]
+          ],
+          "fitRMSE_m": 0.8949405720391402,
+          "holdoutRMSE_m": 1.95142998489427,
+          "errors_m": [
+            0.9413,
+            1.1798,
+            0.353,
+            0.8787,
+            1.2813,
+            1.1021,
+            1.4786,
+            1.8846,
+            2.2711,
+            3.4832
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0036:",
+      "status": "deferred",
+      "decision": "Atkins to School shows opposing east and west edge offsets. The freeway crosses the old grid. Need surviving controls on both sides and at End before testing scale or moving against 19.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0036/pct:6.11,7.36,88.19,84.04/2117,/0/default.jpg",
+      "sourcePixels": [
+        2117,
+        2362
+      ],
+      "sha256": "5608c7b937d4a58685b8e626862353dddf073bd4aad7976fb32e8c6e74538fae",
+      "anchorBefore": [
+        [
+          41.5974443,
+          -93.6449763
+        ],
+        [
+          41.5974346,
+          -93.6413147
+        ],
+        [
+          41.5945574,
+          -93.6449162
+        ]
+      ]
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0037:",
+      "status": "retained_original",
+      "decision": "Original held-out agreement on End and Crocker is better than either fit to the northern blocks. Preserve the join with 21. Recheck School against pre-freeway mapping before any future change.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0037/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2811
+      ],
+      "sha256": "43cdedc8d7c7e67dbf14d658200727d15cc887fefd435a7a77cc5a1c3ac968a7",
+      "anchorBefore": [
+        [
+          41.5969525,
+          -93.6415512
+        ],
+        [
+          41.5969484,
+          -93.637515
+        ],
+        [
+          41.5934131,
+          -93.6415583
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "18th / School NE",
+          "role": "fit",
+          "uv": [
+            0.078125,
+            0.43952330131625755
+          ],
+          "parcelOID": 1766964,
+          "lonLat": [
+            -93.6412310945449,
+            41.5953831717589
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "17th / School NE",
+          "role": "fit",
+          "uv": [
+            0.376875,
+            0.43952330131625755
+          ],
+          "parcelOID": 1766980,
+          "lonLat": [
+            -93.6400311788873,
+            41.5953826490934
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "15th / School NW",
+          "role": "fit",
+          "uv": [
+            0.9127083333333333,
+            0.4409462824617574
+          ],
+          "parcelOID": 1754609,
+          "lonLat": [
+            -93.6378615264906,
+            41.595378139928
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "16th / alley north of School, NE",
+          "role": "fit",
+          "uv": [
+            0.6714583333333334,
+            0.3146567057986482
+          ],
+          "parcelOID": 1764012,
+          "lonLat": [
+            -93.6388443786329,
+            41.5958243805202
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "17th / End SW",
+          "role": "holdout",
+          "uv": [
+            0.31979166666666664,
+            0.6938811810743508
+          ],
+          "parcelOID": 1727846,
+          "lonLat": [
+            -93.64026945432148,
+            41.59449394171039
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "18th / Crocker NE",
+          "role": "holdout",
+          "uv": [
+            0.08229166666666667,
+            0.9539309854144432
+          ],
+          "parcelOID": 1726066,
+          "lonLat": [
+            -93.6412266847152,
+            41.593578891919506
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "17th / Crocker NE",
+          "role": "holdout",
+          "uv": [
+            0.379375,
+            0.9535752401280683
+          ],
+          "parcelOID": 1747559,
+          "lonLat": [
+            -93.6400250640552,
+            41.5935782509982
+          ],
+          "uncertainty_m": 1.5
+        },
+        {
+          "feature": "15th / Crocker NW",
+          "role": "holdout",
+          "uv": [
+            0.9022916666666667,
+            0.9532194948416933
+          ],
+          "parcelOID": 1747559,
+          "lonLat": [
+            -93.63790065530779,
+            41.5935769671401
+          ],
+          "uncertainty_m": 1.5
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5969525,
+              -93.6415512
+            ],
+            [
+              41.5969484,
+              -93.637515
+            ],
+            [
+              41.5934131,
+              -93.6415583
+            ]
+          ],
+          "fitRMSE_m": 1.4247799286978209,
+          "holdoutRMSE_m": 0.7180020933820624,
+          "errors_m": [
+            1.6251,
+            1.4177,
+            1.3327,
+            1.3012,
+            0.3707,
+            0.3481,
+            0.2994,
+            1.3092
+          ]
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.596940338894726,
+              -93.64154625992107
+            ],
+            [
+              41.596936238715934,
+              -93.63751006067695
+            ],
+            [
+              41.593400938885665,
+              -93.64155336019799
+            ]
+          ],
+          "fitRMSE_m": 0.37681814263911967,
+          "holdoutRMSE_m": 1.6599140508135954,
+          "errors_m": [
+            0.2814,
+            0.2518,
+            0.413,
+            0.5048,
+            1.4164,
+            1.7585,
+            1.6379,
+            1.8
+          ]
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.596937864908945,
+              -93.64155014465486
+            ],
+            [
+              41.59693907831708,
+              -93.63751394202882
+            ],
+            [
+              41.59339846099375,
+              -93.64154897611431
+            ]
+          ],
+          "fitRMSE_m": 0.3225139306054722,
+          "holdoutRMSE_m": 1.7311387090979355,
+          "errors_m": [
+            0.2831,
+            0.2244,
+            0.3528,
+            0.4013,
+            1.5738,
+            2.0841,
+            1.7731,
+            1.4223
+          ]
+        }
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0038:",
+      "status": "deferred",
+      "decision": "Only the northeast Day Street pattern suggests a coherent offset. Diagonal redevelopment and freeway obscure School and most of Crocker. Need independent west and south corners before extrapolating toward 21 or 23.",
+      "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0038/full/2400,/0/default.jpg",
+      "sourcePixels": [
+        2400,
+        2811
+      ],
+      "sha256": "c199b02a8f7947a87d1045cfac4ca81a5970523d031fe7c286729c04ebbd1c72",
+      "anchorBefore": [
+        [
+          41.59693003007332,
+          -93.63768265428398
+        ],
+        [
+          41.59685936118793,
+          -93.63362767364077
+        ],
+        [
+          41.59337404185494,
+          -93.63779323248586
+        ]
+      ]
+    }
+  ]
+}

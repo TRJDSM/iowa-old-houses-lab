@@ -1880,7 +1880,7 @@
       "key": "g02629190101:02629_01_1901-0035:",
       "sheet": 35,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5974907,
@@ -1909,8 +1909,8 @@
           -93.6483495
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/west-screen-01.json",
+      "note": "School and the south edge suggest a southward correction, but the east side of block 2 already agrees. Translation gains less than the pick tolerance and rotation hurts Cottage Grove Ct. Verify pre-freeway corners and the diagonal join to 34 first."
     },
     {
       "key": "g02629190101:02629_01_1901-0056:",
@@ -2132,7 +2132,7 @@
       "key": "g02629190101:02629_01_1901-0036:",
       "sheet": 36,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5974443,
@@ -2161,8 +2161,8 @@
           -93.6449162
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/west-screen-01.json",
+      "note": "Atkins to School shows opposing east and west edge offsets. The freeway crosses the old grid. Need surviving controls on both sides and at End before testing scale or moving against 19."
     },
     {
       "key": "g02629190101:02629_01_1901-0046:",
@@ -7100,7 +7100,7 @@
       "key": "g02629190101:02629_01_1901-0023:",
       "sheet": 23,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5934448,
@@ -7129,8 +7129,8 @@
           -93.6379652
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/west-screen-01.json",
+      "note": "Center edges still agree in the overlay, but Davies, Park Alley and much of the 13th frontage have lost the original lot pattern. Need pre-redevelopment controls on both sides of Center before moving near 21 and 24."
     },
     {
       "key": "g02629190101:02629_01_1901-0025:",
@@ -8036,7 +8036,7 @@
       "key": "g02629190101:02629_01_1901-0037:",
       "sheet": 37,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5969525,
@@ -8065,14 +8065,14 @@
           -93.6415583
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/west-screen-01.json",
+      "note": "Original held-out agreement on End and Crocker is better than either fit to the northern blocks. Preserve the join with 21. Recheck School against pre-freeway mapping before any future change."
     },
     {
       "key": "g02629190101:02629_01_1901-0038:",
       "sheet": 38,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.59693003007332,
@@ -8101,8 +8101,8 @@
           -93.63779323248586
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "data/controls/west-screen-01.json",
+      "note": "Only the northeast Day Street pattern suggests a coherent offset. Diagonal redevelopment and freeway obscure School and most of Crocker. Need independent west and south corners before extrapolating toward 21 or 23."
     },
     {
       "key": "g02629190101:02629_01_1901-0039:",
