@@ -1,0 +1,212 @@
+{
+  "sheet": 27,
+  "status": "candidate awaiting user visual review",
+  "baseline": "0366f582ad87092a253ca61d00f490e9d886ed3f",
+  "shiftPx": [
+    -22,
+    2
+  ],
+  "anchorBefore": [
+    [
+      41.5934644,
+      -93.6251351
+    ],
+    [
+      41.5904482,
+      -93.6251703
+    ],
+    [
+      41.5934952,
+      -93.6298458
+    ]
+  ],
+  "anchorAfter": [
+    [
+      41.593454116635264,
+      -93.62528635145495
+    ],
+    [
+      41.59043791615475,
+      -93.62532155145495
+    ],
+    [
+      41.593484916640165,
+      -93.62999705145494
+    ]
+  ],
+  "reference": "oih-sheet28-study.json 2400 x 2042 EPSG:3857 2017 parcel geometry",
+  "method": "Manually identify historical named street block corners on warped source scan; refine modern parcel raster corner within 3 pixels. Fit median translation using six northern corners; evaluate six withheld corners including blocks south of Center. No rotation, scale, or mask change. Approximate line picks, correlated within blocks; parcel continuity not surveyed. Westmost southern blocks altered by freeway and excluded. Neighboring seams not fully verified; local rendering does not reproduce original PBX trimming.",
+  "columns": [
+    "block",
+    "corner",
+    "historicPixel",
+    "modernPixel",
+    "partition"
+  ],
+  "points": [
+    [
+      "9th–8th / Crocker–Center",
+      "NW",
+      [
+        1310,
+        225
+      ],
+      [
+        1289,
+        224
+      ],
+      "fit"
+    ],
+    [
+      "9th–8th / Crocker–Center",
+      "NE",
+      [
+        1450,
+        225
+      ],
+      [
+        1428,
+        226
+      ],
+      "fit"
+    ],
+    [
+      "8th–7th / Crocker–Center",
+      "NW",
+      [
+        1484,
+        225
+      ],
+      [
+        1463,
+        226
+      ],
+      "fit"
+    ],
+    [
+      "8th–7th / Crocker–Center",
+      "NE",
+      [
+        1626,
+        225
+      ],
+      [
+        1603,
+        228
+      ],
+      "fit"
+    ],
+    [
+      "7th–6th / Crocker–Center",
+      "NW",
+      [
+        1660,
+        224
+      ],
+      [
+        1638,
+        228
+      ],
+      "fit"
+    ],
+    [
+      "7th–6th / Crocker–Center",
+      "NE",
+      [
+        1798,
+        224
+      ],
+      [
+        1774,
+        230
+      ],
+      "fit"
+    ],
+    [
+      "8th–7th / Crocker–Center",
+      "SW",
+      [
+        1484,
+        542
+      ],
+      [
+        1464,
+        543
+      ],
+      "check"
+    ],
+    [
+      "7th–6th / Crocker–Center",
+      "SE",
+      [
+        1798,
+        542
+      ],
+      [
+        1775,
+        547
+      ],
+      "check"
+    ],
+    [
+      "8th–7th / Center–Park",
+      "NW",
+      [
+        1484,
+        577
+      ],
+      [
+        1463,
+        579
+      ],
+      "check"
+    ],
+    [
+      "8th–7th / Center–Park",
+      "NE",
+      [
+        1625,
+        577
+      ],
+      [
+        1603,
+        580
+      ],
+      "check"
+    ],
+    [
+      "8th–7th / Center–Park",
+      "SW",
+      [
+        1484,
+        744
+      ],
+      [
+        1463,
+        751
+      ],
+      "check"
+    ],
+    [
+      "7th–6th / Center–Park",
+      "SE",
+      [
+        1797,
+        744
+      ],
+      [
+        1776,
+        753
+      ],
+      "check"
+    ]
+  ],
+  "fitRMSEPx": [
+    22.431376833949955,
+    2.5495097567963922
+  ],
+  "checkRMSEPx": [
+    22.00378755275252,
+    3.9370039370059056
+  ]
+}
