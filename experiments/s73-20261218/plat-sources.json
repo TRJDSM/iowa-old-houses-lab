@@ -1,0 +1,27 @@
+{
+  "1141": {
+    "url": "https://maps.polkcountyiowa.gov/plat/1141.pdf",
+    "sha256": "5cb23d734e62895a31c9ccf4712095a22104f2322954d0d227fec338e623532b",
+    "size": 4674278
+  },
+  "1140": {
+    "url": "https://maps.polkcountyiowa.gov/plat/1140.pdf",
+    "sha256": "5bd8ebec660fdfb3e381b6b4cc0ff8a792e09dd9cdb8e9ce25e2e93460e342f5",
+    "size": 4614985
+  },
+  "1037": {
+    "url": "https://maps.polkcountyiowa.gov/plat/1037.pdf",
+    "sha256": "3a979e9787289d4bd7adf4bdd6b6faaedab264d229e682bd4ebc084cc1c1558e",
+    "size": 5856140
+  },
+  "1049": {
+    "url": "https://maps.polkcountyiowa.gov/plat/1049.pdf",
+    "sha256": "69634c8ef96ce920f79864d4a5ec3b6fc94c769ca582f8845081071f2efa16f8",
+    "size": 12208742
+  },
+  "925": {
+    "url": "https://maps.polkcountyiowa.gov/plat/925.pdf",
+    "sha256": "e4e8ca7394cb91d8073ba70a7607c7f0e83bdd32784204b63d4863390ef37ea1",
+    "size": 12130466
+  }
+}

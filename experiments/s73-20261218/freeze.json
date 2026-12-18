@@ -1,0 +1,34 @@
+{
+  "id": "s73-20261218-A",
+  "base": "014d8122680f61d6d505a367126dba33cd7f2e7a",
+  "keys": [
+    "g02629190101:02629_01_1901-0073:",
+    "g02629190101:02629_01_1901-0063:",
+    "g02629190101:02629_01_1901-0069:",
+    "g02629190101:02629_01_1901-0074:",
+    "g02629190101:02629_01_1901-0079:",
+    "g02629190101:02629_01_1901-0080:"
+  ],
+  "files": {
+    "sources.json": "596f02fe4133884c72df1f826d3eaa0979db52a712d598200c2982545cecc889",
+    "open.json": "a4156881d102a66c6ecc3d0a0df7365027d4091879ec5d0bf5778e1a47f5991f",
+    "reserved.json": "666ce63a28c45a7e43ea4e2b0cb840d1f63c2fc82a83c5afd156da7d6bd9c1b7",
+    "measure.py": "21f384b341e9b41e11613e79155d28437d8736f58c958d6fab3e101b18527495",
+    "../../data/controls/north-screen-01.json": "12d7d58f1c10f8e3d01aa0609825f7cc2647766223685139023315a6a8a75e7f",
+    "../../data/baseline-1901.json": "ccd7534e7646c56079d3f12977b5f87f822001263dcd5034f3e4cb988966b9ea"
+  },
+  "frame": "full JP2 resized to previous IIIF dimensions, UV original unrotated, target pixels in returned aerial extent. All feet local grid corrected for point scale.",
+  "identity": "Street/property intersections by side from existing north record. New alley T junctions by counting W from 13th, variable frontage and measured breaks. Challenge adjacent lot \u00b150 ft. No roof or pipe assumed a monument.",
+  "lineage": "All corners P2017, all ink LOC1901. Shared registration unknown with ISU imagery. Street, object and alley groups nested within common block fabric. No independent absolute datum test.",
+  "roles": "Exposed 73-0..7 fit with leave-one-street-out selection, street total weight 1. Other open observations and all old seams exploratory only. Reserved T1..7 scored once after choice. New features, not new blocks or survey. Source images viewed separately before freeze. No holdout residual or overlay seen.",
+  "exclusions": "No Clark, neighbors, rejected nearest picks, imagery or reserved alleys in training. Prior north holdouts exposed. 63-2 inferred under numeral.",
+  "uncertainty": "Prior 1.5 m working correspondence tolerance (~5 ft); new lot points also test one-lot rivals. Paired strips sample ink, not independent repeats. Registration and continuity errors unknown.",
+  "models": [
+    "original",
+    "translation",
+    "rigid",
+    "similarity",
+    "axis"
+  ],
+  "rule": "Equal street mean squared error on withheld streets. Prefer simpler model unless >2 ft CV RMSE reduction and no street worsens by >5 ft in RMSE. Test independent axis scales only if unequal printed and parcel proportions support them and overdetermined folds. Reject implausible geometry. No shear. Freeze one challenger before final. Compare original, translation and chosen on all reserved groups, test regressions and joins. Defer release without independent geographic support or with unresolved reliable conflicts."
+}

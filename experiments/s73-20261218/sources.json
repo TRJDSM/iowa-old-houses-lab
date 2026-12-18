@@ -1,0 +1,142 @@
+{
+  "bbox4326": [
+    -93.641,
+    41.6029,
+    -93.6298,
+    41.6098
+  ],
+  "73": {
+    "scan": "g02629190101:02629_01_1901-0073",
+    "member": "Volume-1/Sheet-073.jp2",
+    "sha256": "b9abe5ed28f57631edb56ed66b2cb69246887c1deb2cb9e2b794c2970c015ab0",
+    "size": [
+      6723,
+      7913
+    ]
+  },
+  "63": {
+    "scan": "g02629190101:02629_01_1901-0063",
+    "member": "Volume-1/Sheet-063.jp2",
+    "sha256": "54690279da0da03b2dd26e88af9ca862039b0cef7cfab13dd0fabb980670abf6",
+    "size": [
+      6741,
+      7913
+    ]
+  },
+  "69": {
+    "scan": "g02629190101:02629_01_1901-0069",
+    "member": "Volume-1/Sheet-069.jp2",
+    "sha256": "2235e64a0f4503f8cb469ba0d10e8a6e87ebfcdfe7459c32fb744faadae431ad",
+    "size": [
+      6741,
+      7913
+    ]
+  },
+  "74": {
+    "scan": "g02629190101:02629_01_1901-0074",
+    "member": "Volume-1/Sheet-074.jp2",
+    "sha256": "6c352f437693f2677d1aa9f32d41a8758d1e943d0e2ae8ab33cabf0edc6215be",
+    "size": [
+      6723,
+      7913
+    ]
+  },
+  "79": {
+    "scan": "g02629190101:02629_01_1901-0079",
+    "member": "Volume-1/Sheet-079.jp2",
+    "sha256": "c4aff8a6942db876875ff917ed0a0fa15eaada5fdf7927d9edd9c579930da939",
+    "size": [
+      6723,
+      7913
+    ]
+  },
+  "80": {
+    "scan": "g02629190101:02629_01_1901-0080",
+    "member": "Volume-1/Sheet-080.jp2",
+    "sha256": "3c9c0b805dd185d0122b23c2b2a1e150ab36c286a9e5a1d4a0758064bf1e345b",
+    "size": [
+      6723,
+      7913
+    ]
+  },
+  "64": {
+    "scan": "g02629190101:02629_01_1901-0064",
+    "member": "Volume-1/Sheet-064.jp2",
+    "sha256": "3f72e0b05653bd3313e5b4feb3fc39b7465e464b852f54fa5ee236a881faedb9",
+    "size": [
+      6741,
+      7913
+    ]
+  },
+  "ids": {
+    "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.641%2C41.6029%2C-93.6298%2C41.6098&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&returnIdsOnly=true",
+    "sha256": "04579b0606a6d4923c78ce81582c82524199826316c270692a09e88e42691a57"
+  },
+  "parcels": {
+    "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.641%2C41.6029%2C-93.6298%2C41.6098&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&outFields=OBJECTID&returnGeometry=true",
+    "sha256": "9a5a44adc7a7a7b1abfc232328bb17fa714957e47f6d391b91aa6b82be067caf",
+    "count": 795,
+    "field": "OBJECTID",
+    "crs": 4326
+  },
+  "1930": {
+    "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10424068.437372932%2C5101680.150658149%2C-10422821.659076046%2C5102707.406664257&bboxSR=3857&imageSR=3857&size=2600%2C2142&format=jpg&f=json",
+    "sha256": "f7fc942f7b95591eb3abb7ec80649f1423f1081ab5ef8cc67db8ae3e451b4a3f",
+    "extent": {
+      "xmin": -10424068.499582073,
+      "ymin": 5101680.150658148,
+      "xmax": -10422821.59686691,
+      "ymax": 5102707.406664256,
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857
+      }
+    },
+    "size": [
+      2600,
+      2142
+    ],
+    "jpeg": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10424068.437372932%2C5101680.150658149%2C-10422821.659076046%2C5102707.406664257&bboxSR=3857&imageSR=3857&size=2600%2C2142&format=jpg&f=image",
+    "imageSHA": "02264bfd1a9f7ce2a57b24caf70a0cfe8f29ef54e5778679405045a359e9da18"
+  },
+  "1950": {
+    "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10424068.437372932%2C5101680.150658149%2C-10422821.659076046%2C5102707.406664257&bboxSR=3857&imageSR=3857&size=2600%2C2142&format=jpg&f=json",
+    "sha256": "6527d19c295a485b869b7e2ac414b20bf769f2830059c5a50a96917656e64b59",
+    "extent": {
+      "xmin": -10424068.499582073,
+      "ymin": 5101680.150658148,
+      "xmax": -10422821.59686691,
+      "ymax": 5102707.406664256,
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857
+      }
+    },
+    "size": [
+      2600,
+      2142
+    ],
+    "jpeg": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1950/ImageServer/exportImage?bbox=-10424068.437372932%2C5101680.150658149%2C-10422821.659076046%2C5102707.406664257&bboxSR=3857&imageSR=3857&size=2600%2C2142&format=jpg&f=image",
+    "imageSHA": "776dd5b6b197f2eb50f31212ea7ee836616b1b59f4c48ece8af770355acf7096"
+  },
+  "2023_2025_nc": {
+    "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10424068.437372932%2C5101680.150658149%2C-10422821.659076046%2C5102707.406664257&bboxSR=3857&imageSR=3857&size=2600%2C2142&format=jpg&f=json",
+    "sha256": "310acc8a6988e15dd2cef2ac5d6360864aa94f4c0da0b091c324ba127022e4df",
+    "extent": {
+      "xmin": -10424068.499582073,
+      "ymin": 5101680.150658148,
+      "xmax": -10422821.59686691,
+      "ymax": 5102707.406664256,
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857
+      }
+    },
+    "size": [
+      2600,
+      2142
+    ],
+    "jpeg": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10424068.437372932%2C5101680.150658149%2C-10422821.659076046%2C5102707.406664257&bboxSR=3857&imageSR=3857&size=2600%2C2142&format=jpg&f=image",
+    "imageSHA": "8dd70620f5e8f469de56294ffdfc1959a1526fd502c8f055b77d3bd51126fa5d"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "47": {
+    "url": "https://atlas.polkcountyiowa.gov/server/Atlas/MapServer/47/query?geometry=-93.63825%2C41.60388%2C-93.63375%2C41.6087&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&outFields=SDE_LOADER.Subdivisions.OBJECTID%2CSDE_LOADER.Subdivisions.PlatID%2CSDE_LOADER.Subdivisions.Recorded_Date%2CSDE_LOADER.Subdivision.SubdivisionName%2CSDE_LOADER.Subdivision.Book%2CSDE_LOADER.Subdivision.Page&returnGeometry=true",
+    "sha256": "4e5d9be60bda9362c97bc4b5f437dbf9afac7061654557d097c01433bc530912",
+    "count": 19
+  },
+  "100": {
+    "url": "https://atlas.polkcountyiowa.gov/server/Atlas/MapServer/100/query?geometry=-93.63825%2C41.60388%2C-93.63375%2C41.6087&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&outFields=OBJECTID%2CPlatID%2CBlock%2CLot%2CPartial&returnGeometry=true",
+    "sha256": "4cde647227e70b23e9584b7b010cd56e97d958407ce6a9efdf2ba2b60f4201bd",
+    "count": 255
+  },
+  "99": {
+    "url": "https://atlas.polkcountyiowa.gov/server/Atlas/MapServer/99/query?geometry=-93.63825%2C41.60388%2C-93.63375%2C41.6087&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&outFields=OBJECTID%2CDirection%2CDistance%2CCOGOType&returnGeometry=true",
+    "sha256": "acfdf339a00d11755812e4305fb24a0b5859bb6fa530cdfba598b8751fb94c2b",
+    "count": 711
+  },
+  "102": {
+    "url": "https://atlas.polkcountyiowa.gov/server/Atlas/MapServer/102/query?geometry=-93.63825%2C41.60388%2C-93.63375%2C41.6087&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outSR=4326&f=json&outFields=OBJECTID%2CBook%2CPage%2CRecorded_Date&returnGeometry=true",
+    "sha256": "fb2164fdb150574238e82814e4966b0bddacb85fbb0eb719857500c29ea37ade",
+    "count": 7
+  }
+}
