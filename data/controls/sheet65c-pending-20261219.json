@@ -1,0 +1,84 @@
+{
+  "key": "g02629190101:02629_01_1901-0065:c",
+  "status": "candidate_pending_review",
+  "anchorBefore": [
+    [
+      41.6006195,
+      -93.6356039
+    ],
+    [
+      41.6006203,
+      -93.6344533
+    ],
+    [
+      41.5992737,
+      -93.6355746
+    ]
+  ],
+  "anchorAfter": [
+    [
+      41.600641210554066,
+      -93.63559418092098
+    ],
+    [
+      41.6006420105538,
+      -93.63444358092099
+    ],
+    [
+      41.599295411006814,
+      -93.63556488092095
+    ]
+  ],
+  "priorEntry": {
+    "key": "g02629190101:02629_01_1901-0065:c",
+    "sheet": 65,
+    "part": "c",
+    "status": "deferred",
+    "originalAnchors": [
+      [
+        41.6006195,
+        -93.6356039
+      ],
+      [
+        41.6006203,
+        -93.6344533
+      ],
+      [
+        41.5992737,
+        -93.6355746
+      ]
+    ],
+    "currentAnchors": [
+      [
+        41.6006195,
+        -93.6356039
+      ],
+      [
+        41.6006203,
+        -93.6344533
+      ],
+      [
+        41.5992737,
+        -93.6355746
+      ]
+    ],
+    "report": "data/controls/north-screen-02.json",
+    "note": "Single block south of University near 13th. Small northward signal, little cross-block support. Resolve the 65a edge and compare 47 before fitting."
+  },
+  "model": "translation",
+  "note": "Provisional single-block improvement. Inspect alley at 47 and remaining 65a split.",
+  "evidence": "https://github.com/TRJDSM/iowa-old-houses-lab/blob/5381a614651a86fc9c33fe9eb15c832853b8e22d/docs/runs/20261219T0244Z-university/PROGRESS.md",
+  "checkFeet": "Reserved parcel discrepancies in plan order, one registration family. No absolute accuracy guarantee.",
+  "original": [
+    16.46,
+    15.94,
+    10.49,
+    13.35
+  ],
+  "trial": [
+    9.18,
+    8.92,
+    2.34,
+    5.81
+  ]
+}
