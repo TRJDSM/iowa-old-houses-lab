@@ -12,3 +12,7 @@ __pycache__/
 .env.*
 *.zip
 *.jp2
+oih-*-study.json
+/reference/
+/oih-data/
+/oih-cache/

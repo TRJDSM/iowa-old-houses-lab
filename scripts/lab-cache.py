@@ -13,6 +13,8 @@ from urllib.parse import urlsplit, parse_qsl
 from urllib.request import urlopen, Request
 import zipfile
 
+import lab_inventory
+
 GIB = 1024 ** 3
 MIB = 1024 ** 2
 ROOT = Path(os.environ.get("OIH_CACHE_DIR", "~/oih-cache")).expanduser().resolve()
@@ -27,7 +29,15 @@ def existing_parent(p):
     return p
 
 def cached_size():
-    return sum(p.stat().st_size for p in ROOT.rglob("*") if p.is_file() and not p.is_symlink()) if ROOT.exists() else 0
+    # Propagate unreadable directories instead of silently undercounting them.
+    def size(directory):
+        total = 0
+        for p in directory.iterdir():
+            if p.is_symlink():
+                raise RuntimeError("Unexpected cache symlink")
+            total += size(p) if p.is_dir() else p.stat().st_size
+        return total
+    return size(ROOT) if ROOT.exists() else 0
 
 def status():
     return {"cache": str(ROOT), "archives": str(ARCHIVES),
@@ -38,6 +48,8 @@ def status():
             "zip_count": len(list(ARCHIVES.glob("*.zip")))}
 
 def guard(extra=0):
+    if ROOT.is_relative_to(ARCHIVES) or ROOT.is_relative_to(Path.home() / "oih-data/reference"):
+        raise RuntimeError("Keep cache outside source directories")
     s = status()
     if RESERVE <= 0 or CAP <= 0 or extra < 0:
         raise ValueError("Invalid cache limits")
@@ -79,24 +91,39 @@ def paths(identity, kind):
     key = hashlib.sha256(json.dumps(identity, sort_keys=True).encode()).hexdigest()
     return ROOT / (key + "." + kind), ROOT / (key + ".json.meta")
 
+def verify_archive(p, identity, size, sha):
+    if identity["type"] != "archive":
+        return
+    from PIL import Image
+    if size != identity["bytes"] or sha != identity["sha256"]:
+        raise ValueError("Archive length or SHA-256 differs from inventory")
+    with Image.open(p) as image:
+        if image.format != "JPEG2000" or image.size != (identity["width"], identity["height"]):
+            raise ValueError("JP2 dimensions or format differ from inventory")
+
+
 def hit(identity, kind):
     p, m = paths(identity, kind)
+    if p.is_symlink() or m.is_symlink():
+        raise RuntimeError("Unexpected cache symlink")
     if not (p.exists() or m.exists()):
         return None
     if not (p.is_file() and m.is_file()):
         raise RuntimeError("Incomplete cache entry; inspect manually")
     meta = json.loads(m.read_text(encoding="utf-8"))
-    if meta["identity"] != identity or meta["bytes"] != p.stat().st_size or meta["sha256"] != digest(p):
+    if (meta["kind"] != kind or meta["identity"] != identity
+            or meta["bytes"] != p.stat().st_size or meta["sha256"] != digest(p)):
         raise RuntimeError("Cache checksum mismatch; inspect manually")
     validate(p, kind)
+    verify_archive(p, identity, meta["bytes"], meta["sha256"])
     return {"path": str(p), "metadata": str(m), "cache_hit": True, "sha256": meta["sha256"]}
 
 def store(identity, kind, stream, limit):
     guard(limit)
     ROOT.mkdir(parents=True, exist_ok=True)
     p, m = paths(identity, kind)
-    lock = ROOT / (p.name + ".lock")
-    # One cooperating writer per entry, including on external exFAT drives.
+    lock = ROOT / ".writer.lock"
+    # One cooperating writer across the entire cap, including on external exFAT drives.
     # A crashed writer leaves a visible lock for inspection, never automatic removal.
     lock.mkdir()
     tmp = meta_tmp = None
@@ -105,6 +132,7 @@ def store(identity, kind, stream, limit):
         found = hit(identity, kind)
         if found:
             return found
+        guard(limit)  # Recount after acquiring the shared write lock.
         fd, name = tempfile.mkstemp(dir=ROOT, prefix=".partial-")
         tmp = Path(name)
         total = 0
@@ -117,18 +145,20 @@ def store(identity, kind, stream, limit):
                 total += len(buf)
                 if total > limit:
                     raise RuntimeError("Source exceeds bounded download limit")
-                if shutil.disk_usage(ROOT).free < RESERVE + len(buf) + MIB:
+                if min(shutil.disk_usage(ROOT).free, shutil.disk_usage(Path.home()).free) < RESERVE + len(buf) + MIB:
                     raise RuntimeError("Disk reserve reached")
                 out.write(buf)
                 h.update(buf)
         validate(tmp, kind)
+        verify_archive(tmp, identity, total, h.hexdigest())
         meta = {"identity": identity, "kind": kind, "bytes": total,
                 "sha256": h.hexdigest(), "cached_utc": datetime.now(timezone.utc).isoformat()}
         fd2, name2 = tempfile.mkstemp(dir=ROOT, prefix=".partial-meta-")
         meta_tmp = Path(name2)
         with os.fdopen(fd2, "w", encoding="utf-8") as out:
             json.dump(meta, out, indent=2)
-        if p.exists() or m.exists():
+        guard(0)
+        if p.exists() or m.exists() or p.is_symlink() or m.is_symlink():
             raise RuntimeError("Destination unexpectedly exists; inspect manually")
         os.replace(tmp, p)
         installed = True
@@ -170,29 +200,19 @@ def fetch(url, kind, max_mib):
         return store(ident, kind, response, limit)
 
 def scan(source):
-    stem = source.split(":")[-1]
-    matches = []
-    for archive in sorted(ARCHIVES.glob("*.zip")):
-        with zipfile.ZipFile(archive) as z:
-            for info in z.infolist():
-                member = Path(info.filename)
-                kind = member.suffix.lower().lstrip(".")
-                if not info.is_dir() and member.stem == stem and kind in {"jpg", "jpeg", "jp2", "png", "tif", "tiff"}:
-                    matches.append((archive, info.filename, kind, info.file_size, info.CRC))
-    if len(matches) != 1:
-        raise RuntimeError("Expected exactly one archive member; found " + str(len(matches)) + ": " + repr(matches))
-    archive, member, kind, size, crc = matches[0]
-    ident = {"type": "archive", "archive": archive.name, "member": member, "bytes": size, "crc32": crc}
-    found = hit(ident, kind)
-    if found:
-        return found
-    guard(size)
-    with zipfile.ZipFile(archive) as z, z.open(member) as f:
-        return store(ident, kind, f, size)
+    index = lab_inventory.inventory(ARCHIVES)
+    ident = lab_inventory.resolve(source, index, lab_inventory.placements())
+    result = hit(ident, "jp2")
+    if not result:
+        guard(ident["bytes"])
+        with zipfile.ZipFile(ARCHIVES / ident["archive"]) as z, z.open(ident["member"]) as f:
+            result = store(ident, "jp2", f, ident["bytes"])
+    return dict(result, request=source, scan=ident["source"], member=ident["member"])
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("audit")
     sub.add_parser("status")
     sub.add_parser("check")
     a = sub.add_parser("scan")
@@ -202,7 +222,11 @@ def main():
     a.add_argument("--kind", choices=["jpg", "jp2", "png", "json", "tif"], required=True)
     a.add_argument("--max-mib", type=int, default=32)
     args = p.parse_args()
-    if args.cmd == "check":
+    if args.cmd == "audit":
+        result = lab_inventory.audit(ARCHIVES)
+    elif args.cmd == "check":
+        if (ROOT / ".writer.lock").exists() or any(ROOT.glob(".partial-*")):
+            raise RuntimeError("Cache busy or interrupted write; inspect before resuming")
         guard()
         result = {"ready": True, **status()}
     else:
