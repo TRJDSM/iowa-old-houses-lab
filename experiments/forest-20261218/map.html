@@ -1,0 +1,50 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Des Moines • 1901 field review</title><link rel=stylesheet href=leaflet.css>
+<style>
+body{margin:0;background:#11333b;color:#fff9e3;font:15px system-ui;display:flex;flex-direction:column;height:100vh;height:100dvh}
+header{padding:8px 12px}nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:5px 0}button,select{font:inherit;color:inherit;background:#204b54;padding:5px;border:1px solid #689398;border-radius:4px}button[aria-pressed=true]{background:#f3c670;color:#163239}input{accent-color:#e0ad44;vertical-align:middle}#map{flex:1;background:#a1b3b2}small{color:#ffdd99}#layers label{margin-right:8px}canvas.paper{pointer-events:none;position:absolute}#opacity{width:100px}</style>
+<header><b>Des Moines · 1901</b> &nbsp; <small id=status>Loading local imagery…</small>
+<nav><select id=jump aria-label="Landmark"></select><select id=sheet aria-label="Sheet"></select><button id=solo>Isolate</button><button id=all>All sheets</button>
+<button id=orig>Original</button><button id=trial>Trial</button><label>Ink <input id=opacity type=range min=0 max=100 value=60></label></nav>
+<nav><span id=layers></span><label><input type=checkbox id=lots checked>Parcels</label><label><input type=checkbox id=houses>House pins</label><label><input type=checkbox id=trim checked>Reviewed trim</label></nav></header>
+<div id=map></div><script src=leaflet.js></script><script src=scv.js></script><script>
+const el=id=>document.getElementById(id), M=L.map('map',{zoomAnimation:false,minZoom:15,maxZoom:22}).setView([41.60843,-93.63446],19)
+const points=[['1620 13th',41.608428,-93.634458],['1320 Mondamin',41.608352,-93.635314],['1320 Norton · distinct',41.60654,-93.63535],['Clark / 13th',41.60589,-93.63421],['Clark / 14th',41.60589,-93.63662],['Forest / 13th',41.60408,-93.63421],['Forest / 14th',41.60408,-93.63662],['Harrison / 14th',41.605,-93.63662],['Washington / 13th',41.60896,-93.63422]]
+points.forEach(([name],i)=>el('jump').add(new Option(name,i)))
+el('jump').onchange=()=>M.setView(points[el('jump').selectedIndex].slice(1),19,{animate:false})
+const cv=L.DomUtil.create('canvas','paper',M.createPane('historical'));cv.parentElement.style.zIndex=350
+const ready=(async()=>{
+const data=await (await fetch('data.json')).json(), e=data.extent, P=L.CRS.EPSG3857
+const bounds=[P.unproject(L.point(e.xmin,e.ymin)),P.unproject(L.point(e.xmax,e.ymax))]
+const base=L.imageOverlay('modern.jpg',bounds,{attribution:'Iowa State GIS • Iowa Parcels 2017 • LOC Sanborn'}).addTo(M)
+const pins=L.layerGroup(data.pins.map(([y,x,yr,addr])=>L.circleMarker([y,x],{radius:5,color:'#7e2020',fillColor:'#ffdb68',fillOpacity:1,weight:2}).bindTooltip(document.createTextNode(addr+' · '+yr+(yr===1900?' ?':'')))))
+const lots=L.polyline(data.rings.map(r=>r.map(([x,y])=>[y,x])),{color:'#00ffff',opacity:.79,weight:1.2,interactive:false})
+for(const [id,g] of [['lots',lots],['houses',pins]]){const b=el(id);b.onchange=()=>b.checked?g.addTo(M):M.removeLayer(g);b.onchange()}
+let proposed=true
+const keys=['73','63','69','74','79','80'],box={}
+for(const n of keys){
+ el('sheet').add(new Option('Sheet '+n,n))
+ const label=document.createElement('label'),b=box[n]=document.createElement('input')
+ b.type='checkbox';b.checked=n==='73';b.onchange=draw;label.append(b,n);el('layers').append(label)
+ const i=data.parts[n].img=new Image();i.src=n+'.jpg'
+}
+await Promise.all([base.getElement(),...keys.map(n=>data.parts[n].img)].map(i=>i.decode()))
+function draw(){
+ const r=Math.min(2,devicePixelRatio),s=M.getSize(),mn=M.containerPointToLayerPoint([0,0])
+ cv.width=s.x*r;cv.height=s.y*r;cv.style.width=s.x+'px';cv.style.height=s.y+'px';L.DomUtil.setPosition(cv,mn)
+ const shown=keys.filter(n=>box[n].checked)
+ const layers=shown.map(n=>{let t=data.parts[n];return {...t,c:(proposed&&data.trial[n]||t.c).map(p=>L.latLng(p)),pb:el('trim').checked?t.pb:null}})
+ SCV.prototype._draw.call({_cv:cv,_m:M,_mn:mn,_r:r,_S:layers})
+ el('status').textContent=shown.map(n=>n+(proposed&&data.trial[n]?' trial':' original')).join(' · ')+'  /  No approvals here'
+ for(const id of ['trial','orig'])el(id).setAttribute('aria-pressed',String((id==='trial')===proposed))
+}
+el('orig').onclick=()=>{proposed=false;draw()};el('trial').onclick=()=>{proposed=true;draw()}
+el('trim').onchange=draw;el('opacity').oninput=()=>cv.style.opacity=el('opacity').value/100;el('opacity').oninput()
+el('solo').onclick=()=>{keys.forEach(n=>box[n].checked=n===el('sheet').value);draw()}
+el('all').onclick=()=>{keys.forEach(n=>box[n].checked=true);draw()}
+el('sheet').onchange=()=>{let n=el('sheet').value;el('solo').click();M.fitBounds(data.parts[n].c)}
+M.on('moveend resize',draw);M.invalidateSize();draw();L.control.scale().addTo(M)
+return {data,base,pins,lots,box}
+})()
+ready.catch(e=>el('status').textContent=String(e))
+</script></html>
