@@ -1,0 +1,86 @@
+{
+  "key": "g02629190101:02629_01_1901-0067:",
+  "status": "candidate_pending_review",
+  "anchorBefore": [
+    [
+      41.6027971,
+      -93.6283598
+    ],
+    [
+      41.6027812,
+      -93.6243139
+    ],
+    [
+      41.5993775,
+      -93.6283426
+    ]
+  ],
+  "anchorAfter": [
+    [
+      41.60280172345273,
+      -93.62832717030295
+    ],
+    [
+      41.602801859025426,
+      -93.6243464894256
+    ],
+    [
+      41.599261619503274,
+      -93.62828638710776
+    ]
+  ],
+  "priorEntry": {
+    "key": "g02629190101:02629_01_1901-0067:",
+    "sheet": 67,
+    "part": null,
+    "status": "deferred",
+    "originalAnchors": [
+      [
+        41.6027971,
+        -93.6283598
+      ],
+      [
+        41.6027812,
+        -93.6243139
+      ],
+      [
+        41.5993775,
+        -93.6283426
+      ]
+    ],
+    "currentAnchors": [
+      [
+        41.6027971,
+        -93.6283598
+      ],
+      [
+        41.6027812,
+        -93.6243139
+      ],
+      [
+        41.5993775,
+        -93.6283426
+      ]
+    ],
+    "report": "data/controls/north-screen-01.json",
+    "note": "Indiana and North imply different corrections from those south of University. Verify the 8th and 6th rights-of-way and displaced northern join of 49."
+  },
+  "model": "axis",
+  "note": "Check North and Indiana across 8th, deterioration at 5th and Indiana and residual at 49.",
+  "evidence": "https://github.com/TRJDSM/iowa-old-houses-lab/blob/5381a614651a86fc9c33fe9eb15c832853b8e22d/docs/runs/20261219T0244Z-university/PROGRESS.md",
+  "checkFeet": "Reserved parcel discrepancies in plan order, one registration family. No absolute accuracy guarantee.",
+  "original": [
+    1.65,
+    13.92,
+    20.08,
+    9.94,
+    39.67
+  ],
+  "trial": [
+    5.71,
+    3.79,
+    3.02,
+    1.41,
+    3.67
+  ]
+}
