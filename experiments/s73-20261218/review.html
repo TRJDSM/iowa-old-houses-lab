@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sheet 73 · Des Moines 1901</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:18px;max-width:1120px;background:#102932;color:#faf6e6;font:16px/1.45 system-ui}h1{font:36px Georgia;margin:4px 0}
+small,a{color:#ffcd7d}nav,section{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;align-items:center}button,select{font:inherit;color:inherit;background:#224651;border:1px solid #66828b;padding:8px;border-radius:5px}
+input{flex:1;min-width:100px;accent-color:#ffcd7d}canvas{display:block;max-width:100%;margin:auto}figure{margin:0;background:#081f25;position:relative}p{margin:8px 0}#note{color:#ffdb9c}a{margin-right:14px}
+</style>
+<small>DES MOINES &nbsp; / &nbsp; 1901 &nbsp; / &nbsp; EXPERIMENTAL · DEFERRED</small>
+<h1>Sheet 73</h1>
+<p>Drag the divider to compare the same ground. Teal lines show 2017 parcels. The trial remains unapproved.</p>
+<nav><select aria-label="Location" id="site"></select><select aria-label="Left image" id="left"></select><select aria-label="Right image" id="right"></select></nav>
+<section><button id="onlyL">Left only</button><input id="split" aria-label="Divider" type="range" value="50"><button id="onlyR">Right only</button><button id="half">Split</button></section>
+<p id="note"></p>
+<figure><canvas id="map" aria-label="North-up image comparison"></canvas></figure>
+<p id="caption"></p>
+<p><a id="full">Full comparison</a><a href="support.jpg">Residuals</a><a href="edges.jpg">Forest and Washington</a><a href="safari.jpg">Safari seams</a><a href="README.md">Findings</a></p>
+<small>Library of Congress · Sanborn Maps Collection / Iowa State University GIS Support & Research Facility / Iowa Parcels 2017</small>
+<script>
+const $=id=>document.getElementById(id), c=$('map'), ctx=c.getContext('2d'), site=$('site'), l=$('left'),r=$('right'), bar=$('split')
+const sites=[
+ ['Entire sheet','overview',885,990,0,[],'Follow the west frontage. A shift of one lot can leave repeated lines looking aligned.'],
+ ['College to Norton','college',810,516,0,['1950s','2023–25'],'Compare the alley and the 13th Street frontage. A roof alone cannot establish survival.'],
+ ['Norton to Clark','south',810,486,0,['1930s','2023–25'],'Look for the small western building, the broken alley and three houses facing 13th.'],
+ ['Clark at 14th','clark',535,412,0,['Fixed 63'],'The south mouth stays about 26 feet east. Compare against fixed Sheet 63.'],
+ ['Clark at 13th','clark',535,412,1,['Fixed 63'],'The property corner improves. Pipe and hydrant symbols still diverge.']]
+sites.forEach((s,i)=>site.add(new Option(s[0],i)))
+let im,frames
+function load(){
+ const [name,file,w,h,row,extra,note]=sites[site.selectedIndex]
+ const names=['Original 73','Trial 73',...extra]
+ for(const e of [l,r]){e.replaceChildren();names.forEach((n,i)=>e.add(new Option(n,i)))}
+ r.selectedIndex=1;bar.value=50
+ c.width=w;c.height=h
+ const box=(x,y)=>[20+(w+12)*x,116+(h+49)*y,w,h]
+ frames=[box(0,row),box(1,row),...(file==='clark'?[box(2,row)]:[box(0,1),box(1,1)])]
+ $('note').textContent=note;$('full').href=file+'.jpg'
+ im=new Image();im.onload=paint;im.onerror=()=>{$('note').textContent='Open this page beside the experiment JPEGs.'};im.src=file+'.jpg'
+}
+function paint(){
+ if(!im.complete||!im.naturalWidth)return
+ const x=Math.round(c.width*bar.value/100)
+ function draw(e){ctx.drawImage(im,...frames[e.selectedIndex],0,0,c.width,c.height)}
+ draw(r);ctx.save();ctx.beginPath();ctx.rect(0,0,x,c.height);ctx.clip();draw(l);ctx.restore()
+ if(x&&x<c.width){ctx.fillStyle='#102932';ctx.fillRect(x-2,0,4,c.height);ctx.fillStyle='#ffcd7d';ctx.fillRect(x-1,0,2,c.height)}
+ $('caption').textContent=l.selectedOptions[0].text+'  |  '+r.selectedOptions[0].text+'   ·   North up   ·   '+(site.selectedIndex>2?'50':'100')+' ft scale in original panel'
+}
+site.onchange=load;l.onchange=r.onchange=bar.oninput=paint
+for(const [id,v] of [['onlyL',100],['onlyR',0],['half',50]])$(id).onclick=()=>{bar.value=v;paint()}
+function drag(e){let b=c.getBoundingClientRect();bar.value=(e.clientX-b.left)*100/b.width;paint()}
+c.style.touchAction='pan-y';c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);drag(e)};c.onpointermove=e=>{if(c.hasPointerCapture(e.pointerId))drag(e)}
+load()
+</script></html>
