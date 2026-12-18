@@ -1,0 +1,78 @@
+{
+  "key": "g02629190101:02629_01_1901-0073:",
+  "status": "candidate_pending_review",
+  "anchorBefore": [
+    [
+      41.6090399,
+      -93.6381415
+    ],
+    [
+      41.6090067,
+      -93.6341226
+    ],
+    [
+      41.6055956,
+      -93.6381701
+    ]
+  ],
+  "anchorAfter": [
+    [
+      41.609077083580665,
+      -93.63797458230466
+    ],
+    [
+      41.60905006707345,
+      -93.63393317083131
+    ],
+    [
+      41.60553379075321,
+      -93.63799453225143
+    ]
+  ],
+  "previousTrackerEntry": {
+    "key": "g02629190101:02629_01_1901-0073:",
+    "sheet": 73,
+    "part": null,
+    "status": "deferred",
+    "originalAnchors": [
+      [
+        41.6090399,
+        -93.6381415
+      ],
+      [
+        41.6090067,
+        -93.6341226
+      ],
+      [
+        41.6055956,
+        -93.6381701
+      ]
+    ],
+    "currentAnchors": [
+      [
+        41.6090399,
+        -93.6381415
+      ],
+      [
+        41.6090067,
+        -93.6341226
+      ],
+      [
+        41.6055956,
+        -93.6381701
+      ]
+    ],
+    "report": "data/controls/north-screen-01.json",
+    "note": "Strong eastward correction on retained frontages, but both Clark and 14th joins with 63 get worse. Resolve the south edge, lot sequence west of 14th and north-south scale before moving."
+  },
+  "review": "Review 1620 13th, unresolved 1318 May versus 1320 Mondamin, and the double street mouth at Clark and 14th.",
+  "evidence": [
+    "https://github.com/TRJDSM/iowa-old-houses-lab/tree/4cea4a7e64ec0de48437817171498908510e5dd9/experiments/forest-20261218/",
+    "https://github.com/TRJDSM/iowa-old-houses-lab/tree/4cea4a7e64ec0de48437817171498908510e5dd9/experiments/s73-20261218/"
+  ],
+  "sourceFile": "s73-20261218/choice.json",
+  "checkCount": 7,
+  "originalRmsFeet": 50.47,
+  "candidateRmsFeet": 2.01,
+  "scope": "Agreement with the 2017 parcel fabric on reserved alley checks. Absolute accuracy unresolved. No human approval."
+}

@@ -29,3 +29,14 @@ Use node scripts/check-1901.cjs to verify the frozen baseline, current viewer, t
 
 ## Closeout and rollback
 Record actual counts by status and distinguish visual screening, measured tests, published candidates and human approval. Provide exact commit hashes, remote vs local paths, confidence, before/after metrics, unresolved joins, source blockers, disk status and tested innovations. Never claim unobserved browser or numerical verification. Preserve enough evidence and code for a different model to reproduce or improve the work after a reset. Roll back individual experimental anchors and whitelist entries to their prior recorded state; never roll back approved anchors or overwrite unrelated work.
+
+
+## Standard owner review and publication
+
+With explicit publication authority, use the existing [1901 Revised Only map](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Local experiments support diagnosis. Owners should never need a terminal or a separate viewer to review a published candidate.
+
+1. Start from live lab main in a clean checkout. Confirm the Pages source by checking the successful deployment and served review.html. Reconcile the research branch against live main before using it for later studies. Never merge unrelated research into the published site.
+2. For each unlocked placement verify the full source and part, baseline and current tracker. Copy preserved anchors at full precision into SHEETS and currentAnchors. Write an individual report with anchorBefore, anchorAfter, prior tracker state, evidence commit and known limitations. Set candidate_pending_review. Only explicit human approval permits a later approval or lock change.
+3. REVIEWED1901 includes exactly approved and pending entries. In window.SHEETS_ map pending keys to their originalAnchors in key order for the Full Map comparison. Keep the count and sheet list in the layer note synchronized. Update reviewBlob after saving the HTML. Keep the baseline, masks, other placements, production and pin sync untouched.
+4. Run node scripts/check-1901.cjs and the historical integrity check. Inspect the complete changed path list and candidate anchors. Publish only the authorized files by non-forced fast-forward. Verify remote hashes, Pages completion and the served HTML. Test sheet search in Revised Only, image loading, transparency and Full Map rollback. Report any test limits and direct the owner to search by sheet number.
+5. On authorized withdrawal restore the prior tracker entry and geometry from its report. Rebuild membership, rollback map, note and hash. Preserve the evidence and repeat all publication checks.
