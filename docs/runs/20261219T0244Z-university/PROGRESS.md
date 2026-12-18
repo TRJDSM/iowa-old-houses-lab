@@ -1,0 +1,2 @@
+# University cluster · 2026-12-19 UTC
+Lab main 3366af5 records Tyler Johnston's two approvals against cabcf23. Research starts from 4cea4a7 with published geometry and approval checks reconciled. The former trial reports remain evidence. Use current tracker and approval lock for status. Investigate 66, 64n, 67 and 65c with adjacent parts fixed. All first-run and Forest observations are exposed. No new fits yet at this checkpoint.

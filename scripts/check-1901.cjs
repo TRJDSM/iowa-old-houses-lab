@@ -12,7 +12,21 @@ assert.equal(hash('data/baseline-1901.json'),'e3ab3f1b4d10001ce6d1b51fd3c7ef442d
 assert.equal(tracker.baselineCommit,base.source.commit);
 assert.equal(tracker.reviewBlob,hash('review.html'));
 const strip = h => h.trimEnd().replace(/const SHEETS=.*?;/,'').replace(/const REVIEWED1901=.*?;/,'');
-assert.equal(strip(html),strip(original));
+// Keep the reviewed Full Map comparison for 63/73 as well as pending sheets.
+const comparison = e=>e.status==='candidate_pending_review'||[63,73].includes(e.sheet);
+const rollback = Object.fromEntries(tracker.entries.filter(comparison)
+  .sort((a,b)=>a.key.localeCompare(b.key)).map(e=>[e.key,e.originalAnchors]));
+const full = 'window.SHEETS_=SHEETS.map(s=>{const a='+JSON.stringify(rollback)+'[s.id+":"+(s.part||"")];return a?{...s,a}:s});const san=new SCV(window.SHEETS_.filter';
+const legacy = 'window.SHEETS_=SHEETS;const san=new SCV(SHEETS.filter';
+const priorNote = "Approved: 11, 19, 20, 21, 22, 24, 26a and 27. Sheet 28 is a new candidate awaiting visual review. Unchanged 1901 sheets are hidden.";
+const names = tracker.entries.filter(e=>e.status==='candidate_pending_review')
+  .sort((a,b)=>a.sheet-b.sheet).map(e=>String(e.sheet)+(e.part||''));
+const currentNote = tracker.approvedCount+' approved placements.'+(names.length
+  ? ' '+(names.length===1?'Sheet ':'Sheets ')+new Intl.ListFormat('en').format(names)
+    +(names.length===1?' awaits human review. Choose 1901 Full Map to compare its original.':' await human review. Choose 1901 Full Map to compare their originals.')
+  : ' No pending candidates.');
+assert.ok(html.includes(full) && html.includes(currentNote));
+assert.equal(strip(html),strip(original).replace(legacy,full).replace(priorNote,currentNote));
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).filter(s=>s.trim());
 assert.ok(scripts.length);
 scripts.forEach((s,i)=>new vm.Script(s,{filename:'inline-'+i}));
@@ -29,11 +43,23 @@ for (const k of frozen) {
   assert.ok(locked.has(k));
   assert.deepEqual(locked.get(k).anchors,lockedViewer.find(s=>key(s)===k).a);
 }
+const december = array(git('cat-file','blob','952c55598a8da8a65648a5f50794c354b1674d05'));
+for (const n of ['0063','0073']) {
+  const k='g02629190101:02629_01_1901-'+n+':';
+  const approved=locked.get(k);
+  assert.ok(approved);
+  assert.deepEqual(approved.anchors,december.find(s=>key(s)===k).a);
+  assert.deepEqual(JSON.parse(read(approved.report)).anchorAfter,approved.anchors);
+  assert.ok(fs.existsSync(approved.approvalRecord));
+}
 assert.equal(sheets.length,260);
 assert.equal(base.sheets.length,260);
 assert.equal(tracker.entries.length,260);
 assert.equal(new Set(sheets.map(key)).size,260);
 assert.equal(new Set(sheets.map(s=>s.id)).size,184);
+const fullSheets=vm.runInNewContext(html.match(/window\.SHEETS_=(.*?);const san=new SCV/)[1],{SHEETS:sheets},{timeout:1000});
+assert.deepEqual(JSON.parse(JSON.stringify(fullSheets)),sheets.map((s,i)=>
+  comparison(tracker.entries[i])?{...s,a:base.sheets[i].a}:s));
 const counts={}, expected=[];
 sheets.forEach((s,i)=>{
   const e=tracker.entries[i], b=base.sheets[i];

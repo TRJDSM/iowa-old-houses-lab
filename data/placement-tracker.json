@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "7bf06210e198b0c6c93ca94ddfa660a86dc10e0c",
-  "approvedCount": 10,
+  "reviewBlob": "6c7b80b5bf4beaa1ed48c9ea2bfc6db1274bc6b6",
+  "approvedCount": 12,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -3788,7 +3788,7 @@
       "key": "g02629190101:02629_01_1901-0063:",
       "sheet": 63,
       "part": null,
-      "status": "deferred",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6059915,
@@ -3805,20 +3805,20 @@
       ],
       "currentAnchors": [
         [
-          41.6059915,
-          -93.6341687
+          41.6060036359979,
+          -93.63416316190491
         ],
         [
-          41.603046,
-          -93.6341432
+          41.60298615960312,
+          -93.63414654329776
         ],
         [
-          41.605973,
-          -93.6390616
+          41.60599387029575,
+          -93.63905902167073
         ]
       ],
-      "report": "data/controls/north-screen-01.json",
-      "note": "Clark and Harrison are close but Forest residuals are larger. Check historic widths at Forest and the 14th join with 73."
+      "report": "data/controls/sheet63-pending-20261218.json",
+      "note": "Tyler Johnston approved the reviewed geometry at cabcf23. See docs/sheets63-73-review.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0022:",
@@ -5228,7 +5228,7 @@
       "key": "g02629190101:02629_01_1901-0073:",
       "sheet": 73,
       "part": null,
-      "status": "deferred",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6090399,
@@ -5245,20 +5245,20 @@
       ],
       "currentAnchors": [
         [
-          41.6090399,
-          -93.6381415
+          41.609077083580665,
+          -93.63797458230466
         ],
         [
-          41.6090067,
-          -93.6341226
+          41.60905006707345,
+          -93.63393317083131
         ],
         [
-          41.6055956,
-          -93.6381701
+          41.60553379075321,
+          -93.63799453225143
         ]
       ],
-      "report": "data/controls/north-screen-01.json",
-      "note": "Strong eastward correction on retained frontages, but both Clark and 14th joins with 63 get worse. Resolve the south edge, lot sequence west of 14th and north-south scale before moving."
+      "report": "data/controls/sheet73-pending-20261218.json",
+      "note": "Tyler Johnston approved the reviewed geometry at cabcf23. See docs/sheets63-73-review.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0174:",
