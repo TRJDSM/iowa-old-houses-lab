@@ -9,3 +9,5 @@ Aim for historically defensible property-scale alignment and complete building c
 5. On interruption follow the run policy's resume procedure. Report local-only work and unverified steps. Never put private data, raw imagery or credentials in Git.
 
 For a short historical briefing, run `python scripts/first-run-summary.py` in the lab environment. Pass one or two exact keys, e.g. `g02629190101:02629_01_1901-0073:`, to get report paths, source URLs, dimensions, available hashes and conflicts. Compare with the current tracker entry by key. Read only the relevant observations, latest run decisions and method sections. Check [validation groups](docs/METHOD.md#freeze-the-validation-groups) before fitting and [visibility](docs/METHOD.md#visibility-and-bounded-browser-verification) before claiming continuity.
+
+Before claiming property accuracy or complete coverage, consult [the verification assessment](docs/RELIABILITY.md) for shared reference bias, boundary support and known clipping losses.
