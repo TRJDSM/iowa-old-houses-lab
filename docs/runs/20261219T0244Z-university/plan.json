@@ -1,0 +1,15 @@
+{
+ "protocol":"Source SHA and extents in sources.json at 8394eb2. Manual working pixel line picks (about 2 px reading uncertainty plus drafting). OID and zero-based ring vertex in Iowa 2017. All same cadastral lineage. Approximate prior screens and reference plots seen. New check residuals withheld from fitting and selection, not blind or independent registration. No model changes after reveal.",
+ "columns":["group","x","y","parcel","vertex"],
+ "67":{
+ "fit":[["IndianaW",147,687,1733324,2],["IndianaW",761,688,1733323,1],["IndianaE",872,508,1734987,3],["IndianaE",1477,401,1733435,1],["North",145,1565,1733346,2],["North",761,1568,1729711,1],["North",872,1569,1733236,2],["North",1479,1571,1733167,1]],
+ "check":[["5thIndiana",2203,515,1733421,4],["5thFrontage",2205,1354,1733198,1],["5thUniversity",2207,1846,1810042,2],["8thUpper",147,250,1735123,2],["8thSouth",147,2618,1763635,12]],
+ "caution":"South end possibly reconfigured. Test as adverse alternative. Upper parcel line pick test lot sequence. 49 line seams exploratory. Only compare fit models by held street. Block publication for unsupported ends or material local deterioration."},
+ "65c":{
+ "fit":[["University",179,2000,1729469,3],["University",457,2001,1729468,3]],
+ "check":[["south",180,2654,1729390,3],["south",458,2654,1729390,2],["lot",179,2132,1729403,5],["lot",180,2393,1758179,2]],
+ "caution":"Translation only. Require separate seam improvement and support for a full single-block adjustment. One registration family."},
+ "64n":{"check":[["Carpenter14W",1554,810,1733496,0],["Carpenter14E",1658,810,1735182,2],["Gordon",2287,811,1754182,3],["14lot",1658,168,1735329,2],["14lot",1658,428,1735170,1]]},
+ "66":{"check":[["Indiana8NW",2234,692,1733328,2],["Indiana8SW",2233,801,1733221,-5],["10south",796,2587,1729451,2]]},
+ "decision":"Screen 64n and 66 at original only. 67 compare group-weighted original translation rigid similarity axis. Prefer least flexibility that transfers across streets. Require distributed external improvement without adverse local or seam tradeoffs. 65c compare baseline to top translation only."
+}
