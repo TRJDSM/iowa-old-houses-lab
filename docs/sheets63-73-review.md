@@ -1,0 +1,3 @@
+# Sheets 63 and 73 · human approval
+
+Tyler Johnston explicitly confirmed personal visual review and approval of both published placements in the third geographic wave instruction. Recorded 2026-12-19 UTC against lab main cabcf23ccf19ceb94842c54a974bc6e514aee4a4, review blob 952c55598a8da8a65648a5f50794c354b1674d05. Both anchors are locked exactly as shown. The [63](../data/controls/sheet63-pending-20261218.json) and [73](../data/controls/sheet73-pending-20261218.json) reports preserve the submission state and rollback geometry. Full Map keeps the same original comparison. Revised Only shows the reviewed placements. Visual approval leaves the documented geographic uncertainties intact. The historical first-run verification still checks its own ten approvals.

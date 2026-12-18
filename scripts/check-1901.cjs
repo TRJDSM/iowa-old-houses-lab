@@ -12,8 +12,9 @@ assert.equal(hash('data/baseline-1901.json'),'e3ab3f1b4d10001ce6d1b51fd3c7ef442d
 assert.equal(tracker.baselineCommit,base.source.commit);
 assert.equal(tracker.reviewBlob,hash('review.html'));
 const strip = h => h.trimEnd().replace(/const SHEETS=.*?;/,'').replace(/const REVIEWED1901=.*?;/,'');
-// The Full Map keeps pre-review coordinates for every pending placement.
-const rollback = Object.fromEntries(tracker.entries.filter(e=>e.status==='candidate_pending_review')
+// Keep the reviewed Full Map comparison for 63/73 as well as pending sheets.
+const comparison = e=>e.status==='candidate_pending_review'||[63,73].includes(e.sheet);
+const rollback = Object.fromEntries(tracker.entries.filter(comparison)
   .sort((a,b)=>a.key.localeCompare(b.key)).map(e=>[e.key,e.originalAnchors]));
 const full = 'window.SHEETS_=SHEETS.map(s=>{const a='+JSON.stringify(rollback)+'[s.id+":"+(s.part||"")];return a?{...s,a}:s});const san=new SCV(window.SHEETS_.filter';
 const legacy = 'window.SHEETS_=SHEETS;const san=new SCV(SHEETS.filter';
@@ -42,6 +43,15 @@ for (const k of frozen) {
   assert.ok(locked.has(k));
   assert.deepEqual(locked.get(k).anchors,lockedViewer.find(s=>key(s)===k).a);
 }
+const december = array(git('cat-file','blob','952c55598a8da8a65648a5f50794c354b1674d05'));
+for (const n of ['0063','0073']) {
+  const k='g02629190101:02629_01_1901-'+n+':';
+  const approved=locked.get(k);
+  assert.ok(approved);
+  assert.deepEqual(approved.anchors,december.find(s=>key(s)===k).a);
+  assert.deepEqual(JSON.parse(read(approved.report)).anchorAfter,approved.anchors);
+  assert.ok(fs.existsSync(approved.approvalRecord));
+}
 assert.equal(sheets.length,260);
 assert.equal(base.sheets.length,260);
 assert.equal(tracker.entries.length,260);
@@ -49,7 +59,7 @@ assert.equal(new Set(sheets.map(key)).size,260);
 assert.equal(new Set(sheets.map(s=>s.id)).size,184);
 const fullSheets=vm.runInNewContext(html.match(/window\.SHEETS_=(.*?);const san=new SCV/)[1],{SHEETS:sheets},{timeout:1000});
 assert.deepEqual(JSON.parse(JSON.stringify(fullSheets)),sheets.map((s,i)=>
-  tracker.entries[i].status==='candidate_pending_review'?{...s,a:base.sheets[i].a}:s));
+  comparison(tracker.entries[i])?{...s,a:base.sheets[i].a}:s));
 const counts={}, expected=[];
 sheets.forEach((s,i)=>{
   const e=tracker.entries[i], b=base.sheets[i];

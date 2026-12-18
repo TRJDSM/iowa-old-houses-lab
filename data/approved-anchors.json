@@ -191,6 +191,44 @@
       ],
       "report": "data/controls/sheet49-translation-01.json",
       "approvalRecord": "docs/sheet49-review.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0063:",
+      "anchors": [
+        [
+          41.6060036359979,
+          -93.63416316190491
+        ],
+        [
+          41.60298615960312,
+          -93.63414654329776
+        ],
+        [
+          41.60599387029575,
+          -93.63905902167073
+        ]
+      ],
+      "report": "data/controls/sheet63-pending-20261218.json",
+      "approvalRecord": "docs/sheets63-73-review.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0073:",
+      "anchors": [
+        [
+          41.609077083580665,
+          -93.63797458230466
+        ],
+        [
+          41.60905006707345,
+          -93.63393317083131
+        ],
+        [
+          41.60553379075321,
+          -93.63799453225143
+        ]
+      ],
+      "report": "data/controls/sheet73-pending-20261218.json",
+      "approvalRecord": "docs/sheets63-73-review.md"
     }
   ]
 }
