@@ -71,13 +71,20 @@ def measure(region, mask, dimensions):
     }
 
 
-def saved_controls(read, history, key, sheets, revised_mask=None):
+def control_entry(read, history, key):
     acquisition = history.get(key)
     if acquisition is None:
-        return None
+        return None, None
     path = acquisition["report"]
     report = read(path)
     entry, = (e for e in report.get("entries", [report]) if e["key"] == key)
+    return path, entry
+
+
+def saved_controls(read, history, key, sheets, revised_mask=None):
+    path, entry = control_entry(read, history, key)
+    if entry is None:
+        return None
     own = footprint(sheets[key].get("k"))
     revised = footprint(revised_mask) if revised_mask is not None else None
     picks = [(row["feature"], row["uv"], None) for row in entry.get("observations", [])]
@@ -108,19 +115,24 @@ def saved_controls(read, history, key, sheets, revised_mask=None):
             "neighbor_tie_counts": neighbors}
 
 
-def diagnose(read, history_path, entry):
-    key = entry["key"]
-    source = key.rsplit(":", 1)[0]
-    sheets = {s["id"] + ":" + s.get("part", ""): s for s in read("data/baseline-1901.json")["sheets"]}
-    sheet = sheets[key]
+def load_inputs(read, history_path):
+    sheets = {s["id"] + ":" + s.get("part", ""): s
+              for s in read("data/baseline-1901.json")["sheets"]}
     archive_dir = Path(os.environ.get("OIH_ARCHIVE_DIR", "~/oih-data/archives")).expanduser()
     try:
         inventory = lab_inventory.inventory(archive_dir) if any(archive_dir.glob("*.zip")) else {}
     except (BadZipFile, KeyError) as exc:
         raise ValueError(f"Invalid archive inventory: {exc}") from exc
+    return sheets, read(history_path)["byKey"], inventory
+
+
+def diagnose(read, inputs, entry):
+    sheets, history, inventory = inputs
+    key = entry["key"]
+    source = key.rsplit(":", 1)[0]
+    sheet = sheets[key]
     scan = inventory.get(source)
     size = [scan["width"], scan["height"]] if scan else None
-    history = read(history_path)["byKey"]
     acquisition = history.get(key, {})
     result = {
         "key": key,

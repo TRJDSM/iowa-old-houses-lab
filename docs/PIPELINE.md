@@ -59,3 +59,38 @@ complementary trial appears separately as unapplied evidence. The command
 reports PBX overrides where encoded and links to relevant saved Safari
 evidence. Ordinary first-load PBX trim, current rendered visibility, and
 building coverage remain unknown.
+
+## Collection screening
+
+Omit `--key` for the whole collection. For a subset, repeat `--key` with an
+exact placement key, including the final colon for unsplit sheets. Screening
+reads each required JSON file and the archive inventory once. It runs the
+viewer validator once, then screens the selected placements sequentially.
+The command reads metadata and saved controls. It opens no image payloads.
+
+```sh
+cd ~/iowa-old-houses-lab
+REPORT="$HOME/oih-results/screen-$(date -u +%Y%m%dT%H%M%SZ)-$$.json"
+~/oih-env/bin/python -B scripts/pipeline.py screen --output "$REPORT"
+~/oih-env/bin/python -B -c 'import json,sys; r=json.load(open(sys.argv[1])); print(r["revision"]); print(json.dumps(r["summary"],indent=2))' "$REPORT"
+~/oih-env/bin/python -B -c 'import hashlib,json,pathlib,sys; r=json.load(open(sys.argv[1])); assert r["ok"] and r["scope"]=="collection" and len({p["key"] for p in r["placements"]})==len(r["placements"])==260; assert all(hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()==h for p,h in r["input_sha256"].items()); print("260 records; working-tree file hashes verified")' "$REPORT"
+```
+
+The report is compact JSON. The terminal prints totals only. Append `--json`
+to emit the aggregate summary as JSON. The report records the input revision,
+SHA-256 digests of the actual local inputs and a digest of the parsed archive
+inventory metadata. The latter covers metadata and never hashes JP2 payloads.
+The verification command above checks the report count and all recorded file
+hashes against the current checkout.
+
+A completed report with per-placement failures is still saved and the command
+exits 1. A prerequisite or output failure exits 1 before publication. Press
+Ctrl-C to interrupt and rerun the same command if the report was never
+published. The metadata-only run restarts from the beginning. A completed
+report is published atomically and preserved, so choose a new path for a retry.
+
+Repeated points are counted by exact placement key and saved UV. Seam records
+with identical endpoints in opposite directions share one identity. Counts of
+distinct records do not establish evidence independence. Clipping proportions
+and excluded picks are screening findings. Rendered visibility, geographic
+error and building coverage require separate evidence.

@@ -150,6 +150,20 @@ def print_clipping(result):
 
 
 def print_report(command, result):
+    if command == "screen":
+        print(f"{result['processed']}/{result['requested']} placements screened, "
+              f"{result['failures']} failures")
+        print("Tracker status | " + ", ".join(
+            f"{status} {count}" for status, count in result["status_counts"].items()))
+        for title, field in (("Missing evidence", "missing_evidence"), ("Findings", "findings")):
+            values = ", ".join(f"{name.replace('_', ' ')} {count}"
+                               for name, count in result[field].items() if count)
+            print(f"{title} | {values or 'none recorded'}")
+        print(f"Repeated exact records | point uses {result['exact_point_uses_beyond_first']}, "
+              f"seam records {result['exact_seam_records_beyond_first']}")
+        print("Rendered visibility and building coverage unknown for all selected placements")
+        print(f"Report {result['report']}")
+        return
     if command == "audit":
         for name, check in result["checks"].items():
             print(f"{name} {'passed' if check['ok'] else 'failed'}")
@@ -195,28 +209,38 @@ def print_report(command, result):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("audit", "status", "inspect", "clip"):
+    for name in ("audit", "status", "inspect", "clip", "screen"):
         command = commands.add_parser(name)
         command.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
         if name in ("inspect", "clip"):
             command.add_argument("source_id", help="Exact source ID")
             command.add_argument("part", help="Exact part, or '' for an unsplit scan")
+        if name == "screen":
+            command.add_argument("--output", required=True, type=Path, help="New JSON path outside the lab")
+            command.add_argument("--key", action="append", help="Exact placement key for subset runs")
     args = parser.parse_args()
     try:
         if args.command == "audit":
             result = audit()
+        elif args.command == "screen":
+            from lab_screen import screen
+
+            result = screen(ROOT, run, HISTORY, args.output, args.key)
         else:
             tracker = read_json("data/placement-tracker.json")
             if args.command == "clip":
-                from lab_clipping import diagnose
+                from lab_clipping import diagnose, load_inputs
 
                 entry = placement(tracker, args.source_id, args.part)
                 run("node", "scripts/check-1901.cjs")
-                result = diagnose(read_json, HISTORY, entry)
+                result = diagnose(read_json, load_inputs(read_json, HISTORY), entry)
             elif args.command == "status":
                 result = status(tracker)
             else:
                 result = inspect(tracker, args.source_id, args.part)
+    except KeyboardInterrupt:
+        print("Interrupted", file=sys.stderr)
+        return 130
     except (OSError, ValueError, subprocess.CalledProcessError) as exc:
         detail = exc.stderr.strip().splitlines()[-1:] if isinstance(
             exc, subprocess.CalledProcessError,
