@@ -101,12 +101,12 @@ def raster_point(value, frame):
     return xy
 
 
-def score_group(rows, shift):
+def score_residuals(rows, residual_after):
     measurements = []
     for row in rows:
         origin, target = row["source"], row["target"]
         before = signed_residual(origin, target)
-        after = signed_residual(shift, before)
+        after = residual_after(origin, target, before)
         before_error = euclidean_error(before)
         after_error = euclidean_error(after)
         measurements.append({
@@ -126,8 +126,12 @@ def score_group(rows, shift):
     }
 
 
-def analyze_translation(dataset):
-    """Validate the pipeline dataset, fit only the fit split and score both."""
+def score_group(rows, shift):
+    """Score a translation while keeping baseline and after residuals separate."""
+    return score_residuals(rows, lambda source, target, before: signed_residual(shift, before))
+
+
+def validate_dataset(dataset, roles=("fit", "evaluation")):
     if not isinstance(dataset, dict):
         raise ValueError("Expected a point-pair dataset object")
     source_frame = dataset.get("source_frame")
@@ -139,7 +143,7 @@ def analyze_translation(dataset):
 
     ids, pairs = set(), set()
     partitions = {}
-    for role in ("fit", "evaluation"):
+    for role in roles:
         rows = dataset.get(role)
         if not isinstance(rows, list) or not rows:
             raise ValueError(f"At least one {role} observation is required")
@@ -149,7 +153,7 @@ def analyze_translation(dataset):
                 raise ValueError(f"Expected a {role} observation object")
             label = row.get("id")
             if not isinstance(label, str) or not label.strip() or label in ids:
-                raise ValueError("Observation IDs must be nonempty and unique across both splits")
+                raise ValueError("Observation IDs must be nonempty and unique across all splits")
             cleaned = {"id": label}
             if "group" in row:
                 if not isinstance(row["group"], str) or not row["group"].strip():
@@ -166,6 +170,12 @@ def analyze_translation(dataset):
             pairs.add(pair)
             partitions[role].append(cleaned)
 
+    return source_frame, partitions
+
+
+def analyze_translation(dataset):
+    """Validate the pipeline dataset, fit only the fit split and score both."""
+    source_frame, partitions = validate_dataset(dataset)
     shift = median_translation((row["source"], row["target"]) for row in partitions["fit"])
     fit = score_group(partitions["fit"], shift)
     evaluation = score_group(partitions["evaluation"], shift)

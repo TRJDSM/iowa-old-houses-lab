@@ -1,10 +1,11 @@
-"""Adapt the preserved Sheet 27 observations to the translation engine."""
+"""Adapt preserved observations for the Sheet 27 and 28 numerical replays."""
 
 from math import isclose
 
 from lab_alignment import analyze_translation, point
 
 SHEET27 = "data/controls/sheet27-corner-test-02.json"
+SHEET28 = "data/controls/sheet28-rigid-test-02.json"
 
 
 def replay_sheet27(record):
@@ -50,6 +51,86 @@ def replay_sheet27(record):
             "calculated": calculated, "archived": archived, "matches": matches,
         }
         report["ok"] &= matches
+    return report
+
+
+def replay_sheet28(record):
+    from math import sqrt
+
+    from lab_model_comparison import compare_alignment
+
+    if (not isinstance(record, dict)
+            or record.get("reference") != "oih-sheet28-study.json, 2400x2042 EPSG:3857 reference frame, 2017 parcels"
+            or record.get("pointColumns") != [
+                "feature", "historic_reference_px_approx", "modern_reference_px_approx", "partition"]
+            or not isinstance(record.get("points"), list)):
+        raise ValueError("Unrecognized Sheet 28 observations or reference frame")
+    frame = {
+        "id": "oih-sheet28-study.json / 2400 x 2042 reference raster",
+        "kind": "raster", "unit": "px", "axes": ["right", "down"],
+        "size": [2400, 2042], "convention": "shared-raster-pick",
+    }
+    roles = {"fit": "fit", "check": "evaluation"}
+    dataset = {"source_frame": frame, "target_frame": frame, "fit": [], "evaluation": []}
+    # The predecessor candidate record identifies these four as one block and parcel.
+    east_block = {"7th/Park SE", "6th/Park SW", "7th/Chestnut NE", "6th/Chestnut NW"}
+    for row in record["points"]:
+        if not isinstance(row, list) or len(row) != 4:
+            raise ValueError("Expected a Sheet 28 feature, two points and partition")
+        feature, source, target, role = row
+        if not isinstance(feature, str) or role not in ("fit", "check"):
+            raise ValueError("Invalid Sheet 28 feature or partition")
+        observation = {"id": feature, "source": source, "target": target}
+        if feature in east_block:
+            observation["group"] = "east block / parcel 1826668"
+        elif feature.startswith("9th/Pleasant "):
+            observation["group"] = "9th/Pleasant intersection"
+        dataset[roles[role]].append(observation)
+    report = compare_alignment(dataset)
+    report["evaluation_status"] = "exploratory historical replay of the saved check split"
+    report["limitations"] += [
+        "The checks share an east-block parcel and a west intersection with fit observations.",
+        "The saved coordinates are approximate. Replay uses the stored raster origin and pixel units.",
+        "Ground accuracy, PBX visibility and neighboring seams remain outside this point replay.",
+    ]
+
+    def difference(calculated, archived):
+        return {"calculated": calculated, "archived": archived, "difference": calculated - archived}
+
+    def vector_difference(calculated, archived):
+        return {"calculated": calculated, "archived": archived,
+                "difference": [a - b for a, b in zip(calculated, archived, strict=True)]}
+
+    # Open archived model outputs only after all transforms and scores are calculated.
+    archived = {entry["type"]: entry for entry in record["models"]}
+    models = report["models"]
+    rmse = {}
+    for name, model in models.items():
+        old = archived["translation" if name.startswith("translation_") else name]
+        rmse[name] = {
+            role: difference(model[role]["after"]["rmse"], old[key])
+            for role, key in (("fit", "fitRMSE"), ("evaluation", "checkRMSE"))
+        }
+    rigid = models["rigid"]["parameters"]
+    matrix = [point(row) for row in record["transformRowVector"]]
+    report["archive_comparison"] = {
+        "rmse": rmse,
+        "rigid": {
+            "rotation_degrees_clockwise": difference(
+                rigid["rotation_degrees_clockwise"], record["rotationDegreesClockwiseImage"]),
+            "scale_ratio": difference(rigid["scale_ratio"], record["scale"]),
+            "translation": vector_difference(rigid["translation"], point(record["translationPx"])),
+            "rotation_row_vector": [
+                vector_difference(a, b) for a, b in zip(rigid["rotation_row_vector"], matrix, strict=True)
+            ],
+        },
+        "precision": {
+            "stored_coordinates": "approximate; at most one decimal place",
+            "hypothesis": "If all coordinates were rounded to the nearest 0.1 px, the baseline "
+                          "RMSE could change by up to sqrt(2) * 0.1 px. The original inputs are unconfirmed.",
+            "conditional_baseline_rmse_bound_px": sqrt(2) * 0.1,
+        },
+    }
     return report
 
 

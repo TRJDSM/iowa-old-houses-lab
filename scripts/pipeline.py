@@ -150,6 +150,11 @@ def print_clipping(result):
 
 
 def print_report(command, result):
+    if command == "align":
+        from lab_model_comparison import print_comparison
+
+        print_comparison(result)
+        return
     if command == "translate":
         from lab_alignment_replay import print_translation
 
@@ -239,7 +244,7 @@ def print_report(command, result):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("audit", "status", "inspect", "clip", "screen", "evidence", "translate"):
+    for name in ("audit", "status", "inspect", "clip", "screen", "evidence", "translate", "align"):
         command = commands.add_parser(name)
         command.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
         if name in ("inspect", "clip"):
@@ -251,16 +256,25 @@ def main():
         if name == "evidence":
             command.add_argument("placement", nargs="*", metavar="ID PART",
                                  help="Optional exact source ID and part, or '' for an unsplit scan")
-        if name == "translate":
+        if name in ("translate", "align"):
             inputs = command.add_mutually_exclusive_group(required=True)
             inputs.add_argument("--input", type=Path, metavar="PATH", help="Compatible point-pair JSON")
-            inputs.add_argument("--sheet27", action="store_true", help="Replay saved Sheet 27 controls")
+            sheet = 27 if name == "translate" else 28
+            inputs.add_argument(f"--sheet{sheet}", action="store_true", help=f"Replay saved Sheet {sheet} controls")
     args = parser.parse_args()
     if args.command == "evidence" and len(args.placement) not in (0, 2):
         parser.error("evidence takes either no placement or both exact source ID and part")
     try:
         if args.command == "audit":
             result = audit()
+        elif args.command == "align":
+            from lab_alignment_replay import SHEET28, replay_sheet28
+            from lab_model_comparison import compare_alignment
+
+            path = SHEET28 if args.sheet28 else args.input
+            record = read_json(path)
+            result = replay_sheet28(record) if args.sheet28 else compare_alignment(record)
+            result["input"] = str(path)
         elif args.command == "translate":
             from lab_alignment import analyze_translation
             from lab_alignment_replay import SHEET27, replay_sheet27

@@ -217,13 +217,8 @@ largest positive change in individual radial error and its ID, or null. Ties
 use the first observation in input order. Each split includes its own metrics,
 source bounds and individual measurements.
 
-Later rotation and scale models can produce predicted x, y points and call
-`signed_residual`, `euclidean_error`, `error_metrics` and `worst_regression`
-without changing the scoring convention. Later geographic analysis should
-prepare its common plane with [lab_coordinates.py](../scripts/lab_coordinates.py)
-and the verified [coordinate contract](METHOD.md#coordinate-contract). The
-translation engine accepts points already in that plane and applies no
-half-pixel shift, normalization or projection.
+The model comparison below reuses the same signs, metrics and point-pair
+validation. Both commands take coordinates already in the declared frame.
 
 ### Sheet 27 replay
 
@@ -245,3 +240,107 @@ and the western freeway-altered blocks were excluded from the original
 experiment. The historical checks are exploratory. The replay leaves
 shared parcel-reference bias, property-scale ground accuracy, outward joins,
 and rendered building coverage unresolved.
+
+## Rigid and similarity comparison
+
+```sh
+cd ~/iowa-old-houses-lab
+~/oih-env/bin/python -B scripts/pipeline.py align --sheet28
+~/oih-env/bin/python -B scripts/pipeline.py align --sheet28 --json
+~/oih-env/bin/python -B -m unittest discover -s tests -p 'test_transform.py'
+```
+
+Use `align --input PATH [--json]` with the point-pair contract above. Supply at
+least three fit pairs with two-dimensional geometric support and at least one
+evaluation pair. An optional nonempty `selection` array uses the same observation
+format. IDs and coordinate pairs must be unique across all roles. Every model
+receives only `fit` observations for estimation. The command scores selection and
+evaluation as supplied and makes no model or placement selection. When a dataset
+cannot support the full comparison, the command exits 1 with the reason.
+
+### Fits and coordinate conventions
+
+[lab_transform.py](../scripts/lab_transform.py) implements these models.
+
+| Model | Fit criterion |
+| --- | --- |
+| Baseline | Identity, equivalent to zero displacement. |
+| Median translation | Median x and y displacements separately. This minimizes the sum of absolute component residuals and preserves the Phase 5A method. |
+| Least-squares translation | Mean x and y displacements. This minimizes the sum of squared radial residuals with orientation and scale fixed. |
+| Rigid | Center both point sets and fit rotation by SVD of their cross covariance. Set the scale ratio to one. |
+| Similarity | Use the same rotation and estimate one positive scale. In centered native units the scale is the sum of the cross-covariance singular values divided by the source sum of squares. |
+
+Rigid and similarity normalize centered coordinates during fitting and restore
+native units in the output. They reject coincident controls, rank-deficient or
+ill-conditioned cross covariance (second singular value at most 1e-12 of the
+first), and correspondences whose unconstrained orthogonal fit is a reflection.
+This requires support on two axes even where a proper rotation might be solvable
+from a line. A fit can still extrapolate poorly outside sampled blocks.
+
+A transform maps a row vector `p` as `(p - source_pivot) @ R * scale + target_pivot`.
+The fitted pivots are the point-set centroids for rotation and similarity. The
+equivalent origin-based form is `p @ R * scale + translation`. The engine scores
+in centered coordinates. Positive native angles turn +x toward +y, clockwise
+in x-right/y-down pixels and counterclockwise in east/north coordinates. The
+report gives both the native angle and its clockwise equivalent. A common
+pixel-origin offset preserves rotation and scale but changes the origin-based
+translation for a rotated or scaled model. Keep the declared raster convention.
+`a.then(b)` applies `a` first, then `b`, in one frame. `inverse()` swaps pivots,
+negates the angle and takes the reciprocal scale.
+
+The text report shows fitted parameters and group error summaries. JSON also
+includes per-point signed residuals and errors, baseline-relative individual
+regressions, shared labels across roles, and evaluation points outside the fit
+bounding rectangle. A tradeoff is reported when a more flexible model reduces
+fit RMSE but increases evaluation RMSE relative to a simpler model. Both changes
+must exceed 1e-12 times the largest of the four RMSE values in the comparison.
+
+### Sheet 28 replay and discrepancies
+
+The [saved experiment](../data/controls/sheet28-rigid-test-02.json) supplies four
+fit and five check pairs in 2400 × 2042 reference-raster pixels. The check scores
+are exploratory. The [predecessor candidates](../data/controls/sheet28-candidates.json)
+identify a shared east-block parcel across fit and check, with observations
+stored as UV and lon/lat. The saved raster replay uses its own approximate
+pixel pairs, including two additional fit picks. Three of the five check
+points are outside the fit bounding rectangle.
+
+| Model | Calculated fit RMSE (px) | Calculated check RMSE (px) | Fit / check delta from archive (px) |
+| --- | ---: | ---: | ---: |
+| Baseline | 7.634461 | 7.615117 | −0.005784 / +0.011726 |
+| Median translation | 4.575478 | 5.761076 | Separate Phase 5A comparator |
+| Least-squares translation | 4.529073 | 5.509310 | +0.020051 / +0.014488 |
+| Rigid | 3.024031 | 3.893391 | +0.011151 / +0.007077 |
+| Similarity | 1.507377 | 4.105289 | −0.007281 / +0.016483 |
+
+The archive labels its translation comparison without specifying the estimator.
+Least squares is closer to both archived RMSEs than the median result. The fit
+computes **0.60251524° clockwise** for rigid versus **0.59947307°** archived
+(+0.00304217°). Rigid origin translation is **(+10.011376, −21.672780) px**,
+about **(+0.056802, −0.056540) px** from the archive. Rigid increases the
+6th/Park SW fit error by 1.818 px from baseline. It reduces error at all five
+check points. Similarity uses scale **0.99185688** and reduces fit RMSE by
+1.516653 px relative to rigid, while increasing check RMSE by 0.211898 px.
+
+The unchanged baseline discrepancy is confirmed and independent of the fitting
+algorithm. The saved raster columns are labeled approximate and show at most
+one decimal place. If both ends of every pair were rounded to the nearest
+tenth pixel, their displacement could change by up to 0.1 px per axis. The
+triangle inequality then bounds the baseline RMSE change by 0.141422 px.
+Both observed baseline discrepancies are inside that bound. Rounding is a
+plausible explanation. The inspected numerical evidence does not establish
+the exact original raster inputs or the cause of the discrepancy. The CLI
+reports archive deltas after calculation and treats a completed replay as
+successful even when archived values differ.
+
+### Extension points
+
+Prepare a common geographic plane with [lab_coordinates.py](../scripts/lab_coordinates.py)
+and the [coordinate contract](METHOD.md#coordinate-contract) before fitting in
+ground-related units. Propagate picking and reference uncertainty on frozen
+groups around the fitted transform, and use point/group deletion to check
+leverage. For neighboring seams, evaluate signed vectors or perpendicular
+offsets at corresponding features under both placements. Record seam reference
+quality and [visibility](METHOD.md#visibility-and-bounded-browser-verification)
+alongside the measured offsets. The Sheet 28 seam summary remains archival
+evidence and was outside this numerical replay.
