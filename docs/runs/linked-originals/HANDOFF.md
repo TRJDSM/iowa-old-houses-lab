@@ -1,0 +1,7 @@
+## Paused after Sheet 47
+
+Research checkpoint 361baeb. Lab publication f1c74a2 lists original 47 for human review with 14 protected entries. See [47 results and rollback](README.md) and [49/66/67 and 48 evidence](../university-overlap/README.md). The working tree was clean at interruption.
+
+The interrupted inspection only read cached scan crops and parcel vertices. At block 7, parcel 1725533 contains intermediate frontage vertices along both 8th and 9th. At 6th, OID 1797154 has parallel strip boundaries. Neither observation resolves the historical correspondence. No subsequent fit or placement resulted. At 65/66 the printed water pipe changes lateral position near University. Check property edges independently.
+
+When authorized, from ~/iowa-old-houses-lab run `git status -sb` and `git log -1 --oneline` on research/second-run-preparation. Read university-overlap/north.json, refined-seam.json and samples.json under docs/runs. Reuse the saved similarity trial and frozen evidence. For local calculations use ~/oih-env/bin/python from docs/runs/university-overlap with south.py's cached parcel geometry and north.py's comparison functions. Inspect both sides of the western alley and the 6th frontage before deciding on a reversible viewer proposal. Then evaluate 66 and the unresolved Enos and Day checks on 48. margins.py and verify.py in this directory reproduce the 47 margin and Safari procedure. Preserve the existing checkpoints as rollback. Await workflow direction before running these steps.
