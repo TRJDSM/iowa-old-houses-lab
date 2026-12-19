@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "7bf55f2274af2749e21343147b24794a329317d6",
+  "reviewBlob": "9c9f8cf959345e12237e3db7a8bc629a505d2882",
   "approvedCount": 12,
   "entries": [
     {
@@ -3068,7 +3068,7 @@
       "key": "g02629190101:02629_01_1901-0065:a",
       "sheet": 65,
       "part": "a",
-      "status": "retained_original",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6028957,
@@ -3085,20 +3085,20 @@
       ],
       "currentAnchors": [
         [
-          41.6028957,
-          -93.6344406
+          41.60289391666504,
+          -93.63444500428152
         ],
         [
-          41.6028778,
-          -93.6315199
+          41.602898361604865,
+          -93.63151120553098
         ],
         [
-          41.5993705,
-          -93.6344297
+          41.59931748164658,
+          -93.6344353138273
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "Carpenter and University frontages agree on the main crop. Preserve while checking 65c independently."
+      "report": "data/controls/sheet65a-joint-20261219.json",
+      "note": "Linked 65a/c correction including Gospel Temple inset. Inspect together."
     },
     {
       "key": "g02629190101:02629_01_1901-0065:b",
@@ -3140,7 +3140,7 @@
       "key": "g02629190101:02629_01_1901-0065:c",
       "sheet": 65,
       "part": "c",
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6006195,
@@ -3157,20 +3157,20 @@
       ],
       "currentAnchors": [
         [
-          41.6006195,
-          -93.6356039
+          41.600639057056874,
+          -93.63557982103168
         ],
         [
-          41.6006203,
-          -93.6344533
+          41.600640785705025,
+          -93.63443889929535
         ],
         [
-          41.5992737,
-          -93.6355746
+          41.59931575296297,
+          -93.6355762355636
         ]
       ],
-      "report": "data/controls/sheet65c-pending-20261219.json",
-      "note": "Withdrawn after human review. Experimental anchors preserved in submission report at 28bffed5. Incomplete scan coverage and discontinuity at part a."
+      "report": "data/controls/sheet65c-joint-20261219.json",
+      "note": "Linked 65a/c correction including Gospel Temple inset. Inspect together."
     },
     {
       "key": "g02629190102:02629_02_1901-0167:",
