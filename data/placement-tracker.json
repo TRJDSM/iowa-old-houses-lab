@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "9c9f8cf959345e12237e3db7a8bc629a505d2882",
-  "approvedCount": 12,
+  "reviewBlob": "583c6ade20c6ab894d9581d86988db09fde42374",
+  "approvedCount": 14,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -3068,7 +3068,7 @@
       "key": "g02629190101:02629_01_1901-0065:a",
       "sheet": 65,
       "part": "a",
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6028957,
@@ -3098,7 +3098,7 @@
         ]
       ],
       "report": "data/controls/sheet65a-joint-20261219.json",
-      "note": "Linked 65a/c correction including Gospel Temple inset. Inspect together."
+      "note": "Tyler approved the linked reconstruction including 65i. See docs/sheet65-review.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0065:b",
@@ -3140,7 +3140,7 @@
       "key": "g02629190101:02629_01_1901-0065:c",
       "sheet": 65,
       "part": "c",
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6006195,
@@ -3170,7 +3170,7 @@
         ]
       ],
       "report": "data/controls/sheet65c-joint-20261219.json",
-      "note": "Linked 65a/c correction including Gospel Temple inset. Inspect together."
+      "note": "Tyler approved the linked reconstruction including 65i. See docs/sheet65-review.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0167:",

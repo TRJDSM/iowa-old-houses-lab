@@ -13,7 +13,7 @@ assert.equal(tracker.baselineCommit,base.source.commit);
 assert.equal(tracker.reviewBlob,hash('review.html'));
 const strip = h => h.trimEnd().replace(/const SHEETS=.*?;/,'').replace(/const REVIEWED1901=.*?;/,'');
 // Keep the reviewed Full Map comparison for 63/73 as well as pending sheets.
-const comparison = e=>e.status==='candidate_pending_review'||[63,73].includes(e.sheet);
+const comparison = e=>e.status==='candidate_pending_review'||[63,73].includes(e.sheet)||(e.sheet===65&&["a","c"].includes(e.part));
 const rollback = Object.fromEntries(tracker.entries.filter(comparison)
   .sort((a,b)=>a.key.localeCompare(b.key)).map(e=>[e.key,e.originalAnchors]));
 const full = 'window.SHEETS_=SHEETS.map(s=>{const a='+JSON.stringify(rollback)+'[s.id+":"+(s.part||"")];return a?{...s,a}:s});const san=new SCV(window.SHEETS_.filter';
@@ -106,4 +106,15 @@ assert.equal(ids65[0].status,ids65[1].status);
 for(const e of ids65) {
   const isVisible=['approved','candidate_pending_review'].includes(e.status);
   if(isVisible)assert.deepEqual(e.currentAnchors, JSON.parse(read('data/controls/sheet65'+e.part+'-joint-20261219.json')).anchorAfter);
+}
+assert.equal(lock.sheet65.reviewBlob,'9c9f8cf959345e12237e3db7a8bc629a505d2882');
+const reviewed65=git('cat-file','blob',lock.sheet65.reviewBlob);
+assert.ok(reviewed65.includes(block65));
+assert.equal(lock.sheet65.renderSHA256,require('node:crypto').createHash('sha256').update(block65).digest('hex'));
+assert.equal(lock.sheet65.compositionBlob,git('rev-parse','8bc1c002cf2fb2f70b4657e431bf87eaac924297:data/controls/sheet65c-joint-20261219.json'));
+assert.equal(lock.sheet65.compositionBlob,hash('data/controls/sheet65c-joint-20261219.json'));
+for(const e of ids65){
+  assert.equal(e.status,'approved');
+  assert.deepEqual(e.currentAnchors,array(reviewed65).find(s=>key(s)===e.key).a);
+  assert.ok(fs.existsSync(locked.get(e.key).approvalRecord));
 }
