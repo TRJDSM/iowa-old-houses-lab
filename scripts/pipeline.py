@@ -150,6 +150,11 @@ def print_clipping(result):
 
 
 def print_report(command, result):
+    if command == "geo":
+        from lab_geographic_replay import print_geographic
+
+        print_geographic(result)
+        return
     if command == "align":
         from lab_model_comparison import print_comparison
 
@@ -244,7 +249,7 @@ def print_report(command, result):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("audit", "status", "inspect", "clip", "screen", "evidence", "translate", "align"):
+    for name in ("audit", "status", "inspect", "clip", "screen", "evidence", "translate", "align", "geo"):
         command = commands.add_parser(name)
         command.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
         if name in ("inspect", "clip"):
@@ -261,12 +266,21 @@ def main():
             inputs.add_argument("--input", type=Path, metavar="PATH", help="Compatible point-pair JSON")
             sheet = 27 if name == "translate" else 28
             inputs.add_argument(f"--sheet{sheet}", action="store_true", help=f"Replay saved Sheet {sheet} controls")
+        if name == "geo":
+            inputs = command.add_mutually_exclusive_group(required=True)
+            for sheet in (27, 28):
+                inputs.add_argument(f"--sheet{sheet}", dest="sheet", action="store_const", const=sheet)
+            command.add_argument("--reference", type=Path, help="Saved oih-sheet28-study.json path")
     args = parser.parse_args()
     if args.command == "evidence" and len(args.placement) not in (0, 2):
         parser.error("evidence takes either no placement or both exact source ID and part")
     try:
         if args.command == "audit":
             result = audit()
+        elif args.command == "geo":
+            from lab_geographic_replay import REFERENCE, replay_geographic
+
+            result = replay_geographic(read_json, args.reference or REFERENCE, args.sheet)
         elif args.command == "align":
             from lab_alignment_replay import SHEET28, replay_sheet28
             from lab_model_comparison import compare_alignment

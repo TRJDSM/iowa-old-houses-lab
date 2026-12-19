@@ -344,3 +344,106 @@ offsets at corresponding features under both placements. Record seam reference
 quality and [visibility](METHOD.md#visibility-and-bounded-browser-verification)
 alongside the measured offsets. The Sheet 28 seam summary remains archival
 evidence and was outside this numerical replay.
+
+## Geographic residuals
+
+```sh
+cd ~/iowa-old-houses-lab
+~/oih-env/bin/python -B scripts/pipeline.py geo --sheet27
+~/oih-env/bin/python -B scripts/pipeline.py geo --sheet28
+~/oih-env/bin/python -B scripts/pipeline.py geo --sheet28 --json
+~/oih-env/bin/python -B -m unittest discover -s tests -p 'test_geographic.py'
+```
+
+The command reads the saved reference at
+`~/oih-data/reference/oih-sheet28-study.json`. Use `--reference PATH` for another
+copy of that export. It checks the study identity, source service metadata,
+returned grids and embedded JPEG headers without decoding the displayed
+image. Missing or inconsistent evidence produces a diagnostic and exit 1.
+Run with local PROJ networking disabled (`PROJ_NETWORK=OFF`).
+
+### Reference grid and methods
+
+The export was created on December 16, 2026 at 22:41 UTC against frozen
+baseline `0366f58`. The Iowa State GIS Facility 1930s, 1950s, and 2023–2025
+aerials each returned 2400 × 2042 JPEGs on one grid. Their extent declares
+Esri WKID 102100 with latest WKID 3857. The returned outer edges in west,
+south, east, north order are approximately
+`[-10423734.487735, 5098866.924844, -10421897.698468, 5100429.726378]`.
+The returned x edges sit about 0.0088 Web Mercator units farther out than
+requested on each side. The reader uses the actual returned edges. All 577
+expected unique feature IDs are present in the saved Iowa Parcels 2017
+export in EPSG:4326. The aerials establish the common raster grid in this
+replay. The selected reference corners come from parcel geometry.
+
+[ReferenceRaster](../scripts/lab_coordinates.py) converts North-up
+EPSG:3857 raster points using x-right, y-down and the returned outer edges.
+Supply an `outer-edge` convention for continuous positions measured from
+the upper-left edge or `center-index` for zero-based center indices.
+For a crop-local point, provide its verified crop origin in full-raster
+edge pixels. The converter adds that origin, adds half a pixel per axis
+for center indices, then normalizes by width and height separately. It
+returns WGS84 as longitude, latitude and EPSG:26915 as easting, northing.
+Viewer anchor pairs are latitude, longitude and converted separately.
+
+[lab_geographic.py](../scripts/lab_geographic.py) scores precomputed pixel
+predictions without performing a metric-space fit. For each unchanged
+or predicted point, it projects that point and the corresponding target
+individually to NAD83 / UTM zone 15N. Residuals are target minus prediction,
+positive east and north. Radial errors are UTM grid distances. JSON
+includes per-feature vectors, radial errors, improvements, RMSE, median,
+maximum and worst individual regression by role. It also records a WGS84
+ellipsoidal geodesic cross-check for one baseline pair in each scenario
+and the PROJ operation in use. A reported operation accuracy is a datum
+operation metadata value, separate from positional uncertainty of the
+parcels. No correction to the pixel transforms is made.
+
+Metres convert to international feet at exactly 0.3048 m per foot. The
+observed radial bins are 0–2, over 2–5, over 5–10, over 10–20 and over 20 ft.
+They describe sampled discrepancies. Correlated features, shared parcel
+registration, approximate line picks, changed historical parcels, and
+unsampled geography limit inference. Historical evaluation remains
+exploratory. Ground property accuracy, seams and rendered visibility are
+unresolved. See the [reliability assessment](RELIABILITY.md).
+
+### Verified replay and remaining frame uncertainty
+
+**Sheet 27.** All three archived anchor changes independently reproduce
+the saved pixel translation of (−22, +2) on the returned grid. A translation
+cannot identify the absolute half-pixel origin. The integer picks do not
+document whether historic and modern labels each refer to centers or
+continuous edge coordinates. The command reports both common-origin
+scenarios and both mixed-origin scenarios explicitly. The ranges below
+describe only these four scenarios.
+
+| Role | Baseline RMSE | Median translation RMSE |
+| --- | ---: | ---: |
+| Fit (6) | 12.603–13.110 m (41.347–43.011 ft) | 1.456–1.529 m (4.778–5.017 ft) |
+| Check (6) | 12.391–12.830 m (40.653–42.094 ft) | 2.046–2.500 m (6.711–8.203 ft) |
+
+**Sheet 28.** The archived rotation and translation reproduce the recorded
+anchor changes when interpreted as continuous edge coordinates. The
+maximum coordinate mismatch is below 4e-9 px, versus about 0.0053 px with
+center-index encoding. Six predecessor UV and parcel lon/lat pairs
+independently corroborate this grid. Four are check pairs and two are
+fit pairs. Substituting their more precise saved coordinates in a separate
+diagnostic reproduces the archived baseline and archived-transform rigid
+RMSEs to within 5e-10 px. This confirms the recorded rounding explains
+those RMSE deltas. The geographic replay continues to use only the
+original Phase 5B pixel fits and approximate replay observations.
+
+| Model | Fit RMSE | Check RMSE |
+| --- | ---: | ---: |
+| Baseline | 4.360 m (14.304 ft) | 4.352 m (14.277 ft) |
+| Median translation | 2.614 m (8.577 ft) | 3.293 m (10.805 ft) |
+| Least-squares translation | 2.588 m (8.490 ft) | 3.149 m (10.333 ft) |
+| Rigid | 1.731 m (5.679 ft) | 2.225 m (7.301 ft) |
+| Similarity | 0.863 m (2.833 ft) | 2.347 m (7.700 ft) |
+
+Rigid improves all five saved check errors relative to baseline. Similarity
+improves fitting RMSE further and raises check RMSE by 0.122 m relative to
+rigid. Its worst check regression from baseline is 0.666 m (2.184 ft) at
+8th/Pleasant SW. At 7th/Chestnut NE, the baseline measures 2.0055 m on the
+UTM grid and 2.0062 m by WGS84 geodesic. The checks share an east-block parcel
+and a west intersection with fit observations. Three lie outside the fit
+bounding rectangle.
