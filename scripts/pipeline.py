@@ -1,0 +1,238 @@
+"""Read-only local commands for the 1901 Des Moines Sanborn lab."""
+
+import argparse
+from collections import Counter
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+CACHE = (sys.executable, "-B", "scripts/lab-cache.py")
+HISTORY = "data/history/2026-12-17/acquisitions.json"
+
+
+def read_json(path):
+    return json.loads((ROOT / path).read_text(encoding="utf-8"))
+
+
+def run(*command):
+    return subprocess.run(
+        command,
+        cwd=ROOT,
+        env={**os.environ, "GIT_NO_LAZY_FETCH": "1"},
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout
+
+
+def audit():
+    checks = {}
+    for name, command in (
+        ("cache", (*CACHE, "check")),
+        ("archives", (*CACHE, "audit")),
+        ("viewer", ("node", "scripts/check-1901.cjs")),
+    ):
+        try:
+            output = run(*command)
+            details = output.strip() if name == "viewer" else json.loads(output)
+            if name == "cache" and details.get("ready") is not True:
+                raise ValueError("Cache readiness was not confirmed")
+            checks[name] = {"ok": True, "details": details}
+        except subprocess.CalledProcessError as exc:
+            detail = (exc.stderr or exc.stdout).strip().splitlines()
+            checks[name] = {
+                "ok": False,
+                "exit_code": exc.returncode,
+                "error": detail[:8] or ["Validator failed without a diagnostic"],
+            }
+        except (OSError, ValueError) as exc:
+            checks[name] = {"ok": False, "error": [str(exc)]}
+    return {"ok": all(check["ok"] for check in checks.values()), "checks": checks}
+
+
+def status(tracker):
+    entries = tracker["entries"]
+    counts = Counter(entry["status"] for entry in entries)
+    candidates = counts["candidate_pending_review"]
+    unchanged = tracker["unchangedReview"]
+    return {
+        "placements": len(entries),
+        "distinct_scans": len({entry["key"].rsplit(":", 1)[0] for entry in entries}),
+        "status_counts": {name: counts[name] for name in (
+            "approved", "candidate_pending_review", "retained_original",
+            "deferred", "rejected", "unexamined",
+        )},
+        "pending_review": candidates + len(unchanged),
+        "unchanged_pending_review": unchanged,
+        "first_run_indexed_placements": len(read_json(HISTORY)["byKey"]),
+        "resources": json.loads(run(*CACHE, "status")),
+    }
+
+
+def placement(tracker, source_id, part):
+    key = f"{source_id}:{part}"
+    matches = [entry for entry in tracker["entries"] if entry["key"] == key]
+    if len(matches) != 1:
+        raise ValueError(f"Expected one tracker entry for {key!r}, found {len(matches)}")
+    return matches[0]
+
+
+def inspect(tracker, source_id, part):
+    entry = placement(tracker, source_id, part)
+    key = entry["key"]
+    approvals = read_json("data/approved-anchors.json")["approvals"]
+    history = read_json(HISTORY)["byKey"]
+    historical = None
+    if key in history:
+        historical, = json.loads(run(
+            sys.executable, "-B", "scripts/first-run-summary.py", key,
+        ))
+    return {
+        "current": entry,
+        "repository_approval": next((a for a in approvals if a["key"] == key), None),
+        "pending_review": key in tracker["unchangedReview"]
+        or entry["status"] == "candidate_pending_review",
+        "historical_first_run": historical,
+    }
+
+
+def print_clipping(result):
+    def show_layer(name, layer):
+        mask = layer["mask_uv"]
+        polygon = f"{len(mask)} mask vertices" if mask is not None else "no polygon mask"
+        print(f"{name} | {layer['region']} | {polygon} | "
+              f"{layer['retained_crop_fraction']:.2%} of crop retained")
+        print(f"  Nominal original pixel bounds {layer['nominal_source_bounds_px'] or 'unknown'}")
+        for boundary, sides in layer["potential_boundaries"].items():
+            if sides:
+                description = "" if sides is True else f" ({', '.join(sides)})"
+                print(f"  {boundary.replace('_', ' ')}{description}")
+
+    print(f"{result['key']} | tracker status {result['tracker_status']}")
+    print(f"Original scan pixels {result['original_scan']['pixels'] or 'unknown'}")
+    print(f"Historical response pixels {result['historical_response']['pixels'] or 'unknown'}")
+    show_layer("Placement static", result["placement_static"])
+    exception = result["display_exception"]
+    if exception:
+        print(f"{exception['view']} exception | {exception['record']}")
+        print(f"  {exception['operation']}")
+        for name, layer in exception["layers"].items():
+            show_layer(name, layer)
+        print(f"  Linked with {', '.join(exception['linked_with'])}")
+        print(f"  PBX {exception['pbx']} | saved evidence {exception['saved_render_evidence']}")
+    trial = result["complementary_trial"]
+    if trial:
+        print(f"Unapplied complementary trial with {trial['partner']} | {trial['record']}")
+        print(f"  {trial['scope']}")
+    if result["same_scan_parts"]:
+        print(f"Other parts of this scan {', '.join(result['same_scan_parts'])}")
+    controls = result["historical_controls"]
+    if controls:
+        print(f"First-run control picks {controls['saved_pick_count']} | {controls['report']}")
+        for key, count in controls["neighbor_tie_counts"].items():
+            print(f"  Neighbor {key} | saved ties {count}")
+        for pick in controls["excluded_picks"]:
+            stages = [name for name, field in (
+                ("crop", "outside_crop"), ("static footprint", "outside_static"),
+                ("Revised exception", "outside_revised"),
+            ) if pick[field]]
+            if pick["neighbor"] and pick["neighbor"]["outside_static"]:
+                stages.append(f"neighbor {pick['neighbor']['key']} static footprint")
+            print(f"  {pick['feature']} outside {', '.join(stages)}")
+    else:
+        print("First-run controls unknown")
+    if result["pbx"].get("saved_render_evidence"):
+        print(f"Historical PBX comparisons {result['pbx']['saved_render_evidence']}")
+    print("Ordinary first-load PBX trim, current rendered visibility and building coverage unknown")
+
+
+def print_report(command, result):
+    if command == "audit":
+        for name, check in result["checks"].items():
+            print(f"{name} {'passed' if check['ok'] else 'failed'}")
+            if not check["ok"]:
+                print("  " + "\n  ".join(check["error"]))
+        return
+    if command == "status":
+        print(f"{result['placements']} placements across {result['distinct_scans']} scans")
+        counts = result["status_counts"]
+        print(", ".join(f"{count} {name.replace('_', ' ')}" for name, count in counts.items()))
+        print(f"{result['pending_review']} pending review "
+              f"(unchanged originals in review {len(result['unchanged_pending_review'])})")
+        print(f"{result['first_run_indexed_placements']} placements indexed in first-run history")
+        resources = result["resources"]
+        gib = 1024 ** 3
+        print(f"{resources['zip_count']} archive ZIPs, "
+              f"{resources['cache_bytes'] / gib:.2f}/{resources['cache_cap_bytes'] / gib:.2f} GiB cache")
+        print(f"Free space (GiB) | Mac {resources['mac_free_bytes'] / gib:.2f}, "
+              f"cache volume {resources['cache_volume_free_bytes'] / gib:.2f}, "
+              f"reserve {resources['reserve_bytes'] / gib:.2f}")
+        return
+    if command == "clip":
+        print_clipping(result)
+        return
+    entry = result["current"]
+    approval = "recorded" if result["repository_approval"] else "unrecorded"
+    pending = "yes" if result["pending_review"] else "no"
+    print(entry["key"])
+    print(f"Current tracker status {entry['status']} | "
+          f"repository approval {approval} | pending review {pending}")
+    print(f"Current anchors {entry['currentAnchors']}")
+    if entry.get("report"):
+        print(f"Current report {entry['report']}")
+    historical = result["historical_first_run"]
+    if historical:
+        print(f"First-run historical status {historical['historical_status']}")
+        print(f"First-run report {historical['report']}")
+        print(historical["decision"])
+    else:
+        print("No first-run entry indexed for this key")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands = parser.add_subparsers(dest="command", required=True)
+    for name in ("audit", "status", "inspect", "clip"):
+        command = commands.add_parser(name)
+        command.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
+        if name in ("inspect", "clip"):
+            command.add_argument("source_id", help="Exact source ID")
+            command.add_argument("part", help="Exact part, or '' for an unsplit scan")
+    args = parser.parse_args()
+    try:
+        if args.command == "audit":
+            result = audit()
+        else:
+            tracker = read_json("data/placement-tracker.json")
+            if args.command == "clip":
+                from lab_clipping import diagnose
+
+                entry = placement(tracker, args.source_id, args.part)
+                run("node", "scripts/check-1901.cjs")
+                result = diagnose(read_json, HISTORY, entry)
+            elif args.command == "status":
+                result = status(tracker)
+            else:
+                result = inspect(tracker, args.source_id, args.part)
+    except (OSError, ValueError, subprocess.CalledProcessError) as exc:
+        detail = exc.stderr.strip().splitlines()[-1:] if isinstance(
+            exc, subprocess.CalledProcessError,
+        ) else []
+        error = detail[0] if detail else str(exc)
+        if args.json:
+            print(json.dumps({"ok": False, "error": error}))
+        else:
+            print(error, file=sys.stderr)
+        return 1
+    if args.json:
+        print(json.dumps(result, indent=2))
+    else:
+        print_report(args.command, result)
+    return 0 if result.get("ok", True) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
