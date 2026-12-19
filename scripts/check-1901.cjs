@@ -25,16 +25,21 @@ const currentNote = tracker.approvedCount+' approved placements.'+(names.length
   ? ' '+(names.length===1?'Sheet ':'Sheets ')+new Intl.ListFormat('en').format(names)
     +(names.length===1?' awaits human review. Choose 1901 Full Map to compare its original.':' await human review. Choose 1901 Full Map to compare their originals.')
   : ' No pending candidates.');
-assert.ok(html.includes(full) && html.includes(currentNote));
+const unchanged=tracker.unchangedReview;
+assert.deepEqual(unchanged,['g02629190101:02629_01_1901-0047:']);
+assert.ok(html.includes(full) && html.includes(currentNote.replace('No pending candidates.','Original Sheet 47 awaits human review.')));
 // Pin the reviewed search block separately and still verify every other viewer byte.
 const search = h => h.slice(h.indexOf('var RX='),h.indexOf("M.on('click',function(ev){var b=document.querySelector('button[data-k="));
 assert.equal(require('node:crypto').createHash('sha256').update(search(html)).digest('hex'),'a1a68dcc134d8be1f29d6bd49927005277b28135e90dc75a15de557180ca4e40');
 // One independently pinned composition. Never change the renderer for any other sheet.
-const block65=html.slice(html.indexOf('// Linked 65a/c'),html.indexOf('const SHEETS84='));
+const margin=html.slice(html.indexOf('// Separate margin exception'),html.indexOf('const SHEETS84='));
+assert.equal(require('node:crypto').createHash('sha256').update(margin).digest('hex'),'b2378a0ab2bf197c4c9e7ed04e07629868c387cfc8517c1fc645da51895a36f9');
+assert.deepEqual(JSON.parse(html.match(/const margin47=(.*?);/)[1]),JSON.parse(read('data/controls/65-47-display.json')).masks);
+const block65=html.slice(html.indexOf('// Linked 65a/c'),html.indexOf('// Separate margin exception'));
 assert.equal(require('node:crypto').createHash('sha256').update(block65).digest('hex'),'b727c6d40dcaddfeec2bc75dfca03d1553018c685379b568aa61a8501ab90076');
 const legacyReviewed=original.slice(original.indexOf('window.REVIEWED1901_=REVIEWED1901;'),original.indexOf('const SHEETS84='));
-const comparable=html.replace('\n'+block65,()=>legacyReviewed);
-assert.equal(strip(comparable).replace(search(html),()=>search(original)),strip(original).replace(legacy,full).replace(priorNote,currentNote));
+const comparable=html.replace(margin,'').replace('\n'+block65,()=>legacyReviewed);
+assert.equal(strip(comparable).replace(search(html),()=>search(original)),strip(original).replace(legacy,full).replace(priorNote,currentNote.replace('No pending candidates.','Original Sheet 47 awaits human review.')));
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).filter(s=>s.trim());
 assert.ok(scripts.length);
 scripts.forEach((s,i)=>new vm.Script(s,{filename:'inline-'+i}));
@@ -90,7 +95,15 @@ sheets.forEach((s,i)=>{
     assert.equal(e.report,locked.get(e.key).report);
   } else assert.deepEqual(s.a,b.a);
   if(e.status!=='unexamined') assert.ok(fs.existsSync(e.report));
-  if(['approved','candidate_pending_review'].includes(e.status)) expected.push(e.key);
+  if(unchanged.includes(e.key)){
+    assert.equal(e.status,'retained_original');
+    const r=JSON.parse(read(e.report));
+    assert.equal(r.key,e.key);
+    assert.equal(r.review,'pending');
+    assert.deepEqual(r.anchorBefore,b.a);
+    assert.deepEqual(r.anchorAfter,b.a);
+  }
+  if(unchanged.includes(e.key)||['approved','candidate_pending_review'].includes(e.status)) expected.push(e.key);
   counts[e.status]=(counts[e.status]||0)+1;
 });
 const selected=vm.runInNewContext(html.match(/const REVIEWED1901=(.*?);/)[1],{SHEETS:sheets},{timeout:1000});

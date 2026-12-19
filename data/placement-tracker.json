@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "583c6ade20c6ab894d9581d86988db09fde42374",
+  "reviewBlob": "798a92fc1c101daf2ddb3c6ebab1f74c8e518d56",
   "approvedCount": 14,
   "entries": [
     {
@@ -4040,7 +4040,7 @@
       "key": "g02629190101:02629_01_1901-0047:",
       "sheet": 47,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5998406,
@@ -4069,8 +4069,8 @@
           -93.6362428
         ]
       ],
-      "report": "data/controls/central-screen-01.json",
-      "note": "Cottage, Laurel and Day show differing residuals near the eastern diagonal. Check both sides of 12th and southern corners near the 38 join."
+      "report": "data/controls/sheet47-original.json",
+      "note": "Unchanged original awaiting human review alongside 65."
     },
     {
       "key": "g02629190102:02629_02_1901-0153:",
@@ -9364,5 +9364,8 @@
       "report": null,
       "note": null
     }
+  ],
+  "unchangedReview": [
+    "g02629190101:02629_01_1901-0047:"
   ]
 }
