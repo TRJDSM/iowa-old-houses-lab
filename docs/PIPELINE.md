@@ -641,3 +641,124 @@ prioritize a separately registered block-edge check on the Capitol/Walnut
 side away from the Des Moines/Grand fit. A broader batch, new control
 collection, viewer verification and changes to any placement remain
 outside this diagnostic phase.
+
+## Joint neighboring placements · Phase 5F
+
+Run from the lab root. Both diagnostics verify the viewer and work offline.
+Append `--json` to either command for the numerical record. See the
+[eastern comparison and frozen inputs](runs/20261220T0245Z-east-5f/README.md).
+
+```sh
+cd ~/iowa-old-houses-lab
+export PROJ_NETWORK=OFF
+~/oih-env/bin/python -B scripts/pipeline.py joint \
+  'g02629190102:02629_02_1901-0162:' \
+  'g02629190102:02629_02_1901-0163:' \
+  'g02629190102:02629_02_1901-0172:'
+~/oih-env/bin/python -B scripts/pipeline.py joint-fit \
+  --input docs/runs/20261220T0245Z-east-5f/synthetic.json \
+  --sha256 59d0da43b7c8d6f7e3d1d9e3968c62d9bb98db5db61c5e5668d916d8f79e2fdf
+~/oih-env/bin/python -B -m unittest discover -s tests -p 'test_joint.py'
+```
+
+### Reading the comparison
+
+[Joint replay](../scripts/lab_joint.py) takes 2–6 distinct exact keys, up to
+256 combinations and 20,000 seam scores. It uses the full evidence index,
+including incoming observations. The first state is current, called original
+when the two coincide. The product follows argument order with the last key
+varying fastest. Identical anchor arrays occur once. Approved members have
+only the current choice. External peers always use current checked geometry.
+
+Look up a combination's absolute results in `placements[key].absolute` by
+selected state. Phase 5E archive comparisons there retain their own original
+basis. All joint changes compare with combination 0. Each pair occurs once.
+For every combination, recover both endpoint positions and any normal from
+the selected anchors. Use the first key in the pair as left for signed offsets.
+Phase 5D groups exact reciprocal picks and keeps distinct line definitions.
+The observation ID links each score to its occurrences and static mask tests
+in `definitions`. A current static contact with no measurement appears in
+`unsupported_contacts`. This screen uses ordinary masks and grid-space chords.
+Neither it nor recorded adjacency identifies corresponding features.
+
+Minimize each available historical evaluation point RMSE by placement and
+each internal and outward point or normal-only RMSE separately. Empty groups
+have no objective. Fit and selection remain separate diagnostics. A combination
+dominates another if all these errors are no larger and at least one is smaller,
+rounded to eight decimal places in metres to suppress numerical noise.
+`multiple_gains` means two or more decreases versus unchanged even if other
+objectives worsen. Read `objective_regressions`, `absolute_regressions`,
+`seam_regressions` and the individual changes together. The console previews
+up to twelve frontier cases and unchanged. No ordering implies acceptance.
+Pooled RMSE counts measurement definitions, including correlated linework.
+All east-screen observations are exploratory.
+
+### Translation manifest and safeguards
+
+[The solver](../scripts/lab_joint_fit.py) accepts a frozen v1 JSON file
+(up to 256 KiB) and the independently recorded SHA-256 of its exact bytes.
+Use the [synthetic example](runs/20261220T0245Z-east-5f/synthetic.json) as
+the schema. Before any experiment freeze its ID, single translation hypothesis,
+decision and exclusion rules, provenance, roles, correspondence rationale,
+uncertainties and radial shift limit. Preserve revisions separately. The
+example contains its entire generated source. Real manifests require
+`synthetic: false`, exact live keys, regions, anchors, matching approvals and
+a `source_sha256` per placement. Verify the actual source hashes, continuity,
+independence and uncertainty budget separately. The CLI checks digest format
+and live geometry without opening imagery. Synthetic keys use unused 9xxx IDs.
+
+- Supply 2–12 placements and 1–96 observations. Approved and explicitly
+  `fixed` placements have no parameters. For each record give a unique ID,
+  exact key and unrotated crop UV. An absolute point has `target_m` in
+  EPSG:26915 east/north and requires justified `independent: true` for fitting.
+  A relative point has `peer` and `peer_uv`. Add `line_uv` on that peer
+  to measure only the perpendicular component.
+- Record feature, block, street, parcel, upstream family, exposure, basis and
+  role. Assign fit, selection and evaluation before inspection. An excluded
+  ID needs a reason. Keep each physical group and identical source pick in
+  one role. A shared family across roles or prior exposure marks exploratory
+  results. Only fit equations enter any solve, including deletion trials.
+  Exact duplicates collapse with matching metadata. Choose one independent
+  contrast per fit feature before freezing. The tool rejects additional
+  contrasts instead of counting a shared point repeatedly.
+- Specify `sigma_m` (1e−6 to 1e6 m) and document the uncertainty of the
+  **difference** along one axis, isotropic for points. Account for both picks,
+  registration and historical ambiguity. Exclude unbounded identities.
+  Each squared residual receives weight 1/(sigma² × N), where N is the
+  largest membership count of any declared dependency group for that row.
+  Thus the sum of influence factors 1/N in each group is at most one.
+  This conservative cap is a sensitivity assumption, without a calibrated
+  covariance interpretation. It cannot resolve common geographic bias.
+
+### Equations and diagnostics
+
+Each free placement has two translations in the same NAD83 / UTM zone 15N
+grid in metres. For source position p and absolute target or peer position q,
+solve t(source) − t(peer) ≈ q − p with zero correction at absolute targets
+or fixed peers. Project both sides onto the peer's initial grid unit normal
+for a line. Weight rows by the square root of their weight and solve by
+NumPy SVD. Rank tolerance is machine epsilon times the larger matrix dimension
+times the largest singular value. Columns are interleaved east and north.
+Null vectors show unresolved modes. Component drift counts the unrestrained
+dimensions of a shared translation. Fixed peers are boundary conditions.
+Disconnected components each need their own support.
+
+Conservative diagnostic gates withhold the entire proposal for deficient
+rank, fewer than two absolute blocks or distinct targets per free component,
+condition number above 1e6, reciprocal smallest singular value exceeding
+the shift limit, or a shift beyond the declared limit (at most 100 m).
+These are engineering screens. Two blocks can still share a systematic
+error. No clipping to the bound, pseudo-anchor or minimum-norm drift choice
+is used. A fixed neighbor alone cannot authorize an absolute shift.
+
+For supported systems the report deletes each fit record, block, street and
+family, recomputes weights and rank, and halves or doubles the relative row
+scale separately. A Huber sensitivity check downweights vector lengths above
+1.5 declared sigmas for at most 20 iterations, stopping below 1e−8 m change.
+This illustrative check never selects a model. Sensitivity shifts are grid
+parameters. The primary least-squares proposal is converted through the
+three viewer anchors, checked on an 11 × 11 UV grid including edges and
+hashed before scoring. All roles are then measured through the encoded
+viewer interpolation, including reprojected peer normals. Review every
+absolute regression separately from relative changes. A successful command
+can report deferral. No output changes the viewer or grants approval.

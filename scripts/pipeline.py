@@ -150,6 +150,16 @@ def print_clipping(result):
 
 
 def print_report(command, result):
+    if command == "joint-fit":
+        from lab_joint_fit import print_fit
+
+        print_fit(result)
+        return
+    if command == "joint":
+        from lab_joint import print_joint
+
+        print_joint(result)
+        return
     if command == "evaluate":
         from lab_candidate_replay import print_candidate
 
@@ -260,7 +270,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     for name in ("audit", "status", "inspect", "clip", "screen", "evidence", "translate", "align", "geo", "seam",
-                 "evaluate"):
+                 "evaluate", "joint", "joint-fit"):
         command = commands.add_parser(name)
         command.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
         if name in ("inspect", "clip"):
@@ -286,6 +296,11 @@ def main():
             command.add_argument("left", help="Exact source ID plus colon and part")
             command.add_argument("right", help="Exact source ID plus colon and part")
             command.add_argument("--summary", action="store_true", help="Omit per-feature details")
+        if name == "joint-fit":
+            command.add_argument("--input", required=True, type=Path, help="Frozen translation manifest")
+            command.add_argument("--sha256", required=True, help="Previously recorded SHA-256")
+        if name == "joint":
+            command.add_argument("keys", nargs="+", help="Exact placement keys in comparison order")
         if name == "evaluate":
             command.add_argument("key", help="Exact source ID plus colon and part")
     args = parser.parse_args()
@@ -294,6 +309,18 @@ def main():
     try:
         if args.command == "audit":
             result = audit()
+        elif args.command == "joint-fit":
+            from lab_joint_fit import run_manifest
+
+            run("node", "scripts/check-1901.cjs")
+            result = run_manifest(args.input, args.sha256, read_json)
+        elif args.command == "joint":
+            from lab_evidence import build_index
+            from lab_joint import joint_report
+
+            run("node", "scripts/check-1901.cjs")
+            index = build_index(ROOT, run("git", "ls-files").splitlines())
+            result = joint_report(read_json, index, args.keys)
         elif args.command == "evaluate":
             from lab_candidate_replay import candidate_report
             from lab_evidence import build_index

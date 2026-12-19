@@ -554,7 +554,9 @@ def build_index(root, paths, selected=None):
                                          else "registry_or_manifest")
             elif path in ADMINISTRATIVE:
                 record.update(disposition="administrative", reason=ADMINISTRATIVE[path])
-            elif path.startswith(VERIFY + "bench/") or path == VERIFY + "decisions.csv":
+            elif path.startswith(VERIFY + "bench/") or path in (
+                    VERIFY + "decisions.csv", "docs/runs/20261220T0245Z-east-5f/synthetic.json",
+            ):
                 record.update(disposition="synthetic_benchmark", reason="Simulated validation cases or scores")
             elif suffix == ".md":
                 adapter(index, path, None)

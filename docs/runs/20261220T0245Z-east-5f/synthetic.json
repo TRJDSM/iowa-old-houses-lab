@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "experiment": "20261220T0245Z-east-5f",
+  "synthetic": true,
+  "crs": "EPSG:26915",
+  "placements": {
+    "g02629190102:02629_02_1901-9000:": {
+      "region": "full",
+      "anchors": [
+        [
+          41.58608364766921,
+          -93.61189642218504
+        ],
+        [
+          41.58610274558208,
+          -93.60829743884932
+        ],
+        [
+          41.582480924833035,
+          -93.61186240865483
+        ]
+      ],
+      "approved": false
+    },
+    "g02629190102:02629_02_1901-9001:": {
+      "region": "full",
+      "anchors": [
+        [
+          41.586012040135316,
+          -93.61181176570888
+        ],
+        [
+          41.58603113537167,
+          -93.60821278629302
+        ],
+        [
+          41.582409317197154,
+          -93.61177775696976
+        ]
+      ],
+      "approved": false
+    },
+    "g02629190102:02629_02_1901-9002:": {
+      "region": "full",
+      "anchors": [
+        [
+          41.58606582559734,
+          -93.61186026229582
+        ],
+        [
+          41.586084922371704,
+          -93.6082612799256
+        ],
+        [
+          41.58246310272564,
+          -93.61182625079685
+        ]
+      ],
+      "approved": true
+    }
+  },
+  "observations": [
+    {
+      "id": "synthetic-0",
+      "key": "g02629190102:02629_02_1901-9000:",
+      "uv": [
+        0,
+        0
+      ],
+      "role": "fit",
+      "feature": "synthetic-0",
+      "block": "synthetic-0",
+      "street": "synthetic-0",
+      "parcel": "synthetic-0",
+      "family": "synthetic-0",
+      "exposed": false,
+      "sigma_m": 1,
+      "uncertainty": "Assume independent isotropic 1 m per component of each synthetic difference. No noise injected.",
+      "basis": "Matched synthetic grid marks by construction",
+      "target_m": [
+        448999.9999999997,
+        4604000.0
+      ],
+      "independent": true
+    },
+    {
+      "id": "synthetic-1",
+      "key": "g02629190102:02629_02_1901-9000:",
+      "uv": [
+        1,
+        0
+      ],
+      "role": "fit",
+      "feature": "synthetic-1",
+      "block": "synthetic-1",
+      "street": "synthetic-1",
+      "parcel": "synthetic-1",
+      "family": "synthetic-1",
+      "exposed": false,
+      "sigma_m": 1,
+      "uncertainty": "Assume independent isotropic 1 m per component of each synthetic difference. No noise injected.",
+      "basis": "Matched synthetic grid marks by construction",
+      "target_m": [
+        449299.9999999995,
+        4603999.999999999
+      ],
+      "independent": true
+    },
+    {
+      "id": "synthetic-2",
+      "key": "g02629190102:02629_02_1901-9000:",
+      "uv": [
+        0,
+        1
+      ],
+      "role": "fit",
+      "feature": "synthetic-2",
+      "block": "synthetic-2",
+      "street": "synthetic-2",
+      "parcel": "synthetic-2",
+      "family": "synthetic-2",
+      "exposed": false,
+      "sigma_m": 1,
+      "uncertainty": "Assume independent isotropic 1 m per component of each synthetic difference. No noise injected.",
+      "basis": "Matched synthetic grid marks by construction",
+      "peer": "g02629190102:02629_02_1901-9001:",
+      "peer_uv": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "synthetic-3",
+      "key": "g02629190102:02629_02_1901-9001:",
+      "uv": [
+        0,
+        0
+      ],
+      "role": "fit",
+      "feature": "synthetic-3",
+      "block": "synthetic-3",
+      "street": "synthetic-3",
+      "parcel": "synthetic-3",
+      "family": "synthetic-3",
+      "exposed": false,
+      "sigma_m": 1,
+      "uncertainty": "Assume independent isotropic 1 m per component of each synthetic difference. No noise injected.",
+      "basis": "Matched synthetic grid marks by construction",
+      "peer": "g02629190102:02629_02_1901-9002:",
+      "peer_uv": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "synthetic-4",
+      "key": "g02629190102:02629_02_1901-9001:",
+      "uv": [
+        0.5,
+        0.5
+      ],
+      "role": "selection",
+      "feature": "synthetic-4",
+      "block": "synthetic-4",
+      "street": "synthetic-4",
+      "parcel": "synthetic-4",
+      "family": "synthetic-4",
+      "exposed": false,
+      "sigma_m": 1,
+      "uncertainty": "Assume independent isotropic 1 m per component of each synthetic difference. No noise injected.",
+      "basis": "Matched synthetic grid marks by construction",
+      "target_m": [
+        449150.00414928666,
+        4603800.0012617875
+      ],
+      "independent": true
+    },
+    {
+      "id": "synthetic-5",
+      "key": "g02629190102:02629_02_1901-9000:",
+      "uv": [
+        0.8,
+        0.9
+      ],
+      "role": "evaluation",
+      "feature": "synthetic-5",
+      "block": "synthetic-5",
+      "street": "synthetic-5",
+      "parcel": "synthetic-5",
+      "family": "synthetic-5",
+      "exposed": false,
+      "sigma_m": 1,
+      "uncertainty": "Assume independent isotropic 1 m per component of each synthetic difference. No noise injected.",
+      "basis": "Matched synthetic grid marks by construction",
+      "target_m": [
+        449240.01200692507,
+        4603640.000185055
+      ],
+      "independent": true
+    }
+  ],
+  "rule": "Single translation model. Compare every residual to unchanged. No model selection or exclusions.",
+  "max_shift_m": 20
+}
