@@ -94,3 +94,45 @@ with identical endpoints in opposite directions share one identity. Counts of
 distinct records do not establish evidence independence. Clipping proportions
 and excluded picks are screening findings. Rendered visibility, geographic
 error and building coverage require separate evidence.
+
+## Saved evidence inventory
+
+```sh
+cd ~/iowa-old-houses-lab
+~/oih-env/bin/python -B scripts/pipeline.py evidence
+~/oih-env/bin/python -B scripts/pipeline.py evidence --json
+~/oih-env/bin/python -B scripts/pipeline.py evidence 'g02629190101:02629_01_1901-0073' '' --json
+~/oih-env/bin/python -B scripts/pipeline.py evidence 'g02629190102:02629_02_1901-0232' a --json
+~/oih-env/bin/python -B -m unittest discover -s tests -p 'test_evidence.py'
+```
+
+The command inventories Git-tracked structured files and links selected study
+notes. It reads working-tree bytes and records the checked-out revision and
+file SHA-256 digests. It never opens imagery or executes research code.
+Collection JSON reports category coverage, categories of missing evidence,
+unresolved identities, and file dispositions. Individual JSON includes the
+current tracker entry, exact and candidate-only records, and each record's
+historical status, role, generation, file and selector where available.
+JSON selectors use slash-separated fields and zero-based array positions.
+CSV selectors use physical line numbers. A blank selector means the whole file.
+
+The adapters index selected fields in known schemas. A disposition of
+`unsupported` means the file was cataloged but its contents were not mapped
+to placements. `error` denotes a read or schema failure and exits 1. Some
+historical model outputs are linked at the comparison level. Parcel IDs and
+reference batches retain their original lineage and do not certify a control.
+Unknown placement references remain unresolved.
+
+The saved Volume 1 map table supplies adjacency leads. The street-to-sheet
+search index supplies leads across both volumes, without an asserted
+transcription lineage or a Volume 2 adjacency table. A sheet-only lead can
+name multiple disjoint parts, such as 232a–g. Each candidate is retained and
+none is counted toward exact coverage. Street index and map leads are not
+precise sheet footprints or evidence of overlap.
+
+Exact payloads in the same recorded frame are consolidated, with roles and
+historical statuses retained in provenance. The inventory leaves near matches
+and observations in different frames separate. Historical training and
+validation groups are exploratory for future work. A record counted as newly
+recognized was not indexed at that evidence level by Phase 3. New recognition
+does not imply new field research or independence.

@@ -150,6 +150,26 @@ def print_clipping(result):
 
 
 def print_report(command, result):
+    if command == "evidence":
+        if "current" in result:
+            entry = result["current"]
+            print(f"{entry['key']} | current tracker status {entry['status']}")
+            counts = Counter((row["match"], row["category"]) for row in result["evidence"])
+            for (match, category), count in sorted(counts.items()):
+                print(f"{category.replace('_', ' ')} | {match.replace('_', ' ')} {count}")
+            for path in result["files"]:
+                print(f"  {path}")
+        else:
+            report = result["summary"]
+            print(f"{report['placements']} tracker placements | revision {result['revision'][:12]}")
+            for category, counts in report["coverage"].items():
+                print(f"{category.replace('_', ' ')} | {counts['exact_placements']} placements, "
+                      f"{counts['records']} records, {counts['new_records']} newly recognized")
+            print(f"Unresolved reference occurrences {report['unresolved_reference_occurrences']}")
+            print(f"Files by disposition {report['files_by_disposition']}")
+        for path, error in result["errors"].items():
+            print(f"Error reading {path} | {error}")
+        return
     if command == "screen":
         print(f"{result['processed']}/{result['requested']} placements screened, "
               f"{result['failures']} failures")
@@ -209,7 +229,7 @@ def print_report(command, result):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("audit", "status", "inspect", "clip", "screen"):
+    for name in ("audit", "status", "inspect", "clip", "screen", "evidence"):
         command = commands.add_parser(name)
         command.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
         if name in ("inspect", "clip"):
@@ -218,7 +238,12 @@ def main():
         if name == "screen":
             command.add_argument("--output", required=True, type=Path, help="New JSON path outside the lab")
             command.add_argument("--key", action="append", help="Exact placement key for subset runs")
+        if name == "evidence":
+            command.add_argument("placement", nargs="*", metavar="ID PART",
+                                 help="Optional exact source ID and part, or '' for an unsplit scan")
     args = parser.parse_args()
+    if args.command == "evidence" and len(args.placement) not in (0, 2):
+        parser.error("evidence takes either no placement or both exact source ID and part")
     try:
         if args.command == "audit":
             result = audit()
@@ -226,6 +251,18 @@ def main():
             from lab_screen import screen
 
             result = screen(ROOT, run, HISTORY, args.output, args.key)
+        elif args.command == "evidence":
+            from lab_evidence import build_index
+
+            key = ":".join(args.placement) if args.placement else None
+            revision = run("git", "rev-parse", "HEAD").strip()
+            index = build_index(ROOT, run("git", "ls-files").splitlines(), key)
+            result = (index.placement(key) if key is not None
+                      else {"summary": index.summary(), "files": index.files})
+            errors = {path: info["error"] for path, info in index.files.items() if "error" in info}
+            if run("git", "rev-parse", "HEAD").strip() != revision:
+                raise ValueError("Git revision changed during evidence indexing")
+            result.update(revision=revision, errors=errors, ok=not errors)
         else:
             tracker = read_json("data/placement-tracker.json")
             if args.command == "clip":
