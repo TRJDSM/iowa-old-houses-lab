@@ -26,7 +26,10 @@ const currentNote = tracker.approvedCount+' approved placements.'+(names.length
     +(names.length===1?' awaits human review. Choose 1901 Full Map to compare its original.':' await human review. Choose 1901 Full Map to compare their originals.')
   : ' No pending candidates.');
 assert.ok(html.includes(full) && html.includes(currentNote));
-assert.equal(strip(html),strip(original).replace(legacy,full).replace(priorNote,currentNote));
+// Pin the reviewed search block separately and still verify every other viewer byte.
+const search = h => h.slice(h.indexOf('var RX='),h.indexOf("M.on('click',function(ev){var b=document.querySelector('button[data-k="));
+assert.equal(require('node:crypto').createHash('sha256').update(search(html)).digest('hex'),'a1a68dcc134d8be1f29d6bd49927005277b28135e90dc75a15de557180ca4e40');
+assert.equal(strip(html).replace(search(html),()=>search(original)),strip(original).replace(legacy,full).replace(priorNote,currentNote));
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).filter(s=>s.trim());
 assert.ok(scripts.length);
 scripts.forEach((s,i)=>new vm.Script(s,{filename:'inline-'+i}));

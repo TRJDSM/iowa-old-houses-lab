@@ -1,0 +1,12 @@
+{
+ "scope":"Diagnostics only. Use 28bffed approved and trial anchors. No approved edits. All earlier checks exposed. Fix model choices before residuals. One 2017 parcel registration. xy right/down at archive working resolution, OID, vertex. New checks share lines with fits and are transfer diagnostics only.",
+ "49":"Local translation from stepped 8th frontage and 7th west frontage. Challenge against 7th east, 6th, prior controls and duplicated buildings. Never apply to viewer.",
+ "north":[[842,112,1763635,12],[1460,111,1741987,9]],
+ "other":[[1568,134,1732990,9],[2171,134,1797154,9]],
+ "pairs67to49":{"1161 brick NW":[190,2684,892,176],"shed NW":[352,2643,1050,134],"east dwelling NE":[733,2697,1425,185],"alley W":[451,2618,1146,111],"alley E":[483,2618,1179,111],"7th W":[767,2618,1460,111],"8th upper":[149,2618,852,112]},
+ "65":"Unify physical main scan by one similarity (near square source pixels). Equal weight to Carpenter, University, southern alley. No refitting checks. Inset gets independent trial from its own street and alley corners. No source assumptions about blank b.",
+ "fit":[[865,557,1735027,2],[1474,557,1734989,3],[1582,559,1735032,2],[2190,559,1733281,3],[179,2000,1729469,3],[755,2001,1729430,4],[883,2001,1741964,18],[2204,1993,1741964,29],[180,2654,1729390,3],[755,2653,1729385,1],[2204,2654,1727971,1]],
+ "check":[[1164,2654,1729259,1],[1193,2654,1729380,2],[1466,2654,1729380,1],[1594,2654,1741964,6],[1902,516,1735178,2],[1474,514,1733294,3],[1164,2001,1741964,19],[1193,2001,1741964,20],[179,2132,1729403,5],[180,2393,1758179,2]],
+ "47pairs":[[180,2654,588,237],[458,2654,862,237],[481,2654,888,237],[755,2653,1161,237],[883,2654,1291,237]],
+ "inset":"Test topology only. Right frontage x458 at y773 and x459 at y1571 (alley north lip) vs modern x795 y865 and x796 y1088. Compare width and lot pattern before assigning."
+}

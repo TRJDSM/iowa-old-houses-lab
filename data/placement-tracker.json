@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "8325292fb13205a878443b02b95c216088622630",
+  "reviewBlob": "7bf55f2274af2749e21343147b24794a329317d6",
   "approvedCount": 12,
   "entries": [
     {
@@ -3140,7 +3140,7 @@
       "key": "g02629190101:02629_01_1901-0065:c",
       "sheet": 65,
       "part": "c",
-      "status": "candidate_pending_review",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6006195,
@@ -3157,20 +3157,20 @@
       ],
       "currentAnchors": [
         [
-          41.600641210554066,
-          -93.63559418092098
+          41.6006195,
+          -93.6356039
         ],
         [
-          41.6006420105538,
-          -93.63444358092099
+          41.6006203,
+          -93.6344533
         ],
         [
-          41.599295411006814,
-          -93.63556488092095
+          41.5992737,
+          -93.6355746
         ]
       ],
       "report": "data/controls/sheet65c-pending-20261219.json",
-      "note": "Provisional single-block improvement. Inspect alley at 47 and remaining 65a split."
+      "note": "Withdrawn after human review. Experimental anchors preserved in submission report at 28bffed5. Incomplete scan coverage and discontinuity at part a."
     },
     {
       "key": "g02629190102:02629_02_1901-0167:",
@@ -5192,7 +5192,7 @@
       "key": "g02629190101:02629_01_1901-0067:",
       "sheet": 67,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6027971,
@@ -5209,20 +5209,20 @@
       ],
       "currentAnchors": [
         [
-          41.60280172345273,
-          -93.62832717030295
+          41.6027971,
+          -93.6283598
         ],
         [
-          41.602801859025426,
-          -93.6243464894256
+          41.6027812,
+          -93.6243139
         ],
         [
-          41.599261619503274,
-          -93.62828638710776
+          41.5993775,
+          -93.6283426
         ]
       ],
       "report": "data/controls/sheet67-pending-20261219.json",
-      "note": "Check North and Indiana across 8th, deterioration at 5th and Indiana and residual at 49."
+      "note": "Withdrawn after human review. Experimental anchors preserved in submission report at 28bffed5. Duplicate houses and offset alleys against protected 49."
     },
     {
       "key": "g02629190101:02629_01_1901-0073:",
