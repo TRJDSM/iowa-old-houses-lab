@@ -150,6 +150,11 @@ def print_clipping(result):
 
 
 def print_report(command, result):
+    if command == "translate":
+        from lab_alignment_replay import print_translation
+
+        print_translation(result)
+        return
     if command == "evidence":
         if "current" in result:
             entry = result["current"]
@@ -234,7 +239,7 @@ def print_report(command, result):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("audit", "status", "inspect", "clip", "screen", "evidence"):
+    for name in ("audit", "status", "inspect", "clip", "screen", "evidence", "translate"):
         command = commands.add_parser(name)
         command.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
         if name in ("inspect", "clip"):
@@ -246,12 +251,24 @@ def main():
         if name == "evidence":
             command.add_argument("placement", nargs="*", metavar="ID PART",
                                  help="Optional exact source ID and part, or '' for an unsplit scan")
+        if name == "translate":
+            inputs = command.add_mutually_exclusive_group(required=True)
+            inputs.add_argument("--input", type=Path, metavar="PATH", help="Compatible point-pair JSON")
+            inputs.add_argument("--sheet27", action="store_true", help="Replay saved Sheet 27 controls")
     args = parser.parse_args()
     if args.command == "evidence" and len(args.placement) not in (0, 2):
         parser.error("evidence takes either no placement or both exact source ID and part")
     try:
         if args.command == "audit":
             result = audit()
+        elif args.command == "translate":
+            from lab_alignment import analyze_translation
+            from lab_alignment_replay import SHEET27, replay_sheet27
+
+            path = SHEET27 if args.sheet27 else args.input
+            record = read_json(path)
+            result = replay_sheet27(record) if args.sheet27 else analyze_translation(record)
+            result["input"] = str(path)
         elif args.command == "screen":
             from lab_screen import screen
 

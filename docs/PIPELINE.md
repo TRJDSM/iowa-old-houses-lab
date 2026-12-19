@@ -155,3 +155,93 @@ membership as saved. Cluster membership does not imply every possible pair
 is a contact. Geometric contacts reflect the historical mask and anchor
 snapshot before PBX. Historical index-map leads and saved renderer
 observations retain their own categories.
+
+## Translation and residuals
+
+```sh
+cd ~/iowa-old-houses-lab
+~/oih-env/bin/python -B scripts/pipeline.py translate --sheet27
+~/oih-env/bin/python -B scripts/pipeline.py translate --sheet27 --json
+~/oih-env/bin/python -B -m unittest discover -s tests -p 'test_alignment.py'
+```
+
+Use `translate --input PATH [--json]` for other compatible datasets. Relative
+paths resolve from the lab checkout. The command reads only its input JSON and
+writes the report to stdout. Invalid data exits 1. A Sheet 27 archive mismatch
+also exits 1 and includes the calculated report with its comparison.
+
+### Point-pair input
+
+```json
+{
+  "source_frame": {"id": "local grid A", "kind": "cartesian", "unit": "m", "axes": ["east", "north"]},
+  "target_frame": {"id": "local grid A", "kind": "cartesian", "unit": "m", "axes": ["east", "north"]},
+  "fit": [{"id": "corner A", "group": "north block", "source": [10, 12], "target": [13, 10]}],
+  "evaluation": [{"id": "corner B", "group": "south block", "source": [32, 21], "target": [34, 20]}]
+}
+```
+
+- Frame objects must match exactly. The frame ID identifies the shared origin,
+  orientation, scale and CRS where applicable. Declare axis directions in x, y
+  order, with x right, left, east or west and y up, down, north or south.
+  Cartesian coordinates use one linear unit on both axes. Supported units are
+  `m`, `cm`, `mm`, `km`, `ft`, `us-ft`, `in` and `yd`. Supply a verified
+  Cartesian plane. Longitude/latitude degrees are incompatible.
+- A raster uses `"kind": "raster"`, `"unit": "px"`, `"axes": ["right", "down"]`
+  and `"size": [width, height]`. Set `"convention": "center-index"` for zero-based
+  center coordinates (fractional values allowed through the outer edges), or
+  `"outer-edge"` for continuous coordinates measured from the top-left edge.
+  The `"shared-raster-pick"` convention supports legacy picks inside
+  `[0, width) × [0, height)` measured on the same grid with a documented common
+  sampling convention. Its absolute center offset can be unspecified because
+  a common offset cancels in differences. Unknown or mixed conventions require
+  verified conversion before analysis.
+- Each split requires at least one pair of finite numeric x, y points in that
+  frame. Source is the unchanged position and target is the reference position.
+  Use distinct observation IDs and coordinate pairs across the dataset. The
+  optional `group` string identifies a block or related feature group. Shared
+  group labels appear in the report. Callers supply frozen splits and evidence
+  of correspondence and independence. One pair identifies a translation
+  mathematically, with spatial support limited to the sampled positions.
+
+### Mathematics and reuse
+
+In [lab_alignment.py](../scripts/lab_alignment.py), `displacement` returns target
+minus source. `median_translation` takes fitting pairs alone and takes the
+ordinary median of each component separately. The unchanged baseline is a zero
+vector. The after residual is target minus the translated source, computed as
+the baseline residual minus the fitted shift. `euclidean_error` gives the
+length of a signed residual. `error_metrics` reports the square root of the mean
+squared lengths, their median and their maximum. `worst_regression` reports the
+largest positive change in individual radial error and its ID, or null. Ties
+use the first observation in input order. Each split includes its own metrics,
+source bounds and individual measurements.
+
+Later rotation and scale models can produce predicted x, y points and call
+`signed_residual`, `euclidean_error`, `error_metrics` and `worst_regression`
+without changing the scoring convention. Later geographic analysis should
+prepare its common plane with [lab_coordinates.py](../scripts/lab_coordinates.py)
+and the verified [coordinate contract](METHOD.md#coordinate-contract). The
+translation engine accepts points already in that plane and applies no
+half-pixel shift, normalization or projection.
+
+### Sheet 27 replay
+
+The adapter uses the archived historic and modern picks in the shared
+2400 × 2042 reference raster, with six original `fit` rows and six `check`
+rows. It calculates **(−22, +2) px** from the fit rows and then compares the
+shift and RMSEs with the archive using an absolute tolerance of 1e-9 px.
+
+| Original group | RMSE before → after | Median before → after | Maximum before → after |
+| --- | ---: | ---: | ---: |
+| Fit (6) | 22.431 → 2.550 | 22.192 → 1.707 | 24.739 → 4.472 |
+| Check (6) | 22.004 → 3.937 | 22.170 → 2.699 | 23.537 → 7.071 |
+
+All errors are reference-raster pixels. The shift and four RMSEs match the
+archived values within tolerance. All 12 individual errors decreased.
+The fit locations occupy x = 1310–1798, y = 224–225. The check locations
+occupy x = 1484–1798, y = 542–744. Two block labels occur in both groups,
+and the western freeway-altered blocks were excluded from the original
+experiment. The historical checks are exploratory. The replay leaves
+shared parcel-reference bias, property-scale ground accuracy, outward joins,
+and rendered building coverage unresolved.
