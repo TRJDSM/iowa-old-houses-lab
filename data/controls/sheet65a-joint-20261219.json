@@ -1,0 +1,71 @@
+{
+  "key": "g02629190101:02629_01_1901-0065:a",
+  "status": "candidate_pending_review",
+  "anchorBefore": [
+    [
+      41.6028957,
+      -93.6344406
+    ],
+    [
+      41.6028778,
+      -93.6315199
+    ],
+    [
+      41.5993705,
+      -93.6344297
+    ]
+  ],
+  "anchorAfter": [
+    [
+      41.60289391666504,
+      -93.63444500428152
+    ],
+    [
+      41.602898361604865,
+      -93.63151120553098
+    ],
+    [
+      41.59931748164658,
+      -93.6344353138273
+    ]
+  ],
+  "previous": {
+    "key": "g02629190101:02629_01_1901-0065:a",
+    "sheet": 65,
+    "part": "a",
+    "status": "retained_original",
+    "originalAnchors": [
+      [
+        41.6028957,
+        -93.6344406
+      ],
+      [
+        41.6028778,
+        -93.6315199
+      ],
+      [
+        41.5993705,
+        -93.6344297
+      ]
+    ],
+    "currentAnchors": [
+      [
+        41.6028957,
+        -93.6344406
+      ],
+      [
+        41.6028778,
+        -93.6315199
+      ],
+      [
+        41.5993705,
+        -93.6344297
+      ]
+    ],
+    "report": "data/controls/north-screen-02.json",
+    "note": "Carpenter and University frontages agree on the main crop. Preserve while checking 65c independently."
+  },
+  "evidence": "https://github.com/TRJDSM/iowa-old-houses-lab/blob/90c5caaf4365179dff5ecf456d9993a3b06ce96e/docs/runs/20261219T0244Z-university/SEAMS.md",
+  "note": "Review a and c together. One main drawing plus the framed inset (65i) in the same source. Part b remains compass only. No independent survey. Full Map restores original split.",
+  "compositionReport": "data/controls/sheet65c-joint-20261219.json"
+}

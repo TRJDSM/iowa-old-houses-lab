@@ -29,7 +29,12 @@ assert.ok(html.includes(full) && html.includes(currentNote));
 // Pin the reviewed search block separately and still verify every other viewer byte.
 const search = h => h.slice(h.indexOf('var RX='),h.indexOf("M.on('click',function(ev){var b=document.querySelector('button[data-k="));
 assert.equal(require('node:crypto').createHash('sha256').update(search(html)).digest('hex'),'a1a68dcc134d8be1f29d6bd49927005277b28135e90dc75a15de557180ca4e40');
-assert.equal(strip(html).replace(search(html),()=>search(original)),strip(original).replace(legacy,full).replace(priorNote,currentNote));
+// One independently pinned composition. Never change the renderer for any other sheet.
+const block65=html.slice(html.indexOf('// Linked 65a/c'),html.indexOf('const SHEETS84='));
+assert.equal(require('node:crypto').createHash('sha256').update(block65).digest('hex'),'b727c6d40dcaddfeec2bc75dfca03d1553018c685379b568aa61a8501ab90076');
+const legacyReviewed=original.slice(original.indexOf('window.REVIEWED1901_=REVIEWED1901;'),original.indexOf('const SHEETS84='));
+const comparable=html.replace('\n'+block65,()=>legacyReviewed);
+assert.equal(strip(comparable).replace(search(html),()=>search(original)),strip(original).replace(legacy,full).replace(priorNote,currentNote));
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).filter(s=>s.trim());
 assert.ok(scripts.length);
 scripts.forEach((s,i)=>new vm.Script(s,{filename:'inline-'+i}));
@@ -91,3 +96,14 @@ sheets.forEach((s,i)=>{
 const selected=vm.runInNewContext(html.match(/const REVIEWED1901=(.*?);/)[1],{SHEETS:sheets},{timeout:1000});
 assert.deepEqual(Array.from(selected,key),expected);
 console.log({scripts:scripts.length,reviewBlob:tracker.reviewBlob,counts,visible:expected.length});
+
+// Keep both rollback records and the derived inset tied to the reviewed pixels.
+const composition=JSON.parse(read('data/controls/sheet65c-joint-20261219.json')).composition;
+assert.deepEqual(JSON.parse(html.match(/const drawing65=(.*?);/)[1]),[composition.main,composition.inset]);
+const ids65=tracker.entries.filter(e=>e.sheet===65&&['a','c'].includes(e.part));
+assert.equal(ids65.length,2);
+assert.equal(ids65[0].status,ids65[1].status);
+for(const e of ids65) {
+  const isVisible=['approved','candidate_pending_review'].includes(e.status);
+  if(isVisible)assert.deepEqual(e.currentAnchors, JSON.parse(read('data/controls/sheet65'+e.part+'-joint-20261219.json')).anchorAfter);
+}
