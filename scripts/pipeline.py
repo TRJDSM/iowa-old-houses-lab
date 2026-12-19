@@ -150,6 +150,11 @@ def print_clipping(result):
 
 
 def print_report(command, result):
+    if command == "evaluate":
+        from lab_candidate_replay import print_candidate
+
+        print_candidate(result)
+        return
     if command == "seam":
         from lab_seam_replay import print_pair
 
@@ -254,7 +259,8 @@ def print_report(command, result):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("audit", "status", "inspect", "clip", "screen", "evidence", "translate", "align", "geo", "seam"):
+    for name in ("audit", "status", "inspect", "clip", "screen", "evidence", "translate", "align", "geo", "seam",
+                 "evaluate"):
         command = commands.add_parser(name)
         command.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
         if name in ("inspect", "clip"):
@@ -280,12 +286,21 @@ def main():
             command.add_argument("left", help="Exact source ID plus colon and part")
             command.add_argument("right", help="Exact source ID plus colon and part")
             command.add_argument("--summary", action="store_true", help="Omit per-feature details")
+        if name == "evaluate":
+            command.add_argument("key", help="Exact source ID plus colon and part")
     args = parser.parse_args()
     if args.command == "evidence" and len(args.placement) not in (0, 2):
         parser.error("evidence takes either no placement or both exact source ID and part")
     try:
         if args.command == "audit":
             result = audit()
+        elif args.command == "evaluate":
+            from lab_candidate_replay import candidate_report
+            from lab_evidence import build_index
+
+            run("node", "scripts/check-1901.cjs")
+            index = build_index(ROOT, run("git", "ls-files").splitlines(), args.key)
+            result = candidate_report(read_json, index, args.key)
         elif args.command == "seam":
             from lab_evidence import build_index
             from lab_seam_replay import pair_report

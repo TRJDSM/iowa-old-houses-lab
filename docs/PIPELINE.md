@@ -545,3 +545,99 @@ The rigid trial on 162 worsens its check by 3.059 m. The rigid trial on
 intersect for both pairs, while actual PBX trim and rendered continuity
 remain unknown. The historical network entries refer back to the measured
 pairs and contribute no additional observations.
+
+## Candidate evaluation
+
+```sh
+cd ~/iowa-old-houses-lab
+KEY='g02629190102:02629_02_1901-0162:'
+PROJ_NETWORK=OFF ~/oih-env/bin/python -B scripts/pipeline.py evaluate "$KEY"
+PROJ_NETWORK=OFF ~/oih-env/bin/python -B scripts/pipeline.py evaluate "$KEY" --json
+PROJ_NETWORK=OFF ~/oih-env/bin/python -B scripts/pipeline.py evaluate 'g02629190102:02629_02_1901-0157:'
+PROJ_NETWORK=OFF ~/oih-env/bin/python -B -m unittest discover -s tests -p 'test_candidate.py'
+```
+
+The command checks the viewer and reads the evidence index for one exact
+placement. It compares original frozen anchors, current checked anchors,
+and saved experimental anchors. A different archived original is recorded
+as a separate state. The supported archive adapters are the first-run eastern
+screen reports already used for seam replay. Other formats and records with
+ambiguous placement identity remain visible as evidence gaps. The engine
+neither fits nor applies a transformation.
+
+### Comparisons
+
+- **Absolute geography.** The same normalized source pick is projected
+  under each supplied state through the continuous viewer geometry to UTM
+  zone 15N and compared with its independently projected saved lon/lat
+  target. Fit, model selection and evaluation use separate statistics and
+  are empty when no supported measurements exist for that role. The legacy
+  holdout is shown as historical evaluation. The report compares separately
+  against archived RMSE and point errors after calculating the new scores.
+- **Relative seams.** The Phase 5D pair diagnostics recover every supported
+  recorded seam for the selected placement, including picks originating
+  on another sheet. Current neighbors stay fixed in all candidate
+  comparisons. The distinct archive replay retains the neighbor snapshot
+  and originating trial recorded at the time. Current ordinary geometric
+  footprint contact, historical index leads, pooled contact clusters, and
+  measured and rendered relationships stay separate. Pooled cluster
+  membership does not establish a specific neighbor edge.
+- **Support.** JSON reports named features, signed east/north bias,
+  RMSE, median and maximum errors, feature regressions, and distances in
+  metres and international feet. Point and normal-only errors have separate
+  summaries. It also reports fit UV hulls, checks outside those hulls,
+  changes by recorded parcel group, shared parcels and reference lineages,
+  exact duplicate picks, and unknown extent of perimeter support. Duplicate
+  pairs split across absolute roles are excluded rather than counted as
+  independent validation. Relative reciprocal picks keep provenance and
+  distinct line definitions. Pooled counts describe observations, not
+  independent samples. Protected neighbors are fixed and retain their
+  approval status. Unapproved neighbors supply approximate relative
+  evidence. Static mask exclusions and display exceptions stay separate
+  from unverified PBX, rendered visibility and preservation of structures.
+
+[lab_candidate.py](../scripts/lab_candidate.py) scores supplied states and
+labels diagnostic outcomes. [lab_candidate_replay.py](../scripts/lab_candidate_replay.py)
+accepts a reader and a reusable index for future batch callers. The rules
+use the direction of observed error changes with no acceptance threshold
+or weighted score. A protected placement requires further review.
+Without a comparable evaluation set the evidence is insufficient.
+When absolute evaluation and seam changes conflict, the label is
+`conflicting evidence`. With unchanged or worsened absolute evaluation and
+no opposing measured gain, the label is `retain original`. Better absolute
+evaluation with unresolved boundaries, reference bias, or local evaluation
+regressions requires further review. A promising label requires those
+concerns to be resolved. Historical replay leaves boundary support open
+and cannot establish fresh independent validation. The labels never approve
+or publish a placement.
+
+### Demonstrated historical cases
+
+| Placement and model | Fit RMSE before → after | Historical evaluation RMSE before → after | Diagnosis |
+| --- | ---: | ---: | --- |
+| 162 rigid | 3.545 → 1.684 m | 3.738 → 1.474 m | Conflicting evidence |
+| 157 rigid | 1.467 → 0.899 m | 1.116 → 1.735 m | Retain original |
+
+For **162**, original and current anchors coincide. The rigid state improves
+all eight absolute checks. They lie outside the fit hull and share one
+parcel fabric, so their agreement does not resolve historic continuity or
+reference bias. With current neighbors fixed, the rigid state improves 12
+and worsens seven of the 19 originating seam measurements, plus worsens one
+incoming 172 tie. Across all 20 observations, point RMSE improves from
+6.271 to 5.414 m while normal-only RMSE worsens from 5.766 to 6.873 m.
+The largest originating rigid regression is 3.306 m at the E 6th / Walnut
+SE hydrant toward 153. Twelve of the 20 ties have a static mask exclusion
+on one or both placements. All 61 saved seam distances reproduce at
+their archived millimetre rounding. No published shift is warranted by
+this replay.
+
+For **157**, both translation and rigid improve fitting error and worsen
+historical evaluation. The index has no supported exact outward pair
+measurement. The highest-value next evidence for 162 would be independent
+feature identification at the Walnut joins toward 153 and the Vine
+main toward 172, plus fresh controls spanning opposite sides of those
+joins with independent registration and verified visibility. For 157,
+prioritize a separately registered block-edge check on the Capitol/Walnut
+side away from the Des Moines/Grand fit. A broader batch, new control
+collection, viewer verification and changes to any placement remain
+outside this diagnostic phase.
