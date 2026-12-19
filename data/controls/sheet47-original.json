@@ -1,0 +1,72 @@
+{
+  "key": "g02629190101:02629_01_1901-0047:",
+  "status": "retained_original",
+  "review": "pending",
+  "anchorBefore": [
+    [
+      41.5998406,
+      -93.6362631
+    ],
+    [
+      41.5998128,
+      -93.6322152
+    ],
+    [
+      41.596312,
+      -93.6362428
+    ]
+  ],
+  "anchorAfter": [
+    [
+      41.5998406,
+      -93.6362631
+    ],
+    [
+      41.5998128,
+      -93.6322152
+    ],
+    [
+      41.596312,
+      -93.6362428
+    ]
+  ],
+  "prior": {
+    "key": "g02629190101:02629_01_1901-0047:",
+    "sheet": 47,
+    "part": null,
+    "status": "deferred",
+    "originalAnchors": [
+      [
+        41.5998406,
+        -93.6362631
+      ],
+      [
+        41.5998128,
+        -93.6322152
+      ],
+      [
+        41.596312,
+        -93.6362428
+      ]
+    ],
+    "currentAnchors": [
+      [
+        41.5998406,
+        -93.6362631
+      ],
+      [
+        41.5998128,
+        -93.6322152
+      ],
+      [
+        41.596312,
+        -93.6362428
+      ]
+    ],
+    "report": "data/controls/central-screen-01.json",
+    "note": "Cottage, Laurel and Day show differing residuals near the eastern diagonal. Check both sides of 12th and southern corners near the 38 join."
+  },
+  "measurements": "https://github.com/TRJDSM/iowa-old-houses-lab/tree/109379bf7c11fc3b9f3a449335cc4e0da6dc7b23/docs/runs/university-overlap",
+  "decision": "Original transferred better than rigid, translation or similarity. Check Cottage, Laurel and the diagonal toward Day. No independent survey.",
+  "display": "data/controls/65-47-display.json"
+}
