@@ -229,6 +229,50 @@
       ],
       "report": "data/controls/sheet73-pending-20261218.json",
       "approvalRecord": "docs/sheets63-73-review.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0065:a",
+      "anchors": [
+        [
+          41.60289391666504,
+          -93.63444500428152
+        ],
+        [
+          41.602898361604865,
+          -93.63151120553098
+        ],
+        [
+          41.59931748164658,
+          -93.6344353138273
+        ]
+      ],
+      "report": "data/controls/sheet65a-joint-20261219.json",
+      "approvalRecord": "docs/sheet65-review.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0065:c",
+      "anchors": [
+        [
+          41.600639057056874,
+          -93.63557982103168
+        ],
+        [
+          41.600640785705025,
+          -93.63443889929535
+        ],
+        [
+          41.59931575296297,
+          -93.6355762355636
+        ]
+      ],
+      "report": "data/controls/sheet65c-joint-20261219.json",
+      "approvalRecord": "docs/sheet65-review.md"
     }
-  ]
+  ],
+  "sheet65": {
+    "reviewBlob": "9c9f8cf959345e12237e3db7a8bc629a505d2882",
+    "renderSHA256": "b727c6d40dcaddfeec2bc75dfca03d1553018c685379b568aa61a8501ab90076",
+    "compositionBlob": "54d6dee8b4019c9ec2efced4fb75bedeecdb3e7f",
+    "inset": "65i"
+  }
 }
