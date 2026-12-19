@@ -8,7 +8,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / "scripts"
 sys.path.insert(0, str(SCRIPTS))
-from lab_evidence import EvidenceIndex
+from lab_evidence import EvidenceIndex, index_network
 
 
 class EvidenceTests(unittest.TestCase):
@@ -60,3 +60,42 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual([p["role"] for p in record["provenance"]], ["fit", "check"])
         self.assertEqual(index.summary()["duplicate_record_provenances"], 1)
         self.assertEqual(index.summary()["coverage"]["geographic_control"]["records"], 1)
+
+    def test_historical_network_reconciles_pairs_without_expanding_components(self):
+        entries = [{"key": f"source:{n}:{part or ''}", "sheet": n, "part": part}
+                   for n, part in ((49, None), (66, None), (67, None), (65, "a"), (65, "c"))]
+        index = EvidenceIndex({"entries": entries}, {})
+        index.add("report.json", "/seams/0", "relative_seam",
+                  [index.resolve(49), index.resolve(66)], {}, generation="first_run")
+        index_network(index, {
+            "reported_ties": {"49": ["66", "65", "67"], "66": ["49"]},
+            "static_components": [["49", "66", "67"]],
+            "clusters": {"[49, 66]": {"outer": ["67"], "static_reported_links": []}},
+            "0": {"summary": {"pairs": 3}, "approved_components": []},
+            "10": {"summary": {"pairs": 4}, "approved_components": []},
+        })
+        network = index.summary()["historical_network"]
+        self.assertEqual(network["reported_pair_count"], 3)
+        self.assertEqual(network["repeated_directional_entries"], 1)
+        self.assertEqual(network["pairs_also_indexed_as_relative_seams"], 1)
+        self.assertEqual(network["network_only_pairs"], [("source:49:", "source:67:")])
+        self.assertEqual(network["unresolved_reported_pairs"][0][1]["candidates"],
+                         ["source:65:a", "source:65:c"])
+        self.assertEqual(sum(row["category"] == "relative_seam" for row in index.records.values()), 1)
+
+    def test_collection_distinguishes_imagery_years_and_unlocated_assessor_leads(self):
+        proc = subprocess.run(
+            [sys.executable, "-B", str(SCRIPTS / "pipeline.py"), "evidence", "--json"],
+            cwd=ROOT, capture_output=True, text=True,
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        report = json.loads(proc.stdout)
+        summary = report["summary"]
+        self.assertEqual(summary["unresolved_reference_occurrences"].get("unmatched", 0), 0)
+        self.assertEqual(summary["coverage"]["reference_imagery"]["records"], 5)
+        self.assertEqual(summary["records_without_placement_references"]["assessor_lead"], 387)
+        self.assertEqual(summary["coverage"]["assessor_lead"]["exact_placements"], 1)
+        self.assertEqual(summary["historical_network"]["pairs_also_indexed_as_relative_seams"], 28)
+        self.assertEqual(report["files"]["experiments/s73-20261218/plats.json"]["disposition"], "duplicate")
+        self.assertEqual(report["files"]["experiments/s73-20261218/county.json"]["disposition"],
+                         "reference_only")

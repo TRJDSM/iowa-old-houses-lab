@@ -116,9 +116,11 @@ historical status, role, generation, file and selector where available.
 JSON selectors use slash-separated fields and zero-based array positions.
 CSV selectors use physical line numbers. A blank selector means the whole file.
 
-The adapters index selected fields in known schemas. A disposition of
-`unsupported` means the file was cataloged but its contents were not mapped
-to placements. `error` denotes a read or schema failure and exits 1. Some
+The adapters index selected fields in known schemas. File dispositions include
+`indexed`, `duplicate`, `reference_only`, `synthetic_benchmark`,
+`administrative` and `unresolved`. Duplicate comparisons use exact parsed
+contents or an explicitly recorded subset. Reference-only files can contribute
+links and source metadata. An `error` denotes a read or schema failure and exits 1. Some
 historical model outputs are linked at the comparison level. Parcel IDs and
 reference batches retain their original lineage and do not certify a control.
 Unknown placement references remain unresolved.
@@ -136,3 +138,20 @@ and observations in different frames separate. Historical training and
 validation groups are exploratory for future work. A record counted as newly
 recognized was not indexed at that evidence level by Phase 3. New recognition
 does not imply new field research or independence.
+
+Assessor pins are historical leads. The collection counts unlocated pins
+without choosing sheets from coordinates. The Forest study's explicit
+Sheet 73 comparisons retain its candidate parcel, roof proxy and rival
+identification. Recovered diagnostic traces retain the saved text and
+display precision, including superseded output. Traces without explicit
+sheet labels remain unlocated. Source manifests distinguish exact scan
+identities from aerial years, county layer IDs and plat IDs.
+
+The historical network compares unordered reported seam pairs with the
+set of exact pairs in indexed seam records. Reciprocal entries retain both
+source locations. A match records the same pair, without adding a measured
+observation. Static seam components and geometric contact clusters retain
+membership as saved. Cluster membership does not imply every possible pair
+is a contact. Geometric contacts reflect the historical mask and anchor
+snapshot before PBX. Historical index-map leads and saved renderer
+observations retain their own categories.

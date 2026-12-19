@@ -1,6 +1,7 @@
 """Index saved evidence records without fitting, opening imagery or running research code."""
 
 from collections import Counter, defaultdict
+from ast import literal_eval
 import csv
 import hashlib
 import io
@@ -18,6 +19,38 @@ S73 = "experiments/s73-20261218/"
 RENDERER = "experiments/renderer-20261218/"
 VERIFY = "docs/runs/20261218T0326Z-verification/"
 CATALOG = "data/history/2026-12-17/acquisitions.json"
+NETWORK = RENDERER + "network.json"
+NETWORK_CONTEXT = {
+    "manifest_commit": "014d812",
+    "diagnostic_base": "ede9bb2c816710af64a533aa65401fc6bdb1bc43",
+    "notes": RENDERER + "README.md",
+    "method": "Saved Web Mercator to EPSG:26915 footprint calculation using then-current "
+              "anchors and static masks before PBX. Contact includes boundary touches.",
+}
+DUPLICATES = {
+    JOINT + "composition.json": (CONTROL + "sheet65c-joint-20261219.json", "composition", False),
+    "docs/runs/linked-originals/47-masks.json": (CONTROL + "65-47-display.json", "masks", False),
+    S73 + "plats.json": (S73 + "plat-sources.json", None, True),
+}
+REFERENCE_ONLY = {
+    VERIFY + "safari.json": "Saved replay state and delivery metadata; point observations are indexed from points.csv.",
+    JOINT + "delivery.json": "Saved byte and window equivalence metadata.",
+    FOREST + "south-sources.json": "Saved scan identities and hashes before any historical working rotation.",
+    S73 + "county.json": "Polk Atlas layer queries and response digests for the Sheet 73 study.",
+    S73 + "plat-sources.json": "Auditor PDF references and cached digests; no newly read plat geometry.",
+}
+ADMINISTRATIVE = {
+    FOREST + "lock.json": "Digest lock for the experimental design manifest.",
+    "gidmap.json": "Assessor identifier lookup with no lab placement identities.",
+}
+RECOVERED_LABELS = {
+    "73 and 80": (73, 80), "71b correction": ("71b",), "176 detail": (176,),
+    "49 exploratory seams I": (49,), "49 exploratory seams II": (49,),
+    "49 exploratory seams III": (49,), "49 coverage diagnostics": (49,),
+    "49 metric cross-check": (49,),
+    "65a minus 65c projected seam at shared crop fractions": ("65a", "65c"),
+    "172, 176 and 183 corrected fits and image scales": (172, 176, 183),
+}
 COMPARISONS = {
     UNIVERSITY + "north.json": {"": [49]},
     UNIVERSITY + "trials.json": {"47": [47], "48": [48]},
@@ -51,12 +84,13 @@ class EvidenceIndex:
             volume = source.split(":", 1)[0]
             label = str(entry["sheet"])
             part = entry["part"] or ""
-            for reference in {(None, label), (volume, label), (volume, label + part),
+            for reference in {(None, label), (volume, label), (volume, label + part), (None, label + part),
                               (None, source), (None, key)}:
                 self.references[reference].append(key)
         self.records = {}
         self.files = {}
         self.missing_reports = {}
+        self.network = None
         self.selected = selected
         if selected is not None and selected not in self.current:
             raise ValueError(f"Unknown exact placement key {selected!r}")
@@ -120,7 +154,7 @@ class EvidenceIndex:
             for ref in row["unresolved"]:
                 gaps["ambiguous" if ref["candidates"] else "unmatched"] += 1
                 unresolved[json.dumps(ref, sort_keys=True)] = ref
-        return {
+        result = {
             "placements": len(self.current),
             "coverage": {name: {"records": records[name], "exact_placements": len(keys),
                                 "new_records": new_records[name],
@@ -137,6 +171,9 @@ class EvidenceIndex:
             "index_lead_volumes": {name: sorted(values) for name, values in volumes.items()},
             "missing_registry_reports": self.missing_reports,
         }
+        if self.network is not None:
+            result["historical_network"] = self.network
+        return result
 
     def placement(self, key):
         rows = []
@@ -145,10 +182,82 @@ class EvidenceIndex:
             if key in row["keys"] or any(key in ref["candidates"] for ref in row["unresolved"]):
                 rows.append({"match": "exact" if key in row["keys"] else "candidate_only", **row})
                 paths.update(p["path"] for p in row["provenance"])
-        return {"current": self.current[key], "evidence": rows,
-                "pending_review": key in self.pending_originals
-                or self.current[key]["status"] == "candidate_pending_review",
-                "files": {path: self.files[path] for path in sorted(paths)}}
+        result = {"current": self.current[key], "evidence": rows,
+                  "pending_review": key in self.pending_originals
+                  or self.current[key]["status"] == "candidate_pending_review",
+                  "files": {path: self.files[path] for path in sorted(paths)}}
+        if NETWORK in paths:
+            result["historical_network_context"] = NETWORK_CONTEXT
+        return result
+
+
+def index_network(index, doc):
+    seam_pairs = {tuple(row["keys"]) for row in index.records.values()
+                  if row["category"] == "relative_seam" and len(row["keys"]) == 2
+                  and not row["unresolved"]}
+    groups = defaultdict(list)
+    for label, neighbors in doc["reported_ties"].items():
+        for i, peer in enumerate(neighbors):
+            groups[tuple(sorted((label, peer)))].append(f"/reported_ties/{label}/{i}")
+    exact_pairs = set()
+    unique, unresolved = [], []
+    unresolved_components = {}
+    duplicate_pairs = 0
+    for labels, locations in sorted(groups.items()):
+        refs = [index.resolve(label) for label in labels]
+        if all(ref["key"] for ref in refs):
+            keys = tuple(sorted(ref["key"] for ref in refs))
+            exact_pairs.add(keys)
+            if keys in seam_pairs:
+                relationship = "also_indexed_as_relative_seam"
+                duplicate_pairs += 1
+            else:
+                relationship = "historical_network_only"
+                unique.append(keys)
+        else:
+            relationship = "unresolved_placement"
+            unresolved.append(refs)
+        for location in locations:
+            index.add(NETWORK, location, "historical_network_seam", refs,
+                      {"labels": labels, "reconciliation": relationship},
+                      generation=RENDERER.rstrip("/"), role="saved pair summary, no additional observation")
+    for i, labels in enumerate(doc["static_components"]):
+        refs = [index.resolve(label) for label in labels]
+        unresolved_components.update((ref["reference"], ref) for ref in refs if not ref["key"])
+        index.add(NETWORK, f"/static_components/{i}", "static_seam_component",
+                  refs, {"members": labels},
+                  generation=RENDERER.rstrip("/"), role="group joined by static-mask eligible ties")
+    for group, row in doc["clusters"].items():
+        core = [str(n) for n in literal_eval(group)]
+        refs = [index.resolve(label) for label in core + row["outer"]]
+        unresolved_components.update((ref["reference"], ref) for ref in refs if not ref["key"])
+        index.add(NETWORK, f"/clusters/{group}", "geometric_contact_cluster",
+                  refs,
+                  {"core": core, **row}, generation=RENDERER.rstrip("/"),
+                  role="pooled cluster contacts at zero grid metres; no individual edges inferred")
+    for threshold in ("0", "10"):
+        for i, labels in enumerate(doc[threshold]["approved_components"]):
+            refs = [index.resolve(label) for label in labels]
+            unresolved_components.update((ref["reference"], ref) for ref in refs if not ref["key"])
+            index.add(NETWORK, f"/{threshold}/approved_components/{i}", "geometric_contact_cluster",
+                      refs,
+                      {"historically_approved_members": labels, "grid_metre_threshold": int(threshold)},
+                      generation=RENDERER.rstrip("/"), role="historical footprint contact component")
+    if index.selected is None:
+        index.network = {
+            **NETWORK_CONTEXT,
+            "reported_pair_count": len(groups),
+            "repeated_directional_entries": sum(map(len, groups.values())) - len(groups),
+            "pairs_also_indexed_as_relative_seams": duplicate_pairs,
+            "network_only_pairs": unique,
+            "indexed_relative_seam_pairs_absent_from_network": len(seam_pairs - exact_pairs),
+            "indexed_only_pairs": sorted(seam_pairs - exact_pairs),
+            "unresolved_reported_pairs": unresolved,
+            "unresolved_component_members": list(unresolved_components.values()),
+            "historical_geometric_contact_counts": {
+                threshold: doc[threshold]["summary"]["pairs"] for threshold in ("0", "10")
+            },
+        }
 
 
 def adapter(index, path, doc):
@@ -318,18 +427,99 @@ def adapter(index, path, doc):
     elif path == "docs/runs/linked-originals/west.json":
         add("", "clipping_observation", [index.resolve(k) for k in LINKED],
             {"sequences": len(doc), "scope": "saved Safari samples"}, phase3=True)
-    elif path in (JOINT + "sources.json", S73 + "sources.json", UNIVERSITY + "south.json"):
+    elif path in (JOINT + "sources.json", S73 + "sources.json", UNIVERSITY + "south.json",
+                  FOREST + "south-sources.json"):
+        scan_refs = []
         for label, row in doc.items():
-            if re.fullmatch(r"\d+[a-z]?", label) and isinstance(row, dict):
-                add(f"/{label}", "source_reference", [sheet(label)], row)
+            if isinstance(row, dict):
+                source_id = row.get("scan") or row.get("source")
+                if isinstance(source_id, str) and source_id.startswith(VOL1 + ":"):
+                    ref = index.resolve(source_id)
+                    scan_refs.append(ref)
+                    add(f"/{label}", "source_reference", [ref], row)
+                elif re.fullmatch(r"(?:19\d{2}|20\d{2})(?:_\d{4}_nc)?", label) and "extent" in row:
+                    add(f"/{label}", "reference_imagery", [], {"imagery_label": label, **row},
+                        role="saved imagery acquisition, no placement identifier")
         for field in ("ids", "parcels"):
             if field in doc:
-                add(f"/{field}", "parcel_reference", [sheet(n) for n in doc if n.isdigit()], doc[field],
+                add(f"/{field}", "parcel_reference", scan_refs, doc[field],
                     role="shared source batch, no independence implied")
     elif path in (S73 + "freeze.json", FOREST + "design.json"):
         add("", "validation_protocol", [index.resolve(key) for key in doc["keys"]],
             {k: doc[k] for k in ("id", "identity", "lineage", "roles", "rule") if k in doc},
             role="historically frozen, now exposed")
+    elif path == "data/assessor-study-candidates.json":
+        add("/source", "source_reference", [], {k: doc[k] for k in ("source", "boundsWgs84", "notes")})
+        for i, row in enumerate(doc["records"]):
+            add(f"/records/{i}", "assessor_lead", [], row,
+                role="historical assessor pin; sheet unknown; not a verified corner")
+    elif path == "data/history/2026-12-17/diagnostics.json":
+        for i, row in enumerate(doc["samples"]):
+            refs = [index.resolve(n) for n in RECOVERED_LABELS.get(row["context"], ())]
+            add(f"/samples/{i}", "historical_diagnostic_trace", refs, row,
+                role="recorded display precision; includes truncated, rejected and superseded results")
+    elif path == FOREST + "houses.json":
+        for name, row in doc.items():
+            add(f"/{name}", "assessor_lead", [sheet(73)], {"hypothesis": name, **row},
+                role="Sheet 73 comparison against assessor pin, roof proxy and candidate parcel")
+    elif path == FOREST + "legacy.json":
+        add("/sheet", "source_reference", [index.resolve(doc["sheet"]["id"])],
+            {k: doc[k] for k in ("url", "sha256", "blob", "sheet", "sameEntry", "sameRenderer")},
+            role="historical viewer snapshot")
+        for i, pin in enumerate(doc["pins"]):
+            add(f"/pins/{i}", "assessor_lead", [], {"lat_lon_year_address": pin},
+                role="historical viewer pin; sheet unknown; not a verified corner")
+    elif path == S73 + "diagnostics.json":
+        for field in ("spans", "barFeet", "texture"):
+            add(f"/{field}", "geographic_comparison", [sheet(73)], {field: doc[field]},
+                role="exposed diagnostic; texture comparisons are between reference images")
+        for field in ("forest", "washingtonSE"):
+            for label, row in doc[field].items():
+                add(f"/{field}/{label}", "geographic_comparison", [sheet(label)], {field: row},
+                    role="exposed comparison in local ground feet")
+        add("/washingtonNorth", "geographic_comparison", [sheet(80)], doc["washingtonNorth"],
+            role="exposed reference pixels and rival edge candidate")
+    elif path == S73 + "county.json":
+        for layer, row in doc.items():
+            add(f"/{layer}", "parcel_reference", [sheet(73)], {"layer_id": layer, **row},
+                role="reference batch used in Sheet 73 study")
+    elif path in (S73 + "plat-sources.json", S73 + "plats.json"):
+        for plat, row in doc.items():
+            add(f"/{plat}", "plat_reference", [sheet(73)], {"plat_id": plat, **row},
+                role="Auditor plat reference in Sheet 73 study")
+    elif path == JOINT + "neighbors.json":
+        for label, row in doc.items():
+            comparison = re.fullmatch(r"(original|translation) 65c minus 47 (NW|NE) alley", label)
+            if comparison:
+                add(f"/{label}", "relative_seam", [sheet("65c"), sheet(47)],
+                    {"feature": f"{comparison[2]} alley", "trial": comparison[1], "delta_EN_ft": row},
+                    role="historical neighbor comparison")
+            else:
+                labels = re.findall(r"(?<!\w)(?:65[ac]|66|67)(?!\w)", label)
+                add(f"/{label}", "geographic_comparison", [sheet(n) for n in labels],
+                    {"label": label, "values": row}, role="saved diagnostic")
+    elif path == JOINT + "vertex-audit.json":
+        add("", "geographic_comparison", [sheet("65a"), sheet("65c")], doc,
+            role="historical vertex-audit variant, separate from the saved composition")
+    elif path == FOREST + "trial.json":
+        add("/63", "geographic_comparison", [sheet(63)], doc,
+            role="historical trial anchors")
+    elif path == JOINT + "delivery.json":
+        for label, row in doc.items():
+            add(f"/{label}", "source_reference", [sheet(label)], row, role="saved byte comparisons")
+    elif path == VERIFY + "safari.json":
+        add("/states", "source_reference", [sheet(63), sheet(73)],
+            {"recorded_states": len(doc["states"])}, role="replay metadata for saved probes")
+    elif path == JOINT + "render-log.json":
+        for scenario, states in doc.items():
+            labels = sorted({int(layer[0]) for state in states for layer in state[2]})
+            add(f"/{scenario}", "clipping_observation", [sheet(n) for n in labels],
+                {"scenario": scenario, "states": states}, role="saved Safari layer and PBX states")
+    elif path == S73 + "browser.json":
+        for i, state in enumerate(doc["states"]):
+            labels = sorted({row["n"] for row in state["rows"]})
+            add(f"/states/{i}", "clipping_observation", [sheet(n) for n in labels], state,
+                role="saved Safari pixel probes and scratch variant measurements")
     elif path in NOTES:
         add("", "research_lead", [sheet(n) for n in NOTES[path]],
             {"scope": "study narrative; linked for manual follow-up"}, role="unstructured")
@@ -344,6 +534,7 @@ def build_index(root, paths, selected=None):
     tracker = json.loads(registries[tracker_path])
     history = json.loads(registries[CATALOG])["byKey"]
     index = EvidenceIndex(tracker, history, selected)
+    network_doc = None
     metadata = {
         tracker_path, "data/approved-anchors.json", "data/baseline-1901.json",
         "data/history/2026-12-17/tracker-interim.json", "data/history/2026-12-17/tracker-closeout.json",
@@ -354,13 +545,17 @@ def build_index(root, paths, selected=None):
         suffix = source.suffix.lower()
         if suffix not in (".json", ".csv", ".geojson", ".jsonl", ".tsv") and path not in NOTES:
             continue
-        record = {"disposition": "unsupported"}
+        record = {"disposition": "unresolved"}
         try:
             raw = registries[path] if path in registries else source.read_bytes()
             record["sha256"] = hashlib.sha256(raw).hexdigest()
             if path in metadata:
                 record["disposition"] = ("archived_code_unread" if path.endswith("research-code.json")
                                          else "registry_or_manifest")
+            elif path in ADMINISTRATIVE:
+                record.update(disposition="administrative", reason=ADMINISTRATIVE[path])
+            elif path.startswith(VERIFY + "bench/") or path == VERIFY + "decisions.csv":
+                record.update(disposition="synthetic_benchmark", reason="Simulated validation cases or scores")
             elif suffix == ".md":
                 adapter(index, path, None)
                 record["disposition"] = "indexed"
@@ -374,11 +569,35 @@ def build_index(root, paths, selected=None):
                     record["schema"] = list(doc)[:8] if isinstance(doc, dict) else type(doc).__name__
                 else:
                     doc = None
-                if doc is not None and adapter(index, path, doc):
-                    record["disposition"] = "indexed"
+                if path == NETWORK:
+                    network_doc = doc
+                elif path in DUPLICATES:
+                    other, field, subset = DUPLICATES[path]
+                    target = json.loads((root / other).read_bytes())
+                    canonical = target[field] if field else target
+                    expected = {key: canonical[key] for key in doc} if subset else canonical
+                    if doc == expected:
+                        pointer = f"/{field}" if field else ""
+                        record.update(disposition="duplicate", duplicate_of=other,
+                                      duplicate_record=pointer, exact_subset=subset)
+                        if subset:
+                            adapter(index, path, doc)
+                    else:
+                        record["reason"] = "Previously duplicated fields differ from their canonical record"
+                elif doc is not None and adapter(index, path, doc):
+                    if path in REFERENCE_ONLY:
+                        record.update(disposition="reference_only", reason=REFERENCE_ONLY[path])
+                    else:
+                        record["disposition"] = "indexed"
         except (OSError, TypeError, ValueError, KeyError, IndexError, AttributeError) as exc:
             record.update(disposition="error", error=f"{type(exc).__name__}: {exc}")
         index.files[path] = record
+    if network_doc is not None:
+        try:
+            index_network(index, network_doc)
+            index.files[NETWORK]["disposition"] = "indexed"
+        except (TypeError, ValueError, KeyError, IndexError, SyntaxError) as exc:
+            index.files[NETWORK].update(disposition="error", error=f"{type(exc).__name__}: {exc}")
     for registry in (index.current, history):
         for key, entry in registry.items():
             report = entry.get("report")

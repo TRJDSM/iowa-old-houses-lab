@@ -167,6 +167,11 @@ def print_report(command, result):
                       f"{counts['records']} records, {counts['new_records']} newly recognized")
             print(f"Unresolved reference occurrences {report['unresolved_reference_occurrences']}")
             print(f"Files by disposition {report['files_by_disposition']}")
+            if network := report.get("historical_network"):
+                print(f"Historical network | {network['reported_pair_count']} seam pairs, "
+                      f"{network['pairs_also_indexed_as_relative_seams']} also indexed, "
+                      f"{len(network['network_only_pairs'])} historical-only, "
+                      f"{len(network['unresolved_reported_pairs'])} unresolved")
         for path, error in result["errors"].items():
             print(f"Error reading {path} | {error}")
         return
