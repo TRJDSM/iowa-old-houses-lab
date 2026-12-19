@@ -1,0 +1,18 @@
+{
+ "48": {
+  "source": "g02629190101:02629_01_1901-0048",
+  "sha256": "f75486c2aa8f982d59934f2631823fe4a144536685bb4fe4e8ca6ac0b6a5fb14",
+  "work": [
+   2400,
+   2811
+  ]
+ },
+ "ids": {
+  "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.6366%2C41.596%2C-93.6251%2C41.5991&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&where=1%3D1&spatialRel=esriSpatialRelIntersects&f=json&returnIdsOnly=true",
+  "sha256": "9fff3bf8ef684ccdeda11ce8921238a5f4b8007be3e09c3071562d56bb2c1849"
+ },
+ "parcels": {
+  "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.6366%2C41.596%2C-93.6251%2C41.5991&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&where=1%3D1&spatialRel=esriSpatialRelIntersects&f=json&outFields=OBJECTID&returnGeometry=true",
+  "sha256": "b3b445d05b5ad3133239d0f469f6d423a3ac6c0ebe891d360d656e1b5e49d01b"
+ }
+}
