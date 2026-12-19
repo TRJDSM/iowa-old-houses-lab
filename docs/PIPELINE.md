@@ -447,3 +447,101 @@ rigid. Its worst check regression from baseline is 0.666 m (2.184 ft) at
 UTM grid and 2.0062 m by WGS84 geodesic. The checks share an east-block parcel
 and a west intersection with fit observations. Three lie outside the fit
 bounding rectangle.
+
+## Neighboring sheet seams
+
+```sh
+cd ~/iowa-old-houses-lab
+LEFT='g02629190102:02629_02_1901-0162:'
+RIGHT='g02629190102:02629_02_1901-0171:'
+PROJ_NETWORK=OFF ~/oih-env/bin/python -B scripts/pipeline.py seam "$LEFT" "$RIGHT"
+PROJ_NETWORK=OFF ~/oih-env/bin/python -B scripts/pipeline.py seam "$LEFT" "$RIGHT" --json
+PROJ_NETWORK=OFF ~/oih-env/bin/python -B scripts/pipeline.py seam "$LEFT" 'g02629190102:02629_02_1901-0172:' --summary
+PROJ_NETWORK=OFF ~/oih-env/bin/python -B -m unittest discover -s tests -p 'test_seams.py'
+```
+
+Pass two exact placement keys, including the trailing colon for an unsplit
+placement. There is no implicit part matching. The command reads the saved
+evidence index, runs the Node viewer integrity check, and reads only local
+metadata and historical observations. The current state uses the checked
+tracker anchors, original crop and mask, and approved-lock registry. With
+`--summary`, the report omits per-feature records. Combine it with `--json`
+for a compact machine-readable report. Missing and unsupported comparisons
+remain in either format. An exact pair can have no supported measurements.
+
+### Measurement and evidence contract
+
+[lab_seams.py](../scripts/lab_seams.py) accepts exact placement keys, verified
+crop regions, and x-right/y-down UV in each unrotated crop. A geometry state
+supplies that same region and three viewer latitude/longitude anchors for
+each key. Each endpoint is projected independently with the continuous
+viewer interpolation in EPSG:3857, then converted to NAD83 / UTM zone 15N
+(EPSG:26915). The signed vector is right minus left in command order, positive
+east and north. A point uses the radial length. A normal-only tie explicitly
+defines a line through its recorded neighbor pick and a second UV on that
+neighbor. It uses the signed projection onto the left-hand normal of that
+direction and reports the perpendicular vector and its absolute length.
+Swapping command order reverses signs while preserving the line definition
+and distance. Units are grid metres and international feet at 0.3048 m per foot.
+
+[lab_seam_replay.py](../scripts/lab_seam_replay.py) adapts the reviewed first-run
+`east-screen-01.json` and `east-screen-02.json` formats. Other indexed seam
+records appear as unsupported until their coordinate and measurement
+conventions have a verified adapter. The archived east line probe advances
+10 pixels along the saved display axis at width 810, using the saved
+quarter-turn and source dimensions to recover the unrotated UV probe. This
+convention comes from the recovered `seamtest.py` text in the
+[first-run archive](../data/history/2026-12-17/research-code.json).
+
+Each saved trial changes only its originating placement in the measurement
+and uses the recorded neighbor snapshot for every original and experimental
+score. Current scores use both current placements. Archive distances are
+compared after calculation within their 0.001 m display precision. Point
+and cross-track summaries and worst regressions are separate. Originals
+are paired with their own trial when computing regressions. The engine
+preserves repeated provenance, flags exact duplicate and reciprocal
+endpoint records, and retains distinct line definitions. Shared linework,
+nearby picks and common registration can correlate any of these records.
+Callers can reuse one normalized evidence index across multiple pair calls.
+
+Visibility records distinguish a saved source pick, crop inclusion, and
+static mask inclusion. The known Revised 1901 exceptions, unapplied trial
+masks and PBX context stay attached to the relevant placement. A pick in
+the 65a/65c part frame is not transferred into a different revised display
+layer. Static geometric contact compares the current ordinary footprints
+before PBX with straight grid-space chords. The report keeps that result
+separate from historical index adjacency, saved network summaries,
+archived footprint clusters and renderer evidence. Overlap and a small
+relative residual leave legibility, rendered continuity and absolute
+property alignment unresolved.
+
+### Saved Vine Street replays
+
+For 162 → 171 the original and current scores coincide. All nine archived
+values reproduce to the displayed 0.001 m, with a maximum difference of
+0.000487 m. Two of the three points are outside Sheet 162's ordinary static
+mask. Both placements are deferred and unlocked.
+
+| Feature | Original and current (m) | Saved translation (m) | Saved rigid (m) |
+| --- | ---: | ---: | ---: |
+| Vine hydrant NW of E 5th | 10.762 | 7.636 | 7.368 |
+| E 5th / Vine mains | 6.332 | 3.203 | 2.936 |
+| E 4th / Vine hydrant SE | 8.935 | 5.868 | 5.704 |
+| RMSE | 8.865 | 5.859 | 5.640 |
+
+For 162 and 172 the reports record two different normal-only Vine main
+picks with opposite originating sheets. The north/south and east/west
+components of their perpendicular offsets remain available in JSON.
+Both picks on Sheet 162 are outside its ordinary mask. All seven archived
+distances reproduce to 0.001 m, with a maximum difference of 0.000402 m.
+
+| Originating trial | Original and current (m) | Translation (m) | Rigid (m) | Similarity (m) |
+| --- | ---: | ---: | ---: | ---: |
+| 162 trial against saved 172 | 9.449 | 12.226 | 12.507 | — |
+| 172 trial against saved 162 | 9.032 | 0.614 | 0.585 | 3.107 |
+
+The rigid trial on 162 worsens its check by 3.059 m. The rigid trial on
+172 improves a different pick by 8.447 m. The current ordinary footprints
+intersect for both pairs, while actual PBX trim and rendered continuity
+remain unknown. The historical network entries refer back to the measured
+pairs and contribute no additional observations.

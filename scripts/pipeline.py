@@ -150,6 +150,11 @@ def print_clipping(result):
 
 
 def print_report(command, result):
+    if command == "seam":
+        from lab_seam_replay import print_pair
+
+        print_pair(result)
+        return
     if command == "geo":
         from lab_geographic_replay import print_geographic
 
@@ -249,7 +254,7 @@ def print_report(command, result):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("audit", "status", "inspect", "clip", "screen", "evidence", "translate", "align", "geo"):
+    for name in ("audit", "status", "inspect", "clip", "screen", "evidence", "translate", "align", "geo", "seam"):
         command = commands.add_parser(name)
         command.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
         if name in ("inspect", "clip"):
@@ -271,12 +276,23 @@ def main():
             for sheet in (27, 28):
                 inputs.add_argument(f"--sheet{sheet}", dest="sheet", action="store_const", const=sheet)
             command.add_argument("--reference", type=Path, help="Saved oih-sheet28-study.json path")
+        if name == "seam":
+            command.add_argument("left", help="Exact source ID plus colon and part")
+            command.add_argument("right", help="Exact source ID plus colon and part")
+            command.add_argument("--summary", action="store_true", help="Omit per-feature details")
     args = parser.parse_args()
     if args.command == "evidence" and len(args.placement) not in (0, 2):
         parser.error("evidence takes either no placement or both exact source ID and part")
     try:
         if args.command == "audit":
             result = audit()
+        elif args.command == "seam":
+            from lab_evidence import build_index
+            from lab_seam_replay import pair_report
+
+            run("node", "scripts/check-1901.cjs")
+            index = build_index(ROOT, run("git", "ls-files").splitlines(), args.left)
+            result = pair_report(read_json, index, (args.left, args.right), summary_only=args.summary)
         elif args.command == "geo":
             from lab_geographic_replay import REFERENCE, replay_geographic
 
