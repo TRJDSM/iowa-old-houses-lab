@@ -762,3 +762,54 @@ hashed before scoring. All roles are then measured through the encoded
 viewer interpolation, including reprojected peer normals. Review every
 absolute regression separately from relative changes. A successful command
 can report deferral. No output changes the viewer or grants approval.
+
+## Historical feature clipping
+
+Run from the lab root.
+
+```sh
+~/oih-env/bin/python -B scripts/feature_clip.py --examples
+~/oih-env/bin/python -B scripts/feature_clip.py --examples --json
+~/oih-env/bin/python -B scripts/feature_clip.py --input /path/to/feature.json --json
+~/oih-env/bin/python -B -m unittest discover -s tests -p 'test_feature_clip.py'
+```
+
+The input is one JSON object up to 64 KiB. Use the exact placement key with
+part, its IIIF region and an explicit feature identity, provenance and
+uncertainty. Geometry uses GeoJSON Point, simple LineString or Polygon
+coordinates in the declared 2D unit frame. For example, the saved probe is:
+
+```json
+{
+  "key": "g02629190101:02629_01_1901-0063:",
+  "region": "full",
+  "frame": "full-source-uv",
+  "feature": "13th Street edge ink probe",
+  "provenance": "docs/runs/20261218T0326Z-verification/README.md",
+  "uncertainty": "Recorded point sample with unknown line extent",
+  "geometry": {"type": "Point", "coordinates": [0.15, 0.018]}
+}
+```
+
+Use `full-source-uv` for features crossing a crop boundary and `crop-uv`
+for picks normalized to the unrotated crop. Positive x goes right and
+positive y goes down. Percent crops use nominal edges. The report measures
+each stage cumulatively against the supplied geometry. Area and line length
+use normalized full-source coordinates. These lengths use the normalized axes
+as the metric. Points give closed-boundary inclusion separately. Polygons and
+lines require positive retained area or length to count as partially retained.
+
+The command verifies the ordinary viewer masks via Node. It reads stored PBX
+from the compatible Sheet 63 and 73 Safari records. An explicit recorded null
+means no trimming. Missing PBX yields unknown wherever a feature still survives
+the static mask. JSON includes every replay state and matched first-load
+comparisons. A comparison flags changes in retained geometry, including shifts
+with equal retained fractions. The Python `measure` entry point also accepts
+a mapping of independently verified crop-UV PBX states with `retained` values
+of null or `{x, y, w, h}`, or an absent field for an unknown rectangle.
+
+The calculation applies to supplied geometry, with box fractions representing
+the box only. Actual rasterization, antialiasing, viewport visibility, Revised
+1901 mask exceptions and coverage by neighbors fall outside this calculation.
+The [Phase 6A replay](runs/20261220T0609Z-feature-6a/README.md) records the
+observations and limits for the two historical examples.
