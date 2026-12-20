@@ -150,6 +150,13 @@ def print_clipping(result):
 
 
 def print_report(command, result):
+    if command == "reference":
+        from lab_reference import print_reference
+
+        print_reference(result)
+        if path := result.get("output"):
+            print(f"Report {path}")
+        return
     if command == "joint-fit":
         from lab_joint_fit import print_fit
 
@@ -216,6 +223,7 @@ def print_report(command, result):
               f"{result['reused_units']} resumed work items")
         for name, counts in summary["coverage"].items():
             print(f"{name} | {counts}")
+        print("Historical map candidates", summary["historical_reference_coverage"])
         print(f"Collection report {result['report_bytes']:,} bytes")
         print(f"Results {result['directory']}")
         return
@@ -279,7 +287,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     for name in ("audit", "status", "inspect", "clip", "screen", "evidence", "translate", "align", "geo", "seam",
-                 "evaluate", "joint", "joint-fit", "batch"):
+                 "evaluate", "joint", "joint-fit", "batch", "reference"):
         command = commands.add_parser(name)
         command.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
         if name in ("inspect", "clip"):
@@ -289,6 +297,14 @@ def main():
             command.add_argument("--output", required=True, type=Path, help="Batch directory outside Git")
             command.add_argument("--key", action="append", help="Exact placement key for subset runs")
             command.add_argument("--resume", action="store_true", help="Resume using verified completed work")
+        if name == "reference":
+            selection = command.add_mutually_exclusive_group()
+            selection.add_argument("--key", help="Exact source ID plus colon and part")
+            selection.add_argument("--point", nargs=2, type=float, metavar=("LON", "LAT"))
+            selection.add_argument("--area", nargs=4, type=float, metavar=("WEST", "SOUTH", "EAST", "NORTH"))
+            command.add_argument("--edition", choices=("1891", "1957"), action="append",
+                                 help="Limit to an edition (default both)")
+            command.add_argument("--output", type=Path, help="New detailed JSON file outside Git")
         if name == "screen":
             command.add_argument("--output", required=True, type=Path, help="New JSON path outside the lab")
             command.add_argument("--key", action="append", help="Exact placement key for subset runs")
@@ -368,6 +384,16 @@ def main():
             record = read_json(path)
             result = replay_sheet27(record) if args.sheet27 else analyze_translation(record)
             result["input"] = str(path)
+        elif args.command == "reference":
+            from lab_reference import EDITIONS, References
+            from lab_screen import output_path, save_report
+
+            editions = sorted(set(args.edition)) if args.edition else EDITIONS
+            result = References(ROOT, editions).query(key=args.key, lon_lat=args.point, bounds=args.area)
+            if args.output:
+                destination = output_path(ROOT, args.output)
+                save_report(destination, result)
+                result["output"] = str(destination)
         elif args.command == "batch":
             os.environ["PROJ_NETWORK"] = "OFF"
             from lab_batch import batch
@@ -379,12 +405,22 @@ def main():
             result = screen(ROOT, run, HISTORY, args.output, args.key)
         elif args.command == "evidence":
             from lab_evidence import build_index
+            from lab_reference import References
 
             key = ":".join(args.placement) if args.placement else None
             revision = run("git", "rev-parse", "HEAD").strip()
             index = build_index(ROOT, run("git", "ls-files").splitlines(), key)
+            references = References(ROOT)
+            rows = [references.placement(k) for k in ([key] if key is not None else sorted(index.current))]
+            for row in rows:
+                index.add_map_references(row)
             result = (index.placement(key) if key is not None
                       else {"summary": index.summary(), "files": index.files})
+            if key is None:
+                result["historical_references"] = references.collection_summary(rows)
+                result["historical_reference_editions"] = references.metadata(())["editions"]
+            else:
+                result["historical_references"] = rows[0]
             errors = {path: info["error"] for path, info in index.files.items() if "error" in info}
             if run("git", "rev-parse", "HEAD").strip() != revision:
                 raise ValueError("Git revision changed during evidence indexing")

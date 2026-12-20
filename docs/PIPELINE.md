@@ -30,6 +30,76 @@ source ID and part as separate arguments. Use `''` for an unsplit sheet.
   Missing first-run coverage appears as `null` in JSON. Unknown exact keys
   exit 1. Sheet 47's repository approval is still unrecorded at `9568cd7`.
 
+## Offline 1891 and 1957 references
+
+From the lab root with the existing Python environment:
+
+```sh
+~/oih-env/bin/python -B scripts/pipeline.py reference
+~/oih-env/bin/python -B scripts/pipeline.py reference --output ~/oih-results/historical-reference-phase8.json
+~/oih-env/bin/python -B scripts/pipeline.py reference --key 'g02629190102:02629_02_1901-0165:'
+~/oih-env/bin/python -B scripts/pipeline.py reference --point -93.600 41.590
+~/oih-env/bin/python -B scripts/pipeline.py reference --area -93.602 41.587 -93.598 41.592 --json
+~/oih-env/bin/python -B scripts/pipeline.py evidence 'g02629190102:02629_02_1901-0165' '' --json
+```
+
+Reports use longitude before latitude. Use `--edition 1891` or
+`--edition 1957` to limit a query. Add `--json` for the detailed result on
+standard output or use a new `--output` path outside Git for an atomic JSON
+file. The legacy `scripts/reference_1891.py` command keeps its collection,
+`--key` and `--point` JSON interface. The pipeline uses metadata only, with
+one Shapely index per edition for a collection run. [Phase 8 integration results](runs/20261220T130847Z-historical-reference/README.md)
+
+Match via the edition, volume and layer ID. Each region also has a slug,
+a selected session ID and a printed page label. In a placement row,
+`ordinary` uses the current anchors and source crop, `full_map` applies
+the viewer's rollback anchors where present, and `revised_1901` reports
+actual membership and the separate Sheet 47 and linked 65a/65c geometries.
+`same_as: ordinary` refers to the measured ordinary footprint.
+The linked 65 layers use the full scan coordinate frame. Each placement
+footprint intersects its unrotated image rectangle with its polygon mask
+before projection. Dynamic PBX and rendered content are unmeasured.
+
+The denominator is the static placement footprint, or the query rectangle
+for an area query. Each hit reports its own share. `union_pct` measures the
+union of every positive-area intersection. `candidate_union_pct` measures
+the union of qualifying region intersections only. The archived 1891 cutoff
+is positive union overlap. The archived 1957 cutoff is at least 1% from an
+individual region. 1957 hits below 1% appear in the detailed result with
+`candidate: false`. A point query includes mask boundaries. Missing masks
+and unsupported or invalid geometry are listed with their source identities.
+An empty intersection gives no evidence about ungauged areas or visible ink.
+
+Region records keep control coordinates, transformation, scores, image links,
+registration and session provenance. Source-volume records preserve archive
+hashes, mosaic dates, publication information and attribution. SHA-256
+digests of the local metadata are included. A blank score remains null,
+with a reason such as a three-point affine fit, a thin plate spline, or
+a missing archived score. The dimensionless conditioning check uses an
+isotropically centered and scaled affine design for the full set and each
+eligible omission. Condition at least 100 and maximum withheld error at
+least 100 ft are screening flags. Rank deficiency has its own flag. The
+imported scores measure leave-one-control-out consistency in approximate
+ground feet. The 1957 point notes are empty. Shared registration sources,
+historical changes, and differences between the dated mosaics and session
+metadata leave absolute accuracy and individual feature identity unresolved.
+
+The collection report compares current ordinary results with immutable
+archived snapshots using their own cutoffs and rounding. The consolidated
+batch records per-placement results and a shared region catalog in
+`collection.json`, adds overlapping maps to the evidence inventory, and
+lists coverage and investigation reports in `research-queue.md`. The existing
+checkpoint manifest fingerprints code and metadata. Start a new directory for
+the consolidated batch, and resume only with that manifest.
+
+The 1891 and 1957 mosaics are optional Library recoveries. For a future local
+copy, store assembled files under `~/oih-data/reference/1891/` and
+`~/oih-data/reference/1957/`, outside Git and the original 1901 ZIP directory.
+Verify the assembled file hashes before windowed reading. The existing archive
+and disk reserve checks apply. [1891 recovery](../data/1891/README.md#source-and-recovery),
+[1957 recovery](../data/1957/README.md#offline-recovery),
+[1957 mosaic hashes](../data/1957/sources.json)
+
 ## Offline collection batch
 
 From the lab root, run the complete collection into a new results directory.
