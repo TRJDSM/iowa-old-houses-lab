@@ -1,0 +1,46 @@
+{
+  "freeze_sha256": "478f86eb3b30bf1fd82451c77c71755a442d6d91063e4c921097ec2abd162322",
+  "scan_preview_pixels": [1041, 1230],
+  "scan_original_pixels": [6701, 7914],
+  "scan_pick_uncertainty_preview_pixels_per_axis": 2,
+  "aerial_crop_origin_parent_pixels": [2030, 1430],
+  "aerial_pick_uncertainty_parent_pixels_per_axis": 10,
+  "aerial_convention": "outer-edge",
+  "description": "Full unrotated archive previews, integer approximations in continuous pixel coordinates. An original UV is a preview x or y divided by full preview width or height. Air picks use crop-relative travel-axis estimates and add the crop origin once. Aerial terrain/roof displacement, changed street geometry and reference registration are separate unbounded errors.",
+  "seams": [
+    ["Walnut E 13th NW block limit", "walnut-frontages", 165, [815,42], 156, [239,1150]],
+    ["Walnut E 13th NE block limit", "walnut-frontages", 165, [880,43], 156, [306,1150]],
+    ["Walnut E 13th SW block limit", "walnut-frontages", 165, [816,107], 166, [131,99]],
+    ["Walnut E 13th SE block limit", "walnut-frontages", 165, [892,108], 166, [207,99]],
+    ["Court E 13th NW block limit", "court-13", 165, [816,449], 166, [130,441]],
+    ["Court E 13th NE block limit", "court-13", 165, [892,450], 166, [205,441]],
+    ["Court E 13th SW block limit", "court-13", 165, [815,544], 166, [130,535]],
+    ["Court E 13th SE block limit", "court-13", 165, [892,545], 166, [205,535]],
+    ["Vine E 13th NW block limit", "vine-frontages", 165, [815,952], 166, [130,945]],
+    ["Vine E 13th NE block limit", "vine-frontages", 165, [854,952], 166, [168,945]],
+    ["Vine SE 13th SW block limit", "vine-frontages", 165, [813,1030], 166, [130,1021]],
+    ["Vine SE 13th SE block limit", "vine-frontages", 165, [852,1030], 166, [168,1021]],
+    ["Walnut E 12th NW block limit", "walnut-frontages", 165, [456,41], 155, [749,1146]],
+    ["Walnut E 12th NE block limit", "walnut-frontages", 165, [533,42], 155, [823,1144]],
+    ["Court E 11th NW block limit", "court-outward", 165, [94,449], 164, [932,552]],
+    ["Court E 11th SW block limit", "court-outward", 165, [94,542], 164, [932,643]],
+    ["Court E 14th NW block limit", "court-outward", 166, [851,442], 167, [163,589]],
+    ["Court E 14th SW block limit", "court-outward", 166, [850,536], 167, [186,682]]
+  ],
+  "aerial_centers": [
+    ["Grand E 13th", "grand-156", [[156,[268,429]]], [368,167], [366,164]],
+    ["Grand E 14th", "grand-156", [[156,[1000,424]]], [718,67], [717,64]],
+    ["Walnut E 13th", "walnut-13-to-14", [[156,[273,1188]], [165,[851,75]], [166,[169,66]]], [463,538], [461,535]],
+    ["Walnut E 14th", "walnut-13-to-14", [[166,[870,68]]], [811,437], [810,434]],
+    ["Court E 13th", "court-13", [[165,[854,497]], [166,[168,488]]], [519,746], [521,740]]
+  ],
+  "within_sheet_court_opening": [[165,[816,449],[815,544],[892,450],[892,545]],[166,[130,441],[130,535],[205,441],[205,535]]],
+  "static_ink_witness_boxes": [
+    [156,"Grand north-side eastern brick building",[925,300,963,360]],
+    [156,"Walnut west-side corner building",[193,1103,233,1140]],
+    [165,"Court west-side dwelling",[773,391,808,430]],
+    [165,"Walnut east-edge outbuilding",[807,203,818,218]],
+    [166,"Court east-side alley outbuilding",[211,648,225,664]],
+    [166,"Vine diagonal small building",[480,1021,498,1039]]
+  ]
+}

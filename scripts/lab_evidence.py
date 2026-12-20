@@ -70,6 +70,10 @@ NOTES = {
     FOREST + "HOUSES.md": (63, 69),
     S73 + "README.md": (73,),
     "docs/runs/linked-originals/README.md": (47, "65a", "65c"),
+    "docs/runs/20261220T065623Z-sheets-175-176-8a/README.md": tuple(
+        f"g02629190102:02629_02_1901-{n:04d}:" for n in (175, 176)),
+    "docs/runs/20261220T120248Z-sheets-156-165-166-8b/README.md": tuple(
+        f"g02629190102:02629_02_1901-{n:04d}:" for n in (156, 165, 166)),
 }
 
 
@@ -122,6 +126,19 @@ class EvidenceIndex:
         origins = self.records[identity]["provenance"]
         if origin not in origins:
             origins.append(origin)
+        return self.records[identity]
+
+    def add_map_references(self, row):
+        """Index measured historical overlaps as leads in the existing evidence inventory."""
+        key = row["key"]
+        records = []
+        for edition, data in row["ordinary"].get("editions", {}).items():
+            if data["regions"]:
+                records.append(self.add(
+                    f"data/{edition}/layers.json", "", "historical_map_overlap", [self.resolve(key)],
+                    {"edition": edition, "union_pct": data["union_pct"], "regions": data["regions"]},
+                    generation=f"imported_{edition}", role="exploratory static overlap"))
+        return records
 
     def summary(self):
         coverage = defaultdict(set)
@@ -521,7 +538,7 @@ def adapter(index, path, doc):
             add(f"/states/{i}", "clipping_observation", [sheet(n) for n in labels], state,
                 role="saved Safari pixel probes and scratch variant measurements")
     elif path in NOTES:
-        add("", "research_lead", [sheet(n) for n in NOTES[path]],
+        add("", "research_lead", [index.resolve(n) if isinstance(n, str) and ":" in n else sheet(n) for n in NOTES[path]],
             {"scope": "study narrative; linked for manual follow-up"}, role="unstructured")
     else:
         return False
@@ -555,6 +572,12 @@ def build_index(root, paths, selected=None, *, read_json=None):
             if path in metadata:
                 record["disposition"] = ("archived_code_unread" if path.endswith("research-code.json")
                                          else "registry_or_manifest")
+            elif path in ("data/1891/coverage-1901.json", "data/1957/crosswalk.csv"):
+                record.update(disposition="immutable_overlap_snapshot",
+                              reason="Historical lookup using the original viewer and edition cutoff")
+            elif path.startswith(("data/1891/", "data/1957/")):
+                record.update(disposition="historical_reference_metadata",
+                              reason="Joined by the offline reference engine using stable region identities")
             elif path in ADMINISTRATIVE:
                 record.update(disposition="administrative", reason=ADMINISTRATIVE[path])
             elif path.startswith(VERIFY + "bench/") or path in (

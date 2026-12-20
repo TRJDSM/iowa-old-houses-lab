@@ -25,11 +25,12 @@ from lab_candidate_replay import RELATIONSHIPS, evaluate_absolute
 from lab_clipping import control_entry, diagnose, load_inputs
 from lab_evidence import build_index
 from lab_geographic_replay import REFERENCE, load_study, replay_geographic
+from lab_reference import References
 from lab_screen import count_controls, digest, output_path, save_report
 from lab_seam_replay import pair_report, placement_context
 from lab_seams import footprint_contact, grid_footprint
 
-SCHEMA = 1
+SCHEMA = 2
 ERRORS = (OSError, ValueError, TypeError, KeyError, IndexError, AttributeError,
           ArithmeticError, ShapelyError, subprocess.CalledProcessError)
 
@@ -240,7 +241,11 @@ def queue_text(rows, counts):
              f"{len(rows)} exact placements. Tracker statuses {counts}.", "",
              "Queues overlap. Saved discrepancies come from exposed historical picks. Static contact, "
              "index adjacency and evidence counts only identify leads. All entries need independent "
-             "evidence to establish geographic accuracy or complete structure coverage.", ""]
+             "evidence to establish geographic accuracy or complete structure coverage.", "",
+             "Historical map shares use ordinary static footprints. 1891 uses positive union area. "
+             "1957 candidates require 1% from an individual region. See collection.json for exact "
+             "regions, named displays, unscored or missing masks and the archived comparison. "
+             "Report paths are relative to the lab root.", ""]
     order = (
         "Protected placements", "Human review requirements", "Retained-original or correction investigations",
         "Neighbor conflicts for joint investigation", "Historical structure preservation concerns",
@@ -254,11 +259,22 @@ def queue_text(rows, counts):
             current = row["geography"].get("summary", {}).get("current", {}).get("evaluation")
             metric = (f", historical evaluation {current['rmse']['m']:.3f} m RMSE at "
                       f"{current['count']} picks" if current else "")
-            lines.append(f"- `{row['key']}` ({row['tracker_status']}{metric})")
+            references = row["historical_references"]
+            refs = []
+            for edition, coverage in references["ordinary"].get("editions", {}).items():
+                if coverage["regions"]:
+                    refs.append(f"{edition} {coverage['union_pct']:.1f}% union, "
+                                f"{sum(h['candidate'] for h in coverage['regions'])} candidates")
+            context = "; ".join(refs) or "no measured historical map overlap"
+            if any(h["flags"] for d in references["ordinary"].get("editions", {}).values() for h in d["regions"]):
+                context += "; see region quality flags"
+            lines.append(f"- `{row['key']}` ({row['tracker_status']}{metric}) — {context}")
+            if row["investigation_links"]:
+                lines.append("  Reports " + ", ".join(f"`{p}`" for p in row["investigation_links"]))
         lines.append("")
-    lines.extend(("## Proposed Phase 8 measurements", "",
-                  "See docs/runs/20261220T0647Z-offline-7/README.md for the proposed exact keys, "
-                  "references and field-by-field research decisions.", ""))
+    lines.extend(("## Previous research", "",
+                  "See docs/runs/20261220T0647Z-offline-7/README.md for the original Phase 7 priorities. "
+                  "The linked reports record the subsequent Phase 8A and 8B placement decisions.", ""))
     return "\n".join(lines)
 
 
@@ -294,6 +310,7 @@ def batch(root, run, history_path, directory, keys, resume):
     manifest = {"schema": SCHEMA, "keys": selection, "inputs": fingerprint(root, run, inventory, paths)}
     run("node", "scripts/check-1901.cjs")
     index = build_index(root, tracked[:-1], read_json=read)
+    references = References(root)
     locks = {row["key"]: row for row in read("data/approved-anchors.json")["approvals"]}
     baseline = read("data/baseline-1901.json")["source"]["commit"]
 
@@ -347,7 +364,7 @@ def batch(root, run, history_path, directory, keys, resume):
         return {"key": key, "tracker_status": entry["status"], "tracker_report": entry.get("report"),
                 "protected": key in locks,
                 "pending_review": key in index.pending_originals or entry["status"] == "candidate_pending_review",
-                "clipping": clip, "evidence": evidence_for(by_key[key], key),
+                "clipping": clip, "historical_references": references.placement(key),
                 "geography": diagnostic(lambda: geographic(
                     read, index, key, context, sheets[key], baseline, by_key[key],
                 )),
@@ -369,6 +386,12 @@ def batch(root, run, history_path, directory, keys, resume):
                     context["contact_error"] = f"{type(exc).__name__}: {exc}"
         for key in selection:
             row, cached = unit(directory, "placement-" + key, lambda: placement_row(key))
+            reference_records = index.add_map_references(row["historical_references"])
+            row = {**row, "evidence": evidence_for(by_key[key] + reference_records, key),
+                   "investigation_links": sorted({
+                       p["path"] for r in by_key[key] if r["category"] == "research_lead"
+                       for p in r["provenance"]
+                   } | ({row["tracker_report"]} if row["tracker_report"] else set()))}
             rows.append(row)
             reused += cached
         by_pair = pair_inputs(index.records.values(), polygons, selected)
@@ -391,7 +414,8 @@ def batch(root, run, history_path, directory, keys, resume):
                                       lambda: diagnostic(lambda: complementary(name)))
                 complementary_cases[name] = result
                 reused += cached
-        categories = ("evidence", "geography", "historical_grid", "clipping", "feature_clipping")
+        categories = ("evidence", "geography", "historical_grid", "clipping", "feature_clipping",
+                      "historical_references")
         for row in rows:
             links = neighbors[row["key"]]
             row["neighbor_coverage"] = dict(Counter(pair["status"] for pair in links))
@@ -426,11 +450,14 @@ def batch(root, run, history_path, directory, keys, resume):
             root, run, load_inputs(lambda p: read_checkpoint(root / p), history_path)[2], paths,
         ):
             raise ValueError("Inputs changed during the batch. Completed diagnostics were preserved.")
+        reference_summary = references.collection_summary([row["historical_references"] for row in rows])
+        summary["historical_reference_coverage"] = reference_summary["current_candidate_combinations"]
         report = {"schema": SCHEMA, "inputs": manifest["inputs"], "summary": summary,
                   "scope": "collection" if len(rows) == 260 else "exact-key subset",
                   "evidence_inventory": index.summary(), "evidence_errors": evidence_errors,
                   "contact_errors": contact_errors, "placements": rows, "neighbor_pairs": pairs,
-                  "complementary_clipping": complementary_cases}
+                  "complementary_clipping": complementary_cases,
+                  "historical_reference_catalog": {"summary": reference_summary, **references.metadata()}}
         report_path = directory / "collection.json"
         queue_path = directory / "research-queue.md"
         # Derived files are deterministic. Verify existing artifacts on resume.
