@@ -1,0 +1,47 @@
+{
+  "id": "20261220T120248Z-sheets-156-165-166-8b",
+  "input": "f4f9cbb054c99dcacf74f00f6defbf340e8fcc90",
+  "main_at_entry": "25a9a4b577091a9a46dd0ebb2e9a0d836a891651",
+  "target_keys": [
+    "g02629190102:02629_02_1901-0156:",
+    "g02629190102:02629_02_1901-0165:",
+    "g02629190102:02629_02_1901-0166:"
+  ],
+  "fixed_outward_sheets": [155, 164, 167],
+  "source_sha256": {
+    "east-screen-01": "95d9ba43114827208afbf3b425966decbcab3ce8049751641094f34493b8d3a9",
+    "index": "665e28ac86d6b44c220d21c9e10f3450dd923aea649126733406f3eb008ef9fa",
+    "1930": "fccb6cfc07bd1c11f78d92964525914fa8a4ba247bae22b18a191f481451d86e",
+    "1950": "97c82aaa893b62a7c5bef6b0d6658cefd52e260ae93cff5ec0dc9d7dd18b3e3c",
+    "parcel_slice": "7227b412ba9d85ddf37d0bc43d8d9cc86b6492797d03b9081ac34d5df2461e78",
+    "155": "93a9c381e5942baabcbe5e95fa68f8a2db1514a19d16501162e4b50b9f94e017",
+    "156": "d5d8c1c12ffbd6d43c9c0e3fb90cc74e4ee8073cc1d5b9d4289c89be0606b14a",
+    "164": "b26d78857cb520f9fa71a77e0e00d2affcada039e3d16df1ffd9e09d59083ffb",
+    "165": "081b2e68d59dca7928448eb2e0557dab4bd98bc9b8590f0a1e1055530c0daf14",
+    "166": "6a2a0d644ed7c9401a49af64be19b25303cb00b064c7055df3eef811800e40d3",
+    "167": "b5b4d82d9d90c3a35c6cde2a5f3a099e7e10ae1c294dcebb5cb2fac62b506abd"
+  },
+  "groups": {
+    "exploratory_fit": [
+      {"id": "court-13", "geometric_group": "Court E 13th crossing, both plates and all arms", "lineage": "Iowa State 1930/1950 orthos, upstream control unresolved", "method": "One mean of two aerial travel-axis proxies versus the mean of four Sanborn right-of-way corners on 165. Demonstrates only sensitivity of a translation. Re-picked feature family with exposed archived Court evidence."}
+    ],
+    "fresh_relative_checks": [
+      {"id": "walnut-frontages", "geometric_group": "E 11th through E 14th Walnut, matching block limits and setback frontages", "lineage": "Same 1901 Sanborn edition, historical and drafting dependence", "method": "E 13th west and east north-frontage corners plus independent opposite-side geometry and outward north joins. Repeat picks of archived endpoints and added sides; relative only."},
+      {"id": "vine-frontages", "geometric_group": "E 13th at Vine north and south alignments", "lineage": "Same 1901 Sanborn edition", "method": "Group stepped E 13th frontages together. Exclude ambiguous photo crossing and never use in fit."},
+      {"id": "court-outward", "geometric_group": "E 11th and E 14th where corresponding Court edges survive", "lineage": "Same 1901 Sanborn edition", "method": "Keep all Court checks exploratory due to a shared street and exposed archived observations."}
+    ],
+    "fresh_geographic_screen": [
+      {"id": "grand-156", "geometric_group": "Entire E Grand corridor at E 13th and E 14th", "lineage": "Iowa State 1930/1950 orthos, shared or unresolved registration", "method": "Two separate street-axis approximations as one corridor group, no fit on 156."},
+      {"id": "walnut-13-to-14", "geometric_group": "Walnut at E 13th and E 14th, both sides", "lineage": "Iowa State orthos and 2017 Iowa Parcels, cross-source registration unknown", "method": "Aerial center proxies, not exact parcel vertices. The 1901 Walnut block limit is not a candidate fit point."}
+    ],
+    "formal_final_property_evaluation": []
+  },
+  "exclusions": [
+    "Walnut alarm symbol is not a survey or right-of-way vertex. Keep only as a labeled exploratory relative comparison.",
+    "Vine is partly explicitly not opened on 164 and 166. The later visible southern road is not an identified same right-of-way.",
+    "Modern parcel vertex date and orthorectification ancestry are unresolved. All archived parcel holdouts are exposed. Keep the dated historical buildings as identity checks when an independently positioned surviving wall is unavailable.",
+    "Do not select a release candidate from the exploratory fit, or use a shared feature family as both fit and independent evidence."
+  ],
+  "models": ["unchanged", "preserved parcel translation", "preserved parcel rigid", "fresh Court-only exploratory translation"],
+  "rule": "Require a clear gain on independent property-scale checks, no consequential regression at a reliable join, and actual rendered evidence for any candidate. Where source independence cannot be established, report relative geometry and scope of the geographic screen. No additional transform with unsupported degrees of freedom."
+}
