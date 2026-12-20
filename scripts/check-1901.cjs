@@ -26,8 +26,8 @@ const currentNote = tracker.approvedCount+' approved placements.'+(names.length
     +(names.length===1?' awaits human review. Choose 1901 Full Map to compare its original.':' await human review. Choose 1901 Full Map to compare their originals.')
   : ' No pending candidates.');
 const unchanged=tracker.unchangedReview;
-assert.deepEqual(unchanged,['g02629190101:02629_01_1901-0047:']);
-assert.ok(html.includes(full) && html.includes(currentNote.replace('No pending candidates.','Original Sheet 47 awaits human review.')));
+assert.deepEqual(unchanged,[]);
+assert.ok(html.includes(full) && html.includes(currentNote));
 // Pin the reviewed search block separately and still verify every other viewer byte.
 const search = h => h.slice(h.indexOf('var RX='),h.indexOf("M.on('click',function(ev){var b=document.querySelector('button[data-k="));
 assert.equal(require('node:crypto').createHash('sha256').update(search(html)).digest('hex'),'a1a68dcc134d8be1f29d6bd49927005277b28135e90dc75a15de557180ca4e40');
@@ -39,7 +39,7 @@ const block65=html.slice(html.indexOf('// Linked 65a/c'),html.indexOf('// Separa
 assert.equal(require('node:crypto').createHash('sha256').update(block65).digest('hex'),'b727c6d40dcaddfeec2bc75dfca03d1553018c685379b568aa61a8501ab90076');
 const legacyReviewed=original.slice(original.indexOf('window.REVIEWED1901_=REVIEWED1901;'),original.indexOf('const SHEETS84='));
 const comparable=html.replace(margin,'').replace('\n'+block65,()=>legacyReviewed);
-assert.equal(strip(comparable).replace(search(html),()=>search(original)),strip(original).replace(legacy,full).replace(priorNote,currentNote.replace('No pending candidates.','Original Sheet 47 awaits human review.')));
+assert.equal(strip(comparable).replace(search(html),()=>search(original)),strip(original).replace(legacy,full).replace(priorNote,currentNote));
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).filter(s=>s.trim());
 assert.ok(scripts.length);
 scripts.forEach((s,i)=>new vm.Script(s,{filename:'inline-'+i}));
@@ -65,6 +65,15 @@ for (const n of ['0063','0073']) {
   assert.deepEqual(JSON.parse(read(approved.report)).anchorAfter,approved.anchors);
   assert.ok(fs.existsSync(approved.approvalRecord));
 }
+// Sheet 47 was approved at its original anchors. Preserve the pending-review evidence.
+const key47 = 'g02629190101:02629_01_1901-0047:';
+const approved47 = locked.get(key47);
+assert.ok(approved47);
+assert.deepEqual(approved47.anchors,base.sheets.find(s=>key(s)===key47).a);
+assert.equal(approved47.report,'data/controls/sheet47-original.json');
+assert.equal(hash(approved47.report),git('rev-parse','f1c74a27facdf12e6c9657cf37a25ba1eac6cdb1:'+approved47.report));
+assert.equal(approved47.approvalRecord,'docs/sheet47-review.md');
+assert.ok(fs.existsSync(approved47.approvalRecord));
 assert.equal(sheets.length,260);
 assert.equal(base.sheets.length,260);
 assert.equal(tracker.entries.length,260);
