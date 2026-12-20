@@ -1,0 +1,29 @@
+{
+  "id": "20261220T065623Z-sheets-175-176-8a",
+  "input_commit": "4ea699e8b79aef8a250ddfdda7a33769325f1327",
+  "equivalent_local_commit": "dea14d1a7f1e13dbb67670d917eddebc24bfcbdf",
+  "input_tree": "393ef02552ee5cb2edf5077de4a28d574c823135",
+  "scope": [
+    "g02629190102:02629_02_1901-0175:",
+    "g02629190102:02629_02_1901-0176:"
+  ],
+  "source_scan_sha256": {
+    "g02629190102:02629_02_1901-0174:": "e054e96ed4f24492f19d3fb22e6526132b40302cbf9231a95b08cf8cea7cd169",
+    "g02629190102:02629_02_1901-0175:": "db9651e2d39124b2dca04369dc57cc6fe7e607cd78f3c8a859c8f33e9d2e55e9",
+    "g02629190102:02629_02_1901-0176:": "4892aaa746bca389304a6eac3fcde3a24de42c7d964d4c5d3b34eaef79152362",
+    "g02629190102:02629_02_1901-0178:": "f4d9c07b5758e77d7d59ee2f4f8ad32a02571e5404f1e5166351bfb465fbcf08"
+  },
+  "historical_aerial_sha256": "0998026c17eb630b81fc427583e8ad51c8d6880d781cc4d8daada69fe412464d",
+  "models": ["unchanged", "translation", "rigid", "similarity"],
+  "archived_fit": "176 Scott and Maury, 9 records fixed by east-screen-02.json, single 2017 parcel lineage. Replay only, with Scott and Maury deletion diagnostics allowed. No 175 absolute fit.",
+  "archived_checks": "176 Shaw, 8 exposed records, same 2017 parcel lineage. OID 1779258 crosses archived roles. No acceptance inference.",
+  "exploratory_observations": [
+    "Same-referent original-scan picks across 175/176 at Allen, the CGW corridor, Scott, Shaw and the alley north of Shaw. Exclude hydrants from refined ties. Cluster by crossing and treat two edges of one alley as one feature group.",
+    "Probe west 174/175 at SE 9th and south 175/178 at Shaw where scan features agree. Exterior placements are fixed. Return unknown with reasons for unsupported identities.",
+    "Check right-of-way versus altered frontage at Shaw/SE 13th, and the SE 14th diagonal versus a parcel-line surrogate. Internal printed scale/width constraints and aerial continuity are exploratory. Neither the dated aerial nor parcel export has bounded independent geographic registration at freeze."
+  ],
+  "selection": [],
+  "fresh_evaluation": [],
+  "reserved_unmeasured": "Separate 175 west-central block beyond SE 11th and 176 east/south blocks outside the Scott/Maury fit and Shaw check groups. These are tasks for independent references whose registration and continuity can be documented. Re-freeze specific groups and measurements before any future geographic model selection; retire exposed features.",
+  "release_rule": "Keep current anchors unless fresh independent evidence exceeds plausible local picking, registration and continuity uncertainty, with distributed external scale evidence for similarity and resolved outward and rendered coverage. Relative ties supply no absolute origin. Without suitable independent groups, replay only and withhold candidate geometry."
+}
