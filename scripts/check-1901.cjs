@@ -11,6 +11,16 @@ const original = git('cat-file','blob','58cfeb143202d66490f76fd8eb73de362c788212
 assert.equal(hash('data/baseline-1901.json'),'e3ab3f1b4d10001ce6d1b51fd3c7ef442d6b23f6');
 assert.equal(tracker.baselineCommit,base.source.commit);
 assert.equal(tracker.reviewBlob,hash('review.html'));
+// Reverse only the individually reviewed, exact 1891 additions before the legacy
+// structural comparison. Any missing, duplicated or changed fragment fails closed.
+function without1891(viewer) {
+  const changes = [["'s1891','s1884','rail','glo','road','a1875'","'s1884','rail','glo','road','a1875'"],["s1891:3,s1884:3,a1875:2","s1884:3,a1875:2"],["nt.textContent=NOTE[k];if(k===\"s1891\"&&(M.getZoom()<14||!bounds1891.contains(M.getCenter())))M.setView([41.5889,-93.62045],16,{animate:false});","nt.textContent=NOTE[k];"],["<button data-k=\"s1891\">1891 Sanborn</button><button data-k=\"s1884\">1884 Sanborn</button>","<button data-k=\"s1884\">1884 Sanborn</button>"],["const NOTE={s1891:\"1891 Des Moines Sanborn • OldInsuranceMaps. Partial coverage. Check alignment against lot lines.\",","const NOTE={"],["const LY={s1891:san1891,","const LY={"],["const bounds1891=L.latLngBounds([[41.55406791144,-93.68050575256],[41.63058435152,-93.58325958252]]);\nconst san1891=L.tileLayer(\"https://tiles.oldinsurancemaps.net/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png?tilesize=512&url=\"+encodeURIComponent(\"https://s3.us-central-1.wasabisys.com/oldinsurancemaps/uploaded/mosaics/sanborn02629_002-main-2023-09-10__8Nnykz.tif\"),{\n pane:\"old\",bounds:bounds1891,noWrap:true,minZoom:10,maxNativeZoom:20,maxZoom:22,updateWhenIdle:true,\n attribution:'1891 <a href=\"https://oldinsurancemaps.net/map/sanborn02629_002\">OldInsuranceMaps</a> (nolancrees, acfc) · <a href=\"https://www.loc.gov/item/sanborn02629_002/\">LOC Sanborn</a>'\n});\nconst LY={","const LY={"]];
+  for (const [added, before] of changes) {
+    assert.equal(viewer.split(added).length, 2, 'Missing or duplicate 1891 viewer fragment');
+    viewer = viewer.replace(added, () => before);
+  }
+  return viewer;
+}
 const strip = h => h.trimEnd().replace(/const SHEETS=.*?;/,'').replace(/const REVIEWED1901=.*?;/,'');
 // Keep the reviewed Full Map comparison for 63/73 as well as pending sheets.
 const comparison = e=>e.status==='candidate_pending_review'||[63,73].includes(e.sheet)||(e.sheet===65&&["a","c"].includes(e.part));
@@ -38,7 +48,7 @@ assert.deepEqual(JSON.parse(html.match(/const margin47=(.*?);/)[1]),JSON.parse(r
 const block65=html.slice(html.indexOf('// Linked 65a/c'),html.indexOf('// Separate margin exception'));
 assert.equal(require('node:crypto').createHash('sha256').update(block65).digest('hex'),'b727c6d40dcaddfeec2bc75dfca03d1553018c685379b568aa61a8501ab90076');
 const legacyReviewed=original.slice(original.indexOf('window.REVIEWED1901_=REVIEWED1901;'),original.indexOf('const SHEETS84='));
-const comparable=html.replace(margin,'').replace('\n'+block65,()=>legacyReviewed);
+const comparable=without1891(html).replace(margin,'').replace('\n'+block65,()=>legacyReviewed);
 assert.equal(strip(comparable).replace(search(html),()=>search(original)),strip(original).replace(legacy,full).replace(priorNote,currentNote));
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).filter(s=>s.trim());
 assert.ok(scripts.length);
