@@ -1,0 +1,134 @@
+{
+  "frame": "Continuous pixel-edge coordinates on 1041 by 1230 unrotated full-scan previews. Divide x by 1041 and y by 1230 for full-source UV. Aerial picks are on the same grid reprojected through each sheet's current Web affine, with 176 extended below the scan. No aerial picks enter a fit.",
+  "sources": {
+    "1930": {
+      "metadata_sha256": "47a721140969c19b64fcc773f5114312cf52fc674fff79d64bc615630a4246de",
+      "image_sha256": "0998026c17eb630b81fc427583e8ad51c8d6880d781cc4d8daada69fe412464d"
+    },
+    "1950": {
+      "metadata_sha256": "c4cb0aa6387e7d962e41d418ef3ab2b0c7b0936aecfde9f753eb88e8b59c66e6",
+      "image_sha256": "628cd77ed1634732e1608b90caf6c15f2751649dc38f33121097316371cf994c"
+    },
+    "parcels": {
+      "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.6006%2C41.581%2C-93.5964%2C41.58355&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&inSR=4326&outSR=4326&outFields=OBJECTID&returnGeometry=true&f=json&where=1%3D1",
+      "sha256": "6553a30f5663836015095cdac30840f64af4241692c39e197c505824b7f20711",
+      "features": 77,
+      "crs": 4326
+    },
+    "assessor_public_map": {
+      "url": "https://trjdsm.github.io/iowa-old-houses/",
+      "sha256": "757a3566b113f57a14b9c82ebd990799cf406e3f4b348a3b36e5e84dcda32a61",
+      "bbox_lon_lat": [-93.604, 41.581, -93.5957, 41.5852],
+      "pre_1900_year_records": 32,
+      "year_1900_records": 4,
+      "accepted": 0
+    },
+    "polk_plat_index": {
+      "geometry_query": "https://atlas.polkcountyiowa.gov/server/Atlas/MapServer/47/query?geometry=-93.5995%2C41.58125%2C-93.5961%2C41.58325&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&inSR=4326&outSR=4326&outFields=SDE_LOADER.Subdivisions.PlatID%2CSDE_LOADER.Subdivision.SubdivisionName&returnGeometry=true&f=json&where=1%3D1",
+      "geometry_sha256": "69d1c1171f7e9137e82b7878054365de408b69143e005b1425c8ebfad60443d1",
+      "record_index_sha256": "a5a2ad37ea7ffddc2652cbf8733e6805a81bfab2597aed6b6afbc2ea8495a884",
+      "geometry_probe_lon_lat": {
+        "Shaw SW": [
+          -93.59714,
+          41.58239
+        ],
+        "Shaw north": [
+          -93.59744,
+          41.58267
+        ],
+        "Maury north": [
+          -93.5981,
+          41.58149
+        ],
+        "Scott south": [
+          -93.59839,
+          41.58313
+        ],
+        "Old diagonal east": [
+          -93.5963,
+          41.58255
+        ]
+      },
+      "matching_records": [
+        "176, Allen's 2nd Addition, B/50, the four Scott/Shaw/Maury probes",
+        "750, Gray's Subdivision of Blocks 50 and 62 Brooks & Co.'s Addition, C/330, old diagonal east probe"
+      ]
+    },
+    "volume_2_index": {
+      "url": "https://www.loc.gov/item/sanborn02629_004/",
+      "index_map_sha256": "8430f95cd936f0c1e449a0a39797e3d194b27112434fbc1c01d73d41c64f9cfb",
+      "street_index_sha256": "91ddb16de5b02b1955bd3b0d69b14efd2ebd728b2749f3aa7c71cd9816feda44"
+    }
+  },
+  "seam": [
+    ["Allen NE, east ROW", "175", [916, 357], "176", [96, 150]],
+    ["Allen SE, east ROW", "175", [917, 432], "176", [96, 226]],
+    ["CGW rail pair midpoint, east ROW crossing", "175", [917, 561], "176", [96, 352]],
+    ["Scott NE, east ROW", "175", [918, 700], "176", [96, 492]],
+    ["Scott SE, east ROW", "175", [918, 776], "176", [97, 569]],
+    ["Alley north of Shaw, north edge", "175", [919, 881], "176", [98, 675]],
+    ["Alley north of Shaw, south edge", "175", [919, 892], "176", [98, 685]],
+    ["Shaw NE, east ROW", "175", [918, 1042], "176", [100, 837]],
+    ["Shaw SE, east ROW", "175", [919, 1118], "176", [101, 912]],
+    ["SE 9th / Allen NW, west ROW", "174", [941, 409], "175", [121, 359]],
+    ["SE 9th / Scott NW, west ROW", "174", [943, 753], "175", [122, 704]],
+    ["SE 9th / Shaw NW, west ROW", "174", [944, 1097], "175", [123, 1047]],
+    ["Shaw / SE 9th SE, south ROW", "175", [203, 1120], "178", [646, 103]],
+    ["Shaw / SE 10th SW, south ROW", "175", [483, 1119], "178", [933, 102]]
+  ],
+  "aerial_centers": {
+    "175": [
+      ["SE 9th / Allen", [160, 397], [153, 398], [168, 380]],
+      ["SE 10th / Allen", [516, 396], [519, 398], [532, 380]],
+      ["SE 9th / Scott", [160, 742], [156, 747], [155, 729]],
+      ["SE 10th / Scott", [521, 740], [518, 748], [533, 731]],
+      ["SE 9th / Shaw", [166, 1084], [160, 1090], [175, 1082]],
+      ["SE 10th / Shaw", [522, 1083], [518, 1088], [535, 1080]],
+      ["SE 11th / Scott", [879, 738], [879, 744], [900, 729]],
+      ["SE 11th / Shaw", [880, 1080], [891, 1089], [897, 1075]]
+    ],
+    "176": [
+      ["SE 11th / Scott", [58, 531], [35, 523], [40, 507]],
+      ["SE 12th / Scott", [418, 530], [398, 516], [395, 500]],
+      ["SE 11th / Shaw", [62, 875], [39, 916], [43, 902]],
+      ["SE 12th / Shaw", [422, 873], [405, 902], [406, 881]],
+      ["SE 11th / Maury", [65, 1214], [24, 1293], [35, 1285]],
+      ["SE 12th / Maury", [424, 1214], [407, 1298], [412, 1285]]
+    ]
+  },
+  "aerial_center_pick_allowance_preview_px_per_axis": 16,
+  "sanborn_center_proxy_pick_allowance_preview_px_per_axis": 4,
+  "paired_ink_pick_allowance_preview_px_per_axis": 2,
+  "span_pairs": {
+    "175": [[0, 1], [2, 3], [1, 5]],
+    "176": [[0, 1], [2, 3], [4, 5], [0, 4], [1, 5]]
+  },
+  "printed_spans": {
+    "175": [
+      ["Scale bar 0–150 ft, x", [727, 1105], [864.5, 1105], 150],
+      ["SE 11th ROW at north Shaw, x", [842, 1042], [918, 1042], 80],
+      ["Scott ROW at SE 11th, y", [918, 700], [918, 776], 80],
+      ["Shaw ROW at SE 11th, y", [918, 1042], [918, 1118], 80]
+    ],
+    "176": [
+      ["Scale bar 0–150 ft, x", [174, 1199], [312.5, 1199], 150],
+      ["SE 12th ROW at north Shaw, x", [383, 837], [458, 837], 80],
+      ["Scott ROW at SE 11th, y", [96, 492], [96, 569], 80],
+      ["Shaw ROW at SE 11th, y", [100, 837], [100, 912], 80]
+    ]
+  },
+  "shaw_parcel_rivals": {
+    "archived_1730444_NE": [-93.597073745594, 41.5824347886116],
+    "along_shaw_next_boundary": [-93.5972501082405, 41.5823991468212],
+    "other_end_of_chamfer": [-93.5970461349754, 41.5823612392226],
+    "north_upper_1779258": [-93.5974142511042, 41.5833875748112],
+    "north_lower_1779258": [-93.5971322456819, 41.5825934881767]
+  },
+  "ink_box_proxies": [
+    ["175", "small outbuilding along SE 11th, block 6", [829, 904, 843, 917]],
+    ["175", "small outbuilding south of Shaw, block 7", [797, 1162, 812, 1177]],
+    ["176", "small outbuilding near west ends of Allen lots", [112, 25, 139, 43]],
+    ["176", "detached small structure on east side of old SE 14th", [1019, 853, 1035, 871]],
+    ["176", "small structures near the north edge of Maury, block 11", [727, 1017, 743, 1035]]
+  ]
+}
