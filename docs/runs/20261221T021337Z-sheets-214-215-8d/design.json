@@ -1,0 +1,24 @@
+{
+  "placement_keys": ["g02629190102:02629_02_1901-0214:", "g02629190102:02629_02_1901-0215:"],
+  "fixed_outward_key": "g02629190102:02629_02_1901-0216:",
+  "stop_after": "Two target placements and one fixed outward seam witness.",
+  "fit_groups": {
+    "214": ["E 26th at E Walnut, north opening", "E 26th at E Logan, south opening"],
+    "215": ["E 28th at E Walnut, north opening", "E 28th at E Logan, south opening"]
+  },
+  "evaluation_groups": {
+    "214": ["E 26th at Dean, north opening", "E 27th at E Walnut, west frontage", "E 27th at E Logan, west frontage", "E 27th at Dean, north opening"],
+    "215": ["E 28th at Dean, north opening", "E 27th at E Walnut, east frontage", "E 27th at E Logan, east frontage", "E 27th at Dean, north opening", "E 29th at E Walnut and E Logan, west frontage"]
+  },
+  "seam_groups": {
+    "214–215": "1940-era aerial continuity and original plate cross-references identify the shared 27th alignment. Plates draw opposite sides of E 27th, so compare like north or south cross-street frontages in the cross-track direction with normal defined by the drawn 214 frontage. Report apparent street width separately. Withheld from fit.",
+    "215–216": "Test same-side west frontage returns at E 29th at E Walnut, E Logan and Dean on both originals. Nearby lots and ticks support the separation from the other street side. Hold 216 fixed. Withheld from fit."
+  },
+  "reference_roles": {
+    "parcel": "Position of identified parcel/right-of-way line on same block side, from Iowa Parcels 2017. One cadastral lineage; no survey accuracy inferred.",
+    "dated_aerials": "Iowa State 1936–41 collection and 2023–25 collection. Independently observed building and corridor continuity. Roof and travel-path comparisons stay separate from parcel boundary fit. Common service and registration lineage are unresolved.",
+    "1957": "Static search masks and registration diagnostics only. No authoritative controls."
+  },
+  "model": "Compare original and one per-sheet group-weighted median translation in EPSG:26915, re-encoded through three viewer anchors. Hold out all east and west perimeter witness groups. No subsequent refinement against held points.",
+  "exclusions": "Reject curbs as rights-of-way, south of Dean where tracts changed, strip vertices, and ambiguous one-lot shifts. No numeric acceptance if a single reference lineage determines a displacement near the uncertainty floor or a material same-side seam worsens."
+}

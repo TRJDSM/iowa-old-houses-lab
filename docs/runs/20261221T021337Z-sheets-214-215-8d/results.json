@@ -1,0 +1,1455 @@
+{
+  "controls_sha256": "a7a23f60fb846c0cde8264435842cf3930839267c5354c0e053f39aa78897c72",
+  "original_anchors": {
+    "214": [
+      [
+        41.5940861,
+        -93.5694438
+      ],
+      [
+        41.594135,
+        -93.5654301
+      ],
+      [
+        41.5906296,
+        -93.5694166
+      ]
+    ],
+    "215": [
+      [
+        41.5941241,
+        -93.5655903
+      ],
+      [
+        41.5941981,
+        -93.5615167
+      ],
+      [
+        41.5906647,
+        -93.5655742
+      ]
+    ],
+    "216": [
+      [
+        41.5941869,
+        -93.5620141
+      ],
+      [
+        41.5942426,
+        -93.5580427
+      ],
+      [
+        41.5906466,
+        -93.5620048
+      ]
+    ]
+  },
+  "diagnostic_translation_anchors": {
+    "214": [
+      [
+        41.594098181122995,
+        -93.5694454421507
+      ],
+      [
+        41.594147081184914,
+        -93.56543174140424
+      ],
+      [
+        41.590641681131224,
+        -93.5694182420508
+      ]
+    ],
+    "215": [
+      [
+        41.59413181175428,
+        -93.56558158388721
+      ],
+      [
+        41.594205811448404,
+        -93.56150798338906
+      ],
+      [
+        41.59067241175476,
+        -93.56556548434608
+      ]
+    ],
+    "216": [
+      [
+        41.5941869,
+        -93.5620141
+      ],
+      [
+        41.5942426,
+        -93.5580427
+      ],
+      [
+        41.5906466,
+        -93.5620048
+      ]
+    ]
+  },
+  "translations": {
+    "214": {
+      "shift_en_m": [
+        -0.12801101339573506,
+        1.3421691437251866
+      ],
+      "single_group_en_m": {
+        "26 Walnut north": [
+          -0.2750424215046223,
+          2.3970647659152746
+        ],
+        "26 Logan south": [
+          0.0190203947131522,
+          0.28727352153509855
+        ]
+      }
+    },
+    "215": {
+      "shift_en_m": [
+        0.7320315782999387,
+        0.8514111214317381
+      ],
+      "single_group_en_m": {
+        "28 Walnut north": [
+          0.28485743020428345,
+          1.809998017270118
+        ],
+        "28 Logan south": [
+          1.179205726395594,
+          -0.10717577440664172
+        ]
+      }
+    }
+  },
+  "parcel_checks": {
+    "214": {
+      "fit": {
+        "metrics_m": {
+          "baseline": {
+            "rmse": 1.7238503539250873,
+            "median_error": 1.3563394833936986,
+            "maximum_error": 2.533335020999907
+          },
+          "translation": {
+            "rmse": 1.0741765277481596,
+            "median_error": 1.0706470232186516,
+            "maximum_error": 1.1870536395699622
+          }
+        },
+        "points": [
+          {
+            "pick": "26 Walnut NW",
+            "group": "26 Walnut north",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                -0.2162542257574387,
+                2.2828861251473427
+              ],
+              "radial_m": 2.2931059614741307
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                -0.08824321359861642,
+                0.9407169809564948
+              ],
+              "radial_m": 0.9448467087343392
+            }
+          },
+          {
+            "pick": "26 Walnut NE",
+            "group": "26 Walnut north",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                -0.33383061725180596,
+                2.5112434066832066
+              ],
+              "radial_m": 2.533335020999907
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                -0.20581960503477603,
+                1.1690742634236813
+              ],
+              "radial_m": 1.1870536395699622
+            }
+          },
+          {
+            "pick": "26 Logan SW",
+            "group": "26 Logan south",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                -0.07412332599051297,
+                0.17024428769946098
+              ],
+              "radial_m": 0.1856808685626839
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.05388768465491012,
+                -1.171924856491387
+              ],
+              "radial_m": 1.1731631394737156
+            }
+          },
+          {
+            "pick": "26 Logan SE",
+            "group": "26 Logan south",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                0.11216411541681737,
+                0.4043027553707361
+              ],
+              "radial_m": 0.4195730053132666
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.24017512670252472,
+                -0.9378663878887892
+              ],
+              "radial_m": 0.9681309069635875
+            }
+          }
+        ]
+      },
+      "evaluation": {
+        "metrics_m": {
+          "baseline": {
+            "rmse": 2.891180055411686,
+            "median_error": 2.3581546352382654,
+            "maximum_error": 4.733425947728934
+          },
+          "translation": {
+            "rmse": 2.743642139501498,
+            "median_error": 2.5073849949856175,
+            "maximum_error": 3.9242648746962905
+          }
+        },
+        "points": [
+          {
+            "pick": "26 Dean NW",
+            "group": "26 Dean north",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                0.011200856126379222,
+                -2.579625708051026
+              ],
+              "radial_m": 2.579650025258411
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.13921186624793336,
+                -3.9217948522418737
+              ],
+              "radial_m": 3.9242648746962905
+            }
+          },
+          {
+            "pick": "26 Dean NE",
+            "group": "26 Dean north",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                -0.10684563149698079,
+                -2.355732857249677
+              ],
+              "radial_m": 2.3581546352382654
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.021165378449950367,
+                -3.6979019986465573
+              ],
+              "radial_m": 3.69796256942105
+            }
+          },
+          {
+            "pick": "27 Walnut NW",
+            "group": "27 Walnut",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                -0.11661137535702437,
+                4.731989326886833
+              ],
+              "radial_m": 4.733425947728934
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.011399635928682983,
+                3.3898201817646623
+              ],
+              "radial_m": 3.38983934964451
+            }
+          },
+          {
+            "pick": "27 Walnut SW",
+            "group": "27 Walnut",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                -0.03573448985116556,
+                3.847855589352548
+              ],
+              "radial_m": 3.848021516347923
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.09227652073604986,
+                2.5056864442303777
+              ],
+              "radial_m": 2.5073849949856175
+            }
+          },
+          {
+            "pick": "27 Logan NW",
+            "group": "27 Logan",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                -0.04499818373005837,
+                1.8422390772029757
+              ],
+              "radial_m": 1.8427885538261506
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.08301282447064295,
+                0.5000699330121279
+              ],
+              "radial_m": 0.5069132735777865
+            }
+          },
+          {
+            "pick": "27 Logan SW",
+            "group": "27 Logan",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                0.1928708571358584,
+                2.1785755520686507
+              ],
+              "radial_m": 2.187096386445633
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.3208818659186363,
+                0.8364064078778028
+              ],
+              "radial_m": 0.8958464438811348
+            }
+          },
+          {
+            "pick": "27 Dean NW",
+            "group": "27 Dean",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                0.6379921970656142,
+                -0.7057493599131703
+              ],
+              "radial_m": 0.9513759522578122
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.7660032043349929,
+                -2.047918504104018
+              ],
+              "radial_m": 2.1864883051375132
+            }
+          }
+        ]
+      }
+    },
+    "215": {
+      "fit": {
+        "metrics_m": {
+          "baseline": {
+            "rmse": 1.5464095281558476,
+            "median_error": 1.4722400719343725,
+            "maximum_error": 1.9550400512887862
+          },
+          "translation": {
+            "rmse": 1.0633020726119813,
+            "median_error": 1.0578814746463734,
+            "maximum_error": 1.1937650163335978
+          }
+        },
+        "points": [
+          {
+            "pick": "28 Walnut NW",
+            "group": "28 Walnut north",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                0.32764162484090775,
+                1.6800006348639727
+              ],
+              "radial_m": 1.7116515905615084
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                -0.4043899542884901,
+                0.828589515760541
+              ],
+              "radial_m": 0.9220042411820756
+            }
+          },
+          {
+            "pick": "28 Walnut NE",
+            "group": "28 Walnut north",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                0.24207323556765914,
+                1.9399953996762633
+              ],
+              "radial_m": 1.9550400512887862
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                -0.4899583434453234,
+                1.0885842805728316
+              ],
+              "radial_m": 1.1937650163335978
+            }
+          },
+          {
+            "pick": "28 Logan SW",
+            "group": "28 Logan south",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                1.2222240602131933,
+                -0.16135237365961075
+              ],
+              "radial_m": 1.2328285533072367
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.4901924799196422,
+                -1.0127634927630424
+              ],
+              "radial_m": 1.1251571266464813
+            }
+          },
+          {
+            "pick": "28 Logan SE",
+            "group": "28 Logan south",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                1.1361873925779946,
+                -0.052999175153672695
+              ],
+              "radial_m": 1.1374228341387171
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.40415581222623587,
+                -0.9044102914631367
+              ],
+              "radial_m": 0.9906058226462654
+            }
+          }
+        ]
+      },
+      "evaluation": {
+        "metrics_m": {
+          "baseline": {
+            "rmse": 2.522282601490487,
+            "median_error": 2.1835874413158494,
+            "maximum_error": 3.5759992994661456
+          },
+          "translation": {
+            "rmse": 2.6627923556977633,
+            "median_error": 1.3057853134558999,
+            "maximum_error": 4.021759220746705
+          }
+        },
+        "points": [
+          {
+            "pick": "28 Dean NW",
+            "group": "28 Dean north",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                1.9976050225668587,
+                -2.966031888499856
+              ],
+              "radial_m": 3.5759992994661456
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                1.2655734410509467,
+                -3.81744300480932
+              ],
+              "radial_m": 4.021759220746705
+            }
+          },
+          {
+            "pick": "28 Dean NE",
+            "group": "28 Dean north",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                1.9114526028861292,
+                -2.887809774838388
+              ],
+              "radial_m": 3.463105015550683
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                1.1794210223597474,
+                -3.739220891147852
+              ],
+              "radial_m": 3.920817111366029
+            }
+          },
+          {
+            "pick": "27 Walnut NE",
+            "group": "27 Walnut",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                0.9519551213597879,
+                1.9651553528383374
+              ],
+              "radial_m": 2.1835874413158494
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.21992354124085978,
+                1.1137442318722606
+              ],
+              "radial_m": 1.1352500068357858
+            }
+          },
+          {
+            "pick": "27 Walnut SE",
+            "group": "27 Walnut",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                1.0853509445441887,
+                1.3956897109746933
+              ],
+              "radial_m": 1.7680317989627858
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.3533193649491295,
+                0.5442785890772939
+              ],
+              "radial_m": 0.6489019619141445
+            }
+          },
+          {
+            "pick": "27 Logan NE",
+            "group": "27 Logan",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                1.1496383113553748,
+                -0.3857953706756234
+              ],
+              "radial_m": 1.2126443480966624
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.4176067311200313,
+                -1.2372064916417003
+              ],
+              "radial_m": 1.3057853134558999
+            }
+          },
+          {
+            "pick": "27 Logan SE",
+            "group": "27 Logan",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                1.1331520982203074,
+                0.11280312575399876
+              ],
+              "radial_m": 1.138752924422571
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.4011205183342099,
+                -0.7386079942807555
+              ],
+              "radial_m": 0.8404995178131549
+            }
+          },
+          {
+            "pick": "27 Dean NE",
+            "group": "27 Dean",
+            "baseline": {
+              "ref_minus_scan_en_m": [
+                0.8849825267097913,
+                -2.8823688430711627
+              ],
+              "radial_m": 3.015169020152774
+            },
+            "translation": {
+              "ref_minus_scan_en_m": [
+                0.15295094664907083,
+                -3.7337799621745944
+              ],
+              "radial_m": 3.736911398202714
+            }
+          }
+        ]
+      }
+    }
+  },
+  "aerial_2023_2025_minus_1930_en_m_center_proxies": {
+    "26 Walnut": [
+      -0.8988717380561866,
+      -1.470511325635016
+    ],
+    "26 Logan": [
+      -0.6063818826223724,
+      -2.063039562664926
+    ],
+    "28 Walnut": [
+      -3.250603297550697,
+      1.4976340821012855
+    ],
+    "28 Logan": [
+      -1.7879733068402857,
+      -1.4647804461419582
+    ]
+  },
+  "e27_cross_street_frontage_continuation": {
+    "27 Walnut NW": {
+      "visibility": {
+        "214": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        "215": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      },
+      "baseline": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          452856.3626347056,
+          4604799.410837727
+        ],
+        "right_grid_xy_m": [
+          452873.5769364351,
+          4604802.472664336
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0214:",
+        "unit_normal_en": [
+          0.00030347637224252576,
+          -0.9999999539510447
+        ],
+        "signed_normal": {
+          "m": -3.056602334241591,
+          "ft": -10.028222881370048
+        },
+        "east": {
+          "m": -0.0009276065877836743,
+          "ft": -0.0030433287000776713
+        },
+        "north": {
+          "m": 3.056602193488247,
+          "ft": 10.028222419580862
+        },
+        "distance": {
+          "m": 3.056602334241591,
+          "ft": 10.028222881370048
+        },
+        "along_m": -17.21523012884774
+      },
+      "translation": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          452856.2346236943,
+          4604800.753006872
+        ],
+        "right_grid_xy_m": [
+          452874.30896801525,
+          4604803.324075457
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0214:",
+        "unit_normal_en": [
+          0.0003034764016806863,
+          -0.9999999539510358
+        ],
+        "signed_normal": {
+          "m": -2.5655833295466794,
+          "ft": -8.417268141557347
+        },
+        "east": {
+          "m": -0.0007785939970627806,
+          "ft": -0.002554442247581301
+        },
+        "north": {
+          "m": 2.5655832114042245,
+          "ft": 8.417267753950867
+        },
+        "distance": {
+          "m": 2.5655833295466794,
+          "ft": 8.417268141557347
+        },
+        "along_m": -18.075123747259017
+      }
+    },
+    "27 Walnut SW": {
+      "visibility": {
+        "214": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        "215": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      },
+      "baseline": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          452856.1973461503,
+          4604778.962197764
+        ],
+        "right_grid_xy_m": [
+          452873.3591082852,
+          4604781.7093582135
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0214:",
+        "unit_normal_en": [
+          0.004987826521807521,
+          -0.9999875607159263
+        ],
+        "signed_normal": {
+          "m": -2.661526384577283,
+          "ft": -8.732041944151192
+        },
+        "east": {
+          "m": -0.013275231889485055,
+          "ft": -0.043553910398573016
+        },
+        "north": {
+          "m": 2.661493277094516,
+          "ft": 8.731933323800904
+        },
+        "distance": {
+          "m": 2.661526384577283,
+          "ft": 8.732041944151192
+        },
+        "along_m": -17.175251014644616
+      },
+      "translation": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          452856.0693351397,
+          4604780.304366909
+        ],
+        "right_grid_xy_m": [
+          452874.0911398648,
+          4604782.560769335
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0214:",
+        "unit_normal_en": [
+          0.004987826521697377,
+          -0.9999875607159269
+        ],
+        "signed_normal": {
+          "m": -2.1664847227917656,
+          "ft": -7.107889510471671
+        },
+        "east": {
+          "m": -0.01080604995919296,
+          "ft": -0.035452919813625194
+        },
+        "north": {
+          "m": 2.166457773272859,
+          "ft": 7.107801093414891
+        },
+        "distance": {
+          "m": 2.1664847227917656,
+          "ft": 7.107889510471671
+        },
+        "along_m": -18.032835090628527
+      }
+    },
+    "27 Logan NW": {
+      "visibility": {
+        "214": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        "215": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      },
+      "baseline": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          452855.8334355881,
+          4604686.50177199
+        ],
+        "right_grid_xy_m": [
+          452872.92136214755,
+          4604689.024736325
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0214:",
+        "unit_normal_en": [
+          0.004987966394404758,
+          -0.9999875600182476
+        ],
+        "signed_normal": {
+          "m": -2.437698945987869,
+          "ft": -7.997699954028441
+        },
+        "east": {
+          "m": -0.01215916042226339,
+          "ft": -0.039892258603226344
+        },
+        "north": {
+          "m": 2.437668621057463,
+          "ft": 7.997600462786952
+        },
+        "distance": {
+          "m": 2.437698945987869,
+          "ft": 7.997699954028441
+        },
+        "along_m": -17.100298447264166
+      },
+      "translation": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          452855.7054245799,
+          4604687.843941134
+        ],
+        "right_grid_xy_m": [
+          452873.6533937278,
+          4604689.876147446
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0214:",
+        "unit_normal_en": [
+          0.004987966394276255,
+          -0.9999875600182483
+        ],
+        "signed_normal": {
+          "m": -1.9426571642573838,
+          "ft": -6.3735471268286865
+        },
+        "east": {
+          "m": -0.009689908650915837,
+          "ft": -0.03179103888095747
+        },
+        "north": {
+          "m": 1.9426329976377106,
+          "ft": 6.373467840018735
+        },
+        "distance": {
+          "m": 1.9426571642573838,
+          "ft": 6.3735471268286865
+        },
+        "along_m": -17.95788245225823
+      }
+    },
+    "27 Logan SW": {
+      "visibility": {
+        "214": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        "215": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      },
+      "baseline": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          452855.5160768359,
+          4604666.051342221
+        ],
+        "right_grid_xy_m": [
+          452872.85833538027,
+          4604668.412120987
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0214:",
+        "unit_normal_en": [
+          0.004987964401138358,
+          -0.9999875600281901
+        ],
+        "signed_normal": {
+          "m": -2.2742468294770726,
+          "ft": -7.4614397292554875
+        },
+        "east": {
+          "m": -0.011343862224833415,
+          "ft": -0.0372173957507658
+        },
+        "north": {
+          "m": 2.2742185379106252,
+          "ft": 7.461346909155594
+        },
+        "distance": {
+          "m": 2.2742468294770726,
+          "ft": 7.4614397292554875
+        },
+        "along_m": -17.35381828758284
+      },
+      "translation": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          452855.38806582714,
+          4604667.393511365
+        ],
+        "right_grid_xy_m": [
+          452873.59036696015,
+          4604669.263532107
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0214:",
+        "unit_normal_en": [
+          0.004987964459876645,
+          -0.999987560027897
+        ],
+        "signed_normal": {
+          "m": -1.7792050474515013,
+          "ft": -5.8372869010876025
+        },
+        "east": {
+          "m": -0.008874611543521227,
+          "ft": -0.029116179604728433
+        },
+        "north": {
+          "m": 1.7791829141903455,
+          "ft": 5.837214285401395
+        },
+        "distance": {
+          "m": 1.7792050474515013,
+          "ft": 5.8372869010876025
+        },
+        "along_m": -18.211402293896604
+      }
+    },
+    "27 Dean NW": {
+      "visibility": {
+        "214": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        "215": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      },
+      "baseline": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          452854.6963380195,
+          4604574.177751373
+        ],
+        "right_grid_xy_m": [
+          452872.73201891116,
+          4604576.6212629285
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0214:",
+        "unit_normal_en": [
+          0.00967201283065653,
+          -0.9999532249899511
+        ],
+        "signed_normal": {
+          "m": -2.268955923631365,
+          "ft": -7.4440811142761305
+        },
+        "east": {
+          "m": -0.0219453708055567,
+          "ft": -0.0719992480497267
+        },
+        "north": {
+          "m": 2.2688497931952365,
+          "ft": 7.443732917307206
+        },
+        "distance": {
+          "m": 2.268955923631365,
+          "ft": 7.4440811142761305
+        },
+        "along_m": -18.05847094762052
+      },
+      "translation": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          452854.56832701224,
+          4604575.519920517
+        ],
+        "right_grid_xy_m": [
+          452873.4640504912,
+          4604577.472674048
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0214:",
+        "unit_normal_en": [
+          0.009672012830318391,
+          -0.9999532249899543
+        ],
+        "signed_normal": {
+          "m": -1.7699025108223314,
+          "ft": -5.806766767789801
+        },
+        "east": {
+          "m": -0.017118519793086324,
+          "ft": -0.056163122680729406
+        },
+        "north": {
+          "m": 1.7698197236146078,
+          "ft": 5.806495156215905
+        },
+        "distance": {
+          "m": 1.7699025108223314,
+          "ft": 5.806766767789801
+        },
+        "along_m": -18.913726688533963
+      }
+    }
+  },
+  "eastern_outward_frontages_216_minus_215": {
+    "29 Walnut NW": {
+      "visibility": {
+        "215": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        "216": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      },
+      "baseline": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          453151.85938026314,
+          4604806.646772746
+        ],
+        "right_grid_xy_m": [
+          453189.80775051593,
+          4604809.452840658
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0215:",
+        "unit_normal_en": [
+          -0.01005906649023627,
+          0.9999494063108118
+        ],
+        "signed_normal": {
+          "m": 2.424200763011294,
+          "ft": 7.953414576808707
+        },
+        "east": {
+          "m": -0.024385196660812104,
+          "ft": -0.08000392605253315
+        },
+        "north": {
+          "m": 2.4240781137513605,
+          "ft": 7.953012184223623
+        },
+        "distance": {
+          "m": 2.424200763011294,
+          "ft": 7.953414576808707
+        },
+        "along_m": 37.974676728446354
+      },
+      "translation": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          453152.59141184256,
+          4604807.498183866
+        ],
+        "right_grid_xy_m": [
+          453189.80775051593,
+          4604809.452840658
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0215:",
+        "unit_normal_en": [
+          -0.010059066394259727,
+          0.9999494063117773
+        ],
+        "signed_normal": {
+          "m": 1.580196276910244,
+          "ft": 5.184370987238333
+        },
+        "east": {
+          "m": -0.015895299265402174,
+          "ft": -0.05214993197310424
+        },
+        "north": {
+          "m": 1.5801163289524793,
+          "ft": 5.184108690788974
+        },
+        "distance": {
+          "m": 1.580196276910244,
+          "ft": 5.184370987238333
+        },
+        "along_m": 37.234117783985496
+      }
+    },
+    "29 Walnut SW": {
+      "visibility": {
+        "215": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        "216": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      },
+      "baseline": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          453151.79670107714,
+          4604785.88621138
+        ],
+        "right_grid_xy_m": [
+          453189.71069874126,
+          4604788.055237572
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0215:",
+        "unit_normal_en": [
+          -0.010059100047408488,
+          0.9999494059732404
+        ],
+        "signed_normal": {
+          "m": 1.7875357558766225,
+          "ft": 5.864618621642462
+        },
+        "east": {
+          "m": -0.0179810010066829,
+          "ft": -0.058992785454996394
+        },
+        "north": {
+          "m": 1.787445317244756,
+          "ft": 5.864321906970984
+        },
+        "distance": {
+          "m": 1.7875357558766225,
+          "ft": 5.864618621642462
+        },
+        "along_m": 37.93389789376814
+      },
+      "translation": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          453152.5287326564,
+          4604786.737622498
+        ],
+        "right_grid_xy_m": [
+          453189.71069874126,
+          4604788.055237572
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0215:",
+        "unit_normal_en": [
+          -0.01005910004770954,
+          0.9999494059732374
+        ],
+        "signed_normal": {
+          "m": 0.9435312938349832,
+          "ft": 3.0955751110071628
+        },
+        "east": {
+          "m": -0.009491075682830925,
+          "ft": -0.031138699746820618
+        },
+        "north": {
+          "m": 0.9434835567874517,
+          "ft": 3.095418493397151
+        },
+        "distance": {
+          "m": 0.9435312938349832,
+          "ft": 3.0955751110071628
+        },
+        "along_m": 37.193338921338125
+      }
+    },
+    "29 Logan NW": {
+      "visibility": {
+        "215": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        "216": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      },
+      "baseline": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          453151.980828066,
+          4604693.509180317
+        ],
+        "right_grid_xy_m": [
+          453189.2818857292,
+          4604693.510462023
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0215:",
+        "unit_normal_en": [
+          -0.017681946332126545,
+          0.9998436621661948
+        ],
+        "signed_normal": {
+          "m": -0.6582737934945788,
+          "ft": -2.159690923538644
+        },
+        "east": {
+          "m": 0.011639561888416495,
+          "ft": 0.03818753900399112
+        },
+        "north": {
+          "m": -0.6581708803956532,
+          "ft": -2.1593532821379697
+        },
+        "distance": {
+          "m": 0.6582737934945788,
+          "ft": 2.159690923538644
+        },
+        "along_m": 37.295248759678
+      },
+      "translation": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          453152.7128596457,
+          4604694.360591434
+        ],
+        "right_grid_xy_m": [
+          453189.2818857292,
+          4604693.510462023
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0215:",
+        "unit_normal_en": [
+          -0.01768194628272641,
+          0.9998436621670683
+        ],
+        "signed_normal": {
+          "m": -1.4966080580539658,
+          "ft": -4.910131424061567
+        },
+        "east": {
+          "m": 0.02646294328880571,
+          "ft": 0.08682068008138356
+        },
+        "north": {
+          "m": -1.4963740815934214,
+          "ft": -4.909363784755319
+        },
+        "distance": {
+          "m": 1.4966080580539658,
+          "ft": 4.910131424061567
+        },
+        "along_m": 36.54827701859029
+      }
+    },
+    "29 Logan SW": {
+      "visibility": {
+        "215": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        "216": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      },
+      "baseline": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          453151.6103522677,
+          4604673.039420597
+        ],
+        "right_grid_xy_m": [
+          453189.186212538,
+          4604672.416034024
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0215:",
+        "unit_normal_en": [
+          -0.010059304610104493,
+          0.9999494039153985
+        ],
+        "signed_normal": {
+          "m": -1.0013420565723177,
+          "ft": -3.2852429677569477
+        },
+        "east": {
+          "m": 0.01007280476596943,
+          "ft": 0.03304725973087083
+        },
+        "north": {
+          "m": -1.0012913925849083,
+          "ft": -3.2850767473258142
+        },
+        "distance": {
+          "m": 1.0013420565723177,
+          "ft": 3.2852429677569477
+        },
+        "along_m": 37.56768824346568
+      },
+      "translation": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          453152.34238384804,
+          4604673.8908317145
+        ],
+        "right_grid_xy_m": [
+          453189.186212538,
+          4604672.416034024
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0215:",
+        "unit_normal_en": [
+          -0.010059304466729396,
+          0.999949403916841
+        ],
+        "signed_normal": {
+          "m": -1.845346361812851,
+          "ft": -6.054285963952923
+        },
+        "east": {
+          "m": 0.018562900900046853,
+          "ft": 0.06090190584004873
+        },
+        "north": {
+          "m": -1.8452529945148715,
+          "ft": -6.053979640796822
+        },
+        "distance": {
+          "m": 1.845346361812851,
+          "ft": 6.054285963952923
+        },
+        "along_m": 36.827129097533536
+      }
+    },
+    "29 Dean NW": {
+      "visibility": {
+        "215": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        "216": {
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      },
+      "baseline": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          453151.33234639885,
+          4604580.949351267
+        ],
+        "right_grid_xy_m": [
+          453188.7587848723,
+          4604578.173271302
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0215:",
+        "unit_normal_en": [
+          -0.010059453864556736,
+          0.9999494024139156
+        ],
+        "signed_normal": {
+          "m": -3.152429033017426,
+          "ft": -10.342614937721212
+        },
+        "east": {
+          "m": 0.031711714418928,
+          "ft": 0.10404105780488188
+        },
+        "north": {
+          "m": -3.152269527718053,
+          "ft": -10.342091626371564
+        },
+        "distance": {
+          "m": 3.152429033017426,
+          "ft": 10.342614937721212
+        },
+        "along_m": 37.396618937683115
+      },
+      "translation": {
+        "metric": "normal_only",
+        "left_grid_xy_m": [
+          453152.06437797996,
+          4604581.800762383
+        ],
+        "right_grid_xy_m": [
+          453188.7587848723,
+          4604578.173271302
+        ],
+        "normal_placement": "g02629190102:02629_02_1901-0215:",
+        "unit_normal_en": [
+          -0.01005945376849288,
+          0.999949402414882
+        ],
+        "signed_normal": {
+          "m": -3.9964332285405795,
+          "ft": -13.111657573952032
+        },
+        "east": {
+          "m": 0.0402019353013727,
+          "ft": 0.13189611319347996
+        },
+        "north": {
+          "m": -3.9962310186701298,
+          "ft": -13.110994155741896
+        },
+        "distance": {
+          "m": 3.9964332285405795,
+          "ft": 13.111657573952032
+        },
+        "along_m": 36.65605966514524
+      }
+    }
+  },
+  "east_215_scan_minus_parcel_frontage_normals_m": {
+    "29 Walnut NW": {
+      "baseline": 2.2998426763002606,
+      "translation": 1.4597759598864728
+    },
+    "29 Walnut SW": {
+      "baseline": -1.7280367283558586,
+      "translation": -0.8879739035048295
+    },
+    "29 Logan NW": {
+      "baseline": 0.5433236307987361,
+      "translation": 1.383684488555664
+    },
+    "29 Logan SW": {
+      "baseline": 0.04301604116955182,
+      "translation": 0.8833754793917574
+    },
+    "29 Dean NW": {
+      "baseline": 3.148969798780682,
+      "translation": 3.9901827197738355
+    }
+  }
+}

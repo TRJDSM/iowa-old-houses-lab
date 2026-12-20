@@ -4,7 +4,7 @@ Updated 2026-12-20. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 15 approved (including 47 and linked 65a/65c), 37 retained original, 102 deferred, 5 rejected, 101 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 15 approved (including 47 and linked 65a/65c), 39 retained original, 102 deferred, 5 rejected, 99 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): lab main at `ccd3e0a33d49274fb8d3922c38a1bdbd12c616a2` when this handoff was written. Select Revised 1901 for review.
@@ -35,7 +35,15 @@ The Mac research worktree reconciled starting remote checkpoint `a9cd1981c0c34fb
 - [1891](../data/1891/WORKFLOW.md) and [1957](../data/1957/WORKFLOW.md): 517 regions, 2,555 imported controls; ordinary static coverage 109 both editions, 109 1957 only, 42 neither. These are search leads, not independent certified controls. All 102 deferred placements have a 1957 lead. Missing scores, spatial support, changes over time, shared reference lineage and source mosaic differences matter. Mosaics are optional Library recoveries, not required for metadata queries.
 - [1901 key maps](../data/key1901/README.md) now merged from lab main. Approximate original index registration, 45 modern intersections and 71 checked labels; volume median withheld intersections 24/29 m and median label-to-current-sheet-center 33/48 m. Use for candidate locations and adjacency, not property boundaries or placement approval. Index overlay already published; do not rerun its downloading builder unnecessarily. No index CLI extension required at this stage.
 
-## Phase 8C decision and next proposed task
+## Latest decision · Phase 8D
+
+Phase 8D started from verified research remote `7802840a14b2a9b636160fb3755a649285a62c0f` and identical local tree at `53a7509fff1a6477588dedd1db0c92976911afe6`. Sheets 214 and 215 are now measured retained originals. The translations changed held parcel RMSE from 2.89 to 2.74 m on 214 and from 2.52 to 2.66 m on 215. The 214 trial worsens Dean by up to 1.34 m, and the 215 trial worsens outward Logan and Dean frontage matches against fixed 216. The tracker records both dispositions. Viewer geometry, baseline, all protected placements and approvals remain fixed. [Phase 8D report and evidence](runs/20261221T021337Z-sheets-214-215-8d/README.md)
+
+All 116 Python tests, renderer and viewer checks, 77 historical hashes, dependency check and pipeline audit passed. Two numerical replays were byte-identical. Browser coverage was outside the run. Bounded 1930s and 2023–25 aerials and 272 public parcel geometries remain in the Mac cache, with scratch crops and acquisition metadata under `/tmp/oih-20261221T021337Z-sheets-214-215-8d`. The geographic checks share one cadastral source. The exact east 215 lot-to-lot assignment is unresolved.
+
+For a later authorized cluster, examine previously unexamined 216 and 217 eastward. Start with the unchanged 215 outward witness, and use the metadata for 1957 volume 2 pages 186 and 237 to find street and frontage evidence before selecting new fit and holdout groups. Verify street changes on both sides of E 29th and keep the Fairgrounds-side land outside a fit if it lacks stable controls.
+
+## Phase 8C decision
 
 Sheet 67 remains deferred at baseline. The Phase 8C report, frozen picks, replay and machine-readable results are in [the Sheet 67 run directory](runs/20261221T015500Z-sheet-67-8c/README.md). Same-side 8th Street picks reduce the withdrawn trial's relative errors against 66 from 11–23 ft to 2–5 ft. The wider apparent offset had included the width of 8th Street. The trial still leaves 16–17 ft at the duplicated University buildings and alley against locked 49. Locked 65a adjoins 66 in the static footprints. No direct 65/67 join was found. Two offline numerical replays were byte-identical. Safari reached 11 of 18 states in the archived two-trial seam replay. Its completed desktop comparisons preserve the inspected shed with the saved mask allowance. Live coverage at the current anchors remains unverified.
 
