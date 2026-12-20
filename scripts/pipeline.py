@@ -210,6 +210,15 @@ def print_report(command, result):
         for path, error in result["errors"].items():
             print(f"Error reading {path} | {error}")
         return
+    if command == "batch":
+        summary = result["summary"]
+        print(f"{summary['unique_keys']} unique placements | {result['elapsed_seconds']:.3f} s | "
+              f"{result['reused_units']} resumed work items")
+        for name, counts in summary["coverage"].items():
+            print(f"{name} | {counts}")
+        print(f"Collection report {result['report_bytes']:,} bytes")
+        print(f"Results {result['directory']}")
+        return
     if command == "screen":
         print(f"{result['processed']}/{result['requested']} placements screened, "
               f"{result['failures']} failures")
@@ -270,12 +279,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     for name in ("audit", "status", "inspect", "clip", "screen", "evidence", "translate", "align", "geo", "seam",
-                 "evaluate", "joint", "joint-fit"):
+                 "evaluate", "joint", "joint-fit", "batch"):
         command = commands.add_parser(name)
         command.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
         if name in ("inspect", "clip"):
             command.add_argument("source_id", help="Exact source ID")
             command.add_argument("part", help="Exact part, or '' for an unsplit scan")
+        if name == "batch":
+            command.add_argument("--output", required=True, type=Path, help="Batch directory outside Git")
+            command.add_argument("--key", action="append", help="Exact placement key for subset runs")
+            command.add_argument("--resume", action="store_true", help="Resume using verified completed work")
         if name == "screen":
             command.add_argument("--output", required=True, type=Path, help="New JSON path outside the lab")
             command.add_argument("--key", action="append", help="Exact placement key for subset runs")
@@ -355,6 +368,11 @@ def main():
             record = read_json(path)
             result = replay_sheet27(record) if args.sheet27 else analyze_translation(record)
             result["input"] = str(path)
+        elif args.command == "batch":
+            os.environ["PROJ_NETWORK"] = "OFF"
+            from lab_batch import batch
+
+            result = batch(ROOT, run, HISTORY, args.output, args.key, args.resume)
         elif args.command == "screen":
             from lab_screen import screen
 

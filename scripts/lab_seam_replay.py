@@ -63,9 +63,10 @@ def legacy_observation(read, index, indexed, origin, baseline_commit):
     return Seam(source, target, second), entry, row
 
 
-def placement_context(read, index, sheets, approvals, key):
+def placement_context(read, index, sheets, approvals, key, clip=None):
     entry = index.current[key]
-    clip = diagnose(read, (sheets, {}, {}), entry)
+    if clip is None:
+        clip = diagnose(read, (sheets, {}, {}), entry)
     exception = clip["display_exception"]
     return {
         "key": key,
@@ -104,7 +105,7 @@ def visibility(seam, placements):
     return result
 
 
-def pair_report(read, index, order, *, summary_only=False):
+def pair_report(read, index, order, *, summary_only=False, records=None, contexts=None, contact=None):
     """Produce a pair diagnostic from one reusable evidence index and a JSON reader."""
     if network.is_network_enabled():
         raise ValueError("Set PROJ_NETWORK=OFF before running the offline seam diagnostic")
@@ -116,12 +117,14 @@ def pair_report(read, index, order, *, summary_only=False):
     if len(set(order)) != 2:
         raise ValueError("Choose two different exact placements")
     baseline = read("data/baseline-1901.json")
-    sheets = {s["id"] + ":" + s.get("part", ""): s for s in baseline["sheets"]}
-    approvals = {row["key"]: row for row in read("data/approved-anchors.json")["approvals"]}
-    placements = {k: placement_context(read, index, sheets, approvals, k) for k in order}
+    if contexts is None:
+        sheets = {s["id"] + ":" + s.get("part", ""): s for s in baseline["sheets"]}
+        approvals = {row["key"]: row for row in read("data/approved-anchors.json")["approvals"]}
+        contexts = {k: placement_context(read, index, sheets, approvals, k) for k in order}
+    placements = {k: contexts[k] for k in order}
     current = {k: (sheet["region"], sheet["anchors"]) for k, sheet in placements.items()}
     context, occurrences, payloads, unsupported = {}, [], {}, []
-    for indexed in index.records.values():
+    for indexed in (index.records.values() if records is None else records):
         if not set(order).issubset(indexed["keys"]) or indexed["unresolved"]:
             continue
         category = indexed["category"]
@@ -230,7 +233,8 @@ def pair_report(read, index, order, *, summary_only=False):
             "historical_index_adjacency": context.get("index_neighbor_lead", []),
             "historical_measured_network": context.get("historical_network_seam", []),
             "historical_contact_clusters": context.get("geometric_contact_cluster", []),
-            "current_static_geometric_contact": geometric_contact(*(placements[key] for key in order)),
+            "current_static_geometric_contact": (geometric_contact(*(placements[key] for key in order))
+                                                 if contact is None else contact),
             "saved_render_evidence_leads": context.get("clipping_observation", []),
             "current_rendered_relationship": None,
         },
