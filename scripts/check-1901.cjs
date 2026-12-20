@@ -11,6 +11,39 @@ const original = git('cat-file','blob','58cfeb143202d66490f76fd8eb73de362c788212
 assert.equal(hash('data/baseline-1901.json'),'e3ab3f1b4d10001ce6d1b51fd3c7ef442d6b23f6');
 assert.equal(tracker.baselineCommit,base.source.commit);
 assert.equal(tracker.reviewBlob,hash('review.html'));
+function without1957(viewer) {
+  const changes = [
+  [
+    "nt.textContent=NOTE[k];if(k===\"s1957\"&&(M.getZoom()<14||!extent1957.contains(M.getCenter())))M.setView([41.5889,-93.62045],16,{animate:false});",
+    "nt.textContent=NOTE[k];"
+  ],
+  [
+    "var GOOD=['s1957','s1920'",
+    "var GOOD=['s1920'"
+  ],
+  [
+    "s1957:3,s1920:3",
+    "s1920:3"
+  ],
+  [
+    "<button data-k=\"s1957\">1957 Sanborn</button><button data-k=\"s1920\">",
+    "<button data-k=\"s1920\">"
+  ],
+  [
+    "const NOTE={s1957:\"1957 Des Moines Sanborn • Volumes 1, 1a, 2, 3 and 4. Coverage varies by block.\",",
+    "const NOTE={"
+  ],
+  [
+    "// Des Moines 1957. Keep each volume within its own published bounds.\nconst volumes1957=[\n [\n  \"https://tiles.oldinsurancemaps.net/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png?tilesize=512&url=https%3A%2F%2Fs3.us-central-1.wasabisys.com%2Foldinsurancemaps%2Fuploaded%2Fmosaics%2Fsanborn02629_012-main-content__2025-12-02__s4MiDt.tif\",\n  [\n   -93.70410919189455,\n   41.547002259688625,\n   -93.58222961425781,\n   41.60106694235529\n  ]\n ],\n [\n  \"https://tiles.oldinsurancemaps.net/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png?tilesize=512&url=https%3A%2F%2Fs3.us-central-1.wasabisys.com%2Foldinsurancemaps%2Fuploaded%2Fmosaics%2Fsanborn02629_013-main-content__2025-12-06__0Pbwu2.tif\",\n  [\n   -93.64179611206053,\n   41.57179287419555,\n   -93.61536026000977,\n   41.601580404022755\n  ]\n ],\n [\n  \"https://tiles.oldinsurancemaps.net/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png?tilesize=512&url=https%3A%2F%2Fs3.us-central-1.wasabisys.com%2Foldinsurancemaps%2Fuploaded%2Fmosaics%2Fsanborn02629_014-main-content__2025-12-03__SVxp5p.tif\",\n  [\n   -93.61862182617189,\n   41.55214099209551,\n   -93.52523803710938,\n   41.602864040317144\n  ]\n ],\n [\n  \"https://tiles.oldinsurancemaps.net/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png?tilesize=512&url=https%3A%2F%2Fs3.us-central-1.wasabisys.com%2Foldinsurancemaps%2Fuploaded%2Fmosaics%2Fsanborn02629_015-main-content__2025-12-03__SDIknY.tif\",\n  [\n   -93.70410919189455,\n   41.59952653283976,\n   -93.61209869384766,\n   41.63096927195612\n  ]\n ],\n [\n  \"https://tiles.oldinsurancemaps.net/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png?tilesize=512&url=https%3A%2F%2Fs3.us-central-1.wasabisys.com%2Foldinsurancemaps%2Fuploaded%2Fmosaics%2Fsanborn02629_016-main-content__2025-12-03__SLnO5j.tif\",\n  [\n   -93.63956451416016,\n   41.59888468468949,\n   -93.53845596313477,\n   41.64520971221466\n  ]\n ]\n];\nconst san1957=L.layerGroup([], {pane:\"old\", attribution:'1957 <a href=\"https://oldinsurancemaps.net/des-moines-ia\">OldInsuranceMaps contributors</a> · <a href=\"https://www.loc.gov/item/sanborn02629_012/\">LOC Sanborn</a>'});\nconst extent1957=L.latLngBounds([]);\nfor(const [url,[w,s,e,n]] of volumes1957){\n const bounds=L.latLngBounds([[s,w],[n,e]]);\n extent1957.extend(bounds);\n san1957.addLayer(L.tileLayer(url,{pane:\"old\",bounds,noWrap:true,minZoom:10,maxNativeZoom:20,maxZoom:22,updateWhenIdle:true,keepBuffer:1}));\n}\n// The comparison picker assigns the pane to the group before adding it.\nsan1957.onAdd=function(map){\n this.eachLayer(layer=>{layer.options.pane=this.options.pane});\n L.LayerGroup.prototype.onAdd.call(this,map);\n};\nconst LY={s1957:san1957,",
+    "const LY={"
+  ]
+];
+  for (const [added, before] of changes) {
+    assert.equal(viewer.split(added).length, 2, 'Missing or duplicate 1957 viewer fragment');
+    viewer = viewer.replace(added, () => before);
+  }
+  return viewer;
+}
 // Reverse only the individually reviewed, exact 1891 additions before the legacy
 // structural comparison. Any missing, duplicated or changed fragment fails closed.
 function without1891(viewer) {
@@ -48,7 +81,7 @@ assert.deepEqual(JSON.parse(html.match(/const margin47=(.*?);/)[1]),JSON.parse(r
 const block65=html.slice(html.indexOf('// Linked 65a/c'),html.indexOf('// Separate margin exception'));
 assert.equal(require('node:crypto').createHash('sha256').update(block65).digest('hex'),'b727c6d40dcaddfeec2bc75dfca03d1553018c685379b568aa61a8501ab90076');
 const legacyReviewed=original.slice(original.indexOf('window.REVIEWED1901_=REVIEWED1901;'),original.indexOf('const SHEETS84='));
-const comparable=without1891(html).replace(margin,'').replace('\n'+block65,()=>legacyReviewed);
+const comparable=without1891(without1957(html)).replace(margin,'').replace('\n'+block65,()=>legacyReviewed);
 assert.equal(strip(comparable).replace(search(html),()=>search(original)),strip(original).replace(legacy,full).replace(priorNote,currentNote));
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).filter(s=>s.trim());
 assert.ok(scripts.length);

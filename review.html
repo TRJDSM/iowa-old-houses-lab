@@ -129,15 +129,75 @@ const san1891=L.tileLayer("https://tiles.oldinsurancemaps.net/cog/tiles/WebMerca
  pane:"old",bounds:bounds1891,noWrap:true,minZoom:10,maxNativeZoom:20,maxZoom:22,updateWhenIdle:true,
  attribution:'1891 <a href="https://oldinsurancemaps.net/map/sanborn02629_002">OldInsuranceMaps</a> (nolancrees, acfc) · <a href="https://www.loc.gov/item/sanborn02629_002/">LOC Sanborn</a>'
 });
-const LY={s1891:san1891,a1875:ISL("andreas",{pane:"old"}),o1930:ISL("ortho_1930",{pane:"old"}),o1950:ISL("ortho_1950",{pane:"old"}),o1960:ISL("ortho_1960",{pane:"old"}),o1970:ISL("ortho_1970",{pane:"old"}),o1980:ISL("ortho_1980_bw",{pane:"old"}),o1990:ISL("ortho_1990",{pane:"old"}),lid:ISL("lidar_2020_hillshade",{pane:"old"}),lidc:ISL("lidar_2020_color_hillshade",{pane:"old"}),lids:ISL("lidar_2020_dsm_hillshade",{pane:"old"}),glo:ISL("glo_orig_survey",{pane:"old"}),topo:ISL("drg24",{pane:"old"}),dot:ISL("idot_historical_maps",{pane:"old"}),road:MSL("Iowa_Historical_Road_Maps","1",{pane:"old"}),rail:MSL("Iowa_Railroads","",{pane:"old"}),s1901:san,s1901review:sanReviewed,s1884:san84,s1920:san20};
-const NOTE={s1891:"1891 Des Moines Sanborn • OldInsuranceMaps. Partial coverage. Check alignment against lot lines.",s1901review:"15 approved placements. No pending candidates.",s1920:"1920 Sanborn fire maps (Library of Congress). East side, north side and downtown east sheets so far; more being added.",s1884:"1884 Sanborn fire maps: downtown, East Village and nearby (Library of Congress). Positions about ±25 ft.",none:"Pick an old map, then slide to fade. Lot Lines shows property lines (zoom in).",a1875:"1875 Andreas atlas (all of Iowa).",o1930:"1930s aerial photos (all of Iowa).",o1950:"1950s aerial photos (Iowa State Univ. GIS Facility).",o1960:"1960s aerial photos.",o1970:"1970s aerial photos.",o1980:"1980s aerial photos.",o1990:"1990s aerial photos.",lid:"LiDAR 2020 bare-earth hillshade: ground shape with buildings and trees removed. Low spots, old foundations and filled pits can show up.",lidc:"LiDAR 2020 color hillshade: bare-earth ground colored by elevation.",lids:"LiDAR 2020 surface hillshade: includes buildings and trees.",glo:"Original 1840s-50s government land survey plats (GLO).",topo:"USGS topographic maps (7.5 minute).",dot:"Old Iowa DOT county highway maps.",road:"1920 Iowa road map.",rail:"Railroads: active, abandoned and historical lines.",s1901:"1901 Sanborn fire insurance maps (Library of Congress). More areas being added. Lot Lines turned on to compare."};
-const C=L.control({position:"bottomleft"});C.onAdd=function(){const d=L.DomUtil.create("div","omc");d.innerHTML='<div class="pn"><button class="omx" title="Hide" onclick="this.parentNode.parentNode.classList.remove(`open`)">▾</button><div class="bt"><button data-k="none" class="on">Off</button><button data-k="s1920">1920 Sanborn</button><button data-k="s1901review">1901 Revised Only</button><button data-k="s1901">1901 Full Map</button><button data-k="s1891">1891 Sanborn</button><button data-k="s1884">1884 Sanborn</button><button data-k="a1875">1875 Atlas</button><button data-k="o1930">1930s Aerial</button><button data-k="o1950">1950s Aerial</button><button data-k="o1960">1960s Aerial</button><button data-k="o1970">1970s Aerial</button><button data-k="o1980">1980s Aerial</button><button data-k="o1990">1990s Aerial</button><button data-k="lid">LiDAR</button><button data-k="lidc">LiDAR Color</button><button data-k="lids">LiDAR Buildings</button><button data-k="glo">1840s Survey</button><button data-k="topo">USGS Topo</button><button data-k="dot">DOT Maps</button><button data-k="road">1920 Roads</button><button data-k="rail">Railroads</button></div><div class="sl"><span>Today</span><input class="omf" type="range" min="0" max="100" value="70"><span>Old</span></div><label style="display:block!important"><input type="checkbox" class="omg"> Lot Lines</label><div class="nt"></div></div><div class="row"><button class="tg om">Overlays</button></div>';L.DomEvent.disableClickPropagation(d);L.DomEvent.disableScrollPropagation(d);return d};M.attributionControl.setPrefix('Research &amp; mapping &copy; 2026 Tyler R. Johnston &middot; Data: Polk County Assessor &middot; <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');C.addTo(M);
+// Des Moines 1957. Keep each volume within its own published bounds.
+const volumes1957=[
+ [
+  "https://tiles.oldinsurancemaps.net/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png?tilesize=512&url=https%3A%2F%2Fs3.us-central-1.wasabisys.com%2Foldinsurancemaps%2Fuploaded%2Fmosaics%2Fsanborn02629_012-main-content__2025-12-02__s4MiDt.tif",
+  [
+   -93.70410919189455,
+   41.547002259688625,
+   -93.58222961425781,
+   41.60106694235529
+  ]
+ ],
+ [
+  "https://tiles.oldinsurancemaps.net/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png?tilesize=512&url=https%3A%2F%2Fs3.us-central-1.wasabisys.com%2Foldinsurancemaps%2Fuploaded%2Fmosaics%2Fsanborn02629_013-main-content__2025-12-06__0Pbwu2.tif",
+  [
+   -93.64179611206053,
+   41.57179287419555,
+   -93.61536026000977,
+   41.601580404022755
+  ]
+ ],
+ [
+  "https://tiles.oldinsurancemaps.net/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png?tilesize=512&url=https%3A%2F%2Fs3.us-central-1.wasabisys.com%2Foldinsurancemaps%2Fuploaded%2Fmosaics%2Fsanborn02629_014-main-content__2025-12-03__SVxp5p.tif",
+  [
+   -93.61862182617189,
+   41.55214099209551,
+   -93.52523803710938,
+   41.602864040317144
+  ]
+ ],
+ [
+  "https://tiles.oldinsurancemaps.net/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png?tilesize=512&url=https%3A%2F%2Fs3.us-central-1.wasabisys.com%2Foldinsurancemaps%2Fuploaded%2Fmosaics%2Fsanborn02629_015-main-content__2025-12-03__SDIknY.tif",
+  [
+   -93.70410919189455,
+   41.59952653283976,
+   -93.61209869384766,
+   41.63096927195612
+  ]
+ ],
+ [
+  "https://tiles.oldinsurancemaps.net/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png?tilesize=512&url=https%3A%2F%2Fs3.us-central-1.wasabisys.com%2Foldinsurancemaps%2Fuploaded%2Fmosaics%2Fsanborn02629_016-main-content__2025-12-03__SLnO5j.tif",
+  [
+   -93.63956451416016,
+   41.59888468468949,
+   -93.53845596313477,
+   41.64520971221466
+  ]
+ ]
+];
+const san1957=L.layerGroup([], {pane:"old", attribution:'1957 <a href="https://oldinsurancemaps.net/des-moines-ia">OldInsuranceMaps contributors</a> · <a href="https://www.loc.gov/item/sanborn02629_012/">LOC Sanborn</a>'});
+const extent1957=L.latLngBounds([]);
+for(const [url,[w,s,e,n]] of volumes1957){
+ const bounds=L.latLngBounds([[s,w],[n,e]]);
+ extent1957.extend(bounds);
+ san1957.addLayer(L.tileLayer(url,{pane:"old",bounds,noWrap:true,minZoom:10,maxNativeZoom:20,maxZoom:22,updateWhenIdle:true,keepBuffer:1}));
+}
+// The comparison picker assigns the pane to the group before adding it.
+san1957.onAdd=function(map){
+ this.eachLayer(layer=>{layer.options.pane=this.options.pane});
+ L.LayerGroup.prototype.onAdd.call(this,map);
+};
+const LY={s1957:san1957,s1891:san1891,a1875:ISL("andreas",{pane:"old"}),o1930:ISL("ortho_1930",{pane:"old"}),o1950:ISL("ortho_1950",{pane:"old"}),o1960:ISL("ortho_1960",{pane:"old"}),o1970:ISL("ortho_1970",{pane:"old"}),o1980:ISL("ortho_1980_bw",{pane:"old"}),o1990:ISL("ortho_1990",{pane:"old"}),lid:ISL("lidar_2020_hillshade",{pane:"old"}),lidc:ISL("lidar_2020_color_hillshade",{pane:"old"}),lids:ISL("lidar_2020_dsm_hillshade",{pane:"old"}),glo:ISL("glo_orig_survey",{pane:"old"}),topo:ISL("drg24",{pane:"old"}),dot:ISL("idot_historical_maps",{pane:"old"}),road:MSL("Iowa_Historical_Road_Maps","1",{pane:"old"}),rail:MSL("Iowa_Railroads","",{pane:"old"}),s1901:san,s1901review:sanReviewed,s1884:san84,s1920:san20};
+const NOTE={s1957:"1957 Des Moines Sanborn • Volumes 1, 1a, 2, 3 and 4. Coverage varies by block.",s1891:"1891 Des Moines Sanborn • OldInsuranceMaps. Partial coverage. Check alignment against lot lines.",s1901review:"15 approved placements. No pending candidates.",s1920:"1920 Sanborn fire maps (Library of Congress). East side, north side and downtown east sheets so far; more being added.",s1884:"1884 Sanborn fire maps: downtown, East Village and nearby (Library of Congress). Positions about ±25 ft.",none:"Pick an old map, then slide to fade. Lot Lines shows property lines (zoom in).",a1875:"1875 Andreas atlas (all of Iowa).",o1930:"1930s aerial photos (all of Iowa).",o1950:"1950s aerial photos (Iowa State Univ. GIS Facility).",o1960:"1960s aerial photos.",o1970:"1970s aerial photos.",o1980:"1980s aerial photos.",o1990:"1990s aerial photos.",lid:"LiDAR 2020 bare-earth hillshade: ground shape with buildings and trees removed. Low spots, old foundations and filled pits can show up.",lidc:"LiDAR 2020 color hillshade: bare-earth ground colored by elevation.",lids:"LiDAR 2020 surface hillshade: includes buildings and trees.",glo:"Original 1840s-50s government land survey plats (GLO).",topo:"USGS topographic maps (7.5 minute).",dot:"Old Iowa DOT county highway maps.",road:"1920 Iowa road map.",rail:"Railroads: active, abandoned and historical lines.",s1901:"1901 Sanborn fire insurance maps (Library of Congress). More areas being added. Lot Lines turned on to compare."};
+const C=L.control({position:"bottomleft"});C.onAdd=function(){const d=L.DomUtil.create("div","omc");d.innerHTML='<div class="pn"><button class="omx" title="Hide" onclick="this.parentNode.parentNode.classList.remove(`open`)">▾</button><div class="bt"><button data-k="none" class="on">Off</button><button data-k="s1957">1957 Sanborn</button><button data-k="s1920">1920 Sanborn</button><button data-k="s1901review">1901 Revised Only</button><button data-k="s1901">1901 Full Map</button><button data-k="s1891">1891 Sanborn</button><button data-k="s1884">1884 Sanborn</button><button data-k="a1875">1875 Atlas</button><button data-k="o1930">1930s Aerial</button><button data-k="o1950">1950s Aerial</button><button data-k="o1960">1960s Aerial</button><button data-k="o1970">1970s Aerial</button><button data-k="o1980">1980s Aerial</button><button data-k="o1990">1990s Aerial</button><button data-k="lid">LiDAR</button><button data-k="lidc">LiDAR Color</button><button data-k="lids">LiDAR Buildings</button><button data-k="glo">1840s Survey</button><button data-k="topo">USGS Topo</button><button data-k="dot">DOT Maps</button><button data-k="road">1920 Roads</button><button data-k="rail">Railroads</button></div><div class="sl"><span>Today</span><input class="omf" type="range" min="0" max="100" value="70"><span>Old</span></div><label style="display:block!important"><input type="checkbox" class="omg"> Lot Lines</label><div class="nt"></div></div><div class="row"><button class="tg om">Overlays</button></div>';L.DomEvent.disableClickPropagation(d);L.DomEvent.disableScrollPropagation(d);return d};M.attributionControl.setPrefix('Research &amp; mapping &copy; 2026 Tyler R. Johnston &middot; Data: Polk County Assessor &middot; <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');C.addTo(M);
 const D=document.querySelector(".omc"),f=D.querySelector(".omf"),nt=D.querySelector(".nt"),lb=D.querySelector("label"),gc=D.querySelector(".omg");nt.textContent=NOTE.none;
 let cur="none";M.createPane("lots");M.getPane("lots").style.zIndex=350;M.getPane("lots").style.pointerEvents="none";const LG=L.layerGroup().addTo(M),SEEN={};let lotOn=false;const PU="https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query";
 let LQ=0;async function lotLoad(){if(!lotOn||M.getZoom()<16)return;const myq=++LQ;const b=M.getBounds();const q=new URLSearchParams({geometry:[b.getWest(),b.getSouth(),b.getEast(),b.getNorth()].join(","),geometryType:"esriGeometryEnvelope",inSR:4326,spatialRel:"esriSpatialRelIntersects",outFields:"OBJECTID",outSR:4326,geometryPrecision:6,returnGeometry:true,f:"json",resultRecordCount:2000});try{const j=await (await fetch(PU,{method:"POST",body:q})).json();if(myq!==LQ)return;const keep=M.getBounds().pad(0.5);LG.eachLayer(l=>{if(!keep.intersects(l.getBounds())){LG.removeLayer(l);delete SEEN[l._oid]}});for(const f of j.features||[]){const id=f.attributes.OBJECTID;if(SEEN[id])continue;SEEN[id]=1;const pg=L.polygon(f.geometry.rings.map(r=>r.map(p=>[p[1],p[0]])),{pane:"lots",color:"#00e5ff",weight:1.6,fill:false,interactive:false});pg._oid=id;pg.addTo(LG)}}catch(e){}}
 function LOT(on){lotOn=on;if(on){if(!M.hasLayer(LG))LG.addTo(M);lotLoad()}else M.removeLayer(LG)}M.on("moveend",lotLoad);const st=document.createElement("style");document.head.appendChild(st);
 function sty(){st.textContent=".sanb{filter:saturate(1.4)}";LOT(gc.checked)}
-function set(k){try{OIHReviewLocal.setItem("OIH_ov",k)}catch(e){}if(LY[cur])M.removeLayer(LY[cur]);cur=k;if(LY[k])LY[k].addTo(M);P.style.mixBlendMode="normal";P.style.opacity=f.value/100;D.querySelectorAll(".bt button").forEach(b=>b.classList.toggle("on",b.dataset.k===k));D.querySelector(".om").classList.toggle("on",k!=="none");nt.textContent=NOTE[k];if(k==="s1891"&&(M.getZoom()<14||!bounds1891.contains(M.getCenter())))M.setView([41.5889,-93.62045],16,{animate:false});if(k==="s1901"||k==="s1901review"){const SB2=L.latLngBounds((k==="s1901review"?REVIEWED1901:SHEETS).flatMap(s=>s.a||s.b));if(!M.getBounds().intersects(SB2)||M.getZoom()<14)M.setView(SB2.getCenter(),Math.max(15,M.getBoundsZoom(SB2)),{animate:false})}}
+function set(k){try{OIHReviewLocal.setItem("OIH_ov",k)}catch(e){}if(LY[cur])M.removeLayer(LY[cur]);cur=k;if(LY[k])LY[k].addTo(M);P.style.mixBlendMode="normal";P.style.opacity=f.value/100;D.querySelectorAll(".bt button").forEach(b=>b.classList.toggle("on",b.dataset.k===k));D.querySelector(".om").classList.toggle("on",k!=="none");nt.textContent=NOTE[k];if(k==="s1957"&&(M.getZoom()<14||!extent1957.contains(M.getCenter())))M.setView([41.5889,-93.62045],16,{animate:false});if(k==="s1891"&&(M.getZoom()<14||!bounds1891.contains(M.getCenter())))M.setView([41.5889,-93.62045],16,{animate:false});if(k==="s1901"||k==="s1901review"){const SB2=L.latLngBounds((k==="s1901review"?REVIEWED1901:SHEETS).flatMap(s=>s.a||s.b));if(!M.getBounds().intersects(SB2)||M.getZoom()<14)M.setView(SB2.getCenter(),Math.max(15,M.getBoundsZoom(SB2)),{animate:false})}}
 window.OV={LY,set,get cur(){return cur},P,D,f,M,B:{hybrid,hybridS,hybridN,hybridM,street}};D.querySelector(".bt").onclick=e=>{const b=e.target.closest("button");if(b)set(b.dataset.k)};
 D.querySelector(".om").onclick=()=>D.classList.toggle("open");
 f.oninput=()=>{P.style.opacity=f.value/100};gc.onchange=sty;sty();try{const k0="s1901review";if(k0&&k0!=="none"&&LY[k0])set(k0)}catch(e){};})();</script><script>(function(){var q=document.getElementById('q');var ol=null;var RX=/^(?:sheet|page|pg|p|s|#)\s*#?\s*(\d{1,3})([a-z]?)$/i;
@@ -172,8 +232,8 @@ var O=window.OV;if(!O||!O.M)return;var MP=O.M,BB=O.B||{};
 var LY=O.LY,D=O.D;
 function $q(s,r){return (r||document).querySelector(s)}
 var NM={none:'Today'};D.querySelectorAll('.bt button').forEach(function(b){NM[b.dataset.k]=b.textContent.trim()});
-var PRI={rail:6,glo:5,road:4,s1920:3,s1901:3,s1901review:3,s1891:3,s1884:3,a1875:2};function pr(k){return PRI[k]||1}
-var GOOD=['s1920','s1901','s1901review','s1891','s1884','rail','glo','road','a1875'];
+var PRI={rail:6,glo:5,road:4,s1957:3,s1920:3,s1901:3,s1901review:3,s1891:3,s1884:3,a1875:2};function pr(k){return PRI[k]||1}
+var GOOD=['s1957','s1920','s1901','s1901review','s1891','s1884','rail','glo','road','a1875'];
 MP.createPane('old2');var P1=O.P,P2=MP.getPane('old2');
 var z1=parseInt(getComputedStyle(P1).zIndex,10);if(!(z1>0))z1=400;
 var k2='none',L2=null;
