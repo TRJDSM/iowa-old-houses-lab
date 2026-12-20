@@ -267,6 +267,25 @@
       ],
       "report": "data/controls/sheet65c-joint-20261219.json",
       "approvalRecord": "docs/sheet65-review.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0047:",
+      "anchors": [
+        [
+          41.5998406,
+          -93.6362631
+        ],
+        [
+          41.5998128,
+          -93.6322152
+        ],
+        [
+          41.596312,
+          -93.6362428
+        ]
+      ],
+      "report": "data/controls/sheet47-original.json",
+      "approvalRecord": "docs/sheet47-review.md"
     }
   ],
   "sheet65": {
