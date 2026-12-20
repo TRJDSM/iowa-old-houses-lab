@@ -11,6 +11,35 @@ const original = git('cat-file','blob','58cfeb143202d66490f76fd8eb73de362c788212
 assert.equal(hash('data/baseline-1901.json'),'e3ab3f1b4d10001ce6d1b51fd3c7ef442d6b23f6');
 assert.equal(tracker.baselineCommit,base.source.commit);
 assert.equal(tracker.reviewBlob,hash('review.html'));
+function withoutIndex1901(viewer) {
+  const edits = [
+  [
+    "const LY={",
+    "const indexBounds=L.latLngBounds([[41.54856209071374,-93.67405213307705],[41.6382442337884,-93.54481234566474]]);\nconst key1901=L.imageOverlay(\"data/key1901/index1901.webp\",indexBounds,{pane:\"old\",interactive:false,attribution:'1901 index · approximate · <a href=\"https://www.loc.gov/item/sanborn02629_003/\">LOC I</a> / <a href=\"https://www.loc.gov/item/sanborn02629_004/\">II</a>'});\nconst LY={key1901,"
+  ],
+  [
+    "const NOTE={",
+    "const NOTE={key1901:\"Approximate index for both 1901 volumes. Use printed numbers to find sheets. Positions can be off by a block or more.\","
+  ],
+  [
+    "<button data-k=\"s1891\">",
+    "<button data-k=\"key1901\">1901 Index · Approx.</button><button data-k=\"s1891\">"
+  ],
+  [
+    "nt.textContent=NOTE[k];",
+    "nt.textContent=NOTE[k];if(k===\"key1901\"&&(!indexBounds.contains(M.getCenter())||M.getZoom()<14))M.setView([41.593,-93.621],14,{animate:false});"
+  ],
+  [
+    "var PRI={rail:6",
+    "var PRI={key1901:3,rail:6"
+  ]
+];
+  for (const [before, added] of edits.reverse()) {
+    assert.equal(viewer.split(added).length, 2, 'Missing or duplicate 1901 index fragment');
+    viewer = viewer.replace(added, () => before);
+  }
+  return viewer;
+}
 function without1957(viewer) {
   const changes = [
   [
@@ -81,7 +110,7 @@ assert.deepEqual(JSON.parse(html.match(/const margin47=(.*?);/)[1]),JSON.parse(r
 const block65=html.slice(html.indexOf('// Linked 65a/c'),html.indexOf('// Separate margin exception'));
 assert.equal(require('node:crypto').createHash('sha256').update(block65).digest('hex'),'b727c6d40dcaddfeec2bc75dfca03d1553018c685379b568aa61a8501ab90076');
 const legacyReviewed=original.slice(original.indexOf('window.REVIEWED1901_=REVIEWED1901;'),original.indexOf('const SHEETS84='));
-const comparable=without1891(without1957(html)).replace(margin,'').replace('\n'+block65,()=>legacyReviewed);
+const comparable=without1891(without1957(withoutIndex1901(html))).replace(margin,'').replace('\n'+block65,()=>legacyReviewed);
 assert.equal(strip(comparable).replace(search(html),()=>search(original)),strip(original).replace(legacy,full).replace(priorNote,currentNote));
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).filter(s=>s.trim());
 assert.ok(scripts.length);
