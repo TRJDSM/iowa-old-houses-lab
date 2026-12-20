@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "798a92fc1c101daf2ddb3c6ebab1f74c8e518d56",
-  "approvedCount": 14,
+  "reviewBlob": "2164cc838acaf369ecbbc60d1e0dfc2927fb256c",
+  "approvedCount": 15,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -4040,7 +4040,7 @@
       "key": "g02629190101:02629_01_1901-0047:",
       "sheet": 47,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5998406,
@@ -4070,7 +4070,7 @@
         ]
       ],
       "report": "data/controls/sheet47-original.json",
-      "note": "Unchanged original awaiting human review alongside 65."
+      "note": "Tyler visually approved the original placement and corroborated its alignment through firsthand experience digging on the block."
     },
     {
       "key": "g02629190102:02629_02_1901-0153:",
@@ -9365,7 +9365,5 @@
       "note": null
     }
   ],
-  "unchangedReview": [
-    "g02629190101:02629_01_1901-0047:"
-  ]
+  "unchangedReview": []
 }
