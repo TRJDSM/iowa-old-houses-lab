@@ -11,7 +11,7 @@ from lab_clipping import UNIT, crop_rect, footprint
 from lab_coordinates import grid_xy, viewer_web
 from lab_geographic import distances
 
-KEY = re.compile(r"(g0262919010[12]):02629_0([12])_1901-\d{4}:[a-z]*\Z")
+KEY = re.compile(r"(g0262919010[12]):02629_0([12])_1901-\d{4}:(?:[a-z]+[0-9]*)?\Z")
 
 
 def validate_key(key):

@@ -46,6 +46,16 @@ def footprint(mask):
     return UNIT.intersection(polygon)
 
 
+def trim_footprint(face, rectangle):
+    """Apply a recorded crop-UV PBX rectangle. Explicit null means no trim."""
+    if rectangle is None:
+        return face
+    x, y, width, height = (rectangle[k] for k in ("x", "y", "w", "h"))
+    if not (0 <= x < x + width <= 1 + 1e-12 and 0 <= y < y + height <= 1 + 1e-12):
+        raise ValueError("Invalid recorded PBX rectangle")
+    return face.intersection(box(x, y, x + width, y + height))
+
+
 def measure(region, mask, dimensions):
     rect = crop_rect(region)
     kept = footprint(mask)

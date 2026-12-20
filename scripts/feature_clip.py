@@ -10,7 +10,7 @@ from shapely.affinity import affine_transform
 from shapely.errors import ShapelyError
 from shapely.geometry import box, mapping, shape
 
-from lab_clipping import SOURCE, UNIT, crop_rect, footprint
+from lab_clipping import SOURCE, UNIT, crop_rect, footprint, trim_footprint
 from lab_evidence import VERIFY
 from lab_seams import validate_key
 from pipeline import read_json, run
@@ -43,8 +43,9 @@ def stage(feature, boundary):
     if kind == "Point":
         kept = boundary.covers(feature)
         return {"included": kept, "status": "fully retained" if kept else "completely excluded"}
-    attribute = "area" if kind == "Polygon" else "length"
-    units = "full-source UV squared" if kind == "Polygon" else "full-source UV length"
+    area = kind in ("Polygon", "MultiPolygon")
+    attribute = "area" if area else "length"
+    units = "full-source UV squared" if area else "full-source UV length"
     if boundary.covers(feature):
         return {"status": "fully retained", "units": units, "retained": getattr(feature, attribute),
                 "excluded": 0.0, "fraction_retained": 1.0}
@@ -76,7 +77,8 @@ def measure(spec, sheet, recordings):
         geometry = affine_transform(geometry, transform)
     elif spec["frame"] != "full-source-uv":
         raise ValueError("Expected frame full-source-uv or crop-uv")
-    static = affine_transform(footprint(sheet.get("k")), transform)
+    static_uv = footprint(sheet.get("k"))
+    static = affine_transform(static_uv, transform)
     after_static = stage(geometry, static)
     if not recordings:
         recordings = {"unrecorded": {}}
@@ -84,14 +86,8 @@ def measure(spec, sheet, recordings):
     for name, recording in recordings.items():
         if "retained" not in recording:
             boundary = static if after_static["status"] == "completely excluded" else None
-        elif recording["retained"] is None:
-            boundary = static
         else:
-            rect = recording["retained"]
-            a, b, w, h = (rect[k] for k in ("x", "y", "w", "h"))
-            if not (0 <= a < a+w <= 1+1e-12 and 0 <= b < b+h <= 1+1e-12):
-                raise ValueError("Invalid recorded PBX rectangle")
-            boundary = static.intersection(affine_transform(box(a, b, a+w, b+h), transform))
+            boundary = affine_transform(trim_footprint(static_uv, recording["retained"]), transform)
         boundaries[name] = boundary
         states[name] = {**recording, "result": stage(geometry, boundary)}
     comparisons = []

@@ -813,3 +813,51 @@ the box only. Actual rasterization, antialiasing, viewport visibility, Revised
 1901 mask exceptions and coverage by neighbors fall outside this calculation.
 The [Phase 6A replay](runs/20261220T0609Z-feature-6a/README.md) records the
 observations and limits for the two historical examples.
+
+## Complementary historical clipping
+
+The command evaluates proposed masks offline. The output can be stored
+outside viewer data and contains the complete proposed crop-UV geometries.
+
+```sh
+cd ~/iowa-old-houses-lab
+export PROJ_NETWORK=OFF
+~/oih-env/bin/python -B scripts/complement_clip.py --replay 49-67
+~/oih-env/bin/python -B scripts/complement_clip.py --replay 47-65
+~/oih-env/bin/python -B scripts/complement_clip.py --replay 49-67 --json > /tmp/oih-6b-49-67.json
+~/oih-env/bin/python -B scripts/complement_clip.py --replay 47-65 --json > /tmp/oih-6b-47-65.json
+~/oih-env/bin/python -B scripts/complement_clip.py --input /path/to/proposal.json --json
+~/oih-env/bin/python -B -m unittest discover -s tests -p 'test_complement.py'
+```
+
+The JSON input is up to 256 KiB. Supply these fields.
+
+| Field | Contract |
+| --- | --- |
+| `placements` | Object keyed by exactly two repository placement keys including part. Each value has the exact IIIF `region` and `provenance` establishing the unrotated returned crop. The command checks current geometry with Node and reads current anchors and existing masks. |
+| `route` | Object with `key`, `region`, `frame: "crop-uv"`, ordered `coordinates` and `provenance`. Endpoints can extend past the source to cross the shared area. |
+| `ownership_seeds` | Array of claims with `owner`, `route_uv` in the route layer's frame, and `provenance` giving the historical rationale. Put a seed strictly inside each piece. For two pieces in a single connected overlap, one seed assigns one piece and the other follows by elimination. |
+| `features` | Optional array of protected outlines or documented proxies. Each has `id`, `owner`, exact `key`, `region`, `frame: "crop-uv"`, `provenance`, `uncertainty` and GeoJSON `geometry`. Accepts points, lines, polygons, and multipart lines or polygons. Reusing a physical feature ID with different owners flags conflicting ownership. |
+| `trims` | Optional `ordinary` and `fixed_trim` maps of placement key to `provenance` and `rectangle` in crop UV. Use `{x,y,w,h}` for a recorded PBX trim or explicit null for disabled trimming. Missing evidence yields unknown for the affected comparison. |
+
+The viewer's continuous three-anchor affine maps each crop into EPSG:3857
+before intersection. The engine assigns only shared polygons and keeps each
+layer's exclusive area. It reports coverage against the pre-partition
+footprint union. Overlap is the area covered by at least two layers.
+Duplicate coverage counts additional layers over the first, so triple
+coverage contributes twice. Both measure geometry. The area estimate scales
+each Web polygon by the local EPSG:26915 area Jacobian. This retains tiny
+overlap measurements that transforming vertex chords alone can distort.
+The archive comparison also reports its original area convention.
+
+A proposal includes each polygon component, including small detached pieces
+and holes. Encoding as the viewer's single-ring mask is available only for
+a valid single ring. Conflicting seeds, incomplete routes, unassigned pieces,
+protected feature intersections and loss on the documented owner require
+human inspection. A feature may survive numerically while losing legibility
+on screen. The report preserves the input provenance and uncertainty,
+scores retention by variant, and leaves same-feature replacement unknown.
+
+The two historical replays use their saved placements and explicit mask
+operations. Their allowances apply only in those replays. See
+[Phase 6B findings](runs/20261220T0619Z-complement-6b/README.md).
