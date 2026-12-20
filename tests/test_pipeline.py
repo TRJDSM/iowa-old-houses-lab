@@ -46,9 +46,9 @@ class PipelineTests(unittest.TestCase):
     def test_inspection_distinguishes_tracker_from_history(self):
         code, result = self.invoke("inspect", SOURCE_47, "")
         self.assertEqual(code, 0)
-        self.assertEqual(result["current"]["status"], "retained_original")
-        self.assertTrue(result["pending_review"])
-        self.assertIsNone(result["repository_approval"])
+        self.assertEqual(result["current"]["status"], "approved")
+        self.assertFalse(result["pending_review"])
+        self.assertEqual(result["repository_approval"]["approvalRecord"], "docs/sheet47-review.md")
         self.assertEqual(result["historical_first_run"]["historical_status"], "deferred")
 
     def test_inspection_requires_exact_part(self):
