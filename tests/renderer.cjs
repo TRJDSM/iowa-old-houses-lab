@@ -79,3 +79,34 @@ assert.equal(loadSequence([300,1200]), 70)
 assert.equal(loadSequence([1200,300,1200]), 0)
 assert.equal(loadSequence([1200]), 0)
 console.log('Synthetic first-load PBX test passed: final left clip 70 vs 0 of 1200 pixels')
+
+// Coverage metrics use actual RGBA samples from equivalent draw variants.
+const {pixelCoverage, projected} = require('../scripts/render_coverage.js')
+const white=[245,243,237,255], clear=[0,0,0,0], ink=[32,26,19,255], color=[228,177,69,255]
+const rgba=(...pixels)=>Uint8ClampedArray.from(pixels.flat())
+const reference=rgba(white,ink,color,ink,clear)
+const current=rgba(clear,clear,color,ink,white)
+const priorA=rgba(white,ink,color,ink,clear), priorB=rgba(clear,clear,color,ink,white)
+const afterA=rgba(clear,clear,clear,ink,clear), afterB=priorB
+const metrics=pixelCoverage(reference,current,[afterA,afterB],[priorA,priorB])
+assert.deepEqual([...metrics.alpha],[0,0,255,255,255])
+assert.equal(metrics.count.removed,2)
+assert.equal(metrics.count.removedPaperProxy,1)
+assert.equal(metrics.count.removedInkProxy,1)
+assert.equal(metrics.count.overlap,1)
+assert.equal(metrics.count.coincidentInkProxy,1)
+assert.equal(metrics.count.ownerInkRemoved,2)
+assert.equal(metrics.count.ownerInkRemovedWithOtherInkProxy,1)
+const edge=pixelCoverage(rgba(ink,white),rgba([32,26,19,192],white),[],[])
+assert.equal(edge.count.removed,0)
+assert.equal(edge.count.reducedOpacity,1)
+assert.equal(edge.count.minimumCoveredAlpha,192)
+assert.deepEqual(projected([{x:30,y:40},{x:30,y:140},{x:-70,y:40}], [.1,.2], 2), [20,100])
+calls.length=0
+layer._draw.call({_m:map,_mn:{x:0,y:0},_cv:canvas,_r:2,
+  _S:[{c:[[0,0],[100,0],[0,50]],img,pb:null,k:[[0,0],[.5,0],[.5,1],[0,1]]},
+      {c:[[0,0],[100,0],[0,50]],img,pb:null,k:[[.5,0],[1,0],[1,1],[.5,1]]}]})
+assert.equal(calls.filter(c=>c[0]==='clip').length,2)
+assert.equal(calls.filter(c=>c[0]==='rect').length,0)
+assert.deepEqual(calls.filter(c=>c[0]==='moveTo'), [['moveTo',0,0],['moveTo',200,0]])
+console.log('Rendered coverage regressions passed: vulnerable ink, blank loss, overlap and exact seam clips')

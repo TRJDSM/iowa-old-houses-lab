@@ -861,3 +861,74 @@ scores retention by variant, and leaves same-feature replacement unknown.
 The two historical replays use their saved placements and explicit mask
 operations. Their allowances apply only in those replays. See
 [Phase 6B findings](runs/20261220T0619Z-complement-6b/README.md).
+
+## Rendered historical coverage
+
+Run one case at a time from Terminal with Safari available on the workstation.
+
+```sh
+cd ~/iowa-old-houses-lab
+export PROJ_NETWORK=OFF
+~/oih-env/bin/python -B scripts/render_coverage.py 63-73 --inspect
+~/oih-env/bin/python -B scripts/render_coverage.py 63-73
+~/oih-env/bin/python -B scripts/render_coverage.py 49-67
+~/oih-env/bin/python -B scripts/render_coverage.py 47-65
+~/oih-env/bin/python -B scripts/render_coverage.py 47-65 --inset
+node tests/renderer.cjs
+```
+
+Use `--inspect` on any case to verify its cached sources and geometry
+without launching Safari. Each run prints a new temporary directory with
+`results.json`, incremental `states.jsonl`, and up to two PNG contact sheets.
+Set `RUN_DIR` to the printed path before reading the results.
+
+```sh
+RUN_DIR='/path/printed/by/the/case'
+ls -lh "$RUN_DIR"
+~/oih-env/bin/python -m json.tool "$RUN_DIR/results.json"
+```
+
+The server accepts only local connections on 127.0.0.1, serves an allowlist
+under a random path, enforces local content loading, and closes when done.
+The renderer is the SCV and PBX block from the verified lab viewer, with local
+Leaflet matching the archived asset hashes. Each case uses six fresh iframe
+sequences at 1280 × 800 with DPR 1 and 2, and 390 × 844 with emulated DPR 3
+capped at 2. Zooms run low–high–low and high–low–high. The edge case uses
+15/18 and the property-scale seams use 17/20 to increase the chance of
+requesting different widths. The run stops on a missing local response, a
+failed image, a 20-second frame timeout, or a 180-second case timeout.
+
+63/73 uses the archived original anchors and ten exact cached LOC JPEGs.
+49/67 and 47/65 use the saved experimental or display transforms and
+derivatives of the verified cached full JP2s. The derivative is resized
+with Lanczos and encoded as JPEG quality 92 with 4:4:4 sampling. The
+historical University browser response series is incomplete. The results
+name each derivative and its parent hash.
+
+Ordinary mode measures the actual combined SCV buffer. Other variants
+call the actual draw method with the same loaded images and anchors using
+temporary clipping overrides. Isolated draws pass one layer at a time.
+63/73 compares ordinary PBX, static masks without PBX and a fixed rectangle
+per source. The fixed rectangles enclose every recorded PBX rectangle plus
+the documented feature proxies. 49/67 keeps the working-image base rectangles
+for the comparison and draws each archived complementary variant with PBX
+disabled. The 47/65 display exception uses the linked full-source layers and
+applies the saved masks with PBX disabled. Geometry, including mask variants,
+is recorded separately from rendered observations.
+
+Pixels are counted in bounded viewport windows. A gap is transparent in
+the comparison and visible with PBX disabled in the reference. Reduced
+opacity is reported separately. Overlap counts pixels covered by multiple
+isolated layers. The dark or strongly colored pixel heuristic flags candidate
+coincident ink. It can miss faded strokes, and color overlap leaves identity
+unresolved. Paper-colored and unclassified losses have separate counts.
+The May box is a proxy with on-screen pixel centers counted only inside its
+projection. The point probes retain the rounded and continuous prediction
+difference and the alpha sampled at the rounded prediction. These samples
+leave independent ink-center offsets, legibility, and complete building
+preservation unresolved.
+
+Cross-start comparisons require identical final URLs, dimensions, viewport
+window and rounded transforms. PNG panels show the corresponding composite
+and isolated draws. The browser totals and manual observations apply only
+to the recorded windows. [Phase 6C evidence](runs/20261220T0636Z-rendered-6c/README.md)
