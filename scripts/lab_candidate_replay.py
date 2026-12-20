@@ -204,6 +204,21 @@ def seam_summary(pairs, states):
     return summary
 
 
+def placement_records(index, key):
+    return [row for row in index.records.values() if key in row["keys"]
+               or any(key in ref["candidates"] for ref in row["unresolved"])]
+
+
+def evaluate_absolute(read, index, sheet, baseline_sheet, baseline_commit, records):
+    key = sheet["key"]
+    entry, path, issue = archived_entry(read, index, key, baseline_commit, sheet["region"])
+    states, state_issues = model_states(sheet, baseline_sheet, entry, path)
+    controls, unsupported = absolute_records(records, entry, path, sheet)
+    absolute = evaluate_controls(controls, states)
+    absolute["archive_comparison"] = absolute_archive_comparison(absolute, states, entry)
+    return absolute, states, path, issue, state_issues + unsupported
+
+
 def candidate_report(read, index, key):
     if network.is_network_enabled():
         raise ValueError("Set PROJ_NETWORK=OFF before running the offline candidate diagnostic")
@@ -215,13 +230,10 @@ def candidate_report(read, index, key):
     sheets = {s["id"] + ":" + s.get("part", ""): s for s in baseline["sheets"]}
     locks = {row["key"]: row for row in read("data/approved-anchors.json")["approvals"]}
     sheet = placement_context(read, index, sheets, locks, key)
-    entry, path, issue = archived_entry(read, index, key, baseline["source"]["commit"], sheet["region"])
-    states, state_issues = model_states(sheet, sheets[key], entry, path)
-    records = [row for row in index.records.values() if key in row["keys"]
-               or any(key in ref["candidates"] for ref in row["unresolved"])]
-    controls, unsupported = absolute_records(records, entry, path, sheet)
-    absolute = evaluate_controls(controls, states)
-    absolute["archive_comparison"] = absolute_archive_comparison(absolute, states, entry)
+    records = placement_records(index, key)
+    absolute, states, path, issue, unsupported = evaluate_absolute(
+        read, index, sheet, sheets[key], baseline["source"]["commit"], records,
+    )
     peers, contextual, ambiguous = neighbor_leads(records, key)
     pairs = {peer: evaluate_pair(read, index, key, peer, states) for peer in peers}
     relative = seam_summary(pairs, states)
@@ -233,7 +245,7 @@ def candidate_report(read, index, key):
             absolute["summary"]["original"], absolute["summary"][name],
             seam_changes=relative["all"][name]["changes_vs_original"],
             unresolved_boundaries=True,  # Archived picks cannot certify the full perimeter.
-            shared_reference=any(row["lineage"] == LINEAGE for row in controls),
+            shared_reference=any(row["lineage"] == LINEAGE for row in absolute["measurements"]),
             protected=sheet["approved_lock"],
             parcel_changes=absolute["by_parcel_changes"][name]["evaluation"],
         )
@@ -253,7 +265,7 @@ def candidate_report(read, index, key):
         "missing": ([issue] if issue else [])
                    + [f"No supported {role} controls" for role, value in absolute["support"]["roles"].items()
                       if value is None],
-        "unsupported": state_issues + unsupported,
+        "unsupported": unsupported,
         "rendered_visibility": None, "historical_structure_preservation": None,
         "verified_geographic_continuity": None,
         "limitations": [

@@ -128,10 +128,10 @@ def corroborate_sheet28(raster, record, candidates):
     }
 
 
-def replay_geographic(read_json, path, sheet):
+def replay_geographic(read_json, path, sheet, *, study=None):
     if network.is_network_enabled():
         raise ValueError("Set PROJ_NETWORK=OFF before running the offline geographic replay")
-    raster, provenance = load_study(path)
+    raster, provenance = load_study(path) if study is None else study
     record = read_json(SHEET27 if sheet == 27 else SHEET28)
     if record["baseline"] != BASELINE:
         raise ValueError("The historical control record has a different baseline")

@@ -30,6 +30,73 @@ source ID and part as separate arguments. Use `''` for an unsplit sheet.
   Missing first-run coverage appears as `null` in JSON. Unknown exact keys
   exit 1. Sheet 47's repository approval is still unrecorded at `9568cd7`.
 
+## Offline collection batch
+
+From the lab root, run the complete collection into a new results directory.
+
+```sh
+~/oih-env/bin/python -B scripts/pipeline.py batch --output ~/oih-results/phase7-full
+```
+
+To run a subset, repeat `--key` for each exact placement. For an unsplit
+sheet the final colon is part of the key.
+
+```sh
+~/oih-env/bin/python -B scripts/pipeline.py batch --output ~/oih-results/phase7-subset --key 'g02629190102:02629_02_1901-0165:'
+```
+
+Open `research-queue.md` in the chosen directory. `collection.json` holds
+compact per-placement measurements and evidence paths, unordered neighbor
+pairs and collection coverage. For a Terminal summary of that file, use
+the existing Python environment.
+
+```sh
+~/oih-env/bin/python -c 'import json,sys; print(json.dumps(json.load(open(sys.argv[1]))["summary"], indent=2))' ~/oih-results/phase7-full/collection.json
+```
+
+Ctrl-C stops the active run. Resume with the same directory. The manifest
+restores its original exact-key selection, including for subset runs.
+
+```sh
+~/oih-env/bin/python -B scripts/pipeline.py batch --resume --output ~/oih-results/phase7-full
+```
+
+Checkpoints are immutable placement, pair and complementary-case JSON files.
+Only one process writes to a run directory at a time. Before reusing results,
+the command checks the revision, code and evidence bytes, archive inventory
+metadata, Sheet 28 study bytes, software versions and exact keys. It verifies
+each reused record's digest. A mismatch requires a fresh output directory.
+A failed diagnostic is saved with its error and yields a nonzero final exit.
+After addressing the source of a failure, start a new directory to retry it
+and keep the original for diagnosis. An interruption before the manifest is
+written requires a new output directory.
+
+The batch checks the cache guard and output disk reserve, runs the viewer
+integrity check and disables PROJ network access. It works sequentially with
+ZIP inventories, verified viewer geometry and saved control, seam and clipping
+adapters. The Sheet 27 and 28 replays share the saved study grid and check
+three JPEG headers. Batch processing extracts no archived scans, decodes no
+full-resolution pixels and opens no browser. Use the explicit Phase 6C commands
+below for supported rendered cases.
+
+Each category distinguishes observed static measurements, exploratory
+historical replays, unresolved identities, unsupported formats and execution
+failures. Placement-level geography reports current-anchor discrepancies
+where supported. The separate historical-grid category scores saved Sheet 27
+and 28 states. Pair coverage includes all current static footprint
+intersections and indexed exact pair leads touching the selection. A
+contact-only link is a geometric lead. Point and normal-only seam errors
+remain separate. For a subset, the report keeps outside peers in pairs and
+the evidence inventory is collection-wide.
+
+The queue allows an entry to appear under each relevant issue. Tracker and
+approval records govern its status. Absolute scores, seam comparisons,
+geometric contact and clipping describe different evidence. A supported
+static footprint gives no collection-wide estimate of rendered visibility or
+building retention. Archived model scores never select a placement.
+Use the [Phase 7 report](runs/20261220T0647Z-offline-7/README.md) for the
+five proposed Phase 8 entries and their next measurements.
+
 ## Static clipping
 
 ```sh

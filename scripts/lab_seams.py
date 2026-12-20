@@ -111,13 +111,17 @@ def observed_visibility(endpoint, sheet):
     }
 
 
+def grid_footprint(sheet):
+    return transform(footprint(sheet["mask_uv"]),
+                     lambda uv: grid_xy(viewer_web(sheet["anchors"], uv)))
+
+
 def geometric_contact(left, right):
     """Approximate contact of current ordinary static footprints before PBX."""
-    def grid_polygon(sheet):
-        return transform(footprint(sheet["mask_uv"]),
-                         lambda uv: grid_xy(viewer_web(sheet["anchors"], uv)))
+    return footprint_contact(grid_footprint(left), grid_footprint(right))
 
-    a, b = grid_polygon(left), grid_polygon(right)
+
+def footprint_contact(a, b):
     if a.is_empty or b.is_empty or not a.is_valid or not b.is_valid:
         return None
     return {"intersects": a.intersects(b), "gap": distances(a.distance(b)),

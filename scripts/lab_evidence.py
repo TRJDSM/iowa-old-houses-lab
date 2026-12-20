@@ -528,11 +528,14 @@ def adapter(index, path, doc):
     return True
 
 
-def build_index(root, paths, selected=None):
+def build_index(root, paths, selected=None, *, read_json=None):
     tracker_path = "data/placement-tracker.json"
     registries = {path: (root / path).read_bytes() for path in (tracker_path, CATALOG)}
-    tracker = json.loads(registries[tracker_path])
-    history = json.loads(registries[CATALOG])["byKey"]
+    def read(path, raw):
+        return json.loads(raw) if read_json is None else read_json(path)
+
+    tracker = read(tracker_path, registries[tracker_path])
+    history = read(CATALOG, registries[CATALOG])["byKey"]
     index = EvidenceIndex(tracker, history, selected)
     network_doc = None
     metadata = {
@@ -567,7 +570,7 @@ def build_index(root, paths, selected=None):
                     doc = list(reader)
                     record["schema"] = reader.fieldnames
                 elif suffix in (".json", ".geojson"):
-                    doc = json.loads(raw)
+                    doc = read(path, raw)
                     record["schema"] = list(doc)[:8] if isinstance(doc, dict) else type(doc).__name__
                 else:
                     doc = None
@@ -575,7 +578,7 @@ def build_index(root, paths, selected=None):
                     network_doc = doc
                 elif path in DUPLICATES:
                     other, field, subset = DUPLICATES[path]
-                    target = json.loads((root / other).read_bytes())
+                    target = read(other, (root / other).read_bytes())
                     canonical = target[field] if field else target
                     expected = {key: canonical[key] for key in doc} if subset else canonical
                     if doc == expected:
