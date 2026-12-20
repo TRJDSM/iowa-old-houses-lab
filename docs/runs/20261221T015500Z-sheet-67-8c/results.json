@@ -1,0 +1,1748 @@
+{
+  "freeze_sha256": "1081c60c0ae3263b24e7d67306a5d3d9238d94c96ca4e9c7ecdd5b07a87232ec",
+  "input_sha256": {
+    "data/1891/layers.json": "f44402a4bef1fe2fd975286acc0160df45c193178f77d1efce3a8bde202ae06c",
+    "data/1891/masks.geojson": "7995bdd42c2749ea398d1661e138365d1c7f78bce0de83a8402fe4c629d8e183",
+    "data/1891/validation.csv": "76c05f66bbc104f5220b6d902398bfaebc883aaf401e4d596ed897193d8ea6cd",
+    "data/1891/tiles.json": "75d8b3574430e7000493d596530f253827636597b2d34a4b3ffcab7d3147dab1",
+    "data/1891/sessions.json": "7c93bfa13d5c1bb6437e38884ec12fe4984daa647882a82a9899aa6eff4baf7f",
+    "data/1891/controls.geojson": "07cdf648e6fed56dd55936153ccda725f5c5cdc9b192e10bdc5f5f5352a7593f",
+    "data/1957/layers.json": "923e34961045b0c134b3bda0c27c1a8348e273d03448b37acbf165ff0fb1baeb",
+    "data/1957/masks.geojson": "f984d6748d73616f85bf671fd652eee1dd6aae690e2283608d701705a64881f7",
+    "data/1957/validation.csv": "a2bc8be3d733d2a0377caad148e15357f7bf124b057f11345ae175ccda07baf2",
+    "data/1957/tiles.json": "e66960e8e5f1138f900aa4a9befc7f4bce484be9042584d026c72b1311fae8c0",
+    "data/1957/sources.json": "77bc71da496e8eb2619caccab5ac21a01ff7cdcd325aa4cbb972fc1cbb80da2b",
+    "data/1957/sessions-vol1.json": "259fa1c5b8f48d3af7cb826ab6ce5bd6b273b8898ce881c99bdc7c86d547058f",
+    "data/1957/sessions-vol1a.json": "95a2c6b1ee21a4ac194db71b7fe05e6ce4b6af4301cb97eee7e6a029baec65ba",
+    "data/1957/sessions-vol2.json": "c0ff7826e46a19663262a2d4d5b645b5aabe41c5bf8141b31bed901d601d16b3",
+    "data/1957/sessions-vol3.json": "33a8abe5f47b402ac7c5ab73497abbe80cf029cc4c8ea17ae0e13382e25fbc17",
+    "data/1957/sessions-vol4.json": "270ca892655c3c2fabdf7882d51decae9e0a8d0ca0bd7a169872f3cd36895176",
+    "data/1957/controls.geojson": "e4bf415044a046340bc436f4642efbe447cd4846d75a672e74a51d8bed293425",
+    "review.html": "2f32b4961eea1c8140200456a2e315bfec407e83dbb58dd30c5955491ae1adc3",
+    "data/placement-tracker.json": "ef134062a1b925ee8bb2b09d9c7d9357f25250f4080d3da0ca90879f65f51bf7",
+    "data/approved-anchors.json": "4d8436ae9e7687eab1d3049d6babfafe619804c5c10a805c298bfb5bdf7d76ed"
+  },
+  "archived_evidence_sha256": {
+    "data/controls/sheet67-pending-20261219.json": "15a499fec987433522c5d59f5366b238a6a61ed819057be045e41c29c831b1a9",
+    "docs/runs/20261219T0244Z-university/joint.json": "86bc7381cdbe0b0ff17b71e4357edf049848a66e73eef52f8d5ab23c6b66a535",
+    "docs/runs/20261219T0244Z-university/sources.json": "74c0c781f36ed22acba54c7ad6f05390bab6e487efbc352587d8ce5223b3049a"
+  },
+  "anchor_sets": {
+    "current": {
+      "g02629190101:02629_01_1901-0049:": {
+        "region": "full",
+        "anchors": [
+          [
+            41.599686155574105,
+            -93.62942016713453
+          ],
+          [
+            41.59964376666934,
+            -93.6253644830145
+          ],
+          [
+            41.59612955057745,
+            -93.62948649465189
+          ]
+        ]
+      },
+      "g02629190101:02629_01_1901-0066:": {
+        "region": "full",
+        "anchors": [
+          [
+            41.6027651,
+            -93.63204
+          ],
+          [
+            41.6028181,
+            -93.6279912
+          ],
+          [
+            41.599224,
+            -93.6319996
+          ]
+        ]
+      },
+      "g02629190101:02629_01_1901-0067:": {
+        "region": "full",
+        "anchors": [
+          [
+            41.6027971,
+            -93.6283598
+          ],
+          [
+            41.6027812,
+            -93.6243139
+          ],
+          [
+            41.5993775,
+            -93.6283426
+          ]
+        ]
+      }
+    },
+    "withdrawn_67": {
+      "g02629190101:02629_01_1901-0049:": {
+        "region": "full",
+        "anchors": [
+          [
+            41.599686155574105,
+            -93.62942016713453
+          ],
+          [
+            41.59964376666934,
+            -93.6253644830145
+          ],
+          [
+            41.59612955057745,
+            -93.62948649465189
+          ]
+        ]
+      },
+      "g02629190101:02629_01_1901-0066:": {
+        "region": "full",
+        "anchors": [
+          [
+            41.6027651,
+            -93.63204
+          ],
+          [
+            41.6028181,
+            -93.6279912
+          ],
+          [
+            41.599224,
+            -93.6319996
+          ]
+        ]
+      },
+      "g02629190101:02629_01_1901-0067:": {
+        "region": "full",
+        "anchors": [
+          [
+            41.60280172345273,
+            -93.62832717030295
+          ],
+          [
+            41.602801859025426,
+            -93.6243464894256
+          ],
+          [
+            41.599261619503274,
+            -93.62828638710776
+          ]
+        ]
+      }
+    }
+  },
+  "older_parcel_comparison_ft": {
+    "original": [
+      1.65,
+      13.92,
+      20.08,
+      9.94,
+      39.67
+    ],
+    "trial": [
+      5.71,
+      3.79,
+      3.02,
+      1.41,
+      3.67
+    ]
+  },
+  "university_49_minus_67": {
+    "1161 brick NW": {
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.07916666666666666,
+            0.9527866524671637
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0049:",
+          "uv": [
+            0.37166666666666665,
+            0.06247781327653532
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447663.6652429809,
+          4605505.346532407
+        ],
+        "right_grid_xy_m": [
+          447672.4400944309,
+          4605495.345891874
+        ],
+        "east": {
+          "m": 8.774851449998096,
+          "ft": 28.788882709967503
+        },
+        "north": {
+          "m": -10.000640532933176,
+          "ft": -32.810500436132465
+        },
+        "distance": {
+          "m": 13.304541669613412,
+          "ft": 43.65007109453219
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447667.7387064466,
+          4605493.223603826
+        ],
+        "right_grid_xy_m": [
+          447672.4400944309,
+          4605495.345891874
+        ],
+        "east": {
+          "m": 4.701387984270696,
+          "ft": 15.424501260730628
+        },
+        "north": {
+          "m": 2.1222880482673645,
+          "ft": 6.962887297465106
+        },
+        "distance": {
+          "m": 5.158212436344918,
+          "ft": 16.92326914811325
+        }
+      }
+    },
+    "shed NW": {
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.14666666666666667,
+            0.9382321618743344
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0049:",
+          "uv": [
+            0.4375,
+            0.04756833510827121
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447686.44247568795,
+          4605510.587681112
+        ],
+        "right_grid_xy_m": [
+          447694.8135989193,
+          4605500.760634605
+        ],
+        "east": {
+          "m": 8.371123231365345,
+          "ft": 27.464315063534595
+        },
+        "north": {
+          "m": -9.827046507038176,
+          "ft": -32.24096623044021
+        },
+        "distance": {
+          "m": 12.909165240486923,
+          "ft": 42.352904332306174
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447690.12279330636,
+          4605498.782546049
+        ],
+        "right_grid_xy_m": [
+          447694.8135989193,
+          4605500.760634605
+        ],
+        "east": {
+          "m": 4.6908056129468605,
+          "ft": 15.389782194707546
+        },
+        "north": {
+          "m": 1.9780885558575392,
+          "ft": 6.489791849926309
+        },
+        "distance": {
+          "m": 5.090824258729458,
+          "ft": 16.702179326540215
+        }
+      }
+    },
+    "east dwelling NE": {
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.30541666666666667,
+            0.9574014909478168
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0049:",
+          "uv": [
+            0.59375,
+            0.06567270145544905
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447739.940230838,
+          4605502.640251394
+        ],
+        "right_grid_xy_m": [
+          447747.46600302384,
+          4605492.49359245
+        ],
+        "east": {
+          "m": 7.525772185821552,
+          "ft": 24.69085362802346
+        },
+        "north": {
+          "m": -10.146658943966031,
+          "ft": -33.28956346445548
+        },
+        "distance": {
+          "m": 12.63297014632945,
+          "ft": 41.44675244858743
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447742.7956860035,
+          4605490.867307024
+        ],
+        "right_grid_xy_m": [
+          447747.46600302384,
+          4605492.49359245
+        ],
+        "east": {
+          "m": 4.670317020325456,
+          "ft": 15.322562402642571
+        },
+        "north": {
+          "m": 1.6262854263186455,
+          "ft": 5.335582107344637
+        },
+        "distance": {
+          "m": 4.9453680710537675,
+          "ft": 16.224960863037293
+        }
+      }
+    },
+    "alley W": {
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.18791666666666668,
+            0.9293574724884629
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0049:",
+          "uv": [
+            0.4775,
+            0.039403620873269436
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447700.3618525907,
+          4605513.783151031
+        ],
+        "right_grid_xy_m": [
+          447708.4000999349,
+          4605503.697593064
+        ],
+        "east": {
+          "m": 8.0382473442005,
+          "ft": 26.372202572836283
+        },
+        "north": {
+          "m": -10.08555796649307,
+          "ft": -33.08910093993789
+        },
+        "distance": {
+          "m": 12.896972507609615,
+          "ft": 42.31290192785306
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447703.80195059336,
+          4605502.171957521
+        ],
+        "right_grid_xy_m": [
+          447708.4000999349,
+          4605503.697593064
+        ],
+        "east": {
+          "m": 4.598149341531098,
+          "ft": 15.085791802923548
+        },
+        "north": {
+          "m": 1.5256355432793498,
+          "ft": 5.005365955640912
+        },
+        "distance": {
+          "m": 4.844640459099121,
+          "ft": 15.89448969520709
+        }
+      }
+    },
+    "alley E": {
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.20125,
+            0.9293574724884629
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0049:",
+          "uv": [
+            0.49125,
+            0.039403620873269436
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447704.8572344543,
+          4605513.726920789
+        ],
+        "right_grid_xy_m": [
+          447713.04688622546,
+          4605503.599093793
+        ],
+        "east": {
+          "m": 8.189651771157514,
+          "ft": 26.868936257078456
+        },
+        "north": {
+          "m": -10.127826996147633,
+          "ft": -33.227778858752075
+        },
+        "distance": {
+          "m": 13.024717877816785,
+          "ft": 42.73201403483197
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447708.2250447595,
+          4605502.139994931
+        ],
+        "right_grid_xy_m": [
+          447713.04688622546,
+          4605503.599093793
+        ],
+        "east": {
+          "m": 4.8218414659495465,
+          "ft": 15.819689848915834
+        },
+        "north": {
+          "m": 1.459098861552775,
+          "ft": 4.787069755750574
+        },
+        "distance": {
+          "m": 5.037769805234761,
+          "ft": 16.528116158906695
+        }
+      }
+    },
+    "7th W": {
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.31958333333333333,
+            0.9293574724884629
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0049:",
+          "uv": [
+            0.6083333333333333,
+            0.039403620873269436
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447744.7537495382,
+          4605513.228000556
+        ],
+        "right_grid_xy_m": [
+          447752.614978696,
+          4605502.760479224
+        ],
+        "east": {
+          "m": 7.861229157773778,
+          "ft": 25.791434244664625
+        },
+        "north": {
+          "m": -10.467521332204342,
+          "ft": -34.34226158859692
+        },
+        "distance": {
+          "m": 13.090757300904542,
+          "ft": 42.94867880874193
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447747.48000523663,
+          4605501.856446164
+        ],
+        "right_grid_xy_m": [
+          447752.614978696,
+          4605502.760479224
+        ],
+        "east": {
+          "m": 5.134973459353205,
+          "ft": 16.84702578527954
+        },
+        "north": {
+          "m": 0.9040330601856112,
+          "ft": 2.965987730267753
+        },
+        "distance": {
+          "m": 5.213945550364942,
+          "ft": 17.106120572063457
+        }
+      }
+    },
+    "8th upper": {
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.06208333333333333,
+            0.9293574724884629
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0049:",
+          "uv": [
+            0.355,
+            0.0397586084487043
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447657.93668743025,
+          4605514.313962356
+        ],
+        "right_grid_xy_m": [
+          447666.9984796811,
+          4605504.435111637
+        ],
+        "east": {
+          "m": 9.061792250839062,
+          "ft": 29.730289536873563
+        },
+        "north": {
+          "m": -9.878850718960166,
+          "ft": -32.41092755564359
+        },
+        "distance": {
+          "m": 13.405512684148512,
+          "ft": 43.9813408272589
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447662.0589991206,
+          4605502.473738462
+        ],
+        "right_grid_xy_m": [
+          447666.9984796811,
+          4605504.435111637
+        ],
+        "east": {
+          "m": 4.93948056048248,
+          "ft": 16.2056448834727
+        },
+        "north": {
+          "m": 1.9613731754943728,
+          "ft": 6.434951363170514
+        },
+        "distance": {
+          "m": 5.314645137818064,
+          "ft": 17.436499795991022
+        }
+      }
+    }
+  },
+  "eighth_street_same_side_67_minus_66": {
+    "Indiana NW": {
+      "group": "Indiana",
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0066:",
+          "uv": [
+            0.9310416666666667,
+            0.24689385871494499
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.016458333333333332,
+            0.2440539581114661
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.8306334197,
+          4605772.21975522
+        ],
+        "right_grid_xy_m": [
+          447643.4660664632,
+          4605774.6906871805
+        ],
+        "east": {
+          "m": -2.3645669564721175,
+          "ft": -7.757765605223482
+        },
+        "north": {
+          "m": 2.4709319602698088,
+          "ft": 8.10673215311617
+        },
+        "distance": {
+          "m": 3.420041175764206,
+          "ft": 11.220607532034796
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.8306334197,
+          4605772.21975522
+        ],
+        "right_grid_xy_m": [
+          447646.55553127796,
+          4605771.945692191
+        ],
+        "east": {
+          "m": 0.7248978582792915,
+          "ft": 2.3782738132522687
+        },
+        "north": {
+          "m": -0.2740630293264985,
+          "ft": -0.8991569203625279
+        },
+        "distance": {
+          "m": 0.7749757731577943,
+          "ft": 2.542571434244732
+        }
+      }
+    },
+    "Indiana NE": {
+      "group": "Indiana",
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0066:",
+          "uv": [
+            0.975625,
+            0.24724884629037983
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.06104166666666667,
+            0.24369897053603123
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447660.8749626251,
+          4605772.233026116
+        ],
+        "right_grid_xy_m": [
+          447658.49742688885,
+          4605774.637330295
+        ],
+        "east": {
+          "m": -2.3775357362465,
+          "ft": -7.800314095296916
+        },
+        "north": {
+          "m": 2.40430417843163,
+          "ft": 7.888137068345243
+        },
+        "distance": {
+          "m": 3.381324409096676,
+          "ft": 11.093584019346048
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447660.8749626251,
+          4605772.233026116
+        ],
+        "right_grid_xy_m": [
+          447661.34450767655,
+          4605771.978232344
+        ],
+        "east": {
+          "m": 0.46954505145549774,
+          "ft": 1.5405021373211867
+        },
+        "north": {
+          "m": -0.2547937724739313,
+          "ft": -0.8359375737333704
+        },
+        "distance": {
+          "m": 0.5342213228970213,
+          "ft": 1.7526946289272352
+        }
+      }
+    },
+    "Indiana SW": {
+      "group": "Indiana",
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0066:",
+          "uv": [
+            0.9310416666666667,
+            0.28594249201277955
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.016458333333333332,
+            0.28345757898473556
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.8503279367,
+          4605756.867435517
+        ],
+        "right_grid_xy_m": [
+          447643.4136250464,
+          4605759.730854247
+        ],
+        "east": {
+          "m": -2.4367028903216124,
+          "ft": -7.9944320548609324
+        },
+        "north": {
+          "m": 2.8634187299758196,
+          "ft": 9.394418405432479
+        },
+        "distance": {
+          "m": 3.7598786947025347,
+          "ft": 12.335560021989943
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.8503279367,
+          4605756.867435517
+        ],
+        "right_grid_xy_m": [
+          447646.5766963312,
+          4605756.458144503
+        ],
+        "east": {
+          "m": 0.7263683945056982,
+          "ft": 2.383098407170926
+        },
+        "north": {
+          "m": -0.40929101407527924,
+          "ft": -1.342818287648554
+        },
+        "distance": {
+          "m": 0.8337446723905083,
+          "ft": 2.735382783433426
+        }
+      }
+    },
+    "Indiana SE": {
+      "group": "Indiana",
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0066:",
+          "uv": [
+            0.9752083333333333,
+            0.2866524671636493
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.06104166666666667,
+            0.28310259140930066
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447660.7542687622,
+          4605756.739711786
+        ],
+        "right_grid_xy_m": [
+          447658.44501674233,
+          4605759.677497658
+        ],
+        "east": {
+          "m": -2.309252019855194,
+          "ft": -7.576286154380557
+        },
+        "north": {
+          "m": 2.937785872258246,
+          "ft": 9.63840509271078
+        },
+        "distance": {
+          "m": 3.736740654961946,
+          "ft": 12.25964781811662
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447660.7542687622,
+          4605756.739711786
+        ],
+        "right_grid_xy_m": [
+          447661.36570457695,
+          4605756.490685294
+        ],
+        "east": {
+          "m": 0.6114358147606254,
+          "ft": 2.0060230143065136
+        },
+        "north": {
+          "m": -0.24902649130672216,
+          "ft": -0.8170160475942327
+        },
+        "distance": {
+          "m": 0.6602029604178754,
+          "ft": 2.1660202113447355
+        }
+      }
+    },
+    "North NW": {
+      "group": "North",
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0066:",
+          "uv": [
+            0.9289583333333333,
+            0.5564430244941427
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.016041666666666666,
+            0.5553780617678381
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.2837649024,
+          4605650.5096954
+        ],
+        "right_grid_xy_m": [
+          447642.91126226215,
+          4605656.495445997
+        ],
+        "east": {
+          "m": -2.372502640238963,
+          "ft": -7.783801313119957
+        },
+        "north": {
+          "m": 5.985750597901642,
+          "ft": 19.638289363194364
+        },
+        "distance": {
+          "m": 6.438787075080269,
+          "ft": 21.124629511418203
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.2837649024,
+          4605650.5096954
+        ],
+        "right_grid_xy_m": [
+          447646.5845529843,
+          4605649.580210334
+        ],
+        "east": {
+          "m": 1.300788081891369,
+          "ft": 4.267677434026801
+        },
+        "north": {
+          "m": -0.9294850658625364,
+          "ft": -3.0494916859007097
+        },
+        "distance": {
+          "m": 1.5987470474256116,
+          "ft": 5.245233095228384
+        }
+      }
+    },
+    "North NE": {
+      "group": "North",
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0066:",
+          "uv": [
+            0.974375,
+            0.5567980120695776
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.060625,
+            0.5553780617678381
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447660.6095525491,
+          4605650.52582675
+        ],
+        "right_grid_xy_m": [
+          447657.9423976146,
+          4605656.307315831
+        ],
+        "east": {
+          "m": -2.6671549344900995,
+          "ft": -8.750508315256232
+        },
+        "north": {
+          "m": 5.781489080749452,
+          "ft": 18.96814002870555
+        },
+        "distance": {
+          "m": 6.367050450200629,
+          "ft": 20.88927313057949
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447660.6095525491,
+          4605650.52582675
+        ],
+        "right_grid_xy_m": [
+          447661.37397201016,
+          4605649.473225585
+        ],
+        "east": {
+          "m": 0.7644194610766135,
+          "ft": 2.507937864424585
+        },
+        "north": {
+          "m": -1.052601165138185,
+          "ft": -3.453415896122654
+        },
+        "distance": {
+          "m": 1.3008867457711009,
+          "ft": 4.268001134419622
+        }
+      }
+    },
+    "North SW": {
+      "group": "North",
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0066:",
+          "uv": [
+            0.9285416666666667,
+            0.5958466453674122
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.016041666666666666,
+            0.5944266950656727
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.163039756,
+          4605635.016120482
+        ],
+        "right_grid_xy_m": [
+          447642.8592953385,
+          4605641.67014463
+        ],
+        "east": {
+          "m": -2.3037444174988195,
+          "ft": -7.558216592843896
+        },
+        "north": {
+          "m": 6.654024147428572,
+          "ft": 21.830787885264343
+        },
+        "distance": {
+          "m": 7.041539298741399,
+          "ft": 23.102163053613513
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.163039756,
+          4605635.016120482
+        ],
+        "right_grid_xy_m": [
+          447646.6055321137,
+          4605634.231931079
+        ],
+        "east": {
+          "m": 1.4424923576880246,
+          "ft": 4.732586475354411
+        },
+        "north": {
+          "m": -0.7841894030570984,
+          "ft": -2.5727998787962543
+        },
+        "distance": {
+          "m": 1.64187003805277,
+          "ft": 5.386712723270242
+        }
+      }
+    },
+    "North SE": {
+      "group": "North",
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0066:",
+          "uv": [
+            0.9739583333333334,
+            0.5954916577919773
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.060625,
+            0.5944266950656727
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447660.4885016832,
+          4605635.3113902155
+        ],
+        "right_grid_xy_m": [
+          447657.89046168095,
+          4605641.48201448
+        ],
+        "east": {
+          "m": -2.5980400022817776,
+          "ft": -8.523753288326041
+        },
+        "north": {
+          "m": 6.170624264515936,
+          "ft": 20.244830264159894
+        },
+        "distance": {
+          "m": 6.695253219056703,
+          "ft": 21.966053868296267
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447660.4885016832,
+          4605635.3113902155
+        ],
+        "right_grid_xy_m": [
+          447661.3949827054,
+          4605634.124946668
+        ],
+        "east": {
+          "m": 0.906481022189837,
+          "ft": 2.974019101672693
+        },
+        "north": {
+          "m": -1.186443547718227,
+          "ft": -3.892531324534865
+        },
+        "distance": {
+          "m": 1.493102854967649,
+          "ft": 4.898631413935856
+        }
+      }
+    }
+  },
+  "eighth_street_opposite_side_67_minus_66": {
+    "Indiana N": {
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0066:",
+          "uv": [
+            0.9310416666666667,
+            0.24689385871494499
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.06104166666666667,
+            0.24369897053603123
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.8306334197,
+          4605772.21975522
+        ],
+        "right_grid_xy_m": [
+          447658.49742688885,
+          4605774.637330295
+        ],
+        "east": {
+          "m": 12.666793469164986,
+          "ft": 41.557721355528166
+        },
+        "north": {
+          "m": 2.4175750743597746,
+          "ft": 7.931676753148866
+        },
+        "distance": {
+          "m": 12.89543818684136,
+          "ft": 42.30786806706483
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.8306334197,
+          4605772.21975522
+        ],
+        "right_grid_xy_m": [
+          447661.34450767655,
+          4605771.978232344
+        ],
+        "east": {
+          "m": 15.513874256866984,
+          "ft": 50.89853758814627
+        },
+        "north": {
+          "m": -0.24152287654578686,
+          "ft": -0.7923978889297468
+        },
+        "distance": {
+          "m": 15.515754179471106,
+          "ft": 50.90470531322541
+        }
+      },
+      "same_sheet_right_of_way_width": {
+        "66": 49.35805465442351,
+        "67": 49.31579765723276
+      }
+    },
+    "Indiana S": {
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0066:",
+          "uv": [
+            0.9310416666666667,
+            0.28594249201277955
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.06104166666666667,
+            0.28310259140930066
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.8503279367,
+          4605756.867435517
+        ],
+        "right_grid_xy_m": [
+          447658.44501674233,
+          4605759.677497658
+        ],
+        "east": {
+          "m": 12.594688805635087,
+          "ft": 41.321157498802776
+        },
+        "north": {
+          "m": 2.8100621411576867,
+          "ft": 9.219363980176137
+        },
+        "distance": {
+          "m": 12.904364972673298,
+          "ft": 42.337155422156485
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.8503279367,
+          4605756.867435517
+        ],
+        "right_grid_xy_m": [
+          447661.36570457695,
+          4605756.490685294
+        ],
+        "east": {
+          "m": 15.515376640250906,
+          "ft": 50.903466667489845
+        },
+        "north": {
+          "m": -0.3767502224072814,
+          "ft": -1.236057160128876
+        },
+        "distance": {
+          "m": 15.519950161612229,
+          "ft": 50.91847165883277
+        }
+      },
+      "same_sheet_right_of_way_width": {
+        "66": 48.89923916862341,
+        "67": 49.315900246038574
+      }
+    },
+    "North N": {
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0066:",
+          "uv": [
+            0.9289583333333333,
+            0.5564430244941427
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.060625,
+            0.5553780617678381
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.2837649024,
+          4605650.5096954
+        ],
+        "right_grid_xy_m": [
+          447657.9423976146,
+          4605656.307315831
+        ],
+        "east": {
+          "m": 12.658632712205872,
+          "ft": 41.5309472185232
+        },
+        "north": {
+          "m": 5.797620431520045,
+          "ft": 19.02106440787416
+        },
+        "distance": {
+          "m": 13.923124103824804,
+          "ft": 45.67954102304726
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.2837649024,
+          4605650.5096954
+        ],
+        "right_grid_xy_m": [
+          447661.37397201016,
+          4605649.473225585
+        ],
+        "east": {
+          "m": 16.090207107772585,
+          "ft": 52.78939339820402
+        },
+        "north": {
+          "m": -1.0364698143675923,
+          "ft": -3.400491516954043
+        },
+        "distance": {
+          "m": 16.123555266972314,
+          "ft": 52.89880336933174
+        }
+      },
+      "same_sheet_right_of_way_width": {
+        "66": 50.28148338688258,
+        "67": 49.31861098393456
+      }
+    },
+    "North S": {
+      "endpoints": [
+        {
+          "key": "g02629190101:02629_01_1901-0066:",
+          "uv": [
+            0.9285416666666667,
+            0.5958466453674122
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        },
+        {
+          "key": "g02629190101:02629_01_1901-0067:",
+          "uv": [
+            0.060625,
+            0.5944266950656727
+          ],
+          "inside_source_crop": true,
+          "inside_ordinary_static_mask": true,
+          "live_pbx_retained": null,
+          "rendered_visibility": null
+        }
+      ],
+      "current": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.163039756,
+          4605635.016120482
+        ],
+        "right_grid_xy_m": [
+          447657.89046168095,
+          4605641.48201448
+        ],
+        "east": {
+          "m": 12.727421924937516,
+          "ft": 41.756633611999725
+        },
+        "north": {
+          "m": 6.465893997810781,
+          "ft": 21.213562984943508
+        },
+        "distance": {
+          "m": 14.275680510795473,
+          "ft": 46.836222148279106
+        }
+      },
+      "withdrawn_67": {
+        "metric": "point",
+        "left_grid_xy_m": [
+          447645.163039756,
+          4605635.016120482
+        ],
+        "right_grid_xy_m": [
+          447661.3949827054,
+          4605634.124946668
+        ],
+        "east": {
+          "m": 16.23194294940913,
+          "ft": 53.25440600199846
+        },
+        "north": {
+          "m": -0.8911738144233823,
+          "ft": -2.923798603751254
+        },
+        "distance": {
+          "m": 16.25638836520544,
+          "ft": 53.33460749739317
+        }
+      },
+      "same_sheet_right_of_way_width": {
+        "66": 50.28971813333982,
+        "67": 49.31871264848405
+      }
+    }
+  },
+  "sheet_65_geometric_contact": {
+    "g02629190101:02629_01_1901-0065:a": {
+      "ordinary": {
+        "g02629190101:02629_01_1901-0066:": {
+          "intersects": true,
+          "gap": {
+            "m": 0.0,
+            "ft": 0.0
+          },
+          "scope": "current ordinary static masks, straight chords in grid space, before PBX"
+        },
+        "g02629190101:02629_01_1901-0067:": {
+          "intersects": false,
+          "gap": {
+            "m": 262.59418221868094,
+            "ft": 861.5294692213942
+          },
+          "scope": "current ordinary static masks, straight chords in grid space, before PBX"
+        }
+      },
+      "revised": {
+        "g02629190101:02629_01_1901-0066:": {
+          "intersects": true,
+          "gap": {
+            "m": 0.0,
+            "ft": 0.0
+          },
+          "scope": "current ordinary static masks, straight chords in grid space, before PBX"
+        },
+        "g02629190101:02629_01_1901-0067:": {
+          "intersects": false,
+          "gap": {
+            "m": 268.8194759517978,
+            "ft": 881.9536612591792
+          },
+          "scope": "current ordinary static masks, straight chords in grid space, before PBX"
+        }
+      }
+    },
+    "g02629190101:02629_01_1901-0065:c": {
+      "ordinary": {
+        "g02629190101:02629_01_1901-0066:": {
+          "intersects": false,
+          "gap": {
+            "m": 201.92773190902344,
+            "ft": 662.4925587566386
+          },
+          "scope": "current ordinary static masks, straight chords in grid space, before PBX"
+        },
+        "g02629190101:02629_01_1901-0067:": {
+          "intersects": false,
+          "gap": {
+            "m": 507.50964498816364,
+            "ft": 1665.0578903811142
+          },
+          "scope": "current ordinary static masks, straight chords in grid space, before PBX"
+        }
+      },
+      "revised": {
+        "g02629190101:02629_01_1901-0066:": {
+          "intersects": false,
+          "gap": {
+            "m": 274.47509430141815,
+            "ft": 900.5088395715818
+          },
+          "scope": "current ordinary static masks, straight chords in grid space, before PBX"
+        },
+        "g02629190101:02629_01_1901-0067:": {
+          "intersects": false,
+          "gap": {
+            "m": 579.9813351918165,
+            "ft": 1902.8259028602902
+          },
+          "scope": "current ordinary static masks, straight chords in grid space, before PBX"
+        }
+      }
+    }
+  },
+  "witness_reference_masks": {
+    "University shed": {
+      "lon_lat": [
+        -93.62775026374013,
+        41.5995863944343
+      ],
+      "regions": {
+        "1891": [],
+        "1957": [
+          "1957:1a:66000"
+        ]
+      }
+    },
+    "University alley W": {
+      "lon_lat": [
+        -93.6275835230098,
+        41.599616087113596
+      ],
+      "regions": {
+        "1891": [],
+        "1957": [
+          "1957:1a:66000"
+        ]
+      }
+    },
+    "8th Indiana NE": {
+      "lon_lat": [
+        -93.62810863989853,
+        41.601962793124756
+      ],
+      "regions": {
+        "1891": [],
+        "1957": [
+          "1957:3:29792"
+        ]
+      }
+    },
+    "8th North NE": {
+      "lon_lat": [
+        -93.62810496480982,
+        41.60089698758749
+      ],
+      "regions": {
+        "1891": [],
+        "1957": [
+          "1957:1a:66000",
+          "1957:3:29792"
+        ]
+      }
+    },
+    "5th Indiana": {
+      "lon_lat": [
+        -93.62464285647837,
+        41.602157352030545
+      ],
+      "regions": {
+        "1891": [],
+        "1957": [
+          "1957:3:29794"
+        ]
+      }
+    },
+    "5th North frontage": {
+      "lon_lat": [
+        -93.62463436214034,
+        41.60113887251573
+      ],
+      "regions": {
+        "1891": [],
+        "1957": [
+          "1957:3:29794"
+        ]
+      }
+    }
+  },
+  "1957_ordinary_67": {
+    "status": "static_overlap",
+    "union_pct": 100.0,
+    "candidate_union_pct": 99.681767,
+    "has_candidates": true,
+    "regions": [
+      {
+        "region_id": "1957:3:29794",
+        "percent": 45.072165,
+        "candidate": true,
+        "score_state": "scored",
+        "flags": []
+      },
+      {
+        "region_id": "1957:1a:66334",
+        "percent": 24.815349,
+        "candidate": true,
+        "score_state": "scored",
+        "flags": []
+      },
+      {
+        "region_id": "1957:3:29792",
+        "percent": 19.633647,
+        "candidate": true,
+        "score_state": "scored",
+        "flags": []
+      },
+      {
+        "region_id": "1957:1a:66000",
+        "percent": 15.540185,
+        "candidate": true,
+        "score_state": "scored",
+        "flags": []
+      },
+      {
+        "region_id": "1957:3:29717",
+        "percent": 0.318233,
+        "candidate": false,
+        "score_state": "scored",
+        "flags": []
+      }
+    ]
+  }
+}
