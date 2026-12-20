@@ -1,0 +1,450 @@
+page,id,method,n,median_held_out_ft,max_held_out_ft
+Vol 1 page 34 [1],43449,poly1,5,10.68,48.22
+Vol 1 page 34 [2],43450,poly1,3,,
+Vol 1 page 35 [1],77812,poly1,5,8.58,10.28
+Vol 1 page 35 [2],77577,poly1,3,,
+Vol 1 page 36 [1],77578,poly1,5,13.69,19.08
+Vol 1 page 36 [2],77579,poly1,4,15.88,17.15
+Vol 1 page 36 [3],77813,poly1,4,20.2,30.26
+Vol 1 page 37,77191,poly1,5,12.89,32.78
+Vol 1 page 38 [1],77815,poly1,5,8.45,16.93
+Vol 1 page 38 [2],77580,poly1,4,27.75,30.46
+Vol 1 page 39 [1],43457,poly1,3,,
+Vol 1 page 39 [2],43456,poly1,3,,
+Vol 1 page 40,43453,poly1,4,58.44,562.64
+Vol 1 page 41,18049,poly1,5,3.61,4.68
+Vol 1 page 42,17936,poly1,5,8.27,11.22
+Vol 1 page 43,18041,poly1,3,,
+Vol 1 page 44,18040,poly1,4,20.02,27.3
+Vol 1 page 45 [1],77814,poly1,4,22.02,34.49
+Vol 1 page 45 [2],77581,poly1,4,21.83,22.58
+Vol 1 page 56 [1],77583,poly1,8,12.56,32.81
+Vol 1 page 56 [2],77582,poly1,5,30.38,42.56
+Vol 1 page 57,43555,poly1,4,36.12,36.25
+Vol 1 page 58,43575,poly1,6,31.85,56.04
+Vol 1 page 59,43592,poly1,4,10.33,10.36
+Vol 1 page 60 [1],43689,poly1,4,58.3,77.38
+Vol 1 page 60 [2],43707,poly1,3,,
+Vol 1 page 60 [3],43718,poly1,4,9.63,214.21
+Vol 1 page 61,43610,poly1,4,34.75,131.86
+Vol 1 page 62,43617,poly1,5,29.47,48.98
+Vol 1 page 63,43668,poly1,3,,
+Vol 1 page 64,43669,poly1,5,46.19,129.2
+Vol 1 page 65,43667,poly1,3,,
+Vol 1 page 66,43678,poly1,4,73.22,648.24
+Vol 1 page 67,43681,poly1,4,25.39,41.39
+Vol 1 page 68,43682,poly1,4,17.8,67.56
+Vol 1 page 69,43683,poly1,5,30.09,56.53
+Vol 1 page 70,43690,poly1,4,22.53,32.45
+Vol 1 page 71,43693,poly1,5,154.32,358.06
+Vol 1 page 72,43691,poly1,5,27.29,31.28
+Vol 1 page 73 [1],77634,poly1,5,14.32,19.49
+Vol 1 page 73 [2],77632,poly1,4,48.32,49.89
+Vol 1 page 84 [1],78268,poly1,4,71.39,77.29
+Vol 1 page 84 [2],78269,poly1,4,14.8,14.93
+Vol 1 page 85,43696,poly1,6,91.03,123.9
+Vol 1 page 86,43697,poly1,4,80.29,457.11
+Vol 1 page 87,43698,poly1,4,18.32,32.46
+Vol 1 page 88,43699,poly1,3,,
+Vol 1 page 89,43700,poly1,7,17.96,27.45
+Vol 1 page 90,43701,poly1,6,38.42,89.77
+Vol 1 page 91,43702,poly1,5,38.88,111.82
+Vol 1 page 92,43703,tps,9,,
+Vol 1 page 93 [1],76929,poly1,6,34.42,83.73
+Vol 1 page 93 [2],76930,poly1,4,18.61,18.83
+Vol 1 page 94 [1],43720,poly1,3,,
+Vol 1 page 94 [2],43721,poly1,3,,
+Vol 1 page 95,43708,poly1,6,25.31,47.65
+Vol 1 page 96,43719,poly1,5,39.93,120.22
+Vol 1 page 97,43715,tps,10,,
+Vol 1 page 98,43716,tps,8,,
+Vol 1 page 99,43717,poly1,6,23.51,59.72
+Vol 1 page 100,17622,poly1,6,11.98,24.89
+Vol 1 page 101,43430,tps,8,,
+Vol 1 page 102,43431,poly1,5,45.58,112.15
+Vol 1 page 103,43432,poly1,3,,
+Vol 1 page 104 [1],43436,poly1,6,36.49,55.27
+Vol 1 page 104 [2],43437,poly1,4,47.24,1034.86
+Vol 1 page 104 [3],43438,poly1,3,,
+Vol 1 page 105 [1],43442,poly1,4,11.96,15.94
+Vol 1 page 105 [2],43443,poly1,3,,
+Vol 1 page 105 [3],43445,poly1,4,19.46,25.41
+Vol 1 page 501 [1],43462,poly1,4,105.72,135.96
+Vol 1 page 501 [2],43464,poly1,5,31.86,52.0
+Vol 1 page 501 [3],43463,poly1,3,,
+Vol 1 page 502,43465,poly1,4,16.91,27.04
+Vol 1 page 503,43466,tps,8,,
+Vol 1 page 504,43467,poly1,5,22.31,37.4
+Vol 1 page 505,43471,poly1,4,40.41,67.6
+Vol 1 page 506,43478,poly1,5,49.62,82.71
+Vol 1 page 507,43487,poly1,3,,
+Vol 1 page 508 [1],43494,poly1,3,,
+Vol 1 page 508 [2],43504,poly1,5,22.38,28.61
+Vol 1 page 509,43510,poly1,3,,
+Vol 1 page 510 [1],43519,poly1,4,99.5,318.85
+Vol 1 page 510 [2],43526,poly1,5,28.41,51.08
+Vol 1 page 511,43534,poly1,4,15.32,19.08
+Vol 1 page 512,43543,poly1,5,21.6,29.43
+Vol 1 page 513 [1],76924,poly1,5,7.23,27.72
+Vol 1 page 513 [2],76923,poly1,4,6.3,6.77
+Vol 1 page 513 [3],43688,poly1,4,78.31,90.82
+Vol 1 page 513 [4],43679,poly1,3,,
+Vol 1 page 513 [6],76925,poly1,3,,
+Vol 1 page 513 [7],52881,poly1,4,20.38,345.31
+Vol 1 page 513 [8],43680,poly1,3,,
+Vol 1 page 514 [1],43548,poly1,3,,
+Vol 1 page 514 [2],43551,poly1,5,136.93,169.21
+Vol 1 page 515 [1],43553,poly1,4,100.2,121.09
+Vol 1 page 515 [2],43552,poly1,5,39.71,84.76
+Vol 1 page 516 [1],43598,poly1,4,117.49,198.17
+Vol 1 page 516 [2],43597,poly1,4,25.07,161.88
+Vol 1 page 517,43554,poly1,5,28.44,50.34
+Vol 1 page 518 [1],43568,poly1,5,52.38,114.51
+Vol 1 page 518 [2],43584,poly1,3,,
+Vol 1 page 519,43695,poly1,4,131.31,207.15
+Vol 1a page 1a [1],62933,poly1,6,7.14,65.03
+Vol 1a page 1a [2],50664,poly1,4,56.39,5448.77
+Vol 1a page 1a [3],77190,poly1,4,14.67,29.64
+Vol 1a page 2a,50665,poly1,6,32.58,118.78
+Vol 1a page 3a,50657,poly1,4,4.36,4.51
+Vol 1a page 4a [1],50759,poly1,5,20.36,131.62
+Vol 1a page 4a [2],50787,poly1,4,17.15,975.64
+Vol 1a page 5a,62924,poly1,4,47.2,51.02
+Vol 1a page 6a,62926,poly1,7,6.5,21.37
+Vol 1a page 7a,62928,poly1,8,8.22,12.99
+Vol 1a page 8a,50663,poly1,5,68.32,85.96
+Vol 1a page 9a,17937,poly1,6,5.44,10.79
+Vol 1a page 10a [1],77610,poly1,4,8.35,8.39
+Vol 1a page 10a [2],77607,poly1,4,14.17,14.42
+Vol 1a page 11a [1],77606,poly1,4,7.65,7.74
+Vol 1a page 11a [2],77603,poly1,4,12.1,12.21
+Vol 1a page 12a,49935,poly1,4,39.76,39.97
+Vol 1a page 13a [1],77592,poly1,4,12.12,12.17
+Vol 1a page 13a [2],77591,poly1,4,8.13,8.26
+Vol 1a page 14a [1],78799,poly1,4,22.34,26.38
+Vol 1a page 14a [2],78800,poly1,4,15.2,15.36
+Vol 1a page 15a,77117,poly1,6,11.96,24.0
+Vol 1a page 16a,50661,poly1,6,36.33,56.88
+Vol 1a page 17a,50175,poly1,4,46.77,47.94
+Vol 1a page 18a,50660,poly1,6,38.38,66.27
+Vol 1a page 19a [1],49933,poly1,4,20.49,27.11
+Vol 1a page 19a [2],49932,poly1,5,56.28,76.36
+Vol 1a page 20a,50652,poly1,4,15.97,16.1
+Vol 1a page 21a [1],62939,poly1,3,,
+Vol 1a page 21a [2],49895,poly1,3,,
+Vol 1a page 22a,17944,poly1,5,6.76,9.51
+Vol 1a page 23a,17943,poly1,6,13.75,31.5
+Vol 1a page 24a,49924,poly1,4,10.93,14.77
+Vol 1a page 25a,49925,poly1,5,29.44,36.08
+Vol 1a page 26a,49926,poly1,6,12.35,14.6
+Vol 1a page 27a,49927,poly1,6,15.68,27.5
+Vol 1a page 28a,49938,poly1,4,38.77,41.5
+Vol 1a page 29a,49939,poly1,4,21.53,22.71
+Vol 1a page 30a,49941,poly1,4,17.87,18.85
+Vol 1a page 31a,49943,poly1,6,17.66,22.51
+Vol 1a page 32a,49945,poly1,4,37.39,38.33
+Vol 1a page 33a,49944,poly1,6,77.88,215.04
+Vol 1a page 34a,49894,poly1,8,66.64,142.14
+Vol 1a page 35a,49923,poly1,3,,
+Vol 1a page 36a,17942,poly1,4,7.36,12.93
+Vol 1a page 37a,50656,poly1,4,22.81,29.69
+Vol 1a page 38a,49336,poly1,4,18.09,23.99
+Vol 1a page 39a,49928,poly1,4,54.52,55.68
+Vol 1a page 40a,49930,poly1,4,18.62,18.87
+Vol 1a page 41a,49929,poly1,4,6.45,6.48
+Vol 1a page 42a,49931,poly1,4,23.6,23.86
+Vol 1a page 43a,49937,poly1,4,8.67,8.75
+Vol 1a page 44a,49940,poly1,4,25.74,26.36
+Vol 1a page 45a,47066,poly1,9,44.29,98.1
+Vol 1a page 46a,66336,poly1,8,13.05,33.22
+Vol 1a page 47a,66335,poly1,7,9.08,16.79
+Vol 1a page 48a,49335,poly1,6,9.94,28.08
+Vol 1a page 49a,66392,poly1,6,26.31,45.7
+Vol 1a page 50a,49338,poly1,7,63.98,153.29
+Vol 1a page 51a,66393,poly1,7,37.07,58.16
+Vol 1a page 52a [1],66396,poly1,5,8.59,11.29
+Vol 1a page 52a [2],66395,poly1,4,18.58,20.08
+Vol 1a page 53a,49331,poly1,6,11.63,18.16
+Vol 1a page 54a,49332,poly1,6,160.19,330.89
+Vol 1a page 55a,66337,poly1,5,16.39,20.0
+Vol 1a page 56a,47072,poly1,6,5.87,7.84
+Vol 1a page 57a,50653,poly1,6,63.23,84.35
+Vol 1a page 58a,50654,poly1,4,3.44,3.48
+Vol 1a page 59a,50662,poly1,5,13.4,14.17
+Vol 1a page 72a,50666,poly1,4,47.46,48.21
+Vol 1a page 73a,65997,poly1,6,28.33,70.07
+Vol 1a page 74a [1],78267,poly1,3,,
+Vol 1a page 74a [2],78264,poly1,4,9.55,11.98
+Vol 1a page 74a [3],78266,poly1,4,17.22,17.38
+Vol 1a page 74a [4],78265,poly1,4,16.55,18.36
+Vol 1a page 74a [5],78263,poly1,4,6.38,7.48
+Vol 1a page 74a [6],78262,poly1,4,17.09,32.32
+Vol 1a page 75a,65999,poly1,5,42.37,52.62
+Vol 1a page 76a [1],77614,poly1,4,3.63,4.31
+Vol 1a page 76a [2],77590,poly1,4,4.52,4.54
+Vol 1a page 76a [3],77617,poly1,4,20.94,34.86
+Vol 1a page 77a,66000,poly1,5,23.03,25.61
+Vol 1a page 78a,66001,poly1,5,21.05,30.26
+Vol 1a page 79a,49256,poly1,6,16.84,43.16
+Vol 1a page 80a,49258,poly1,4,4.63,4.77
+Vol 1a page 81a,66334,poly1,5,11.95,27.21
+Vol 1a page 82a,49257,poly1,6,15.12,30.95
+Vol 1a page 83a,49259,poly1,3,,
+Vol 1a page 84a,49330,poly1,8,8.23,21.7
+Vol 1a page 85a,49942,poly1,4,55.66,68.1
+Vol 2 page 150 [1],33221,poly1,8,37.83,90.86
+Vol 2 page 150 [2],32957,poly1,5,16.83,41.75
+Vol 2 page 150 [3],33346,poly1,4,99.15,105.39
+Vol 2 page 151 [1],29055,poly1,5,23.26,26.66
+Vol 2 page 151 [2],33222,poly1,3,,
+Vol 2 page 152,28946,poly1,6,8.82,11.73
+Vol 2 page 153,29006,poly1,7,5.96,10.68
+Vol 2 page 154,29044,poly1,5,7.17,9.22
+Vol 2 page 155,30480,poly1,7,10.22,24.26
+Vol 2 page 156 [1],77624,poly1,5,10.72,17.9
+Vol 2 page 156 [2],77625,poly1,4,7.75,8.51
+Vol 2 page 156 [3],77626,poly1,4,4.88,107.29
+Vol 2 page 156 [4],77627,poly1,4,3.24,3.25
+Vol 2 page 157 [1],31421,poly1,6,17.84,36.32
+Vol 2 page 157 [2],33018,poly1,7,27.85,38.5
+Vol 2 page 158,30696,poly1,5,9.25,16.0
+Vol 2 page 159,30697,poly1,7,12.1,24.25
+Vol 2 page 160,30698,poly1,5,8.0,9.5
+Vol 2 page 161,29063,poly1,5,9.67,11.83
+Vol 2 page 162,31310,poly1,7,9.4,35.1
+Vol 2 page 163,31452,poly1,6,13.36,28.07
+Vol 2 page 164,31455,poly1,13,10.48,14.66
+Vol 2 page 165,31574,poly1,5,17.62,23.32
+Vol 2 page 166,32459,poly1,6,9.82,15.64
+Vol 2 page 167,32460,poly1,6,22.69,33.69
+Vol 2 page 168,32722,poly1,5,6.12,10.87
+Vol 2 page 169,32914,poly1,7,8.34,23.57
+Vol 2 page 170,32917,poly1,5,15.55,60.66
+Vol 2 page 171,30484,poly1,4,20.4,27.93
+Vol 2 page 172,30482,poly1,6,18.34,29.75
+Vol 2 page 173,30481,poly1,5,18.23,38.62
+Vol 2 page 174,31575,poly1,8,16.23,26.76
+Vol 2 page 175,31576,poly1,7,15.84,36.81
+Vol 2 page 176,31577,poly1,5,10.59,18.63
+Vol 2 page 177,31578,poly1,6,8.86,15.42
+Vol 2 page 178,31579,poly1,5,22.83,25.65
+Vol 2 page 179,32718,poly1,7,13.42,20.43
+Vol 2 page 180,32890,poly1,5,21.76,55.86
+Vol 2 page 181,32892,poly1,7,10.21,14.4
+Vol 2 page 182,32928,poly1,9,7.19,12.3
+Vol 2 page 183,32929,poly1,6,10.07,18.4
+Vol 2 page 184,32932,poly1,5,9.67,14.27
+Vol 2 page 185,32933,poly1,5,4.12,9.84
+Vol 2 page 186,32934,poly1,5,15.22,19.35
+Vol 2 page 187,32925,poly1,6,5.81,15.66
+Vol 2 page 188,32894,poly1,4,17.74,33.76
+Vol 2 page 189,32720,poly1,6,9.97,13.92
+Vol 2 page 190,32897,poly1,4,10.88,1600.54
+Vol 2 page 191 [1],33224,poly1,5,9.67,12.83
+Vol 2 page 191 [2],33019,poly1,6,25.71,59.74
+Vol 2 page 192,32955,poly1,5,7.65,13.67
+Vol 2 page 193,32961,poly1,5,8.53,19.04
+Vol 2 page 194,32964,poly1,7,5.7,10.89
+Vol 2 page 195 [1],33327,poly1,3,,
+Vol 2 page 195 [2],32966,poly1,5,13.31,20.18
+Vol 2 page 196,32967,poly1,6,7.58,10.39
+Vol 2 page 197,32968,poly1,6,11.1,18.02
+Vol 2 page 198,32972,poly1,9,24.64,59.49
+Vol 2 page 199,32973,poly1,6,78.56,111.01
+Vol 2 page 200,32998,poly1,7,9.95,31.58
+Vol 2 page 201,32999,poly1,7,18.72,42.92
+Vol 2 page 202 [1],33023,poly1,11,10.55,25.23
+Vol 2 page 202 [2],29058,poly1,7,104.26,249.74
+Vol 2 page 203,33021,poly1,6,11.0,24.69
+Vol 2 page 204,33017,poly1,6,11.98,20.9
+Vol 2 page 205,33130,poly1,6,22.41,51.83
+Vol 2 page 206,29029,poly1,6,25.32,46.6
+Vol 2 page 207 [1],30311,poly1,5,13.87,17.67
+Vol 2 page 207 [2],77192,poly1,5,14.0,22.75
+Vol 2 page 208,31580,poly1,9,16.48,45.14
+Vol 2 page 209,30748,poly1,7,11.33,18.44
+Vol 2 page 210,30749,poly1,7,12.24,24.41
+Vol 2 page 211,30750,poly1,7,8.07,34.23
+Vol 2 page 212,29061,poly1,6,11.34,22.36
+Vol 2 page 213,31308,poly1,5,5.86,6.39
+Vol 2 page 214,31309,poly1,6,4.72,15.2
+Vol 2 page 215,31311,poly1,4,27.39,252.82
+Vol 2 page 216,31450,poly1,6,8.28,17.34
+Vol 2 page 217,31313,poly1,7,13.51,46.8
+Vol 2 page 218,31413,poly1,4,8.77,14.72
+Vol 2 page 219 [1],29052,poly1,4,64.75,268.55
+Vol 2 page 219 [2],33225,poly1,3,,
+Vol 2 page 220,29028,poly1,4,12.79,12.85
+Vol 2 page 221,28990,poly1,6,14.26,21.91
+Vol 2 page 222,31418,poly1,5,11.79,33.98
+Vol 2 page 223,31312,poly1,4,10.78,48.04
+Vol 2 page 224,31412,poly1,7,16.17,31.27
+Vol 2 page 225 [1],31417,poly1,6,21.89,24.53
+Vol 2 page 225 [2],33020,poly1,5,30.99,57.28
+Vol 2 page 226,31414,poly1,6,90.14,121.4
+Vol 2 page 227 [1],29051,poly1,5,17.79,45.48
+Vol 2 page 227 [2],69947,poly1,3,,
+Vol 2 page 227 [3],33223,poly1,5,57.39,106.23
+Vol 2 page 234,28955,poly1,5,8.44,9.79
+Vol 2 page 235 [1],33022,poly1,5,5.28,12.75
+Vol 2 page 235 [2],32924,poly1,7,20.03,35.67
+Vol 2 page 236 [1],29073,poly1,5,8.89,17.24
+Vol 2 page 236 [2],77193,poly1,4,5.85,9.08
+Vol 2 page 237,32935,poly1,11,17.97,86.87
+Vol 2 page 238 [1],32939,poly1,13,13.88,62.57
+Vol 2 page 238 [2],32938,poly1,8,15.07,35.87
+Vol 2 page 239 [1],33176,poly1,6,21.35,40.23
+Vol 2 page 239 [2],33349,poly1,4,42.37,58.47
+Vol 3 page 301,29694,poly1,7,7.76,43.07
+Vol 3 page 302,29695,poly1,4,5.45,1234.18
+Vol 3 page 303 [1],78417,poly1,4,5.71,5.74
+Vol 3 page 303 [2],78418,poly1,4,14.98,15.09
+Vol 3 page 303 [3],78419,poly1,4,14.19,14.4
+Vol 3 page 304 [1],77761,poly1,4,8.09,8.53
+Vol 3 page 304 [2],77762,poly1,4,13.88,14.0
+Vol 3 page 304 [3],77764,poly1,4,8.99,13.9
+Vol 3 page 305 [1],77765,poly1,5,8.15,9.23
+Vol 3 page 305 [2],77766,poly1,5,15.23,17.11
+Vol 3 page 305 [3],77767,poly1,4,2.78,2.94
+Vol 3 page 306 [1],77807,poly1,5,2.15,3.24
+Vol 3 page 306 [2],77769,poly1,5,8.38,19.92
+Vol 3 page 306 [3],77770,poly1,5,8.36,10.1
+Vol 3 page 307,29706,poly1,3,,
+Vol 3 page 308,29708,poly1,4,15.27,2107.0
+Vol 3 page 309,29723,poly1,7,11.13,26.74
+Vol 3 page 310,29714,poly1,6,9.68,20.88
+Vol 3 page 311,29715,poly1,8,9.86,25.56
+Vol 3 page 312,29716,poly1,6,10.44,17.31
+Vol 3 page 313,29717,poly1,6,11.47,23.32
+Vol 3 page 314 [1],29721,poly1,3,,
+Vol 3 page 314 [2],29792,poly1,6,6.83,12.06
+Vol 3 page 314 [3],33486,poly1,5,11.85,18.73
+Vol 3 page 315,29722,poly1,8,9.08,17.16
+Vol 3 page 316,29794,poly1,5,11.06,13.8
+Vol 3 page 317,29795,poly1,5,22.31,26.96
+Vol 3 page 318,29796,poly1,6,17.88,33.62
+Vol 3 page 319,29801,poly1,5,15.01,16.43
+Vol 3 page 320,29803,poly1,5,13.81,18.67
+Vol 3 page 321,29805,poly1,4,26.53,42.39
+Vol 3 page 322,29809,poly1,4,25.11,89.34
+Vol 3 page 323,29811,poly1,6,8.8,30.9
+Vol 3 page 324,29812,poly1,5,7.88,10.07
+Vol 3 page 325,29814,poly1,4,18.56,19.9
+Vol 3 page 326,29826,poly1,6,20.6,47.82
+Vol 3 page 327,29836,poly1,5,13.66,20.79
+Vol 3 page 328,29839,poly1,3,,
+Vol 3 page 329 [1],77771,poly1,5,11.0,12.0
+Vol 3 page 329 [2],77772,poly1,4,8.5,10.17
+Vol 3 page 330 [1],77773,poly1,4,31.09,48.94
+Vol 3 page 330 [2],77774,poly1,4,10.83,10.87
+Vol 3 page 330 [3],77775,poly1,4,13.82,18.08
+Vol 3 page 331,29911,poly1,5,20.85,39.13
+Vol 3 page 332 [1],29914,poly1,6,17.85,29.17
+Vol 3 page 332 [2],29915,poly1,3,,
+Vol 3 page 333,29916,poly1,4,22.72,2373.55
+Vol 3 page 334,29917,poly1,6,11.07,18.62
+Vol 3 page 335,30367,poly1,4,10.44,1380.87
+Vol 3 page 336,30171,poly1,4,7.24,814.67
+Vol 3 page 337,30177,poly1,5,40.69,43.72
+Vol 3 page 338,30181,poly1,4,35.0,136.16
+Vol 3 page 339,30187,poly1,5,4.45,10.67
+Vol 3 page 340,30190,poly1,3,,
+Vol 3 page 341,30195,poly1,6,14.62,28.48
+Vol 3 page 342 [1],30200,poly1,4,15.21,23.73
+Vol 3 page 342 [2],32565,poly1,4,4.34,6.82
+Vol 3 page 343,30206,poly1,6,24.7,34.62
+Vol 3 page 384,30207,poly1,6,21.43,51.55
+Vol 3 page 385,30228,poly1,4,27.02,300.19
+Vol 3 page 386 [2],30357,poly1,4,117.92,8331.99
+Vol 3 page 387 [1],77808,poly1,4,15.38,34.09
+Vol 3 page 387 [2],77809,poly1,5,15.13,33.39
+Vol 3 page 387 [3],77811,poly1,5,37.44,135.2
+Vol 3 page 387 [4],77810,poly1,4,6.49,11.43
+Vol 3 page 388 [1],30373,poly1,3,,
+Vol 3 page 388 [2],30375,poly1,7,21.42,37.07
+Vol 3 page 388 [3],30374,poly1,3,,
+Vol 3 page 389 [1],30379,poly1,7,6.68,14.35
+Vol 3 page 389 [2],30509,poly1,7,9.08,17.23
+Vol 3 page 390 [1],29909,poly1,5,11.59,34.36
+Vol 3 page 390 [2],29908,poly1,3,,
+Vol 3 page 391,30508,poly1,4,118.17,198.43
+Vol 3 page 392,30511,poly1,3,,
+Vol 3 page 393,30513,poly1,5,20.2,56.97
+Vol 3 page 394,30516,poly1,4,19.65,21.27
+Vol 3 page 395 [1],30521,poly1,5,14.33,46.62
+Vol 3 page 395 [2],30525,poly1,3,,
+Vol 3 page 396,30528,poly1,6,35.07,44.36
+Vol 3 page 397,30530,poly1,7,48.22,222.04
+Vol 3 page 398,30533,poly1,5,20.91,74.16
+Vol 3 page 399,30538,poly1,3,,
+Vol 4 page 401 [1],36305,poly1,3,,
+Vol 4 page 401 [2],36306,poly1,4,38.07,53.53
+Vol 4 page 402 [2],36316,poly1,4,3.69,4.66
+Vol 4 page 403,20207,poly1,5,10.67,15.2
+Vol 4 page 404,29676,poly1,5,31.94,39.78
+Vol 4 page 405,34409,poly1,5,26.95,32.46
+Vol 4 page 406,29675,poly1,5,39.69,50.38
+Vol 4 page 407 [1],36322,poly1,4,3.54,4.09
+Vol 4 page 407 [2],36321,poly1,4,3.18,4.87
+Vol 4 page 408,29673,poly1,7,33.83,63.66
+Vol 4 page 409,36810,poly1,4,24.63,44.4
+Vol 4 page 410,29674,poly1,5,47.96,69.81
+Vol 4 page 411,34416,poly1,6,24.77,36.33
+Vol 4 page 412,36811,poly1,4,17.86,22.12
+Vol 4 page 413,30642,poly1,4,27.47,46.39
+Vol 4 page 414,36812,poly1,4,22.58,23.74
+Vol 4 page 415,36813,poly1,4,19.78,20.12
+Vol 4 page 416,31444,poly1,4,104.22,104.68
+Vol 4 page 417,31448,poly1,6,20.8,28.19
+Vol 4 page 418,31447,poly1,5,49.81,94.09
+Vol 4 page 419 [1],77512,poly1,5,9.74,18.83
+Vol 4 page 419 [2],77513,poly1,5,11.24,13.03
+Vol 4 page 420 [1],77515,poly1,4,11.37,14.47
+Vol 4 page 420 [2],77514,poly1,4,11.34,11.37
+Vol 4 page 421 [1],36825,poly1,3,,
+Vol 4 page 421 [2],36824,poly1,4,15.93,20.93
+Vol 4 page 422,36858,poly1,5,12.33,15.38
+Vol 4 page 423 [1],31752,poly1,5,57.97,111.05
+Vol 4 page 423 [2],77023,poly1,3,,
+Vol 4 page 424,31753,poly1,6,17.16,26.63
+Vol 4 page 425,37154,poly1,6,14.89,23.18
+Vol 4 page 426,37153,poly1,6,9.95,28.28
+Vol 4 page 427 [1],36861,poly1,3,,
+Vol 4 page 427 [2],36862,tps,4,,
+Vol 4 page 428 [1],34430,poly1,5,40.86,94.56
+Vol 4 page 429 [1],37155,poly1,4,57.94,58.8
+Vol 4 page 429 [2],34426,poly1,7,19.37,35.19
+Vol 4 page 430 [1],36868,poly1,3,,
+Vol 4 page 430 [2],36866,poly1,4,19.58,26.18
+Vol 4 page 431,31810,poly1,6,12.98,25.29
+Vol 4 page 432,30641,poly1,5,43.48,65.23
+Vol 4 page 433,36870,poly1,4,6.88,24.37
+Vol 4 page 434,30640,poly1,5,24.2,39.3
+Vol 4 page 435,34421,poly1,5,10.92,16.72
+Vol 4 page 436,30639,poly1,4,23.2,26.13
+Vol 4 page 437,30313,poly1,7,42.3,62.67
+Vol 4 page 438,30309,poly1,5,27.03,108.5
+Vol 4 page 439,30159,poly1,6,34.8,46.95
+Vol 4 page 440,30148,poly1,9,44.47,78.88
+Vol 4 page 441,30451,poly1,6,19.22,36.33
+Vol 4 page 442,30637,poly1,3,,
+Vol 4 page 443,31802,poly1,5,15.37,65.18
+Vol 4 page 444,31807,poly1,12,13.92,24.67
+Vol 4 page 445 [1],57965,poly1,6,15.69,37.25
+Vol 4 page 445 [2],48764,poly1,4,70.84,254.5
+Vol 4 page 445 [3],57966,poly1,6,12.95,19.52
+Vol 4 page 446 [1],77024,poly1,5,2.22,9.45
+Vol 4 page 446 [2],36880,poly1,4,11.69,13.52
+Vol 4 page 446 [3],36881,poly1,4,11.24,11.39
+Vol 4 page 446 [4],36885,poly1,4,1.82,2.12
+Vol 4 page 447,30461,poly1,5,19.99,41.77
+Vol 4 page 448,36887,poly1,4,11.61,27.09
+Vol 4 page 449 [1],30317,poly1,5,35.92,120.02
+Vol 4 page 450,30454,poly1,4,38.08,199.09
+Vol 4 page 451,30638,poly1,5,53.34,136.64
+Vol 4 page 452 [1],36893,poly1,4,12.33,7219.62
+Vol 4 page 452 [2],36895,poly1,3,,
+Vol 4 page 452 [3],36896,poly1,4,7.39,994.06
+Vol 4 page 453 [1],37151,poly1,4,49.29,59.43
+Vol 4 page 453 [2],37152,poly1,3,,
+Vol 4 page 453 [3],77025,poly1,4,24.85,40.16
