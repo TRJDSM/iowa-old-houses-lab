@@ -286,6 +286,139 @@
       ],
       "report": "data/controls/sheet47-original.json",
       "approvalRecord": "docs/sheet47-review.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0043:",
+      "anchors": [
+        [
+          41.6003587,
+          -93.6546008
+        ],
+        [
+          41.6004169,
+          -93.6506848
+        ],
+        [
+          41.5972394,
+          -93.6545859
+        ]
+      ],
+      "report": "data/controls/university-screen-01.json",
+      "approvalRecord": "docs/review-20261220-seven-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0214:",
+      "anchors": [
+        [
+          41.5940861,
+          -93.5694438
+        ],
+        [
+          41.594135,
+          -93.5654301
+        ],
+        [
+          41.5906296,
+          -93.5694166
+        ]
+      ],
+      "report": "docs/runs/20261221T021337Z-sheets-214-215-8d/README.md",
+      "approvalRecord": "docs/review-20261220-seven-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0215:",
+      "anchors": [
+        [
+          41.5941241,
+          -93.5655903
+        ],
+        [
+          41.5941981,
+          -93.5615167
+        ],
+        [
+          41.5906647,
+          -93.5655742
+        ]
+      ],
+      "report": "docs/runs/20261221T021337Z-sheets-214-215-8d/README.md",
+      "approvalRecord": "docs/review-20261220-seven-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0076:",
+      "anchors": [
+        [
+          41.609154,
+          -93.6272424
+        ],
+        [
+          41.60916,
+          -93.6232384
+        ],
+        [
+          41.6056147,
+          -93.6271983
+        ]
+      ],
+      "report": "data/controls/north-screen-01.json",
+      "approvalRecord": "docs/review-20261220-seven-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0216:",
+      "anchors": [
+        [
+          41.5941869,
+          -93.5620141
+        ],
+        [
+          41.5942426,
+          -93.5580427
+        ],
+        [
+          41.5906466,
+          -93.5620048
+        ]
+      ],
+      "report": "docs/runs/20261221T030117Z-sheets-216-217-8e/README.md",
+      "approvalRecord": "docs/review-20261220-seven-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0079:",
+      "anchors": [
+        [
+          41.6119372,
+          -93.6379563
+        ],
+        [
+          41.6119354,
+          -93.6339352
+        ],
+        [
+          41.6084165,
+          -93.6379462
+        ]
+      ],
+      "report": "data/controls/north-screen-01.json",
+      "approvalRecord": "docs/review-20261220-seven-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0158:",
+      "anchors": [
+        [
+          41.5949994,
+          -93.5963305
+        ],
+        [
+          41.5957955,
+          -93.5924687
+        ],
+        [
+          41.5915545,
+          -93.5950621
+        ]
+      ],
+      "report": "data/controls/east-screen-01.json",
+      "approvalRecord": "docs/review-20261220-seven-originals.md"
     }
   ],
   "sheet65": {
