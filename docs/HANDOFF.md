@@ -4,12 +4,16 @@ Updated 2026-12-20. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 22 approved (including 47 and linked 65a/65c), 33 retained original, 103 deferred, 5 rejected, 97 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 34 approved (including 47 and linked 65a/65c), 21 retained original, 103 deferred, 5 rejected, 97 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
-- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): synchronized publication commit `d6fb9d7f24c6e7872ffa5015fd90f758f55654e2` verified on remote main; [Pages deployment](https://github.com/TRJDSM/iowa-old-houses-lab/actions/runs/50714691518) in progress at closeout. Select 1901 Revised Only.
-- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, verified batch 2 commit `d617bb86d99a4095811216de4672e0e5b99caef8`. Select 1901 Revised. Publish identical review membership on both sites.
+- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): approval publication commit `79ef6522772245e80a7d8659053b30c6713be0df`; deployment verification follows push. Select 1901 Revised Only.
+- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, approval publication commit `6f79f79a8a7fad851618da4a2f35f657aa8260c8`. Select 1901 Revised. Publish identical review membership on both sites.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Owner approval — batch 2 · December 20, 2026
+
+Tyler approved all twelve pending sheets: **9, 33, 34, 37, 66, 69, 74, 75, 81, 82, 157, 185** (“they look greeat”). [Approval record](review-20261220-twelve-originals.md). All 34 displayed placements are now human-approved, with zero pending, on both sites. No coordinates or masks were changed; all 22 previous locks and original Full Map entries are preserved. The research tracker records 34 approved, 21 retained original, 103 deferred, 5 rejected, 97 unexamined. Prior review queue is cleared. Current lab and main publication commits are listed above; prior publication notes below are historical. Starting verified research `9371cc5e68361a4641b25d152e71321c4934863a`. Exact cross-site membership/geometry, lock and status checks and inline JavaScript syntax passed; no local Mac execution, full Node/Python regression replay, or fresh browser geographic verification was performed. Existing evidence limitations remain, especially the 66/67 join. Next proposed task, on Tyler's authorization: select useful placements from the 21 remaining screened originals for preliminary review on both sites; no new infrastructure work. Preserve the approved placements.
 
 ## Start on the Mac (or read-only review elsewhere)
 
