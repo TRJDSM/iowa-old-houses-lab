@@ -30,3 +30,30 @@ Most entries have only saved qualitative frontage checks. Phase 8A provides addi
 **Withheld:** Sheet 178, an apparent one-lot offset in its north portion near Shaw; investigate before review. See [East screen 02](../data/controls/east-screen-02.json). Existing status remains retained_original pending new evidence. 
 
 Additional evidence: [Phase 8A](runs/20261220T065623Z-sheets-175-176-8a/README.md), [Phase 8B](runs/20261220T120248Z-sheets-156-165-166-8b/README.md) (research branch only). Starting research `9da6b540c642634f1d684a2a6103aeec35e48d96`, lab main `79ef6522772245e80a7d8659053b30c6713be0df`, main project `6f79f79a8a7fad851618da4a2f35f657aa8260c8`. Exact source data, keys, original anchors, approval locks and viewer syntax verified. No fresh render, full Python/Node regression run or Mac execution. The new entries are pending human review, not certified.
+
+## Per-placement confidence
+
+Qualitative confidence in placement suitability, not probability of exact parcel accuracy. Moderate = useful but mainly visual evidence; moderate-high = stronger measured support with limitations; moderate-low = important unresolved area or join; low = material conflicting screening signal. No high ratings because full property-level and renderer verification is absent. 160a warrants special scrutiny; its directional peak is triage only, not confirmed displacement. All 20 remain pending for owner review.
+
+| Placement | Confidence | Reason |
+|---|---|---|
+| 15 | Moderate | Two agreeing street edges; altered park edge. |
+| 16 | Moderate | High/Linden agree; Grand diagonal unverified. |
+| 18 | Moderate | Three agreeing street corridors; Mulberry gaps unresolved. |
+| 54a | Moderate | Three agreeing edges; 54b seam unverified. |
+| 57b | Moderate | Clark/Forest agree; northern bend uncertain. |
+| 57c | Moderate | Both strip sides agree; 57b seam unverified. |
+| 64s | Moderate | Rotated strip matches grid; 64n join unverified. |
+| 68 | Moderate-low | Northern grid agrees; redeveloped south unresolved. |
+| 84a | Moderate | Franklin/Jefferson agree; 84b join unverified. |
+| 153 | Moderate | Three agreeing frontages; oblique eastern edge uncertain. |
+| 156 | Moderate-high | Phase 8B measured aerial center discrepancies 0.78–2.73 m and two Walnut ties 0.90/1.81 m; lot edges unverified. |
+| 160a | Low | Visual alignment but one directional-screen peak at 17.6 m; possibly spurious, not a measured offset. Check split and western joins. |
+| 167 | Moderate-low | Visual grid agreement; Phase 8B measured 4.41 m relative Court mismatch with deferred 166. |
+| 168 | Moderate | Walnut and two grids agree; 167 junction unverified. |
+| 173 | Moderate | Both block sides agree; 172 unresolved. |
+| 174 | Moderate | Multiple block edges agree; 172/Raccoon join unresolved. |
+| 175 | Moderate | Phase 8A supports central grid and outward joins; east seam with 176 unresolved. |
+| 177a | Moderate | Three rows agree; separate fragments unverified. |
+| 186 | Moderate | Walker through Des Moines frontages agree; 187 join unverified. |
+| 188 | Moderate | Maple/Lyon agree; diagonal east edge and 187 unverified. |
