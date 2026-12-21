@@ -4256,7 +4256,7 @@
       "key": "g02629190102:02629_02_1901-0216:",
       "sheet": 216,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5941869,
@@ -4285,8 +4285,8 @@
           -93.5620048
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261221T030117Z-sheets-216-217-8e/README.md",
+      "note": "Phase 8E measured original. A 0.73 m trial shift did not improve the held E 29th/Dean corner RMSE and worsened the two Walnut joins with fixed 215."
     },
     {
       "key": "g02629190101:02629_01_1901-0077:",
@@ -7028,7 +7028,7 @@
       "key": "g02629190102:02629_02_1901-0217:",
       "sheet": 217,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5986344,
@@ -7057,8 +7057,8 @@
           -93.5591028
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261221T030117Z-sheets-216-217-8e/README.md",
+      "note": "Phase 8E measured relative seam conflicts at E 30th and the east Fairgrounds overlap. Distributed absolute controls and static coverage resolution are still needed."
     },
     {
       "key": "g02629190101:02629_01_1901-0024:",

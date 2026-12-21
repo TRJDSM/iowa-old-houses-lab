@@ -1,0 +1,11 @@
+{
+  "targets": ["g02629190102:02629_02_1901-0216:", "g02629190102:02629_02_1901-0217:"],
+  "fixed_relative_only": ["g02629190102:02629_02_1901-0215:", "g02629190102:02629_02_1901-0218:"],
+  "fit_216": ["E 29th south Walnut opening", "E 29th south Logan opening"],
+  "validation_216": ["E 29th north Dean opening", "west of E 30th north Walnut frontage", "west of E 30th north Logan frontage", "west of E 30th north Dean frontage"],
+  "test_216": "One equal-opening median translation in EPSG:26915, encoded via the same viewer three-point interpolation. Compare current and translated only. No trial selected from seam residuals.",
+  "test_217": "No absolute fit. Keep E 30th relative returns and 218 Logan and Cattle Exhibit checks exploratory. The Fairgrounds interior changed substantially, no distributed independent control has been demonstrated, and a one-edge fit would trade a seam mismatch for an unconstrained interior position.",
+  "same_side_rules": "Pair the same physical quadrant across 216 and 217 where both scans draw it. At 215 and 218 use the named north or south street frontage and compare only perpendicular distances where transverse endpoints lack verified identities. The Cattle Exhibit ring is one relative object diagnosed by radial offsets only.",
+  "exclusions": "Exclude compass-overprinted Walnut northeast at E 29th, ambiguous E 30th corner cut or strip vertices, present Fairgrounds boundary as a proxy for its 1901 fence, and modern racecourse or later Grandstand as controls. The shape of the Cattle Exhibit ring permits a relative comparison on original ink only.",
+  "independence": "Fit and evaluation spans include separate street openings and the opposite perimeter. Most cadastral points are rings of a single municipal parcel record or continuation of a related survey fabric. Old aerial use is independent visual corroboration of corridor layout, with unresolved registration and no parcel-corner measurements. The 1957 masks identify search areas only."
+}
