@@ -8,7 +8,7 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): lab main at `ccd3e0a33d49274fb8d3922c38a1bdbd12c616a2` when this handoff was written. The published lab remains at its previous 15-placement snapshot; the main map is the owner review destination.
-- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, owner approval status update verified on remote main at `17953cbf17c8928a9292420f9532b3e2047df6cb`; [Pages deployment](https://github.com/TRJDSM/iowa-old-houses/actions/runs/50713693741) was queued at closeout. Do not edit it under lab-only authorization.
+- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, verified preliminary review batch 2 at `d617bb86d99a4095811216de4672e0e5b99caef8`. Do not edit it under lab-only authorization.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
 ## Start on the Mac (or read-only review elsewhere)
@@ -34,6 +34,10 @@ The Mac research worktree reconciled starting remote checkpoint `a9cd1981c0c34fb
 
 - [1891](../data/1891/WORKFLOW.md) and [1957](../data/1957/WORKFLOW.md): 517 regions, 2,555 imported controls; ordinary static coverage 109 both editions, 109 1957 only, 42 neither. These are search leads, not independent certified controls. All 102 deferred placements have a 1957 lead. Missing scores, spatial support, changes over time, shared reference lineage and source mosaic differences matter. Mosaics are optional Library recoveries, not required for metadata queries.
 - [1901 key maps](../data/key1901/README.md) now merged from lab main. Approximate original index registration, 45 modern intersections and 71 checked labels; volume median withheld intersections 24/29 m and median label-to-current-sheet-center 33/48 m. Use for candidate locations and adjacency, not property boundaries or placement approval. Index overlay already published; do not rerun its downloading builder unnecessarily. No index CLI extension required at this stage.
+
+## Preliminary review batch 2 · December 20, 2026
+
+Tyler authorized publishing the next twelve measured retained-original placements on the main project's 1901 Revised overlay: **9, 33, 34, 37, 66, 69, 74, 75, 81, 82, 157, 185**. Main commit `d617bb86d99a4095811216de4672e0e5b99caef8` was pushed and exact index.html readback verified. 22 approved and 12 pending preliminary human review, 34 displayed placements. All 22 approved placement records and the entire original 260-entry Full Map array remain unchanged. Each new entry uses its original locked-in-baseline coordinates; the saved exploratory held-check RMSE ranges from 0.72 to 1.79 m, not a property-wide guarantee. Previous evidence and limitations remain in the tracker report links; no additional fitting or renderer coverage validation was performed. In particular Sheet 66 has an unresolved relative join with 67; reference lineage and unmeasured edges remain limitations. Inline JS syntax and coordinate/membership equality checks passed. Main Pages deployment in_progress at checkpoint; live render not checked this turn. Lab research tracker remains 22 approved, 33 retained original (12 now in main preliminary review queue), 103 deferred, 5 rejected, 97 unexamined. Lab published viewer unchanged. Await Tyler's explicit decisions before adding any locks. No Mac test rerun or new research. The next proposed task is to record owner decisions and consider the remaining 21 screened-original entries only where evidence makes preliminary review useful.
 
 ## Owner approval · December 20, 2026
 
