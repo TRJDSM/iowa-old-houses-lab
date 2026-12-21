@@ -12,6 +12,10 @@ For a short historical briefing, run `python scripts/first-run-summary.py` in th
 
 Before claiming property accuracy or complete coverage, consult [the verification assessment](docs/RELIABILITY.md) for shared reference bias, boundary support and known clipping losses.
 
+## Owner review publication
+
+Tyler requires the same pending review and approved membership in **1901 Revised on BOTH** the published laboratory (`TRJDSM/iowa-old-houses-lab` main) and the main project (`TRJDSM/iowa-old-houses` main). The user has authorized this narrowly for review layer publication, not changes to original Full Map geometry, pins or unrelated production features; obey the current grant. Do not announce a review batch as published until both remote commits are verified (report any deployment lag separately). Keep provisional unchanged originals in the tracked `unchangedReview` queue until Tyler explicitly approves or rejects them. Update the research branch and handoff in the same checkpoint. Do not self-approve.
+
 ## Cross-agent handoff
 
 Read [the living handoff](docs/HANDOFF.md) at the start of each authorized session, after checking the actual branch head. Keep it current in every substantive authorized research checkpoint, following its closeout requirements; link detailed reports rather than repeating them. Record observed tests, local-only work, publication state, unresolved evidence and the next proposed task. The handoff is not authorization. Use one writing agent at a time, and preserve all existing approval and run-policy safeguards.
