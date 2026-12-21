@@ -4,7 +4,7 @@ Updated 2026-12-20. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 15 approved (including 47 and linked 65a/65c), 39 retained original, 102 deferred, 5 rejected, 99 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 15 approved (including 47 and linked 65a/65c), 40 retained original, 103 deferred, 5 rejected, 97 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): lab main at `ccd3e0a33d49274fb8d3922c38a1bdbd12c616a2` when this handoff was written. Select Revised 1901 for review.
@@ -35,7 +35,15 @@ The Mac research worktree reconciled starting remote checkpoint `a9cd1981c0c34fb
 - [1891](../data/1891/WORKFLOW.md) and [1957](../data/1957/WORKFLOW.md): 517 regions, 2,555 imported controls; ordinary static coverage 109 both editions, 109 1957 only, 42 neither. These are search leads, not independent certified controls. All 102 deferred placements have a 1957 lead. Missing scores, spatial support, changes over time, shared reference lineage and source mosaic differences matter. Mosaics are optional Library recoveries, not required for metadata queries.
 - [1901 key maps](../data/key1901/README.md) now merged from lab main. Approximate original index registration, 45 modern intersections and 71 checked labels; volume median withheld intersections 24/29 m and median label-to-current-sheet-center 33/48 m. Use for candidate locations and adjacency, not property boundaries or placement approval. Index overlay already published; do not rerun its downloading builder unnecessarily. No index CLI extension required at this stage.
 
-## Latest decision · Phase 8D
+## Latest decision · Phase 8E
+
+Phase 8E started from verified research remote `27b9d40de39ff646d3cdae73bd980b31ffcfc0e0` and identical local tree at `921a92a0fa41112aa94b0f36524481f518dd647b`. Sheet 216 is a measured retained original. Its 0.73 m translation worsened the held E 29th/Dean RMSE from 0.43 to 0.46 m and traded Walnut for Logan against fixed 215. Sheet 217 is deferred at baseline. Same-side E 30th returns differ by 5–11 m and the east Fairgrounds overlap also disagrees with fixed 218. Five west-side returns on 217 fall outside its static mask. Its interior lacks distributed independent absolute controls. No anchors, masks or approvals changed. [Phase 8E report and evidence](runs/20261221T030117Z-sheets-216-217-8e/README.md)
+
+All 116 Python tests, viewer and renderer checks, 77 historical hashes, dependency check and offline audit passed. Two offline replays were byte-identical. Phase 8D's cached 216 derivative and west seam evidence were reused. The eastern 1930s JPEG and parcel slice are in the lab cache. The modern window timed out, and the remaining source excerpts and acquisition reports are local under `/tmp/oih-20261221T030117Z-sheets-216-217-8e`. No new browser run. Fairgrounds-side property correspondence and the coverage of small structures remain unresolved.
+
+For the next authorized cluster, consider unexamined 219a and 220. Their ordinary footprints both have overlapping 1891 and 1957 leads. Screen for stable blocks away from changed rail and facility boundaries before committing to a fit. Preserve 217/218 as a relative witness pair until independently located historical Fairgrounds controls become available.
+
+## Phase 8D decision
 
 Phase 8D started from verified research remote `7802840a14b2a9b636160fb3755a649285a62c0f` and identical local tree at `53a7509fff1a6477588dedd1db0c92976911afe6`. Sheets 214 and 215 are now measured retained originals. The translations changed held parcel RMSE from 2.89 to 2.74 m on 214 and from 2.52 to 2.66 m on 215. The 214 trial worsens Dean by up to 1.34 m, and the 215 trial worsens outward Logan and Dean frontage matches against fixed 216. The tracker records both dispositions. Viewer geometry, baseline, all protected placements and approvals remain fixed. [Phase 8D report and evidence](runs/20261221T021337Z-sheets-214-215-8d/README.md)
 
