@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "60fd2a57d3993877c030718e003abd06d370fc69",
-  "approvedCount": 22,
+  "reviewBlob": "dc794e7160450be3a76819a7fb15226652dd00db",
+  "approvedCount": 34,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -1844,7 +1844,7 @@
       "key": "g02629190101:02629_01_1901-0034:",
       "sheet": 34,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5980322,
@@ -1874,7 +1874,7 @@
         ]
       ],
       "report": "data/controls/university-screen-01.json",
-      "note": "Fitting Atkins makes the western School corner at 25th worse and gives little overall gain. Verify changes near the Cottage Grove diagonal and 23rd before moving."
+      "note": "Fitting Atkins makes the western School corner at 25th worse and gives little overall gain. Verify changes near the Cottage Grove diagonal and 23rd before moving. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0035:",
@@ -2636,7 +2636,7 @@
       "key": "g02629190101:02629_01_1901-0081:",
       "sheet": 81,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6123417,
@@ -2666,7 +2666,7 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Franklin and Jefferson fit worsens the withheld Washington blocks. Keep original street grid."
+      "note": "Franklin and Jefferson fit worsens the withheld Washington blocks. Keep original street grid. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0203:",
@@ -2744,7 +2744,7 @@
       "key": "g02629190101:02629_01_1901-0066:",
       "sheet": 66,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6027651,
@@ -2774,7 +2774,7 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Mary and Indiana fit worsens University and North. No change. Check the 8th frontage separately as the corner at Indiana is ambiguous."
+      "note": "Mary and Indiana fit worsens University and North. No change. Check the 8th frontage separately as the corner at Indiana is ambiguous. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0071:a",
@@ -2888,7 +2888,7 @@
       "key": "g02629190101:02629_01_1901-0069:",
       "sheet": 69,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6060441,
@@ -2918,7 +2918,7 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Clark fit worsens Forest and Mary. Verify whether the east edge by 10th changed before further work."
+      "note": "Clark fit worsens Forest and Mary. Verify whether the east edge by 10th changed before further work. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0168:",
@@ -2960,7 +2960,7 @@
       "key": "g02629190101:02629_01_1901-0033:",
       "sheet": 33,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5985606,
@@ -2990,7 +2990,7 @@
         ]
       ],
       "report": "data/controls/university-screen-01.json",
-      "note": "Kingman fit worsens School. The east frontage of 28th is less consistent than 26th and 27th. Check historic widths along 28th before revisiting."
+      "note": "Kingman fit worsens School. The east frontage of 28th is less consistent than 26th and 27th. Check historic widths along 28th before revisiting. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0209:",
@@ -3212,7 +3212,7 @@
       "key": "g02629190101:02629_01_1901-0074:",
       "sheet": 74,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.60918,
@@ -3242,13 +3242,13 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Original Clark checks beat both models fitted to Washington and College. Preserve 13th seam until 73 is resolved."
+      "note": "Original Clark checks beat both models fitted to Washington and College. Preserve 13th seam until 73 is resolved. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0075:",
       "sheet": 75,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6091599,
@@ -3278,7 +3278,7 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Both fits worsen held-out Clark checks. Recheck the west end at 10th before any future adjustment."
+      "note": "Both fits worsen held-out Clark checks. Recheck the west end at 10th before any future adjustment. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0178:",
@@ -3608,7 +3608,7 @@
       "key": "g02629190101:02629_01_1901-0082:",
       "sheet": 82,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6123569,
@@ -3638,7 +3638,7 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Small translation gain near 7th is below precision. Rotation regresses southern frontage. Verify the former 6th right-of-way before moving."
+      "note": "Small translation gain near 7th is below precision. Rotation regresses southern frontage. Verify the former 6th right-of-way before moving. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0083:",
@@ -5156,7 +5156,7 @@
       "key": "g02629190101:02629_01_1901-0009:",
       "sheet": 9,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5866511,
@@ -5186,7 +5186,7 @@
         ]
       ],
       "report": "data/controls/south-screen-01.json",
-      "note": "Walnut and Court agree well. The gain on south Court and Vine is below corner-picking precision. Verify changed railway boundaries separately."
+      "note": "Walnut and Court agree well. The gain on south Court and Vine is below corner-picking precision. Verify changed railway boundaries separately. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0067:",
@@ -6128,7 +6128,7 @@
       "key": "g02629190102:02629_02_1901-0157:",
       "sheet": 157,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.594493,
@@ -6158,7 +6158,7 @@
         ]
       ],
       "report": "data/controls/east-screen-01.json",
-      "note": "Des Moines and Grand fit worsens Capitol and Walnut checks. Keep the Franklin Square block and verify its former edges before moving."
+      "note": "Des Moines and Grand fit worsens Capitol and Walnut checks. Keep the Franklin Square block and verify its former edges before moving. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0088:",
@@ -6632,7 +6632,7 @@
       "key": "g02629190102:02629_02_1901-0185:",
       "sheet": 185,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5975977,
@@ -6662,7 +6662,7 @@
         ]
       ],
       "report": "data/controls/east-screen-02.json",
-      "note": "The Walker and Maple translation worsens withheld Lyon and Des Moines checks. Preserve the original and verify the eastern frontage separately."
+      "note": "The Walker and Maple translation worsens withheld Lyon and Des Moines checks. Preserve the original and verify the eastern frontage separately. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0089:",
@@ -8036,7 +8036,7 @@
       "key": "g02629190101:02629_01_1901-0037:",
       "sheet": 37,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5969525,
@@ -8066,7 +8066,7 @@
         ]
       ],
       "report": "data/controls/west-screen-01.json",
-      "note": "Original held-out agreement on End and Crocker is better than either fit to the northern blocks. Preserve the join with 21. Recheck School against pre-freeway mapping before any future change."
+      "note": "Original held-out agreement on End and Crocker is better than either fit to the northern blocks. Preserve the join with 21. Recheck School against pre-freeway mapping before any future change. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0038:",
@@ -9365,18 +9365,5 @@
       "note": null
     }
   ],
-  "unchangedReview": [
-    "g02629190101:02629_01_1901-0009:",
-    "g02629190101:02629_01_1901-0033:",
-    "g02629190101:02629_01_1901-0034:",
-    "g02629190101:02629_01_1901-0037:",
-    "g02629190101:02629_01_1901-0066:",
-    "g02629190101:02629_01_1901-0069:",
-    "g02629190101:02629_01_1901-0074:",
-    "g02629190101:02629_01_1901-0075:",
-    "g02629190101:02629_01_1901-0081:",
-    "g02629190101:02629_01_1901-0082:",
-    "g02629190102:02629_02_1901-0157:",
-    "g02629190102:02629_02_1901-0185:"
-  ]
+  "unchangedReview": []
 }
