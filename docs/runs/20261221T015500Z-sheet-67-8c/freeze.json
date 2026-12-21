@@ -1,0 +1,22 @@
+{
+  "starting_remote": "a9cd1981c0c34fbcf5107da6cd11b7b4e78cedec",
+  "coordinate_frame": "Unrotated 2400 x 2817 Lanczos derivatives of the verified inventory JP2s. New picks are integer pixel centres (add 0.5). Legacy picks follow the archived x/W, y/H convention.",
+  "source_digests": "docs/runs/20261219T0244Z-university/sources.json",
+  "role": "Exploratory relative comparisons. No fit or final validation set. Both intersections had earlier exposure. Opposite ends of each street opening and both sides share geography.",
+  "picking_tolerance_px": 2,
+  "columns": ["feature", "street_group", "side", "66_x", "66_y", "67_x", "67_y"],
+  "eighth_street_corners": [
+    ["Indiana NW", "Indiana", "west", 2234, 695, 39, 687],
+    ["Indiana NE", "Indiana", "east", 2341, 696, 146, 686],
+    ["Indiana SW", "Indiana", "west", 2234, 805, 39, 798],
+    ["Indiana SE", "Indiana", "east", 2340, 807, 146, 797],
+    ["North NW", "North", "west", 2229, 1567, 38, 1564],
+    ["North NE", "North", "east", 2338, 1568, 145, 1564],
+    ["North SW", "North", "west", 2228, 1678, 38, 1674],
+    ["North SE", "North", "east", 2337, 1677, 145, 1674]
+  ],
+  "university_repeated_features": "Use all seven existing pairs67to49 rows from docs/runs/20261219T0244Z-university/joint.json. One shared local drawing corridor. No independent control.",
+  "comparison": "Compare current Sheet 67 (equal to baseline) to the withdrawn axis transform with approved 49 and retained 66 fixed. Compare the two opposite-side spacings with their same-side counterparts. Compare current ordinary and Revised Sheet 65 footprints and check the 1957 masks at current witnesses.",
+  "alternatives": "Compare the rival interpretation of the opposite-side spacing as a seam offset to same-side ties; use the marked 50-foot right-of-way and duplicate intersections to discriminate. Keep the 1957 masks and dated 1950 aerial as identification leads. Neither contributes fit or final controls.",
+  "decision_rule": "No correction without fresh, distributed, historically identified controls with independently bounded registration, an untouched holdout, resolved outward joins, and demonstrated small-feature visibility with protected sheets fixed."
+}
