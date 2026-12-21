@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "ef51d5703f700cfbb735e09f01b4b827862d0962",
-  "approvedCount": 15,
+  "reviewBlob": "60fd2a57d3993877c030718e003abd06d370fc69",
+  "approvedCount": 22,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -1808,7 +1808,7 @@
       "key": "g02629190101:02629_01_1901-0043:",
       "sheet": 43,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6003587,
@@ -1838,7 +1838,7 @@
         ]
       ],
       "report": "data/controls/university-screen-01.json",
-      "note": "University fit already within one metre per corner. Apparent improvement along Cottage Grove is smaller than diagonal picking uncertainty. Preserve seams with 33 and 34."
+      "note": "University fit already within one metre per corner. Apparent improvement along Cottage Grove is smaller than diagonal picking uncertainty. Preserve seams with 33 and 34. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
     },
     {
       "key": "g02629190101:02629_01_1901-0034:",
@@ -2600,7 +2600,7 @@
       "key": "g02629190102:02629_02_1901-0214:",
       "sheet": 214,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5940861,
@@ -2629,8 +2629,8 @@
           -93.5694166
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261221T021337Z-sheets-214-215-8d/README.md",
+      "note": "Phase 8D measured original. Translation improved held parcel RMSE only 0.15 m and worsened north Dean corners by 1.34 m. Retained at baseline. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
     },
     {
       "key": "g02629190101:02629_01_1901-0081:",
@@ -2708,7 +2708,7 @@
       "key": "g02629190102:02629_02_1901-0215:",
       "sheet": 215,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5941241,
@@ -2737,8 +2737,8 @@
           -93.5655742
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261221T021337Z-sheets-214-215-8d/README.md",
+      "note": "Phase 8D measured original. Translation worsened held parcel RMSE and outward frontage checks at Logan and Dean. Retained at baseline. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
     },
     {
       "key": "g02629190101:02629_01_1901-0066:",
@@ -3032,7 +3032,7 @@
       "key": "g02629190101:02629_01_1901-0076:",
       "sheet": 76,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.609154,
@@ -3062,7 +3062,7 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Translation gain at Clark is below picking precision. Rotation worsens Clark. Preserve through the bend near 5th."
+      "note": "Translation gain at Clark is below picking precision. Rotation worsens Clark. Preserve through the bend near 5th. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
     },
     {
       "key": "g02629190101:02629_01_1901-0065:a",
@@ -4256,7 +4256,7 @@
       "key": "g02629190102:02629_02_1901-0216:",
       "sheet": 216,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5941869,
@@ -4285,8 +4285,8 @@
           -93.5620048
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261221T030117Z-sheets-216-217-8e/README.md",
+      "note": "Phase 8E measured original. A 0.73 m trial shift did not improve the held E 29th/Dean corner RMSE and worsened the two Walnut joins with fixed 215. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
     },
     {
       "key": "g02629190101:02629_01_1901-0077:",
@@ -4328,7 +4328,7 @@
       "key": "g02629190101:02629_01_1901-0079:",
       "sheet": 79,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6119372,
@@ -4358,7 +4358,7 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Jefferson already aligns closely and the tiny gain farther south is below precision. Verify the Spring Creek edge separately."
+      "note": "Jefferson already aligns closely and the tiny gain farther south is below precision. Verify the Spring Creek edge separately. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
     },
     {
       "key": "g02629190101:02629_01_1901-0085:",
@@ -4688,7 +4688,7 @@
       "key": "g02629190102:02629_02_1901-0158:",
       "sheet": 158,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5949994,
@@ -4718,7 +4718,7 @@
         ]
       ],
       "report": "data/controls/east-screen-01.json",
-      "note": "The original E 15th to E 16th comparison at Capitol and Walnut is close. A 0.07 m gain is below picking precision. Check 159 when available."
+      "note": "The original E 15th to E 16th comparison at Capitol and Walnut is close. A 0.07 m gain is below picking precision. Check 159 when available. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
     },
     {
       "key": "g02629190102:02629_02_1901-0177:a",
@@ -9365,5 +9365,18 @@
       "note": null
     }
   ],
-  "unchangedReview": []
+  "unchangedReview": [
+    "g02629190101:02629_01_1901-0009:",
+    "g02629190101:02629_01_1901-0033:",
+    "g02629190101:02629_01_1901-0034:",
+    "g02629190101:02629_01_1901-0037:",
+    "g02629190101:02629_01_1901-0066:",
+    "g02629190101:02629_01_1901-0069:",
+    "g02629190101:02629_01_1901-0074:",
+    "g02629190101:02629_01_1901-0075:",
+    "g02629190101:02629_01_1901-0081:",
+    "g02629190101:02629_01_1901-0082:",
+    "g02629190102:02629_02_1901-0157:",
+    "g02629190102:02629_02_1901-0185:"
+  ]
 }

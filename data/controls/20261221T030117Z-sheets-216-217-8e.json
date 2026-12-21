@@ -1,0 +1,667 @@
+{
+  "design_sha256": "9b8b4bc0b1e58c8e5f091dd88b337dd4a62c080568e5d9c5732e7f48eec5c101",
+  "phase8d_controls_sha256": "a7a23f60fb846c0cde8264435842cf3930839267c5354c0e053f39aa78897c72",
+  "starting_remote": "27b9d40de39ff646d3cdae73bd980b31ffcfc0e0",
+  "coordinate_convention": "Unrotated full JP2 bicubic thumbnail, working image pixel centres. Point picking allowance \u00b13 working pixels per axis. Overview pick and narrow darkest-line refinement retained for the street corners.",
+  "sources": {
+    "216": {
+      "size": [
+        2200,
+        2590
+      ],
+      "picks": {
+        "29 Walnut NE": {
+          "raw": [
+            564,
+            424
+          ],
+          "refined": [
+            563,
+            422
+          ]
+        },
+        "29 Walnut SW": {
+          "raw": [
+            466,
+            561
+          ],
+          "refined": [
+            465,
+            563
+          ]
+        },
+        "29 Walnut SE": {
+          "raw": [
+            564,
+            559
+          ],
+          "refined": [
+            564,
+            563
+          ]
+        },
+        "29 Logan NW": {
+          "raw": [
+            466,
+            1188
+          ],
+          "refined": [
+            467,
+            1188
+          ]
+        },
+        "29 Logan NE": {
+          "raw": [
+            567,
+            1188
+          ],
+          "refined": [
+            566,
+            1188
+          ]
+        },
+        "29 Logan SW": {
+          "raw": [
+            466,
+            1327
+          ],
+          "refined": [
+            466,
+            1326
+          ]
+        },
+        "29 Logan SE": {
+          "raw": [
+            567,
+            1327
+          ],
+          "refined": [
+            566,
+            1326
+          ]
+        },
+        "29 Dean NW": {
+          "raw": [
+            466,
+            1948
+          ],
+          "refined": [
+            469,
+            1948
+          ]
+        },
+        "29 Dean NE": {
+          "raw": [
+            567,
+            1946
+          ],
+          "refined": [
+            568,
+            1949
+          ]
+        },
+        "30 Walnut NW": {
+          "raw": [
+            1962,
+            422
+          ],
+          "refined": [
+            1963,
+            419
+          ]
+        },
+        "30 Walnut SW": {
+          "raw": [
+            1962,
+            561
+          ],
+          "refined": [
+            1963,
+            560
+          ]
+        },
+        "30 Walnut SE": {
+          "raw": [
+            2094,
+            559
+          ],
+          "refined": [
+            2095,
+            566
+          ]
+        },
+        "30 Logan NW": {
+          "raw": [
+            1967,
+            1188
+          ],
+          "refined": [
+            1967,
+            1182
+          ]
+        },
+        "30 Logan NE": {
+          "raw": [
+            2094,
+            1185
+          ],
+          "refined": [
+            2099,
+            1182
+          ]
+        },
+        "30 Logan SW": {
+          "raw": [
+            1967,
+            1327
+          ],
+          "refined": [
+            1967,
+            1325
+          ]
+        },
+        "30 Logan SE": {
+          "raw": [
+            2096,
+            1327
+          ],
+          "refined": [
+            2100,
+            1325
+          ]
+        },
+        "30 Dean NW": {
+          "raw": [
+            1967,
+            1948
+          ],
+          "refined": [
+            1969,
+            1948
+          ]
+        },
+        "30 Dean NE": {
+          "raw": [
+            2096,
+            1946
+          ],
+          "refined": [
+            2099,
+            1946
+          ]
+        }
+      },
+      "key": "g02629190102:02629_02_1901-0216:",
+      "source_sha256": "2e60e90c59e0df003304ba8879e6ff262787706ff7444c84b913d1e441488598",
+      "inventory_member": "Volume-2/Sheet-216.jp2",
+      "source_dimensions": [
+        6722,
+        7913
+      ],
+      "working_sha256": "f5396454373d50526fbfdb5ba9ebc71cb2ac390180522fc3a222e0ac0844b17c",
+      "cache_hit": true
+    },
+    "217": {
+      "size": [
+        2200,
+        2609
+      ],
+      "picks": {
+        "30 Walnut NW": {
+          "raw": [
+            158,
+            1830
+          ],
+          "refined": [
+            158,
+            1829
+          ]
+        },
+        "30 Walnut SW": {
+          "raw": [
+            158,
+            1902
+          ],
+          "refined": [
+            159,
+            1900
+          ]
+        },
+        "30 Walnut SE": {
+          "raw": [
+            223,
+            1902
+          ],
+          "refined": [
+            224,
+            1900
+          ]
+        },
+        "30 Logan NW": {
+          "raw": [
+            158,
+            2210
+          ],
+          "refined": [
+            160,
+            2209
+          ]
+        },
+        "30 Logan NE": {
+          "raw": [
+            223,
+            2208
+          ],
+          "refined": [
+            226,
+            2209
+          ]
+        },
+        "30 Logan SW": {
+          "raw": [
+            158,
+            2278
+          ],
+          "refined": [
+            162,
+            2276
+          ]
+        },
+        "30 Logan SE": {
+          "raw": [
+            223,
+            2278
+          ],
+          "refined": [
+            226,
+            2277
+          ]
+        },
+        "30 Dean NW": {
+          "raw": [
+            158,
+            2573
+          ],
+          "refined": [
+            162,
+            2573
+          ]
+        },
+        "30 Dean NE": {
+          "raw": [
+            223,
+            2573
+          ],
+          "refined": [
+            227,
+            2573
+          ]
+        }
+      },
+      "key": "g02629190102:02629_02_1901-0217:",
+      "source_sha256": "98218051769d3bdb362be8893b0c1dddc6505b57ed2ac1786101a9602966af22",
+      "inventory_member": "Volume-2/Sheet-217.jp2",
+      "source_dimensions": [
+        6672,
+        7913
+      ],
+      "working_sha256": "34910987199204daa1f5d29dbfa384c654ad5b407e872ccf74bbbd2702122e86",
+      "cache_hit": false
+    },
+    "218": {
+      "size": [
+        2200,
+        2609
+      ],
+      "picks": {},
+      "key": "g02629190102:02629_02_1901-0218:",
+      "source_sha256": "cb131fd759d8632d07b546da9970c670625e0def9fd860eabf4c17b701defd31",
+      "inventory_member": "Volume-2/Sheet-218.jp2",
+      "source_dimensions": [
+        6672,
+        7913
+      ],
+      "working_sha256": "cb6eff49b7a9138200edcb4ad77bf71c19c4f541f6f6a3554417aa6a5dc496ee",
+      "cache_hit": false
+    }
+  },
+  "parcels": {
+    "phase8d": {
+      "id_url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.5696%2C41.5905%2C-93.5614%2C41.5943&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&f=json&returnIdsOnly=true",
+      "id_sha256": "0c26ceec4588d759a609d2b5afcc585a94ce295719b7dbb0a99f092ac245c4f2",
+      "features": 272,
+      "pages": [
+        {
+          "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?objectIds=1675836%2C1675839%2C1677967%2C1677970%2C1677975%2C1677976%2C1677977%2C1677978%2C1677979%2C1677980%2C1677984%2C1678019%2C1678043%2C1678047%2C1678048%2C1678049%2C1678050%2C1678054%2C1678055%2C1678056%2C1678073%2C1678076%2C1678077%2C1678078%2C1678081%2C1678084%2C1678085%2C1678086%2C1678087%2C1678088%2C1678098%2C1678103%2C1678105%2C1678107%2C1678110%2C1678111%2C1678112%2C1678113%2C1678118%2C1678119%2C1678120%2C1678121%2C1678122%2C1678128%2C1678129%2C1678131%2C1678132%2C1678133%2C1678134%2C1678135%2C1678136%2C1678140%2C1678141%2C1678142%2C1678143%2C1678144%2C1678145%2C1678151%2C1678152%2C1678153%2C1678154%2C1678155%2C1678160%2C1678161%2C1678162%2C1678163%2C1678187%2C1678189%2C1678192%2C1678194%2C1678195%2C1678196%2C1678197%2C1678198%2C1678201%2C1678202%2C1678203%2C1678204%2C1678205%2C1678212%2C1678213%2C1678214%2C1678215%2C1678216%2C1678219%2C1678220%2C1678221%2C1678222%2C1678223%2C1678224%2C1678229%2C1678231%2C1678232%2C1678233%2C1678234%2C1678235%2C1678246%2C1678255%2C1678256%2C1678257&outFields=OBJECTID&returnGeometry=true&outSR=4326&f=json",
+          "sha256": "d2d90d19b4133ded2ba36517e5911dd1525aee51c3924dbe38dc3036c5bd5216",
+          "count": 100
+        },
+        {
+          "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?objectIds=1678258%2C1678265%2C1678266%2C1678267%2C1678268%2C1678269%2C1678381%2C1678382%2C1678387%2C1678388%2C1678389%2C1678421%2C1678422%2C1678423%2C1678424%2C1678425%2C1678454%2C1678455%2C1678456%2C1678457%2C1678458%2C1678461%2C1678493%2C1678494%2C1678495%2C1678502%2C1678503%2C1678507%2C1678508%2C1678509%2C1678510%2C1678511%2C1678512%2C1678526%2C1678527%2C1678535%2C1678536%2C1678537%2C1678538%2C1678539%2C1678540%2C1678563%2C1678564%2C1678565%2C1678566%2C1678567%2C1682227%2C1682228%2C1682229%2C1682230%2C1682245%2C1682246%2C1682247%2C1682248%2C1682249%2C1682253%2C1682254%2C1682255%2C1682256%2C1682257%2C1682264%2C1682265%2C1682266%2C1682267%2C1682284%2C1682285%2C1682286%2C1682293%2C1682294%2C1682295%2C1682296%2C1682297%2C1682298%2C1682303%2C1682304%2C1682305%2C1682324%2C1682325%2C1682326%2C1682331%2C1682332%2C1682333%2C1682334%2C1682339%2C1682340%2C1682341%2C1682416%2C1682417%2C1682418%2C1682419%2C1682420%2C1682451%2C1682452%2C1682453%2C1682454%2C1682455%2C1682456%2C1682457%2C1682463%2C1682464&outFields=OBJECTID&returnGeometry=true&outSR=4326&f=json",
+          "sha256": "d3e62baaf305d0eddb9f4fd56a6f037ac2b8b6f123a8c2b66677e7d6caacde9a",
+          "count": 100
+        },
+        {
+          "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?objectIds=1682465%2C1682466%2C1682467%2C1682472%2C1682473%2C1682474%2C1682475%2C1682476%2C1682482%2C1682483%2C1682484%2C1682485%2C1682522%2C1682523%2C1682558%2C1682559%2C1682560%2C1682561%2C1682566%2C1682567%2C1682568%2C1682569%2C1682594%2C1683661%2C1685834%2C1685836%2C1686275%2C1686276%2C1686277%2C1686281%2C1686282%2C1686283%2C1686284%2C1686285%2C1686288%2C1686289%2C1686290%2C1686291%2C1686292%2C1686300%2C1686301%2C1686302%2C1686307%2C1686308%2C1686309%2C1686310%2C1686311%2C1686316%2C1686317%2C1686318%2C1686319%2C1745268%2C1746393%2C1758078%2C1758079%2C1758266%2C1758267%2C1778248%2C1784977%2C1786287%2C1786574%2C1789718%2C1789814%2C1793733%2C1799932%2C1800209%2C1800253%2C1802625%2C1805541%2C1806496%2C1807436%2C1822459&outFields=OBJECTID&returnGeometry=true&outSR=4326&f=json",
+          "sha256": "579e7e0bb2fe276e5f281d02992a4c059d75f1384b44f4c1772656a696340384",
+          "count": 72
+        }
+      ]
+    },
+    "east_extension": {
+      "id_url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.5614%2C41.59045%2C-93.5509%2C41.59855&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&f=json&returnIdsOnly=true",
+      "id_sha256": "25e4d9b27d6d865f79d31a8bf492f8aa988789b568579495005c2a7eea495f76",
+      "features": 299,
+      "pages": [
+        {
+          "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?objectIds=1675838%2C1675839%2C1675840%2C1675841%2C1677968%2C1677969%2C1677971%2C1677972%2C1677981%2C1677982%2C1678018%2C1678038%2C1678039%2C1678040%2C1678042%2C1678051%2C1678074%2C1678075%2C1678079%2C1678080%2C1678088%2C1678089%2C1678090%2C1678091%2C1678097%2C1678099%2C1678100%2C1678102%2C1678104%2C1678105%2C1678106%2C1678114%2C1678123%2C1678124%2C1678130%2C1678136%2C1678137%2C1678146%2C1678147%2C1678156%2C1678157%2C1678164%2C1678183%2C1678184%2C1678185%2C1678186%2C1678188%2C1678190%2C1678191%2C1678199%2C1678200%2C1678206%2C1678207%2C1678208%2C1678225%2C1678230%2C1678236%2C1678245%2C1678249%2C1678251%2C1678252%2C1678259%2C1678260%2C1678261%2C1678270%2C1678271%2C1678272%2C1678383%2C1678384%2C1678417%2C1678425%2C1678459%2C1678460%2C1678496%2C1678497%2C1678504%2C1678505%2C1678506%2C1678513%2C1678525%2C1678528%2C1678531%2C1678532%2C1678541%2C1678568%2C1678569%2C1682230%2C1682231%2C1682232%2C1682250%2C1682258%2C1682259%2C1682268%2C1682269%2C1682279%2C1682287%2C1682288%2C1682289%2C1682298%2C1682326&outFields=OBJECTID&returnGeometry=true&outSR=4326&f=json",
+          "sha256": "a4e5dd7b303b861d308c48bdf835427e0c23e34f50ba12c7e59d11e7b8bb69f5",
+          "count": 100
+        },
+        {
+          "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?objectIds=1682327%2C1682335%2C1682351%2C1682352%2C1682361%2C1682370%2C1682371%2C1682378%2C1682387%2C1682388%2C1682389%2C1682391%2C1682398%2C1682399%2C1682405%2C1682411%2C1682412%2C1682413%2C1682421%2C1682422%2C1682429%2C1682430%2C1682431%2C1682439%2C1682440%2C1682458%2C1682468%2C1682469%2C1682477%2C1682489%2C1682490%2C1682499%2C1682512%2C1682518%2C1682519%2C1682524%2C1682525%2C1682534%2C1682535%2C1682555%2C1682556%2C1682562%2C1682563%2C1682564%2C1682570%2C1682571%2C1682587%2C1682588%2C1682589%2C1682590%2C1682595%2C1682614%2C1682615%2C1682625%2C1682626%2C1682706%2C1682738%2C1682739%2C1682748%2C1682749%2C1682816%2C1682817%2C1682826%2C1682828%2C1682835%2C1682851%2C1682852%2C1682863%2C1682864%2C1683660%2C1683662%2C1683664%2C1685833%2C1685834%2C1685835%2C1685837%2C1685838%2C1686278%2C1686279%2C1686286%2C1686293%2C1686294%2C1686303%2C1686304%2C1686320%2C1686772%2C1686814%2C1686853%2C1686854%2C1686862%2C1686863%2C1686871%2C1686880%2C1686881%2C1686894%2C1686895%2C1686896%2C1686904%2C1686913%2C1686914&outFields=OBJECTID&returnGeometry=true&outSR=4326&f=json",
+          "sha256": "7e90c3e42650d925b2c1bc205d39784e4d3af1335e91f3b00ddec5220c2c9442",
+          "count": 100
+        },
+        {
+          "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?objectIds=1686928%2C1686935%2C1686948%2C1686949%2C1686961%2C1686962%2C1686964%2C1686972%2C1687005%2C1687006%2C1687007%2C1687014%2C1687015%2C1687031%2C1687041%2C1687046%2C1687047%2C1687068%2C1687074%2C1687084%2C1687085%2C1687086%2C1687094%2C1687095%2C1687179%2C1687183%2C1687186%2C1687212%2C1687213%2C1687295%2C1687296%2C1687361%2C1687363%2C1687364%2C1687369%2C1687370%2C1690190%2C1690191%2C1690201%2C1690642%2C1690660%2C1690661%2C1690662%2C1690669%2C1694935%2C1694942%2C1694943%2C1709070%2C1709071%2C1709088%2C1709089%2C1709090%2C1709141%2C1709142%2C1709279%2C1709280%2C1709282%2C1709349%2C1711855%2C1712031%2C1717424%2C1717425%2C1747308%2C1747410%2C1747435%2C1751722%2C1751779%2C1754998%2C1758078%2C1758267%2C1758381%2C1758382%2C1762174%2C1768218%2C1768293%2C1768420%2C1771865%2C1771955%2C1772277%2C1772582%2C1777957%2C1778076%2C1778077%2C1778078%2C1778079%2C1778246%2C1778247%2C1778248%2C1778249%2C1786258%2C1786346%2C1786347%2C1786372%2C1786373%2C1786429%2C1786430%2C1786555%2C1786556%2C1805541&outFields=OBJECTID&returnGeometry=true&outSR=4326&f=json",
+          "sha256": "c8d7f1f6f22c72c01c1165155df845ea27936cc0c3f6cdfe2e90b0868310a9af",
+          "count": 99
+        }
+      ]
+    }
+  },
+  "aerial_1930": {
+    "phase8d": {
+      "metadata_url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10416135%2C5099820%2C-10415185%2C5100415&bboxSR=3857&imageSR=3857&size=2400%2C1503&format=jpg&f=json",
+      "metadata_sha256": "d48d5962e89b5b9021fe368f5d01c6b687ee228a55b9d0b16e7c3fbe569c4d3e",
+      "image_url": "https://ortho.gis.iastate.edu/arcgis/rest/directories/arcgisoutput/ortho/ortho_1930_ImageServer/_ags_c717e17a_c59e_44a9_9c6d_0b71b61670cf.jpg",
+      "image_sha256": "bdde1a2198a39a7aca5d49602649acd26ab7924fd81c382211123ddce749124a",
+      "size": [
+        2400,
+        1503
+      ],
+      "extent": {
+        "xmin": -10416135.0499002,
+        "ymin": 5099820,
+        "xmax": -10415184.950099802,
+        "ymax": 5100415,
+        "spatialReference": {
+          "wkid": 102100,
+          "latestWkid": 3857
+        }
+      },
+      "bytes": 234557
+    },
+    "east_extension": {
+      "metadata_url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10415230%2C5099825%2C-10414035%2C5101035&bboxSR=3857&imageSR=3857&size=2400%2C2430&format=jpg&f=json",
+      "metadata_sha256": "c098f494b0f5dd5100d6136dd168f128793fa02d082db7630057f931943cc994",
+      "image_url": "https://ortho.gis.iastate.edu/arcgis/rest/directories/arcgisoutput/ortho/ortho_1930_ImageServer/_ags_07266459_0dba_43ef_b142_991c95649d3e.jpg",
+      "image_sha256": "cfc0b39a7dbff0d635747fc17d8a8daf6d86c29392f414a88b2d20b644316991",
+      "size": [
+        2400,
+        2430
+      ],
+      "extent": {
+        "xmin": -10415230.030864198,
+        "ymin": 5099825,
+        "xmax": -10414034.969135802,
+        "ymax": 5101035,
+        "spatialReference": {
+          "wkid": 102100,
+          "latestWkid": 3857
+        }
+      },
+      "bytes": 390201
+    }
+  },
+  "fit": [
+    {
+      "pick": "29 Walnut SW",
+      "group": "south Walnut opening",
+      "oid": 1778248,
+      "ring": 49,
+      "vertex": 21,
+      "lonlat": [
+        -93.5611811335139,
+        41.593428442517
+      ]
+    },
+    {
+      "pick": "29 Logan SW",
+      "group": "south Logan opening",
+      "oid": 1778248,
+      "ring": 47,
+      "vertex": 1,
+      "lonlat": [
+        -93.5611708891264,
+        41.5923959284222
+      ]
+    },
+    {
+      "pick": "29 Walnut SE",
+      "group": "south Walnut opening",
+      "oid": 1778248,
+      "ring": 25,
+      "vertex": 11,
+      "lonlat": [
+        -93.560998370371,
+        41.593431445583
+      ]
+    },
+    {
+      "pick": "29 Logan SE",
+      "group": "south Logan opening",
+      "oid": 1778248,
+      "ring": 23,
+      "vertex": 13,
+      "lonlat": [
+        -93.5609881241869,
+        41.5923988764455
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "pick": "29 Dean NW",
+      "group": "north Dean opening",
+      "oid": 1778248,
+      "ring": 45,
+      "vertex": 21,
+      "lonlat": [
+        -93.5611623704025,
+        41.591537955198
+      ]
+    },
+    {
+      "pick": "29 Dean NE",
+      "group": "north Dean opening",
+      "oid": 1778248,
+      "ring": 22,
+      "vertex": 19,
+      "lonlat": [
+        -93.5609796090563,
+        41.5915407460485
+      ]
+    }
+  ],
+  "eastern_perimeter_normals": {
+    "30 Walnut NW": {
+      "scan_px": [
+        1908,
+        419
+      ],
+      "oid": 1778248,
+      "ring": 26,
+      "vertex": 28,
+      "line_lonlat": [
+        [
+          -93.5584744242229,
+          41.5936650124742
+        ],
+        [
+          -93.5586209017165,
+          41.5936626107019
+        ]
+      ]
+    },
+    "30 Logan NW": {
+      "scan_px": [
+        1913,
+        1183
+      ],
+      "oid": 1778248,
+      "ring": 27,
+      "vertex": 29,
+      "line_lonlat": [
+        [
+          -93.5584604455388,
+          41.5926207584841
+        ],
+        [
+          -93.5586105755823,
+          41.5926183418927
+        ]
+      ]
+    },
+    "30 Dean NW": {
+      "scan_px": [
+        1913,
+        1949
+      ],
+      "oid": 1786258,
+      "ring": 0,
+      "vertex": 3,
+      "line_lonlat": [
+        [
+          -93.5584538069888,
+          41.5915792697154
+        ],
+        [
+          -93.5585524887194,
+          41.591577765452
+        ]
+      ]
+    }
+  },
+  "seam_216_217": [
+    "30 Walnut NW",
+    "30 Walnut SW",
+    "30 Walnut SE",
+    "30 Logan NW",
+    "30 Logan NE",
+    "30 Logan SW",
+    "30 Logan SE",
+    "30 Dean NW",
+    "30 Dean NE"
+  ],
+  "seam_217_218": {
+    "Logan north frontage": {
+      "217": [
+        [
+          2091,
+          2345
+        ],
+        [
+          2153,
+          2349
+        ]
+      ],
+      "218": [
+        [
+          109,
+          2291
+        ],
+        [
+          181,
+          2296
+        ]
+      ]
+    },
+    "Logan south frontage": {
+      "217": [
+        [
+          2091,
+          2415
+        ],
+        [
+          2153,
+          2420
+        ]
+      ],
+      "218": [
+        [
+          106,
+          2351
+        ],
+        [
+          184,
+          2357
+        ]
+      ]
+    }
+  },
+  "cattle_exhibit": {
+    "217": [
+      [
+        2178,
+        1913
+      ],
+      [
+        2163,
+        1933
+      ],
+      [
+        2156,
+        1954
+      ],
+      [
+        2155,
+        1972
+      ],
+      [
+        2157,
+        1993
+      ],
+      [
+        2167,
+        2014
+      ],
+      [
+        2184,
+        2029
+      ]
+    ],
+    "218": [
+      [
+        122,
+        2040
+      ],
+      [
+        140,
+        2029
+      ],
+      [
+        158,
+        2009
+      ],
+      [
+        168,
+        1983
+      ],
+      [
+        170,
+        1957
+      ],
+      [
+        162,
+        1931
+      ],
+      [
+        147,
+        1910
+      ]
+    ]
+  },
+  "revisions": "No previous picks used in fit. The five 215/216 frontage lines were exposed in Phase 8D and are held as relative diagnostics only."
+}
