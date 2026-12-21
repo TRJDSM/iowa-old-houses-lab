@@ -35,7 +35,16 @@ The Mac research worktree reconciled starting remote checkpoint `a9cd1981c0c34fb
 - [1891](../data/1891/WORKFLOW.md) and [1957](../data/1957/WORKFLOW.md): 517 regions, 2,555 imported controls; ordinary static coverage 109 both editions, 109 1957 only, 42 neither. These are search leads, not independent certified controls. All 102 deferred placements have a 1957 lead. Missing scores, spatial support, changes over time, shared reference lineage and source mosaic differences matter. Mosaics are optional Library recoveries, not required for metadata queries.
 - [1901 key maps](../data/key1901/README.md) now merged from lab main. Approximate original index registration, 45 modern intersections and 71 checked labels; volume median withheld intersections 24/29 m and median label-to-current-sheet-center 33/48 m. Use for candidate locations and adjacency, not property boundaries or placement approval. Index overlay already published; do not rerun its downloading builder unnecessarily. No index CLI extension required at this stage.
 
-## Latest decision · Phase 8E
+## Candidate publication review · 2026-12-20
+
+Reviewed saved evidence from verified research head `c08b5da0e6ffbe6c0781fc356d86b5c47ba1d229` and the identical local tree at `2d1b953ef6e8577f139eeb4add126b550b2b9931`. No candidates qualified for publication. Counts remain 15 approved, zero pending, 40 retained original, 103 deferred, 5 rejected and 97 unexamined. Lab main remains `ccd3e0a33d49274fb8d3922c38a1bdbd12c616a2`. The served viewer matched its `review.html` blob. The Node integrity check passed and the historical verifier checked 77 file hashes. This checkpoint changes only the handoff. There was no new browser run, source acquisition or local evidence.
+
+- **43, 76, 79 and 158.** Saved measurements supported retention within picking uncertainty. The Spring Creek edge on 79 and the join with 159 on 158 remain open. The screening records lack the required actual-renderer checks with all visible neighbors. [43 controls](../data/controls/university-screen-01.json), [76/79 controls](../data/controls/north-screen-01.json), [158 controls](../data/controls/east-screen-01.json)
+- **214, 215 and 216.** The Phase 8 measurements support retaining the originals. The absolute parcel checks share a cadastral lineage, east 215 lot correspondence is unresolved, and small-feature coverage and runtime clipping remain unverified. [214/215 report](runs/20261221T021337Z-sheets-214-215-8d/README.md), [216 report](runs/20261221T030117Z-sheets-216-217-8e/README.md)
+
+If separately authorized, start with the existing 214–216 measurements and verify the unchanged placements and all visible neighbors under the [mandatory renderer check](METHOD.md#mandatory-candidate-publication-check). Stop on a demonstrated coverage defect or unresolved join.
+
+## Phase 8E decision
 
 Phase 8E started from verified research remote `27b9d40de39ff646d3cdae73bd980b31ffcfc0e0` and identical local tree at `921a92a0fa41112aa94b0f36524481f518dd647b`. Sheet 216 is a measured retained original. Its 0.73 m translation worsened the held E 29th/Dean RMSE from 0.43 to 0.46 m and traded Walnut for Logan against fixed 215. Sheet 217 is deferred at baseline. Same-side E 30th returns differ by 5–11 m and the east Fairgrounds overlap also disagrees with fixed 218. Five west-side returns on 217 fall outside its static mask. Its interior lacks distributed independent absolute controls. No anchors, masks or approvals changed. [Phase 8E report and evidence](runs/20261221T030117Z-sheets-216-217-8e/README.md)
 
