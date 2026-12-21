@@ -1,0 +1,923 @@
+{
+  "design_sha256": "bb56539cd91c7c85a7c066fd2906c2c70bb6d7feb06b1781fb31be20e61ef254",
+  "remote_checkpoint": "7802840a14b2a9b636160fb3755a649285a62c0f",
+  "scan_coordinate_convention": "Working JPEG pixel-centre indices in unrotated full inventory JP2 scaled by Pillow bicubic thumbnail. Raw is overview pick, refined is narrow darkest-line profile checked visually. Allow \u00b13 working px per axis. Legacy viewer dimensions are not used.",
+  "parcel_reference": {
+    "id_url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.5696%2C41.5905%2C-93.5614%2C41.5943&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&f=json&returnIdsOnly=true",
+    "id_sha256": "0c26ceec4588d759a609d2b5afcc585a94ce295719b7dbb0a99f092ac245c4f2",
+    "features": 272,
+    "pages": [
+      {
+        "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?objectIds=1675836%2C1675839%2C1677967%2C1677970%2C1677975%2C1677976%2C1677977%2C1677978%2C1677979%2C1677980%2C1677984%2C1678019%2C1678043%2C1678047%2C1678048%2C1678049%2C1678050%2C1678054%2C1678055%2C1678056%2C1678073%2C1678076%2C1678077%2C1678078%2C1678081%2C1678084%2C1678085%2C1678086%2C1678087%2C1678088%2C1678098%2C1678103%2C1678105%2C1678107%2C1678110%2C1678111%2C1678112%2C1678113%2C1678118%2C1678119%2C1678120%2C1678121%2C1678122%2C1678128%2C1678129%2C1678131%2C1678132%2C1678133%2C1678134%2C1678135%2C1678136%2C1678140%2C1678141%2C1678142%2C1678143%2C1678144%2C1678145%2C1678151%2C1678152%2C1678153%2C1678154%2C1678155%2C1678160%2C1678161%2C1678162%2C1678163%2C1678187%2C1678189%2C1678192%2C1678194%2C1678195%2C1678196%2C1678197%2C1678198%2C1678201%2C1678202%2C1678203%2C1678204%2C1678205%2C1678212%2C1678213%2C1678214%2C1678215%2C1678216%2C1678219%2C1678220%2C1678221%2C1678222%2C1678223%2C1678224%2C1678229%2C1678231%2C1678232%2C1678233%2C1678234%2C1678235%2C1678246%2C1678255%2C1678256%2C1678257&outFields=OBJECTID&returnGeometry=true&outSR=4326&f=json",
+        "sha256": "d2d90d19b4133ded2ba36517e5911dd1525aee51c3924dbe38dc3036c5bd5216",
+        "count": 100
+      },
+      {
+        "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?objectIds=1678258%2C1678265%2C1678266%2C1678267%2C1678268%2C1678269%2C1678381%2C1678382%2C1678387%2C1678388%2C1678389%2C1678421%2C1678422%2C1678423%2C1678424%2C1678425%2C1678454%2C1678455%2C1678456%2C1678457%2C1678458%2C1678461%2C1678493%2C1678494%2C1678495%2C1678502%2C1678503%2C1678507%2C1678508%2C1678509%2C1678510%2C1678511%2C1678512%2C1678526%2C1678527%2C1678535%2C1678536%2C1678537%2C1678538%2C1678539%2C1678540%2C1678563%2C1678564%2C1678565%2C1678566%2C1678567%2C1682227%2C1682228%2C1682229%2C1682230%2C1682245%2C1682246%2C1682247%2C1682248%2C1682249%2C1682253%2C1682254%2C1682255%2C1682256%2C1682257%2C1682264%2C1682265%2C1682266%2C1682267%2C1682284%2C1682285%2C1682286%2C1682293%2C1682294%2C1682295%2C1682296%2C1682297%2C1682298%2C1682303%2C1682304%2C1682305%2C1682324%2C1682325%2C1682326%2C1682331%2C1682332%2C1682333%2C1682334%2C1682339%2C1682340%2C1682341%2C1682416%2C1682417%2C1682418%2C1682419%2C1682420%2C1682451%2C1682452%2C1682453%2C1682454%2C1682455%2C1682456%2C1682457%2C1682463%2C1682464&outFields=OBJECTID&returnGeometry=true&outSR=4326&f=json",
+        "sha256": "d3e62baaf305d0eddb9f4fd56a6f037ac2b8b6f123a8c2b66677e7d6caacde9a",
+        "count": 100
+      },
+      {
+        "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?objectIds=1682465%2C1682466%2C1682467%2C1682472%2C1682473%2C1682474%2C1682475%2C1682476%2C1682482%2C1682483%2C1682484%2C1682485%2C1682522%2C1682523%2C1682558%2C1682559%2C1682560%2C1682561%2C1682566%2C1682567%2C1682568%2C1682569%2C1682594%2C1683661%2C1685834%2C1685836%2C1686275%2C1686276%2C1686277%2C1686281%2C1686282%2C1686283%2C1686284%2C1686285%2C1686288%2C1686289%2C1686290%2C1686291%2C1686292%2C1686300%2C1686301%2C1686302%2C1686307%2C1686308%2C1686309%2C1686310%2C1686311%2C1686316%2C1686317%2C1686318%2C1686319%2C1745268%2C1746393%2C1758078%2C1758079%2C1758266%2C1758267%2C1778248%2C1784977%2C1786287%2C1786574%2C1789718%2C1789814%2C1793733%2C1799932%2C1800209%2C1800253%2C1802625%2C1805541%2C1806496%2C1807436%2C1822459&outFields=OBJECTID&returnGeometry=true&outSR=4326&f=json",
+        "sha256": "579e7e0bb2fe276e5f281d02992a4c059d75f1384b44f4c1772656a696340384",
+        "count": 72
+      }
+    ]
+  },
+  "aerial": {
+    "1930": {
+      "extent": {
+        "xmin": -10416135.0499002,
+        "ymin": 5099820,
+        "xmax": -10415184.950099802,
+        "ymax": 5100415,
+        "spatialReference": {
+          "wkid": 102100,
+          "latestWkid": 3857
+        }
+      },
+      "width": 2400,
+      "height": 1503,
+      "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_1930/ImageServer/exportImage?bbox=-10416135%2C5099820%2C-10415185%2C5100415&bboxSR=3857&imageSR=3857&size=2400%2C1503&format=jpg&f=json",
+      "metadata_sha256": "d48d5962e89b5b9021fe368f5d01c6b687ee228a55b9d0b16e7c3fbe569c4d3e",
+      "image_url": "https://ortho.gis.iastate.edu/arcgis/rest/directories/arcgisoutput/ortho/ortho_1930_ImageServer/_ags_c717e17a_c59e_44a9_9c6d_0b71b61670cf.jpg",
+      "image_sha256": "bdde1a2198a39a7aca5d49602649acd26ab7924fd81c382211123ddce749124a",
+      "samples": {
+        "26 Walnut": [
+          505,
+          365
+        ],
+        "26 Logan": [
+          503,
+          755
+        ],
+        "28 Walnut": [
+          1853,
+          343
+        ],
+        "28 Logan": [
+          1847,
+          732
+        ]
+      },
+      "illustrative_pixel_tolerance": 6
+    },
+    "2023_2025_nc": {
+      "extent": {
+        "xmin": -10416135.0499002,
+        "ymin": 5099820,
+        "xmax": -10415184.950099802,
+        "ymax": 5100415,
+        "spatialReference": {
+          "wkid": 102100,
+          "latestWkid": 3857
+        }
+      },
+      "width": 2400,
+      "height": 1503,
+      "url": "https://ortho.gis.iastate.edu/arcgis/rest/services/ortho/ortho_2023_2025_nc/ImageServer/exportImage?bbox=-10416135%2C5099820%2C-10415185%2C5100415&bboxSR=3857&imageSR=3857&size=2400%2C1503&format=jpg&f=json",
+      "metadata_sha256": "2327d6752c5280977dfdbfe0ba34d2e08b25fc3ef14e0ac1f374a0c04cd1649b",
+      "image_url": "https://ortho.gis.iastate.edu/arcgis/rest/directories/arcgisoutput/ortho/ortho_2023_2025_nc_ImageServer/_ags_68732725_d559_44d8_b180_7e58e1f26e71.jpg",
+      "image_sha256": "0adcee08a60f706fe6a56aff6558cf6b56f7530e9bb305bab2ffa7b57f9e4452",
+      "samples": {
+        "26 Walnut": [
+          502,
+          370
+        ],
+        "26 Logan": [
+          501,
+          762
+        ],
+        "28 Walnut": [
+          1842,
+          338
+        ],
+        "28 Logan": [
+          1841,
+          737
+        ]
+      },
+      "illustrative_pixel_tolerance": 3
+    }
+  },
+  "sources": {
+    "214": {
+      "size": [
+        2200,
+        2590
+      ],
+      "picks": {
+        "26 Walnut NW": {
+          "raw": [
+            748,
+            463
+          ],
+          "refined": [
+            750,
+            463
+          ]
+        },
+        "26 Walnut NE": {
+          "raw": [
+            872,
+            463
+          ],
+          "refined": [
+            871,
+            464
+          ]
+        },
+        "26 Logan SW": {
+          "raw": [
+            745,
+            1364
+          ],
+          "refined": [
+            747,
+            1366
+          ]
+        },
+        "26 Logan SE": {
+          "raw": [
+            867,
+            1366
+          ],
+          "refined": [
+            866,
+            1367
+          ]
+        },
+        "26 Dean NW": {
+          "raw": [
+            745,
+            1982
+          ],
+          "refined": [
+            745,
+            1985
+          ]
+        },
+        "26 Dean NE": {
+          "raw": [
+            864,
+            1990
+          ],
+          "refined": [
+            866,
+            1986
+          ]
+        },
+        "27 Walnut NW": {
+          "raw": [
+            2071,
+            468
+          ],
+          "refined": [
+            2071,
+            471
+          ]
+        },
+        "27 Walnut SW": {
+          "raw": [
+            2071,
+            608
+          ],
+          "refined": [
+            2070,
+            609
+          ]
+        },
+        "27 Logan NW": {
+          "raw": [
+            2071,
+            1232
+          ],
+          "refined": [
+            2068,
+            1233
+          ]
+        },
+        "27 Logan SW": {
+          "raw": [
+            2068,
+            1371
+          ],
+          "refined": [
+            2066,
+            1371
+          ]
+        },
+        "27 Dean NW": {
+          "raw": [
+            2065,
+            1990
+          ],
+          "refined": [
+            2061,
+            1991
+          ]
+        }
+      },
+      "key": "g02629190102:02629_02_1901-0214:",
+      "source_sha256": "7460bf913719d5af5349299f7066871f0eb38fb3f3eb7441bf8217eb15bc1a3c",
+      "original_size": [
+        6722,
+        7913
+      ],
+      "inventory_member": "Volume-2/Sheet-214.jp2",
+      "working_sha256": "492a2e80f1dd47058c3cd9c46274a1917150fef43a0a785fc4c4ae4ed057d101",
+      "lines": {
+        "27 Walnut NW": [
+          [
+            1989,
+            470
+          ],
+          [
+            1863,
+            469
+          ]
+        ],
+        "27 Walnut SW": [
+          [
+            1988,
+            609
+          ],
+          [
+            1862,
+            608
+          ]
+        ],
+        "27 Logan NW": [
+          [
+            1986,
+            1232
+          ],
+          [
+            1860,
+            1232
+          ]
+        ],
+        "27 Logan SW": [
+          [
+            1984,
+            1370
+          ],
+          [
+            1858,
+            1370
+          ]
+        ],
+        "27 Dean NW": [
+          [
+            1979,
+            1991
+          ],
+          [
+            1853,
+            1991
+          ]
+        ]
+      }
+    },
+    "215": {
+      "size": [
+        2200,
+        2590
+      ],
+      "picks": {
+        "28 Walnut NW": {
+          "raw": [
+            1240,
+            445
+          ],
+          "refined": [
+            1239,
+            445
+          ]
+        },
+        "28 Walnut NE": {
+          "raw": [
+            1356,
+            450
+          ],
+          "refined": [
+            1358,
+            447
+          ]
+        },
+        "28 Logan SW": {
+          "raw": [
+            1240,
+            1348
+          ],
+          "refined": [
+            1239,
+            1349
+          ]
+        },
+        "28 Logan SE": {
+          "raw": [
+            1356,
+            1351
+          ],
+          "refined": [
+            1358,
+            1350
+          ]
+        },
+        "28 Dean NW": {
+          "raw": [
+            1240,
+            1974
+          ],
+          "refined": [
+            1238,
+            1971
+          ]
+        },
+        "28 Dean NE": {
+          "raw": [
+            1361,
+            1977
+          ],
+          "refined": [
+            1357,
+            1972
+          ]
+        },
+        "27 Walnut NE": {
+          "raw": [
+            75,
+            445
+          ],
+          "refined": [
+            72,
+            445
+          ]
+        },
+        "27 Walnut SE": {
+          "raw": [
+            70,
+            585
+          ],
+          "refined": [
+            71,
+            585
+          ]
+        },
+        "27 Logan NE": {
+          "raw": [
+            70,
+            1211
+          ],
+          "refined": [
+            70,
+            1210
+          ]
+        },
+        "27 Logan SE": {
+          "raw": [
+            70,
+            1348
+          ],
+          "refined": [
+            70,
+            1349
+          ]
+        },
+        "27 Dean NE": {
+          "raw": [
+            65,
+            1974
+          ],
+          "refined": [
+            71,
+            1968
+          ]
+        },
+        "29 Walnut NW": {
+          "raw": [
+            2084,
+            453
+          ],
+          "refined": [
+            2083,
+            452
+          ]
+        },
+        "29 Walnut SW": {
+          "raw": [
+            2084,
+            590
+          ],
+          "refined": [
+            2083,
+            591
+          ]
+        },
+        "29 Logan NW": {
+          "raw": [
+            2084,
+            1211
+          ],
+          "refined": [
+            2086,
+            1214
+          ]
+        },
+        "29 Logan SW": {
+          "raw": [
+            2084,
+            1351
+          ],
+          "refined": [
+            2084,
+            1352
+          ]
+        },
+        "29 Dean NW": {
+          "raw": [
+            2084,
+            1977
+          ],
+          "refined": [
+            2084,
+            1973
+          ]
+        }
+      },
+      "key": "g02629190102:02629_02_1901-0215:",
+      "source_sha256": "b7672c67f974aa9aec4150c9561a9ab0872ffa75509cfed119e344c12631b13a",
+      "original_size": [
+        6722,
+        7913
+      ],
+      "inventory_member": "Volume-2/Sheet-215.jp2",
+      "working_sha256": "94ef6f8564afe1eb91f9f6093d76551e6f249a5c368658c80afe18017d247f89",
+      "lines": {
+        "29 Walnut NW": [
+          [
+            2001,
+            451
+          ],
+          [
+            1875,
+            450
+          ]
+        ],
+        "29 Walnut SW": [
+          [
+            2001,
+            591
+          ],
+          [
+            1875,
+            590
+          ]
+        ],
+        "29 Logan NW": [
+          [
+            2004,
+            1213
+          ],
+          [
+            1878,
+            1213
+          ]
+        ],
+        "29 Logan SW": [
+          [
+            2002,
+            1352
+          ],
+          [
+            1876,
+            1351
+          ]
+        ],
+        "29 Dean NW": [
+          [
+            2002,
+            1973
+          ],
+          [
+            1876,
+            1972
+          ]
+        ]
+      }
+    },
+    "216": {
+      "size": [
+        2200,
+        2590
+      ],
+      "picks": {},
+      "key": "g02629190102:02629_02_1901-0216:",
+      "source_sha256": "2e60e90c59e0df003304ba8879e6ff262787706ff7444c84b913d1e441488598",
+      "original_size": [
+        6722,
+        7913
+      ],
+      "inventory_member": "Volume-2/Sheet-216.jp2",
+      "working_sha256": "f5396454373d50526fbfdb5ba9ebc71cb2ac390180522fc3a222e0ac0844b17c",
+      "lines": {
+        "29 Walnut NW": [
+          [
+            119,
+            423
+          ],
+          [
+            195,
+            423
+          ]
+        ],
+        "29 Walnut SW": [
+          [
+            119,
+            564
+          ],
+          [
+            195,
+            564
+          ]
+        ],
+        "29 Logan NW": [
+          [
+            119,
+            1186
+          ],
+          [
+            195,
+            1187
+          ]
+        ],
+        "29 Logan SW": [
+          [
+            119,
+            1326
+          ],
+          [
+            195,
+            1326
+          ]
+        ],
+        "29 Dean NW": [
+          [
+            119,
+            1947
+          ],
+          [
+            195,
+            1947
+          ]
+        ]
+      }
+    }
+  },
+  "absolute_parcel_corners": {
+    "214": {
+      "fit": [
+        {
+          "pick": "26 Walnut NW",
+          "group": "26 Walnut north",
+          "parcel_oid": 1822459,
+          "ring": 18,
+          "vertex": 52,
+          "lonlat": [
+            -93.5680724882491,
+            41.5935047774546
+          ]
+        },
+        {
+          "pick": "26 Walnut NE",
+          "group": "26 Walnut north",
+          "parcel_oid": 1778248,
+          "ring": 31,
+          "vertex": 14,
+          "lonlat": [
+            -93.5678531528944,
+            41.5935081822691
+          ]
+        },
+        {
+          "pick": "26 Logan SW",
+          "group": "26 Logan south",
+          "parcel_oid": 1822459,
+          "ring": 5,
+          "vertex": 25,
+          "lonlat": [
+            -93.5680666060806,
+            41.5922805966453
+          ]
+        },
+        {
+          "pick": "26 Logan SE",
+          "group": "26 Logan south",
+          "parcel_oid": 1778248,
+          "ring": 30,
+          "vertex": 20,
+          "lonlat": [
+            -93.5678472743192,
+            41.5922840263823
+          ]
+        }
+      ],
+      "evaluation": [
+        {
+          "pick": "26 Dean NW",
+          "group": "26 Dean north",
+          "parcel_oid": 1822459,
+          "ring": 6,
+          "vertex": 54,
+          "lonlat": [
+            -93.5680625133562,
+            41.5914296930853
+          ]
+        },
+        {
+          "pick": "26 Dean NE",
+          "group": "26 Dean north",
+          "parcel_oid": 1778248,
+          "ring": 28,
+          "vertex": 10,
+          "lonlat": [
+            -93.5678431833914,
+            41.5914330576983
+          ]
+        },
+        {
+          "pick": "27 Walnut NW",
+          "group": "27 Walnut",
+          "parcel_oid": 1778248,
+          "ring": 31,
+          "vertex": 28,
+          "lonlat": [
+            -93.5656613561276,
+            41.5935455283952
+          ]
+        },
+        {
+          "pick": "27 Walnut SW",
+          "group": "27 Walnut",
+          "parcel_oid": 1778248,
+          "ring": 32,
+          "vertex": 11,
+          "lonlat": [
+            -93.5656606913743,
+            41.5933533819461
+          ]
+        },
+        {
+          "pick": "27 Logan NW",
+          "group": "27 Logan",
+          "parcel_oid": 1778248,
+          "ring": 33,
+          "vertex": 20,
+          "lonlat": [
+            -93.5656577404086,
+            41.5925025167134
+          ]
+        },
+        {
+          "pick": "27 Logan SW",
+          "group": "27 Logan",
+          "parcel_oid": 1778248,
+          "ring": 30,
+          "vertex": 10,
+          "lonlat": [
+            -93.5656571124862,
+            41.592321347015
+          ]
+        },
+        {
+          "pick": "27 Dean NW",
+          "group": "27 Dean",
+          "parcel_oid": 1778248,
+          "ring": 28,
+          "vertex": 21,
+          "lonlat": [
+            -93.5656541561306,
+            41.5914678526773
+          ]
+        }
+      ]
+    },
+    "215": {
+      "fit": [
+        {
+          "pick": "28 Walnut NW",
+          "group": "28 Walnut north",
+          "parcel_oid": 1778248,
+          "ring": 38,
+          "vertex": 21,
+          "lonlat": [
+            -93.5632886278828,
+            41.5935859131653
+          ]
+        },
+        {
+          "pick": "28 Walnut NE",
+          "group": "28 Walnut north",
+          "parcel_oid": 1778248,
+          "ring": 48,
+          "vertex": 10,
+          "lonlat": [
+            -93.5630693176809,
+            41.5935895813308
+          ]
+        },
+        {
+          "pick": "28 Logan SW",
+          "group": "28 Logan south",
+          "parcel_oid": 1778248,
+          "ring": 35,
+          "vertex": 13,
+          "lonlat": [
+            -93.5632721312209,
+            41.5923619408208
+          ]
+        },
+        {
+          "pick": "28 Logan SE",
+          "group": "28 Logan south",
+          "parcel_oid": 1778248,
+          "ring": 47,
+          "vertex": 11,
+          "lonlat": [
+            -93.5630528210191,
+            41.5923655788232
+          ]
+        }
+      ],
+      "evaluation": [
+        {
+          "pick": "28 Dean NW",
+          "group": "28 Dean north",
+          "parcel_oid": 1778248,
+          "ring": 34,
+          "vertex": 22,
+          "lonlat": [
+            -93.5632605941578,
+            41.5915058953454
+          ]
+        },
+        {
+          "pick": "28 Dean NE",
+          "group": "28 Dean north",
+          "parcel_oid": 1778248,
+          "ring": 45,
+          "vertex": 11,
+          "lonlat": [
+            -93.5630412830576,
+            41.59150926197
+          ]
+        },
+        {
+          "pick": "27 Walnut NE",
+          "group": "27 Walnut",
+          "parcel_oid": 1778248,
+          "ring": 38,
+          "vertex": 10,
+          "lonlat": [
+            -93.5654420198746,
+            41.5935492644175
+          ]
+        },
+        {
+          "pick": "27 Walnut SE",
+          "group": "27 Walnut",
+          "parcel_oid": 1778248,
+          "ring": 37,
+          "vertex": 30,
+          "lonlat": [
+            -93.5654413560196,
+            41.5933571179794
+          ]
+        },
+        {
+          "pick": "27 Logan NE",
+          "group": "27 Logan",
+          "parcel_oid": 1778248,
+          "ring": 36,
+          "vertex": 11,
+          "lonlat": [
+            -93.5654384113421,
+            41.5925062521242
+          ]
+        },
+        {
+          "pick": "27 Logan SE",
+          "group": "27 Logan",
+          "parcel_oid": 1778248,
+          "ring": 35,
+          "vertex": 26,
+          "lonlat": [
+            -93.565437784318,
+            41.5923250831081
+          ]
+        },
+        {
+          "pick": "27 Dean NE",
+          "group": "27 Dean",
+          "parcel_oid": 1778248,
+          "ring": 34,
+          "vertex": 11,
+          "lonlat": [
+            -93.5654348270641,
+            41.5914713355334
+          ]
+        }
+      ]
+    }
+  },
+  "sheet_215_east_perimeter_lines": [
+    {
+      "pick": "29 Walnut NW",
+      "group": "Walnut",
+      "parcel_oid": 1778248,
+      "ring": 48,
+      "vertex": 17,
+      "line_lonlat": [
+        [
+          -93.5617324430785,
+          41.5936115459795
+        ],
+        [
+          -93.5619155754289,
+          41.5936085388909
+        ]
+      ]
+    },
+    {
+      "pick": "29 Walnut SW",
+      "group": "Walnut",
+      "parcel_oid": 1778248,
+      "ring": 49,
+      "vertex": 2,
+      "line_lonlat": [
+        [
+          -93.5617303383258,
+          41.5934194239126
+        ],
+        [
+          -93.5615472724507,
+          41.5934224303382
+        ]
+      ]
+    },
+    {
+      "pick": "29 Logan NW",
+      "group": "Logan",
+      "parcel_oid": 1778248,
+      "ring": 50,
+      "vertex": 18,
+      "line_lonlat": [
+        [
+          -93.5617210111182,
+          41.5925682323665
+        ],
+        [
+          -93.5615382398905,
+          41.5925711790383
+        ]
+      ]
+    },
+    {
+      "pick": "29 Logan SW",
+      "group": "Logan",
+      "parcel_oid": 1778248,
+      "ring": 47,
+      "vertex": 4,
+      "line_lonlat": [
+        [
+          -93.561719027638,
+          41.5923870917416
+        ],
+        [
+          -93.5615363139025,
+          41.5923900377498
+        ]
+      ]
+    },
+    {
+      "pick": "29 Dean NW",
+      "group": "Dean",
+      "parcel_oid": 1778248,
+      "ring": 45,
+      "vertex": 18,
+      "line_lonlat": [
+        [
+          -93.5617096294635,
+          41.5915296014577
+        ],
+        [
+          -93.5615272112737,
+          41.59153238559
+        ]
+      ]
+    }
+  ],
+  "seam_27": "Frontage continuation across opposite sides of E 27th. Same historical north/south side of cross-street. Separate west-to-east span from normal discrepancy.",
+  "seam_215_216": "The eastern 215 vertical strokes are lot lines, not E 29th returns. Compare only corresponding continuous E-W frontages, normal-only. No exact same-lot cut is assumed."
+}
