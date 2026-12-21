@@ -1,0 +1,46 @@
+# Current handoff — Des Moines 1901 lab
+
+Updated 2026-12-20. This is the single living entry point for ChatGPT, Codex, Claude and any successor. Read [AGENTS.md](../AGENTS.md) first. This file is context, not authorization to start a run, change billing, install software or publish. Follow Tyler's current instructions. Do not auto-resume. The authoritative current research checkpoint is the verified remote head of `research/second-run-preparation`, not a SHA in an old report.
+
+## Goal and state
+
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 15 approved (including 47 and linked 65a/65c), 37 retained original, 102 deferred, 5 rejected, 101 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
+
+- [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
+- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): lab main at `ccd3e0a33d49274fb8d3922c38a1bdbd12c616a2` when this handoff was written. Select Revised 1901 for review.
+- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, `c6b22d9f0c534aa851fb26ae27ee1849c4871e71` at this handoff. Do not edit it under lab-only authorization.
+- Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Start on the Mac (or read-only review elsewhere)
+
+2017 Intel MacBook Pro, 8 GB RAM, Ventura. Repository `~/iowa-old-houses-lab`, Python `~/oih-env/bin/python`, original ZIPs `~/oih-data/archives`, reference files `~/oih-data/reference`, cache `~/oih-cache`, reports `~/oih-results`. [Workstation and disk guards](WORKSTATION.md); [run policy](AUTONOMOUS-RUN.md); [method](METHOD.md); [reliability](RELIABILITY.md). Use existing dependencies; no full raster downloads or new services without permission. Original archives and private imagery stay outside Git. Verify local status, worktrees and remote heads, preserve local commits and reconcile different IDs with actual tree comparisons. If no Mac access, state that local execution is unavailable.
+
+```sh
+cd ~/iowa-old-houses-lab
+git status -sb
+git worktree list
+git rev-parse HEAD
+git ls-remote origin refs/heads/research/second-run-preparation refs/heads/main
+export PROJ_NETWORK=OFF
+~/oih-env/bin/python -B scripts/pipeline.py audit
+~/oih-env/bin/python -B scripts/pipeline.py status
+```
+
+Use [pipeline guide](PIPELINE.md) for exact syntax: inspect, evidence, clip, screen, translate, align, geo, seam, evaluate, joint, joint-fit, reference and batch. Standalone feature_clip.py, complement_clip.py and render_coverage.py cover clipping and bounded render replay. Run repetitive work offline with AI closed. For a new batch output directory use `pipeline.py batch --output ~/oih-results/<new-name>`; resume only a matching manifest. Key by complete LOC ID plus exact part; for unsplit keys the final colon is significant.
+
+## Latest completed work and verification
+
+Local automation and both historical reference adapters are complete for the present objectives. [Reference integration report](runs/20261220T130847Z-historical-reference/README.md): 116 Python tests, renderer, audit, viewer and historical integrity reported passing at prior checkpoint; operator reports full batch 4.53 s, resume 2.41 s, byte-identical reports. These are prior Mac results, not a new test after this merge. Reported batch path `~/oih-results/phase8-historical-reference-40bd57a`. The latest handoff/index merge was checked remotely by Git tree and exact 1901 data comparison; Mac synchronization and full tests still pending. Verify before research.
+
+- [1891](../data/1891/WORKFLOW.md) and [1957](../data/1957/WORKFLOW.md): 517 regions, 2,555 imported controls; ordinary static coverage 109 both editions, 109 1957 only, 42 neither. These are search leads, not independent certified controls. All 102 deferred placements have a 1957 lead. Missing scores, spatial support, changes over time, shared reference lineage and source mosaic differences matter. Mosaics are optional Library recoveries, not required for metadata queries.
+- [1901 key maps](../data/key1901/README.md) now merged from lab main. Approximate original index registration, 45 modern intersections and 71 checked labels; volume median withheld intersections 24/29 m and median label-to-current-sheet-center 33/48 m. Use for candidate locations and adjacency, not property boundaries or placement approval. Index overlay already published; do not rerun its downloading builder unnecessarily. No index CLI extension required at this stage.
+
+## Recommended next authorized research
+
+Phase 8C: Sheet 67, exact key `g02629190101:02629_01_1901-0067:`. This has not begun. Focus on historically identified repeated buildings, alleys and frontage around the University join with 49, 66 and 65. 49 and approved parts of 65 are locked; 66 is retained original, 48 and 67 deferred. [University archived experiment](runs/university-overlap/README.md) and [older linked-originals handoff](runs/linked-originals/HANDOFF.md) preserve withdrawn candidates and seam trials; their historical approval counts are superseded by the current lock. Do not reinstate a rejected trial blindly. 1957 volume 3 page 316 (layer 29794) and page 314 [2] (29792) are promising leads; 48/49/66/67 each have 100% static 1957 union coverage, not proof of feature identity. Start with `pipeline.py reference --key 'g02629190101:02629_01_1901-0067:'`, verify old and new evidence with bounded data, then only fit if justified. Compare baseline, independent checks and outward joins; inspect actual rendered small structures and clipping before reversible candidate publication with Tyler's authorization. If insufficient, record the blocker and defer.
+
+Other preserved investigations: [Phase 8A 175/176](runs/20261220T065623Z-sheets-175-176-8a/README.md) (175 original, 176 deferred); [Phase 8B 156/165/166](runs/20261220T120248Z-sheets-156-165-166-8b/README.md) (156 original, 165/166 deferred). Do not repeat without new evidence. Focus on placing maps, not speculative tool development.
+
+## Required checkpoint handoff
+
+Before every substantive authorized research commit/push, update this file in the same checkpoint: date, starting verified revision, changed files and decisions, latest counts, evidence/report links, test results actually observed (or not run), local-only data locations, unresolved limitations and a concrete next proposed task. Distinguish research from published viewer state and human approvals. Use the actual remote head after publication in the closeout message rather than trying to embed a commit's own hash in its contents. If interruption or quota prevents publishing, save local progress and explicitly report what remains local. No handoff grants future authority. Keep this briefing concise; link detailed reports, preserve prior versions through Git. One agent writes at a time; alternate providers rather than running duplicate AI reviews. No extra AI services or paid API coordinator.
