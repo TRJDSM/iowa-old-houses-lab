@@ -684,6 +684,16 @@
             "data/controls/north-screen-02.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Three agreeing edges; 54b seam unverified.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/north-screen-02.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -937,6 +947,16 @@
             "data/controls/north-screen-02.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Clark/Forest agree; northern bend uncertain.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/north-screen-02.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -959,6 +979,16 @@
             "data/controls/north-screen-02.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Both strip sides agree; 57b seam unverified.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/north-screen-02.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -991,7 +1021,7 @@
       "key": "g02629190101:02629_01_1901-0043:",
       "sheet": 43,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1002,6 +1032,16 @@
             "docs/review-20261220-seven-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "1.34 m original held RMSE, fit RMSE 0.55 m, owner-approved; Cottage Grove uncertainty remains.",
+          "source": [
+            "data/controls/university-screen-01.json",
+            "docs/review-20261220-seven-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1013,7 +1053,7 @@
       "key": "g02629190101:02629_01_1901-0034:",
       "sheet": 34,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1024,6 +1064,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "1.68 m original held RMSE; trial worsens School corner; Cottage Grove diagonal caution.",
+          "source": [
+            "data/controls/university-screen-01.json",
+            "docs/review-20261220-twelve-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1245,7 +1295,7 @@
       "key": "g02629190101:02629_01_1901-0020:",
       "sheet": 20,
       "part": null,
-      "confidence": "moderate-low",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -1256,6 +1306,16 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Line test held scores 2.41→2.40 reference pixels, one zone worsens; owner visually approved.",
+          "source": [
+            "data/controls/sherman-hill-line-test-01.json",
+            "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1437,7 +1497,7 @@
       "key": "g02629190101:02629_01_1901-0021:",
       "sheet": 21,
       "part": null,
-      "confidence": "moderate-low",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -1448,6 +1508,16 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Line test held scores 1.68→1.72 reference pixels, slight regression, owner visually approved.",
+          "source": [
+            "data/controls/sherman-hill-line-test-01.json",
+            "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1470,6 +1540,16 @@
             "docs/review-20261220-seven-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Phase 8D original 2.89 m held RMSE; small trial improvement at cost of Dean regression; shared parcel lineage.",
+          "source": [
+            "docs/runs/20261221T021337Z-sheets-214-215-8d/README.md",
+            "docs/review-20261220-seven-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1481,7 +1561,7 @@
       "key": "g02629190101:02629_01_1901-0081:",
       "sheet": 81,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1492,6 +1572,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "high",
+          "reason": "Archived original held RMSE 0.74 m over distributed Washington checks, all archived point residuals ≤1.41 m, owner-approved. High confidence in tested grid; single cadastral lineage and unmeasured coverage are limitations, not survey certification.",
+          "source": [
+            "data/controls/north-screen-01.json",
+            "docs/review-20261220-twelve-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1533,6 +1623,16 @@
             "docs/review-20261220-seven-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Phase 8D original 2.52 m held RMSE; trial worsens held and outward checks; unresolved east lots.",
+          "source": [
+            "docs/runs/20261221T021337Z-sheets-214-215-8d/README.md",
+            "docs/review-20261220-seven-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1555,6 +1655,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "0.94 m original held RMSE supports grid; unresolved relative seam with 67 is substantial and adjoining geometry unverified.",
+          "source": [
+            "data/controls/north-screen-01.json",
+            "docs/review-20261220-twelve-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1608,7 +1718,7 @@
       "key": "g02629190101:02629_01_1901-0019:",
       "sheet": 19,
       "part": null,
-      "confidence": "moderate-low",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -1619,6 +1729,16 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Line test held scores 3.14→2.70 reference pixels, southern zone worsens; small shifts and owner visual approval support moderate, not high.",
+          "source": [
+            "data/controls/sherman-hill-line-test-01.json",
+            "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1630,7 +1750,7 @@
       "key": "g02629190101:02629_01_1901-0069:",
       "sheet": 69,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1641,6 +1761,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "1.73 m original held RMSE; central original grid outperforms fit on Forest/Mary, east edge verification pending.",
+          "source": [
+            "data/controls/north-screen-01.json",
+            "docs/review-20261220-twelve-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1663,6 +1793,16 @@
             "data/controls/east-screen-01.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Walnut and two grids agree; 167 junction unverified.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/east-screen-01.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1674,7 +1814,7 @@
       "key": "g02629190101:02629_01_1901-0033:",
       "sheet": 33,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1685,6 +1825,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "1.44 m original held RMSE; regular grid holds; east 28th frontage less consistent.",
+          "source": [
+            "data/controls/university-screen-01.json",
+            "docs/review-20261220-twelve-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1715,7 +1865,7 @@
       "key": "g02629190101:02629_01_1901-0076:",
       "sheet": 76,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1726,6 +1876,16 @@
             "docs/review-20261220-seven-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "1.77 m original held RMSE; change smaller than picking precision or regressive; 5th bend caution.",
+          "source": [
+            "data/controls/north-screen-01.json",
+            "docs/review-20261220-seven-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1737,7 +1897,7 @@
       "key": "g02629190101:02629_01_1901-0065:a",
       "sheet": 65,
       "part": "a",
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1748,6 +1908,17 @@
             "docs/sheet65-review.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Linked reconstruction 65a/c main drawing: ten parcel transfer distances 1.1–3.6 ft; University fit point 7.7 ft; browser coverage replay sampled successfully.",
+          "source": [
+            "data/controls/sheet65a-joint-20261219.json",
+            "docs/sheet65-review.md",
+            "docs/runs/20261219T0244Z-university/SEAMS.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1780,7 +1951,7 @@
       "key": "g02629190101:02629_01_1901-0065:c",
       "sheet": 65,
       "part": "c",
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1791,6 +1962,17 @@
             "docs/sheet65-review.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Linked 65a/c plus inset: main transfer distances 1.1–3.6 ft, inset frontage 0.6–6 ft; browser coverage replay sampled successfully; same reference lineage.",
+          "source": [
+            "data/controls/sheet65c-joint-20261219.json",
+            "docs/sheet65-review.md",
+            "docs/runs/20261219T0244Z-university/SEAMS.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1831,6 +2013,15 @@
             "docs/review-20261221-owner-feedback.md"
           ],
           "basis": "owner feedback final confidence decision"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "Owner visually approved 167; 4.41 m Court mismatch with deferred 166 remains.",
+          "source": [
+            "docs/review-20261221-owner-feedback.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1842,7 +2033,7 @@
       "key": "g02629190101:02629_01_1901-0074:",
       "sheet": 74,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1853,6 +2044,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "1.39 m original held RMSE; Clark held checks favor original, 73 join awaits resolution.",
+          "source": [
+            "data/controls/north-screen-01.json",
+            "docs/review-20261220-twelve-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1864,7 +2065,7 @@
       "key": "g02629190101:02629_01_1901-0075:",
       "sheet": 75,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1875,6 +2076,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "1.40 m original held RMSE; both trial fits worsen Clark, west edge near 10th still to check.",
+          "source": [
+            "data/controls/north-screen-01.json",
+            "docs/review-20261220-twelve-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2056,6 +2267,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Phase 8A central grid and outward checks support original, eastern seam with 176 remains real; no distributed absolute held check.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/east-screen-02.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2067,7 +2288,7 @@
       "key": "g02629190101:02629_01_1901-0082:",
       "sheet": 82,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2078,6 +2299,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "1.60 m original held RMSE; proposed gain below precision, former 6th right-of-way caution.",
+          "source": [
+            "data/controls/north-screen-01.json",
+            "docs/review-20261220-twelve-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2167,7 +2398,7 @@
       "key": "g02629190101:02629_01_1901-0063:",
       "sheet": 63,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2178,6 +2409,16 @@
             "docs/sheets63-73-review.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Five reserved alley checks improve from 5.27 to 3.63 ft RMS; owner-approved, western Harrison alley regression remains.",
+          "source": [
+            "data/controls/sheet63-pending-20261218.json",
+            "docs/sheets63-73-review.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2189,7 +2430,7 @@
       "key": "g02629190101:02629_01_1901-0022:",
       "sheet": 22,
       "part": null,
-      "confidence": "moderate-low",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -2200,6 +2441,16 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Line test held scores 2.08→2.02 reference pixels, individual regression; owner visually approved.",
+          "source": [
+            "data/controls/sherman-hill-line-test-01.json",
+            "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2222,6 +2473,16 @@
             "data/controls/north-screen-02.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Rotated strip matches grid; 64n join unverified.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/north-screen-02.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2311,7 +2572,7 @@
       "key": "g02629190101:02629_01_1901-0047:",
       "sheet": 47,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2322,6 +2583,17 @@
             "docs/sheet47-review.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Saved upper/Cottage checks 1.6–2.7 ft, Laurel 4.8–8.3 ft; owner firsthand corroboration; southern diagonal unresolved.",
+          "source": [
+            "data/controls/sheet47-original.json",
+            "docs/sheet47-review.md",
+            "docs/runs/university-overlap/README.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2344,6 +2616,16 @@
             "data/controls/east-screen-01.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Three agreeing frontages; oblique eastern edge uncertain.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/east-screen-01.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2366,6 +2648,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Walker through Des Moines frontages agree; 187 join unverified.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/east-screen-02.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2388,6 +2680,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Maple/Lyon agree; diagonal east edge and 187 unverified.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/east-screen-02.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2439,7 +2741,7 @@
       "key": "g02629190102:02629_02_1901-0216:",
       "sheet": 216,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2450,6 +2752,16 @@
             "docs/review-20261220-seven-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "0.43 m held original RMSE at E 29th/Dean; trial worsened this check and Walnut join; support is local and reference independence limited.",
+          "source": [
+            "docs/runs/20261221T030117Z-sheets-216-217-8e/README.md",
+            "docs/review-20261220-seven-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2482,7 +2794,7 @@
       "key": "g02629190101:02629_01_1901-0079:",
       "sheet": 79,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2493,6 +2805,16 @@
             "docs/review-20261220-seven-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "1.04 m original held RMSE and 0.19 m fit RMSE; original strongly supported, Spring Creek edge unresolved.",
+          "source": [
+            "data/controls/north-screen-01.json",
+            "docs/review-20261220-seven-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2679,7 +3001,7 @@
       "key": "g02629190102:02629_02_1901-0158:",
       "sheet": 158,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2690,6 +3012,16 @@
             "docs/review-20261220-seven-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "1.18 m original held RMSE and 0.82 m fit RMSE; 159 join awaits review.",
+          "source": [
+            "data/controls/east-screen-01.json",
+            "docs/review-20261220-seven-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2712,6 +3044,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Three rows agree; separate fragments unverified.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/east-screen-02.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2932,6 +3274,16 @@
             "data/controls/south-screen-01.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Two agreeing street edges; altered park edge.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/south-screen-01.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2943,7 +3295,7 @@
       "key": "g02629190101:02629_01_1901-0009:",
       "sheet": 9,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2954,6 +3306,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "1.71 m original held RMSE; Walnut/Court agree and trial improvement below picking tolerance; railway changes remain.",
+          "source": [
+            "data/controls/south-screen-01.json",
+            "docs/review-20261220-twelve-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2986,7 +3348,7 @@
       "key": "g02629190101:02629_01_1901-0073:",
       "sheet": 73,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2997,6 +3359,16 @@
             "docs/sheets63-73-review.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Seven reserved alley checks improve from 50.47 to 2.01 ft RMS; owner-approved; unresolved address identity and double mouth remain.",
+          "source": [
+            "data/controls/sheet73-pending-20261218.json",
+            "docs/sheets63-73-review.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -3019,6 +3391,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Multiple block edges agree; 172/Raccoon join unresolved.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/east-screen-02.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -3479,7 +3861,7 @@
       "key": "g02629190102:02629_02_1901-0157:",
       "sheet": 157,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -3490,6 +3872,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "1.12 m original held RMSE; retained grid favors Capitol/Walnut, Franklin Square boundary unresolved.",
+          "source": [
+            "data/controls/east-screen-01.json",
+            "docs/review-20261220-twelve-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -3533,6 +3925,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Both block sides agree; 172 unresolved.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/east-screen-02.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -3765,7 +4167,7 @@
       "key": "g02629190102:02629_02_1901-0185:",
       "sheet": 185,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -3776,6 +4178,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "1.79 m original held RMSE; trial worsens Lyon/Des Moines checks; eastern frontage caution.",
+          "source": [
+            "data/controls/east-screen-02.json",
+            "docs/review-20261220-twelve-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -3819,6 +4231,16 @@
             "data/controls/east-screen-01.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Phase 8B measured aerial center discrepancies 0.78–2.73 m and two Walnut ties 0.90/1.81 m; lot edges unverified.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/east-screen-01.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4017,7 +4439,7 @@
       "key": "g02629190101:02629_01_1901-0024:",
       "sheet": 24,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4028,6 +4450,16 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Held directional-line RMSE improves 14.15 to 3.12 reference pixels; two individual regressions of one pixel, seam verification incomplete; pixel units not metres.",
+          "source": [
+            "data/controls/sheet24-boundary-test-01.json",
+            "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4081,7 +4513,7 @@
       "key": "g02629190101:02629_01_1901-0027:",
       "sheet": 27,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4092,6 +4524,16 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Six withheld corners improve 22.00 to 3.94 reference pixels RMS; owner approval, former freeway area excluded and seams unverified; pixel units not metres.",
+          "source": [
+            "data/controls/sheet27-corner-test-02.json",
+            "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4114,6 +4556,16 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "Archived trials improve six seam checks, but residuals remain 10.8–33.8 ft.",
+          "source": [
+            "data/controls/sheet28-rigid-test-02.json",
+            "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4388,6 +4840,16 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "Legacy absolute diagnostic was not a release candidate; prior visual approval, independent controls not fully established.",
+          "source": [
+            "data/controls/sheet11-26-absolute-diagnostic.json",
+            "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4473,6 +4935,16 @@
             "data/controls/south-screen-01.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Three agreeing street corridors; Mulberry gaps unresolved.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/south-screen-01.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4516,6 +4988,16 @@
             "data/controls/south-screen-01.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "High/Linden agree; Grand diagonal unverified.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/south-screen-01.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4559,6 +5041,16 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "Legacy absolute diagnostic was not a release candidate; prior visual approval, independent controls not fully established.",
+          "source": [
+            "data/controls/sheet11-26-absolute-diagnostic.json",
+            "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4591,7 +5083,7 @@
       "key": "g02629190101:02629_01_1901-0037:",
       "sheet": 37,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4602,6 +5094,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "0.72 m original held RMSE on End/Crocker; preserve join with 21, School historical change unresolved.",
+          "source": [
+            "data/controls/west-screen-01.json",
+            "docs/review-20261220-twelve-originals.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4729,6 +5231,16 @@
             "docs/sheet49-review.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Archived report explicitly records medium confidence; remaining seams to 50/67.",
+          "source": [
+            "data/controls/sheet49-translation-01.json",
+            "docs/sheet49-review.md"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4887,6 +5399,16 @@
             "data/controls/north-screen-02.json"
           ],
           "basis": "saved evidence confidence table"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Franklin/Jefferson agree; 84b join unverified.",
+          "source": [
+            "docs/review-20261220-screened-originals.md",
+            "data/controls/north-screen-02.json"
+          ],
+          "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -5379,5 +5901,14 @@
       "initialTrackerNote": null,
       "initialApprovalRecord": null
     }
-  ]
+  ],
+  "ratingRubric": {
+    "high": "Excellent measured agreement with strong corroborating evidence; local scope and limitations documented.",
+    "moderate-high": "Strong measured agreement and/or corroboration, minor or localized remaining uncertainty.",
+    "moderate": "Generally good observed alignment but limited geographic support or material unresolved relative seam.",
+    "moderate-low": "Noticeable/unresolved discrepancy or weak evidence for actual alignment.",
+    "low": "Material contrary evidence.",
+    "unassessed": "No adequate reviewed rating."
+  },
+  "ratingRubricNote": "Qualitative evidence assessment, not calibrated odds. Missing exhaustive renderer/coverage verification is a separate limitation, not automatic downgrading. High is not survey certification. Avoid upgrading known material discrepancy solely on owner approval."
 }
