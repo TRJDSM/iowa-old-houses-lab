@@ -1,0 +1,1353 @@
+{
+  "crs": "EPSG:26915",
+  "inputResearchHead": "ed0916f66f3cf785dfd2ae545e7688c058b65a8d",
+  "inputLocalHead": "a4be8ac19e9153389d53af2d19c5b04f6a4ad060",
+  "offlineCollectionSHA256": "87404ce42962b4c40d7b74b6a3028e44570c6b9c75042b5c5cf578c67d1853be",
+  "interpretation": "Manual preview edge coordinates, about 1 m per point. Split previews use archive crops at nominal percentages with outward rounding. Live IIIF crops, PBX and browser coverage unverified. Relative diagnostics only. No fit.",
+  "source": "Library of Congress Sanborn Map Company, Des Moines 1901 volume 2, original archive JP2",
+  "placements": {
+    "219b": {
+      "key": "g02629190102:02629_02_1901-0219:b",
+      "scanSize": [
+        6672,
+        7913
+      ],
+      "sha256": "ab207fe5185555cc8c390d93bddedf74d2590195d10fdf995cb8d35909dfaa49",
+      "bounds": [
+        0,
+        0,
+        6672,
+        7913
+      ],
+      "previewSize": [
+        1180,
+        1400
+      ],
+      "parcelRings": 4,
+      "crop": "full",
+      "mask": [
+        [
+          0.006,
+          0.01
+        ],
+        [
+          0.46,
+          0.01
+        ],
+        [
+          0.46,
+          0.15
+        ],
+        [
+          0.98,
+          0.295
+        ],
+        [
+          0.985,
+          0.563
+        ],
+        [
+          0.71,
+          0.563
+        ],
+        [
+          0.284,
+          0.421
+        ],
+        [
+          0.006,
+          0.421
+        ]
+      ],
+      "anchorBefore": [
+        [
+          41.5811866,
+          -93.5837338
+        ],
+        [
+          41.581255,
+          -93.579739
+        ],
+        [
+          41.5776397,
+          -93.5836253
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5811866,
+          -93.5837338
+        ],
+        [
+          41.581255,
+          -93.579739
+        ],
+        [
+          41.5776397,
+          -93.5836253
+        ]
+      ],
+      "staticFootprintWebM2": 84327.670218,
+      "referenceMasks": {
+        "1891": {
+          "union_pct": 6.354248,
+          "regionIDs": [
+            "1891:1:5721"
+          ]
+        },
+        "1957": {
+          "union_pct": 81.716593,
+          "regionIDs": [
+            "1957:2:29058"
+          ]
+        }
+      },
+      "neighborCoverage": {
+        "geometric_contact_only": 1
+      },
+      "confidence": "low",
+      "disposition": "deferred",
+      "reason": "Five stockyard duplicates differ from Sheet 220 by 82.50–83.85 m. No independent stockyard fix.",
+      "limitations": "All five pairs are statically visible. The four intersecting modern parcel rings do not identify the 1901 stockyard.",
+      "measurements": {
+        "historicalFootprintOverlapPct": {
+          "1891": 6.354248,
+          "1957": 81.716593
+        },
+        "intersectingCachedParcelRings": 4,
+        "verifiedAbsoluteChecks": 0,
+        "relativeChecksM": [
+          {
+            "feature": "Stockyard road west enclosure corner",
+            "distance": 82.498
+          },
+          {
+            "feature": "Stockyard road next enclosure corner",
+            "distance": 83.852
+          },
+          {
+            "feature": "Stockyard freestanding divided shed NW corner",
+            "distance": 82.702
+          },
+          {
+            "feature": "Stockyard freestanding small shed NW corner",
+            "distance": 83.283
+          },
+          {
+            "feature": "Stockyard enclosure bend",
+            "distance": 82.705
+          }
+        ]
+      }
+    },
+    "219c": {
+      "key": "g02629190102:02629_02_1901-0219:c",
+      "scanSize": [
+        6672,
+        7913
+      ],
+      "sha256": "ab207fe5185555cc8c390d93bddedf74d2590195d10fdf995cb8d35909dfaa49",
+      "bounds": [
+        0,
+        0,
+        6672,
+        7913
+      ],
+      "previewSize": [
+        1180,
+        1400
+      ],
+      "parcelRings": 0,
+      "crop": "full",
+      "mask": [
+        [
+          0.0185,
+          0.7267
+        ],
+        [
+          0.2725,
+          0.7267
+        ],
+        [
+          0.4605,
+          0.9915
+        ],
+        [
+          0.0185,
+          0.9915
+        ]
+      ],
+      "anchorBefore": [
+        [
+          41.5816528,
+          -93.5777439
+        ],
+        [
+          41.5816528,
+          -93.573748
+        ],
+        [
+          41.578105,
+          -93.5777439
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5816528,
+          -93.5777439
+        ],
+        [
+          41.5816528,
+          -93.573748
+        ],
+        [
+          41.578105,
+          -93.5777439
+        ]
+      ],
+      "staticFootprintWebM2": 21641.814701,
+      "referenceMasks": {
+        "1891": {
+          "union_pct": 0.0,
+          "regionIDs": []
+        },
+        "1957": {
+          "union_pct": 0.0,
+          "regionIDs": []
+        }
+      },
+      "neighborCoverage": {},
+      "confidence": "unassessed",
+      "disposition": "deferred",
+      "reason": "The mask isolates Old Sleeper Starch Works. No independently located works feature or measured join.",
+      "limitations": "No cached parcel-ring intersection and zero 1891/1957 mask overlap.",
+      "measurements": {
+        "historicalFootprintOverlapPct": {
+          "1891": 0.0,
+          "1957": 0.0
+        },
+        "intersectingCachedParcelRings": 0,
+        "verifiedAbsoluteChecks": 0
+      }
+    },
+    "221a": {
+      "key": "g02629190102:02629_02_1901-0221:a",
+      "scanSize": [
+        6672,
+        7913
+      ],
+      "sha256": "80dd64f9c376669383bd69f0543d23767da69194995fcb3ab68848a65db69435",
+      "bounds": [
+        0,
+        0,
+        6672,
+        4115
+      ],
+      "previewSize": [
+        1400,
+        863
+      ],
+      "parcelRings": 0,
+      "crop": "pct:0,0,100,52",
+      "mask": null,
+      "anchorBefore": [
+        [
+          41.5821753,
+          -93.5728973
+        ],
+        [
+          41.5821705,
+          -93.5688756
+        ],
+        [
+          41.5803384,
+          -93.5728851
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5821753,
+          -93.5728973
+        ],
+        [
+          41.5821705,
+          -93.5688756
+        ],
+        [
+          41.5803384,
+          -93.5728851
+        ]
+      ],
+      "staticFootprintWebM2": 122383.73926,
+      "referenceMasks": {
+        "1891": {
+          "union_pct": 0.0,
+          "regionIDs": []
+        },
+        "1957": {
+          "union_pct": 73.575896,
+          "regionIDs": [
+            "1957:2:33021",
+            "1957:2:33017"
+          ]
+        }
+      },
+      "neighborCoverage": {
+        "geometric_contact_only": 1
+      },
+      "confidence": "moderate-low",
+      "disposition": "deferred",
+      "reason": "The 52% source split cut projects 3.66–6.30 m apart from 221b. No verified ground control.",
+      "limitations": "Wabash, English and north Maury are visible in the archive crop. Actual crop rounding and PBX are unverified.",
+      "measurements": {
+        "historicalFootprintOverlapPct": {
+          "1891": 0.0,
+          "1957": 73.575896
+        },
+        "intersectingCachedParcelRings": 0,
+        "verifiedAbsoluteChecks": 0,
+        "relativeChecksM": [
+          {
+            "feature": "221 common nominal 52% crop cut",
+            "distance": 6.298
+          },
+          {
+            "feature": "221 common nominal 52% crop cut",
+            "distance": 3.951
+          },
+          {
+            "feature": "221 common nominal 52% crop cut",
+            "distance": 3.661
+          }
+        ]
+      }
+    },
+    "221b": {
+      "key": "g02629190102:02629_02_1901-0221:b",
+      "scanSize": [
+        6672,
+        7913
+      ],
+      "sha256": "80dd64f9c376669383bd69f0543d23767da69194995fcb3ab68848a65db69435",
+      "bounds": [
+        3336,
+        4114,
+        6672,
+        7913
+      ],
+      "previewSize": [
+        1229,
+        1400
+      ],
+      "parcelRings": 0,
+      "crop": "pct:50,52,50,48",
+      "mask": null,
+      "anchorBefore": [
+        [
+          41.5803578,
+          -93.5709555
+        ],
+        [
+          41.5803645,
+          -93.5688244
+        ],
+        [
+          41.5786703,
+          -93.5710249
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5803578,
+          -93.5709555
+        ],
+        [
+          41.5803645,
+          -93.5688244
+        ],
+        [
+          41.5786703,
+          -93.5710249
+        ]
+      ],
+      "staticFootprintWebM2": 59567.820297,
+      "referenceMasks": {
+        "1891": {
+          "union_pct": 0.0,
+          "regionIDs": []
+        },
+        "1957": {
+          "union_pct": 99.949296,
+          "regionIDs": [
+            "1957:2:33021",
+            "1957:2:33017"
+          ]
+        }
+      },
+      "neighborCoverage": {
+        "geometric_contact_only": 2
+      },
+      "confidence": "moderate-low",
+      "disposition": "deferred",
+      "reason": "The Hampton/Eshbaugh return differs by 5.67 m from 222b. The 221a split cut differs by 3.66–6.30 m.",
+      "limitations": "Approximately 57% of the Chesterfield school envelope falls inside the combined Sheet 221 source crops and masks, all in 221b.",
+      "measurements": {
+        "historicalFootprintOverlapPct": {
+          "1891": 0.0,
+          "1957": 99.949296
+        },
+        "intersectingCachedParcelRings": 0,
+        "verifiedAbsoluteChecks": 0,
+        "relativeChecksM": [
+          {
+            "feature": "221 common nominal 52% crop cut",
+            "distance": 6.298
+          },
+          {
+            "feature": "221 common nominal 52% crop cut",
+            "distance": 3.951
+          },
+          {
+            "feature": "221 common nominal 52% crop cut",
+            "distance": 3.661
+          },
+          {
+            "feature": "Hampton/Eshbaugh southwest frontage",
+            "distance": 5.673
+          }
+        ],
+        "schoolEnvelopeFractionInSheet221Parts": 0.5745
+      }
+    },
+    "221c": {
+      "key": "g02629190102:02629_02_1901-0221:c",
+      "scanSize": [
+        6672,
+        7913
+      ],
+      "sha256": "80dd64f9c376669383bd69f0543d23767da69194995fcb3ab68848a65db69435",
+      "bounds": [
+        0,
+        0,
+        6672,
+        7913
+      ],
+      "previewSize": [
+        1180,
+        1400
+      ],
+      "parcelRings": 0,
+      "crop": "full",
+      "mask": [
+        [
+          0.009,
+          0.527
+        ],
+        [
+          0.425,
+          0.527
+        ],
+        [
+          0.5,
+          0.99
+        ],
+        [
+          0.009,
+          0.99
+        ]
+      ],
+      "anchorBefore": [
+        [
+          41.5828981,
+          -93.5752371
+        ],
+        [
+          41.5829115,
+          -93.5709749
+        ],
+        [
+          41.5793825,
+          -93.5753817
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5828981,
+          -93.5752371
+        ],
+        [
+          41.5829115,
+          -93.5709749
+        ],
+        [
+          41.5793825,
+          -93.5753817
+        ]
+      ],
+      "staticFootprintWebM2": 52115.46177,
+      "referenceMasks": {
+        "1891": {
+          "union_pct": 0.0,
+          "regionIDs": []
+        },
+        "1957": {
+          "union_pct": 0.0,
+          "regionIDs": []
+        }
+      },
+      "neighborCoverage": {
+        "geometric_contact_only": 1
+      },
+      "confidence": "moderate-low",
+      "disposition": "deferred",
+      "reason": "Tentative Company and Starch ties to 222a differ by 0.53 and 23.36 m. No ground check resolves the attribution.",
+      "limitations": "Schematic cottage panel and different street-opening dimensions. Zero cached historical mask overlap.",
+      "measurements": {
+        "historicalFootprintOverlapPct": {
+          "1891": 0.0,
+          "1957": 0.0
+        },
+        "intersectingCachedParcelRings": 0,
+        "verifiedAbsoluteChecks": 0,
+        "relativeChecksM": [
+          {
+            "feature": "Hampton north frontage at east side of Starch",
+            "distance": 23.361
+          },
+          {
+            "feature": "Hampton north frontage at west side of Company",
+            "distance": 0.526
+          }
+        ]
+      }
+    },
+    "222a": {
+      "key": "g02629190102:02629_02_1901-0222:a",
+      "scanSize": [
+        6672,
+        7913
+      ],
+      "sha256": "ad2634fd6ef4aa673254df0b35357f5ce4e0836e6e40625d243c25a843946a24",
+      "bounds": [
+        0,
+        0,
+        6672,
+        7913
+      ],
+      "previewSize": [
+        1180,
+        1400
+      ],
+      "parcelRings": 0,
+      "crop": "full",
+      "mask": [
+        [
+          0.01,
+          0.01
+        ],
+        [
+          0.993,
+          0.01
+        ],
+        [
+          0.993,
+          0.542
+        ],
+        [
+          0.01,
+          0.388
+        ]
+      ],
+      "anchorBefore": [
+        [
+          41.5796809,
+          -93.5756209
+        ],
+        [
+          41.5796943,
+          -93.5713587
+        ],
+        [
+          41.5761652,
+          -93.5757654
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5796809,
+          -93.5756209
+        ],
+        [
+          41.5796943,
+          -93.5713587
+        ],
+        [
+          41.5761652,
+          -93.5757654
+        ]
+      ],
+      "staticFootprintWebM2": 111010.479936,
+      "referenceMasks": {
+        "1891": {
+          "union_pct": 0.0,
+          "regionIDs": []
+        },
+        "1957": {
+          "union_pct": 10.178737,
+          "regionIDs": [
+            "1957:2:33021"
+          ]
+        }
+      },
+      "neighborCoverage": {
+        "geometric_contact_only": 2
+      },
+      "confidence": "moderate-low",
+      "disposition": "deferred",
+      "reason": "The tentative Hampton ties to 221c differ by 0.53 and 23.36 m. The plant and slough need an independent fix.",
+      "limitations": "Sparse historical mask overlap and uncertain schematic correspondence.",
+      "measurements": {
+        "historicalFootprintOverlapPct": {
+          "1891": 0.0,
+          "1957": 10.178737
+        },
+        "intersectingCachedParcelRings": 0,
+        "verifiedAbsoluteChecks": 0,
+        "relativeChecksM": [
+          {
+            "feature": "Hampton north frontage at east side of Starch",
+            "distance": 23.361
+          },
+          {
+            "feature": "Hampton north frontage at west side of Company",
+            "distance": 0.526
+          }
+        ]
+      }
+    },
+    "222b": {
+      "key": "g02629190102:02629_02_1901-0222:b",
+      "scanSize": [
+        6672,
+        7913
+      ],
+      "sha256": "ad2634fd6ef4aa673254df0b35357f5ce4e0836e6e40625d243c25a843946a24",
+      "bounds": [
+        0,
+        0,
+        6672,
+        7913
+      ],
+      "previewSize": [
+        1180,
+        1400
+      ],
+      "parcelRings": 0,
+      "crop": "full",
+      "mask": [
+        [
+          0.01,
+          0.388
+        ],
+        [
+          0.993,
+          0.542
+        ],
+        [
+          0.993,
+          0.99
+        ],
+        [
+          0.01,
+          0.99
+        ]
+      ],
+      "anchorBefore": [
+        [
+          41.5812918,
+          -93.5725823
+        ],
+        [
+          41.5813335,
+          -93.5682774
+        ],
+        [
+          41.5777397,
+          -93.5726871
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5812918,
+          -93.5725823
+        ],
+        [
+          41.5813335,
+          -93.5682774
+        ],
+        [
+          41.5777397,
+          -93.5726871
+        ]
+      ],
+      "staticFootprintWebM2": 130694.466553,
+      "referenceMasks": {
+        "1891": {
+          "union_pct": 0.0,
+          "regionIDs": []
+        },
+        "1957": {
+          "union_pct": 47.987988,
+          "regionIDs": [
+            "1957:2:33021",
+            "1957:2:33017"
+          ]
+        }
+      },
+      "neighborCoverage": {
+        "geometric_contact_only": 2
+      },
+      "confidence": "moderate-low",
+      "disposition": "deferred",
+      "reason": "The Hampton/Eshbaugh return differs from 221b by 5.67 m.",
+      "limitations": "One relative corner only. Plant, rail and outer edges lack independent checks.",
+      "measurements": {
+        "historicalFootprintOverlapPct": {
+          "1891": 0.0,
+          "1957": 47.987988
+        },
+        "intersectingCachedParcelRings": 0,
+        "verifiedAbsoluteChecks": 0,
+        "relativeChecksM": [
+          {
+            "feature": "Hampton/Eshbaugh southwest frontage",
+            "distance": 5.673
+          }
+        ]
+      }
+    },
+    "233a": {
+      "key": "g02629190102:02629_02_1901-0233:a",
+      "scanSize": [
+        6672,
+        7913
+      ],
+      "sha256": "f776e821615c658fdb2cb3c710ee66eefc155d62acfcb817b5debd868e2fdc97",
+      "bounds": [
+        0,
+        0,
+        6672,
+        7913
+      ],
+      "previewSize": [
+        1180,
+        1400
+      ],
+      "parcelRings": 0,
+      "crop": "full",
+      "mask": [
+        [
+          0.015,
+          0.075
+        ],
+        [
+          0.298,
+          0.075
+        ],
+        [
+          0.298,
+          0.335
+        ],
+        [
+          0.015,
+          0.335
+        ]
+      ],
+      "anchorBefore": [
+        [
+          41.5706399,
+          -93.5808766
+        ],
+        [
+          41.5693791,
+          -93.5772713
+        ],
+        [
+          41.5674359,
+          -93.5828688
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5706399,
+          -93.5808766
+        ],
+        [
+          41.5693791,
+          -93.5772713
+        ],
+        [
+          41.5674359,
+          -93.5828688
+        ]
+      ],
+      "staticFootprintWebM2": 17139.307977,
+      "referenceMasks": {
+        "1891": {
+          "union_pct": 0.0,
+          "regionIDs": []
+        },
+        "1957": {
+          "union_pct": 0.0,
+          "regionIDs": []
+        }
+      },
+      "neighborCoverage": {},
+      "confidence": "unassessed",
+      "disposition": "deferred",
+      "reason": "The isolated Elko Coal inset has a named rail branch, with no independently located mine or measured seam.",
+      "limitations": "No cached parcel-ring intersection and zero 1891/1957 mask overlap.",
+      "measurements": {
+        "historicalFootprintOverlapPct": {
+          "1891": 0.0,
+          "1957": 0.0
+        },
+        "intersectingCachedParcelRings": 0,
+        "verifiedAbsoluteChecks": 0
+      }
+    },
+    "233c": {
+      "key": "g02629190102:02629_02_1901-0233:c",
+      "scanSize": [
+        6672,
+        7913
+      ],
+      "sha256": "f776e821615c658fdb2cb3c710ee66eefc155d62acfcb817b5debd868e2fdc97",
+      "bounds": [
+        0,
+        0,
+        6672,
+        7913
+      ],
+      "previewSize": [
+        1180,
+        1400
+      ],
+      "parcelRings": 0,
+      "crop": "full",
+      "mask": [
+        [
+          0.012,
+          0.35
+        ],
+        [
+          0.375,
+          0.35
+        ],
+        [
+          0.375,
+          0.672
+        ],
+        [
+          0.012,
+          0.672
+        ]
+      ],
+      "anchorBefore": [
+        [
+          41.5703445,
+          -93.5776096
+        ],
+        [
+          41.5698264,
+          -93.5736921
+        ],
+        [
+          41.5668629,
+          -93.5784281
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5703445,
+          -93.5776096
+        ],
+        [
+          41.5698264,
+          -93.5736921
+        ],
+        [
+          41.5668629,
+          -93.5784281
+        ]
+      ],
+      "staticFootprintWebM2": 27226.691054,
+      "referenceMasks": {
+        "1891": {
+          "union_pct": 0.0,
+          "regionIDs": []
+        },
+        "1957": {
+          "union_pct": 0.0,
+          "regionIDs": []
+        }
+      },
+      "neighborCoverage": {},
+      "confidence": "unassessed",
+      "disposition": "deferred",
+      "reason": "The Miners Bros. brickyard inset has kiln and rail clues, with no independently located feature or measured seam.",
+      "limitations": "No cached parcel-ring intersection and zero 1891/1957 mask overlap.",
+      "measurements": {
+        "historicalFootprintOverlapPct": {
+          "1891": 0.0,
+          "1957": 0.0
+        },
+        "intersectingCachedParcelRings": 0,
+        "verifiedAbsoluteChecks": 0
+      }
+    }
+  },
+  "checks": [
+    {
+      "feature": "221 common nominal 52% crop cut",
+      "kind": "same source edge diagnostic",
+      "ends": [
+        {
+          "placement": "221a",
+          "uv": [
+            0.55,
+            1.0
+          ],
+          "grid_m": [
+            452428.8506583228,
+            4603340.3241619
+          ],
+          "static": true
+        },
+        {
+          "placement": "221b",
+          "uv": [
+            0.10000000000000009,
+            0.0
+          ],
+          "grid_m": [
+            452423.0967282813,
+            4603342.88361443
+          ],
+          "static": true
+        }
+      ],
+      "delta_east_north_m": [
+        -5.7539300415082835,
+        2.5594525299966335
+      ],
+      "radial_m": 6.297500152908111
+    },
+    {
+      "feature": "221 common nominal 52% crop cut",
+      "kind": "same source edge diagnostic",
+      "ends": [
+        {
+          "placement": "221a",
+          "uv": [
+            0.7,
+            1.0
+          ],
+          "grid_m": [
+            452479.1374932757,
+            4603339.911977752
+          ],
+          "static": true
+        },
+        {
+          "placement": "221b",
+          "uv": [
+            0.3999999999999999,
+            0.0
+          ],
+          "grid_m": [
+            452476.39275970845,
+            4603342.7546207635
+          ],
+          "static": true
+        }
+      ],
+      "delta_east_north_m": [
+        -2.7447335672331974,
+        2.8426430113613605
+      ],
+      "radial_m": 3.951478412586643
+    },
+    {
+      "feature": "221 common nominal 52% crop cut",
+      "kind": "same source edge diagnostic",
+      "ends": [
+        {
+          "placement": "221a",
+          "uv": [
+            0.92,
+            1.0
+          ],
+          "grid_m": [
+            452552.8915187394,
+            4603339.308076699
+          ],
+          "static": true
+        },
+        {
+          "placement": "221b",
+          "uv": [
+            0.8400000000000001,
+            0.0
+          ],
+          "grid_m": [
+            452554.56026519305,
+            4603342.566144031
+          ],
+          "static": true
+        }
+      ],
+      "delta_east_north_m": [
+        1.6687464536516927,
+        3.258067331276834
+      ],
+      "radial_m": 3.6605624515514625
+    },
+    {
+      "feature": "Hampton/Eshbaugh southwest frontage",
+      "kind": "relative same named corner",
+      "ends": [
+        {
+          "placement": "221b",
+          "preview_xy": [
+            1051,
+            748
+          ],
+          "uv": [
+            0.855166802278275,
+            0.5342857142857143
+          ],
+          "grid_m": [
+            452553.5038196577,
+            4603242.482997102
+          ],
+          "static": true
+        },
+        {
+          "placement": "222b",
+          "preview_xy": [
+            969,
+            734
+          ],
+          "uv": [
+            0.8211864406779661,
+            0.5242857142857142
+          ],
+          "grid_m": [
+            452559.17486709787,
+            4603242.648289062
+          ],
+          "static": true
+        }
+      ],
+      "delta_east_north_m": [
+        5.671047440147959,
+        0.1652919603511691
+      ],
+      "radial_m": 5.673455781141283
+    },
+    {
+      "feature": "Hampton north frontage at east side of Starch",
+      "kind": "exploratory correspondence between schematic panels",
+      "ends": [
+        {
+          "placement": "221c",
+          "preview_xy": [
+            423,
+            1318
+          ],
+          "uv": [
+            0.35847457627118645,
+            0.9414285714285714
+          ],
+          "grid_m": [
+            452163.8700090981,
+            4603259.639541039
+          ],
+          "static": true
+        },
+        {
+          "placement": "222a",
+          "preview_xy": [
+            415,
+            34
+          ],
+          "uv": [
+            0.3516949152542373,
+            0.024285714285714285
+          ],
+          "grid_m": [
+            452140.5278533405,
+            4603260.57313116
+          ],
+          "static": true
+        }
+      ],
+      "delta_east_north_m": [
+        -23.34215575759299,
+        0.9335901206359267
+      ],
+      "radial_m": 23.360818177561345
+    },
+    {
+      "feature": "Hampton north frontage at west side of Company",
+      "kind": "exploratory correspondence between schematic panels",
+      "ends": [
+        {
+          "placement": "221c",
+          "preview_xy": [
+            506,
+            1319
+          ],
+          "uv": [
+            0.4288135593220339,
+            0.9421428571428572
+          ],
+          "grid_m": [
+            452188.8517722002,
+            4603259.299370879
+          ],
+          "static": true
+        },
+        {
+          "placement": "222a",
+          "preview_xy": [
+            576,
+            40
+          ],
+          "uv": [
+            0.488135593220339,
+            0.02857142857142857
+          ],
+          "grid_m": [
+            452188.94400571845,
+            4603258.781478637
+          ],
+          "static": true
+        }
+      ],
+      "delta_east_north_m": [
+        0.09223351825494319,
+        -0.5178922424092889
+      ],
+      "radial_m": 0.52604124993902
+    }
+  ],
+  "schoolScreen": {
+    "feature": "Chesterfield Public School on original Sheet 221",
+    "method": "approximate rectangular red-ink envelope in full preview outer-edge coordinates",
+    "full_preview_xyxy": [
+      570,
+      790,
+      617,
+      840
+    ],
+    "full_preview_size": [
+      1180,
+      1400
+    ],
+    "fractionInEachCropAndMask": {
+      "221a": 0.0,
+      "221b": 0.574468085106383,
+      "221c": 0.0
+    },
+    "fractionInUnion": 0.574468085106383
+  },
+  "priorStockyardChecks": {
+    "report": "docs/runs/20261222T054410Z-sheets-219a-220/observations.json",
+    "checks": [
+      {
+        "feature": "Stockyard road west enclosure corner",
+        "role": "relative_diagnostic",
+        "ends": [
+          {
+            "key": "g02629190102:02629_02_1901-0219:b",
+            "uv": [
+              0.026086956521739132,
+              0.2530434782608696
+            ],
+            "static": true,
+            "grid_m": [
+              451351.0575245953,
+              4603342.547035203
+            ]
+          },
+          {
+            "key": "g02629190102:02629_02_1901-0220:",
+            "uv": [
+              0.7765217391304349,
+              0.9008695652173913
+            ],
+            "static": true,
+            "grid_m": [
+              451270.6998789463,
+              4603361.214890809
+            ]
+          }
+        ],
+        "delta_east_north_m": [
+          -80.35764564899728,
+          18.667855605483055
+        ],
+        "radial_m": 82.49751539990145
+      },
+      {
+        "feature": "Stockyard road next enclosure corner",
+        "role": "relative_diagnostic",
+        "ends": [
+          {
+            "key": "g02629190102:02629_02_1901-0219:b",
+            "uv": [
+              0.15173913043478263,
+              0.26869565217391306
+            ],
+            "static": true,
+            "grid_m": [
+              451393.0069628437,
+              4603337.054071704
+            ]
+          },
+          {
+            "key": "g02629190102:02629_02_1901-0220:",
+            "uv": [
+              0.893913043478261,
+              0.9256521739130434
+            ],
+            "static": true,
+            "grid_m": [
+              451310.3291161916,
+              4603351.037556349
+            ]
+          }
+        ],
+        "delta_east_north_m": [
+          -82.67784665210638,
+          13.98348464537412
+        ],
+        "radial_m": 83.85203736258667
+      },
+      {
+        "feature": "Stockyard freestanding divided shed NW corner",
+        "role": "relative_diagnostic",
+        "ends": [
+          {
+            "key": "g02629190102:02629_02_1901-0219:b",
+            "uv": [
+              0.17347826086956522,
+              0.11043478260869564
+            ],
+            "static": true,
+            "grid_m": [
+              451399.2368424505,
+              4603399.4991173465
+            ]
+          },
+          {
+            "key": "g02629190102:02629_02_1901-0220:",
+            "uv": [
+              0.9147826086956522,
+              0.7682608695652173
+            ],
+            "static": true,
+            "grid_m": [
+              451317.8025658744,
+              4603413.926733047
+            ]
+          }
+        ],
+        "delta_east_north_m": [
+          -81.43427657609573,
+          14.427615700289607
+        ],
+        "radial_m": 82.70246366504021
+      },
+      {
+        "feature": "Stockyard freestanding small shed NW corner",
+        "role": "relative_diagnostic",
+        "ends": [
+          {
+            "key": "g02629190102:02629_02_1901-0219:b",
+            "uv": [
+              0.13869565217391305,
+              0.16
+            ],
+            "static": true,
+            "grid_m": [
+              451387.9687459157,
+              4603379.7926978385
+            ]
+          },
+          {
+            "key": "g02629190102:02629_02_1901-0220:",
+            "uv": [
+              0.88,
+              0.8182608695652174
+            ],
+            "static": true,
+            "grid_m": [
+              451305.9088467052,
+              4603394.012281956
+            ]
+          }
+        ],
+        "delta_east_north_m": [
+          -82.05989921046421,
+          14.219584117643535
+        ],
+        "radial_m": 83.28279312625318
+      },
+      {
+        "feature": "Stockyard enclosure bend",
+        "role": "relative_diagnostic",
+        "ends": [
+          {
+            "key": "g02629190102:02629_02_1901-0219:b",
+            "uv": [
+              0.0891304347826087,
+              0.13869565217391305
+            ],
+            "static": true,
+            "grid_m": [
+              451371.32472458115,
+              4603387.918224749
+            ]
+          },
+          {
+            "key": "g02629190102:02629_02_1901-0220:",
+            "uv": [
+              0.8326086956521739,
+              0.7969565217391305
+            ],
+            "static": true,
+            "grid_m": [
+              451289.94038677734,
+              4603402.639243604
+            ]
+          }
+        ],
+        "delta_east_north_m": [
+          -81.38433780381456,
+          14.721018854528666
+        ],
+        "radial_m": 82.70501094783066
+      }
+    ]
+  },
+  "parcelReference": {
+    "title": "Iowa Parcels 2017, same bounded export as preceding Maury run",
+    "crs": "EPSG:4326",
+    "features": 39,
+    "sha256": "a8bff01685236c4901f4f62151cb1742a439c700e65b0ed071525502a84b9a9f",
+    "verified1901PointIdentifications": 0
+  }
+}

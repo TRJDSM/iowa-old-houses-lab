@@ -584,7 +584,7 @@
       "key": "g02629190102:02629_02_1901-0233:a",
       "sheet": 233,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5706399,
@@ -613,8 +613,8 @@
           -93.5828688
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T060844Z-se-corridor/README.md",
+      "note": "The isolated Elko Coal inset has a named rail branch, with no independently located mine or measured seam."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:b",
@@ -656,7 +656,7 @@
       "key": "g02629190102:02629_02_1901-0233:c",
       "sheet": 233,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5703445,
@@ -685,8 +685,8 @@
           -93.5784281
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T060844Z-se-corridor/README.md",
+      "note": "The Miners Bros. brickyard inset has kiln and rail clues, with no independently located feature or measured seam."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:d",
@@ -4940,7 +4940,7 @@
       "key": "g02629190102:02629_02_1901-0221:a",
       "sheet": 221,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5821753,
@@ -4969,14 +4969,14 @@
           -93.5728851
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T060844Z-se-corridor/README.md",
+      "note": "The 52% source split cut projects 3.66–6.30 m apart from 221b. No verified ground control."
     },
     {
       "key": "g02629190102:02629_02_1901-0221:b",
       "sheet": 221,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5803578,
@@ -5005,14 +5005,14 @@
           -93.5710249
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T060844Z-se-corridor/README.md",
+      "note": "The Hampton/Eshbaugh return differs by 5.67 m from 222b. The 221a split cut differs by 3.66–6.30 m."
     },
     {
       "key": "g02629190102:02629_02_1901-0221:c",
       "sheet": 221,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5828981,
@@ -5041,14 +5041,14 @@
           -93.5753817
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T060844Z-se-corridor/README.md",
+      "note": "Tentative Company and Starch ties to 222a differ by 0.53 and 23.36 m. No ground check resolves the attribution."
     },
     {
       "key": "g02629190102:02629_02_1901-0222:a",
       "sheet": 222,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5796809,
@@ -5077,14 +5077,14 @@
           -93.5757654
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T060844Z-se-corridor/README.md",
+      "note": "The tentative Hampton ties to 221c differ by 0.53 and 23.36 m. The plant and slough need an independent fix."
     },
     {
       "key": "g02629190102:02629_02_1901-0222:b",
       "sheet": 222,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5812918,
@@ -5113,8 +5113,8 @@
           -93.5726871
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T060844Z-se-corridor/README.md",
+      "note": "The Hampton/Eshbaugh return differs from 221b by 5.67 m."
     },
     {
       "key": "g02629190101:02629_01_1901-0015:",
@@ -9188,7 +9188,7 @@
       "key": "g02629190102:02629_02_1901-0219:b",
       "sheet": 219,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5811866,
@@ -9217,14 +9217,14 @@
           -93.5836253
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T060844Z-se-corridor/README.md",
+      "note": "Five stockyard duplicates differ from Sheet 220 by 82.50–83.85 m. No independent stockyard fix."
     },
     {
       "key": "g02629190102:02629_02_1901-0219:c",
       "sheet": 219,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5816528,
@@ -9253,8 +9253,8 @@
           -93.5777439
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T060844Z-se-corridor/README.md",
+      "note": "The mask isolates Old Sleeper Starch Works. No independently located works feature or measured join."
     },
     {
       "key": "g02629190102:02629_02_1901-0165:",

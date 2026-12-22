@@ -139,16 +139,20 @@ def viewer_inputs(html, tracker, locks, count=260):
     if set(rollback) - sheets.keys():
         raise ValueError("Full Map rollback contains an unknown placement")
     # This is the viewer's filter. Cross-check it against the authoritative tracker.
-    match = re.search(r'const REVIEWED1901=SHEETS\.filter\(s=>s\.id\.startsWith\("([^"]+)"\)&&'
-                      r'(\[.*?\])\.includes\(s\.id\.slice\(-4\)\+":".*?\);', html)
-    if match is None:
-        raise ValueError("Unsupported Revised 1901 membership expression")
-    prefix, suffixes = match[1], set(json.loads(match[2]))
-    reviewed = {k for k, s in sheets.items() if s["id"].startswith(prefix)
-                and k[len(prefix):] in suffixes}
+    match = re.search(r'const REVIEWED1901=SHEETS\.filter\(s=>'
+                      r'(\[[^\n]*?\])\.includes\(s\.id\+":"\+\(s\.part\|\|""\)\)\);', html)
+    if match is not None:
+        reviewed = set(json.loads(match[1]))
+    else:
+        legacy = re.search(r'const REVIEWED1901=SHEETS\.filter\(s=>s\.id\.startsWith\("([^"]+)"\)&&'
+                           r'(\[[^\n]*?\])\.includes\(s\.id\.slice\(-4\)\+":"\+\(s\.part\|\|""\)\)\);', html)
+        if legacy is None:
+            raise ValueError("Unsupported Revised 1901 membership expression")
+        prefix = legacy[1]
+        reviewed = {prefix + suffix for suffix in json.loads(legacy[2])}
     expected = (set(approved) | set(tracker.get("unchangedReview", ()))
                 | {k for k, e in entries.items() if e["status"] == "candidate_pending_review"})
-    if reviewed != expected:
+    if reviewed - sheets.keys() or reviewed != expected:
         raise ValueError("Revised 1901 membership differs from tracker")
     variants = {k: {"full_map": {"a": rollback[k]}} for k in rollback}
     first, main, inset = LINKED

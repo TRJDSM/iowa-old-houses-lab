@@ -320,6 +320,25 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "unassessed",
+          "reason": "The isolated Elko Coal inset has a named rail branch, with no independently located mine or measured seam.",
+          "source": [
+            "docs/runs/20261222T060844Z-se-corridor/README.md",
+            "docs/runs/20261222T060844Z-se-corridor/observations.json"
+          ],
+          "basis": "offline original scan, cached references, and relative checks where identifiable",
+          "measurements": {
+            "historicalFootprintOverlapPct": {
+              "1891": 0.0,
+              "1957": 0.0
+            },
+            "intersectingCachedParcelRings": 0,
+            "verifiedAbsoluteChecks": 0
+          },
+          "limitations": "No cached parcel-ring intersection and zero 1891/1957 mask overlap. Live browser and PBX coverage unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -358,6 +377,25 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "unassessed",
+          "reason": "The Miners Bros. brickyard inset has kiln and rail clues, with no independently located feature or measured seam.",
+          "source": [
+            "docs/runs/20261222T060844Z-se-corridor/README.md",
+            "docs/runs/20261222T060844Z-se-corridor/observations.json"
+          ],
+          "basis": "offline original scan, cached references, and relative checks where identifiable",
+          "measurements": {
+            "historicalFootprintOverlapPct": {
+              "1891": 0.0,
+              "1957": 0.0
+            },
+            "intersectingCachedParcelRings": 0,
+            "verifiedAbsoluteChecks": 0
+          },
+          "limitations": "No cached parcel-ring intersection and zero 1891/1957 mask overlap. Live browser and PBX coverage unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3168,7 +3206,7 @@
       "key": "g02629190102:02629_02_1901-0221:a",
       "sheet": 221,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -3176,6 +3214,39 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "The 52% source split cut projects 3.66–6.30 m apart from 221b. No verified ground control.",
+          "source": [
+            "docs/runs/20261222T060844Z-se-corridor/README.md",
+            "docs/runs/20261222T060844Z-se-corridor/observations.json"
+          ],
+          "basis": "offline original scan, cached references, and relative checks where identifiable",
+          "measurements": {
+            "historicalFootprintOverlapPct": {
+              "1891": 0.0,
+              "1957": 73.575896
+            },
+            "intersectingCachedParcelRings": 0,
+            "verifiedAbsoluteChecks": 0,
+            "relativeChecksM": [
+              {
+                "feature": "221 common nominal 52% crop cut",
+                "distance": 6.298
+              },
+              {
+                "feature": "221 common nominal 52% crop cut",
+                "distance": 3.951
+              },
+              {
+                "feature": "221 common nominal 52% crop cut",
+                "distance": 3.661
+              }
+            ]
+          },
+          "limitations": "Wabash, English and north Maury are visible in the archive crop. Actual crop rounding and PBX are unverified. Live browser and PBX coverage unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3187,7 +3258,7 @@
       "key": "g02629190102:02629_02_1901-0221:b",
       "sheet": 221,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -3195,6 +3266,44 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "The Hampton/Eshbaugh return differs by 5.67 m from 222b. The 221a split cut differs by 3.66–6.30 m.",
+          "source": [
+            "docs/runs/20261222T060844Z-se-corridor/README.md",
+            "docs/runs/20261222T060844Z-se-corridor/observations.json"
+          ],
+          "basis": "offline original scan, cached references, and relative checks where identifiable",
+          "measurements": {
+            "historicalFootprintOverlapPct": {
+              "1891": 0.0,
+              "1957": 99.949296
+            },
+            "intersectingCachedParcelRings": 0,
+            "verifiedAbsoluteChecks": 0,
+            "relativeChecksM": [
+              {
+                "feature": "221 common nominal 52% crop cut",
+                "distance": 6.298
+              },
+              {
+                "feature": "221 common nominal 52% crop cut",
+                "distance": 3.951
+              },
+              {
+                "feature": "221 common nominal 52% crop cut",
+                "distance": 3.661
+              },
+              {
+                "feature": "Hampton/Eshbaugh southwest frontage",
+                "distance": 5.673
+              }
+            ],
+            "schoolEnvelopeFractionInSheet221Parts": 0.5745
+          },
+          "limitations": "Approximately 57% of the Chesterfield school envelope falls inside the combined Sheet 221 source crops and masks, all in 221b. Live browser and PBX coverage unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3206,7 +3315,7 @@
       "key": "g02629190102:02629_02_1901-0221:c",
       "sheet": 221,
       "part": "c",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -3214,6 +3323,35 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "Tentative Company and Starch ties to 222a differ by 0.53 and 23.36 m. No ground check resolves the attribution.",
+          "source": [
+            "docs/runs/20261222T060844Z-se-corridor/README.md",
+            "docs/runs/20261222T060844Z-se-corridor/observations.json"
+          ],
+          "basis": "offline original scan, cached references, and relative checks where identifiable",
+          "measurements": {
+            "historicalFootprintOverlapPct": {
+              "1891": 0.0,
+              "1957": 0.0
+            },
+            "intersectingCachedParcelRings": 0,
+            "verifiedAbsoluteChecks": 0,
+            "relativeChecksM": [
+              {
+                "feature": "Hampton north frontage at east side of Starch",
+                "distance": 23.361
+              },
+              {
+                "feature": "Hampton north frontage at west side of Company",
+                "distance": 0.526
+              }
+            ]
+          },
+          "limitations": "Schematic cottage panel and different street-opening dimensions. Zero cached historical mask overlap. Live browser and PBX coverage unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3225,7 +3363,7 @@
       "key": "g02629190102:02629_02_1901-0222:a",
       "sheet": 222,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -3233,6 +3371,35 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "The tentative Hampton ties to 221c differ by 0.53 and 23.36 m. The plant and slough need an independent fix.",
+          "source": [
+            "docs/runs/20261222T060844Z-se-corridor/README.md",
+            "docs/runs/20261222T060844Z-se-corridor/observations.json"
+          ],
+          "basis": "offline original scan, cached references, and relative checks where identifiable",
+          "measurements": {
+            "historicalFootprintOverlapPct": {
+              "1891": 0.0,
+              "1957": 10.178737
+            },
+            "intersectingCachedParcelRings": 0,
+            "verifiedAbsoluteChecks": 0,
+            "relativeChecksM": [
+              {
+                "feature": "Hampton north frontage at east side of Starch",
+                "distance": 23.361
+              },
+              {
+                "feature": "Hampton north frontage at west side of Company",
+                "distance": 0.526
+              }
+            ]
+          },
+          "limitations": "Sparse historical mask overlap and uncertain schematic correspondence. Live browser and PBX coverage unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3244,7 +3411,7 @@
       "key": "g02629190102:02629_02_1901-0222:b",
       "sheet": 222,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -3252,6 +3419,31 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "The Hampton/Eshbaugh return differs from 221b by 5.67 m.",
+          "source": [
+            "docs/runs/20261222T060844Z-se-corridor/README.md",
+            "docs/runs/20261222T060844Z-se-corridor/observations.json"
+          ],
+          "basis": "offline original scan, cached references, and relative checks where identifiable",
+          "measurements": {
+            "historicalFootprintOverlapPct": {
+              "1891": 0.0,
+              "1957": 47.987988
+            },
+            "intersectingCachedParcelRings": 0,
+            "verifiedAbsoluteChecks": 0,
+            "relativeChecksM": [
+              {
+                "feature": "Hampton/Eshbaugh southwest frontage",
+                "distance": 5.673
+              }
+            ]
+          },
+          "limitations": "One relative corner only. Plant, rail and outer edges lack independent checks. Live browser and PBX coverage unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5797,7 +5989,7 @@
       "key": "g02629190102:02629_02_1901-0219:b",
       "sheet": 219,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "low",
       "history": [
         {
           "date": "2026-12-21",
@@ -5805,6 +5997,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "low",
+          "reason": "Five stockyard duplicates differ from Sheet 220 by 82.50–83.85 m. No independent stockyard fix.",
+          "source": [
+            "docs/runs/20261222T060844Z-se-corridor/README.md",
+            "docs/runs/20261222T060844Z-se-corridor/observations.json"
+          ],
+          "basis": "offline original scan, cached references, and relative checks where identifiable",
+          "measurements": {
+            "historicalFootprintOverlapPct": {
+              "1891": 6.354248,
+              "1957": 81.716593
+            },
+            "intersectingCachedParcelRings": 4,
+            "verifiedAbsoluteChecks": 0,
+            "relativeChecksM": [
+              {
+                "feature": "Stockyard road west enclosure corner",
+                "distance": 82.498
+              },
+              {
+                "feature": "Stockyard road next enclosure corner",
+                "distance": 83.852
+              },
+              {
+                "feature": "Stockyard freestanding divided shed NW corner",
+                "distance": 82.702
+              },
+              {
+                "feature": "Stockyard freestanding small shed NW corner",
+                "distance": 83.283
+              },
+              {
+                "feature": "Stockyard enclosure bend",
+                "distance": 82.705
+              }
+            ]
+          },
+          "limitations": "All five pairs are statically visible. The four intersecting modern parcel rings do not identify the 1901 stockyard. Live browser and PBX coverage unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5824,6 +6057,25 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "unassessed",
+          "reason": "The mask isolates Old Sleeper Starch Works. No independently located works feature or measured join.",
+          "source": [
+            "docs/runs/20261222T060844Z-se-corridor/README.md",
+            "docs/runs/20261222T060844Z-se-corridor/observations.json"
+          ],
+          "basis": "offline original scan, cached references, and relative checks where identifiable",
+          "measurements": {
+            "historicalFootprintOverlapPct": {
+              "1891": 0.0,
+              "1957": 0.0
+            },
+            "intersectingCachedParcelRings": 0,
+            "verifiedAbsoluteChecks": 0
+          },
+          "limitations": "No cached parcel-ring intersection and zero 1891/1957 mask overlap. Live browser and PBX coverage unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",

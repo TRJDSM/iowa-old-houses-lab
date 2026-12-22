@@ -118,7 +118,16 @@ class ReferenceTests(unittest.TestCase):
         summary = result["summary"]
         self.assertEqual(summary["historical_combinations"], {"1891+1957": 109, "1957": 109, "neither": 42})
         self.assertEqual(summary["current_candidate_combinations"], summary["historical_combinations"])
-        self.assertEqual(summary["by_edition"]["1957"]["deferred_current"], 102)
+        tracker = self.refs.inputs.json("data/placement-tracker.json")
+        deferred = {(str(row["sheet"]), row["part"] or "") for row in tracker["entries"]
+                    if row["status"] == "deferred"}
+        archived_candidates = {(row["1901 sheet"], row["part"])
+                               for row in self.refs.inputs.csv("data/1957/crosswalk.csv")
+                               if row["layer ID"]}
+        coverage1957 = summary["by_edition"]["1957"]
+        self.assertEqual(coverage1957["new_candidate_keys"], [])
+        self.assertEqual(coverage1957["lost_candidate_keys"], [])
+        self.assertEqual(coverage1957["deferred_current"], len(deferred & archived_candidates))
         self.assertEqual(result["editions"]["1891"]["counts"]["masks"], 65)
         self.assertEqual(result["editions"]["1957"]["counts"]["transforms"], {"poly1": 443, "tps": 6})
         self.assertEqual(result["editions"]["1957"]["counts"]["score_states"]["scored"], 392)
