@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "c581af54d3450c80c1813c507b0bdbe759eb135b",
-  "approvedCount": 53,
+  "reviewBlob": "13071c491582c59fcbb8320da00cc60c4d8da6db",
+  "approvedCount": 57,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -2348,7 +2348,7 @@
       "key": "g02629190102:02629_02_1901-0201:",
       "sheet": 201,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6055029,
@@ -2378,13 +2378,13 @@
         ]
       ],
       "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "note": "Four withheld Hubbell and residential checks have 1.23 m original RMSE. Pennsylvania-side redevelopment and the join to 198a remain unresolved."
+      "note": "Four withheld Hubbell and residential checks have 1.23 m original RMSE. Pennsylvania-side redevelopment and the join to 198a remain unresolved. Owner visually approved this unchanged placement on 2026-12-21; see docs/review-20261221-east-residential.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0202:",
       "sheet": 202,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6053598,
@@ -2414,7 +2414,7 @@
         ]
       ],
       "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "note": "Four withheld Hubbell checks have 1.52 m original RMSE. The sampled E 13th join to Sheet 200 is 0.69 m. York and the north edge toward 204 lack coverage verification."
+      "note": "Four withheld Hubbell checks have 1.52 m original RMSE. The sampled E 13th join to Sheet 200 is 0.69 m. York and the north edge toward 204 lack coverage verification. Owner visually approved this unchanged placement on 2026-12-21; see docs/review-20261221-east-residential.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0159:",
@@ -3356,7 +3356,7 @@
       "key": "g02629190102:02629_02_1901-0200:",
       "sheet": 200,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.60293,
@@ -3386,7 +3386,7 @@
         ]
       ],
       "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "note": "Hubbell fit points agree within 0.88 m, and southern checks have 2.04 m original RMSE. The E 13th/Filmore return is displaced 3.46 m and the east extension lacks controls."
+      "note": "Hubbell fit points agree within 0.88 m, and southern checks have 2.04 m original RMSE. The E 13th/Filmore return is displaced 3.46 m and the east extension lacks controls. Owner visually approved this unchanged placement on 2026-12-21; see docs/review-20261221-east-residential.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0210:",
@@ -3500,7 +3500,7 @@
       "key": "g02629190102:02629_02_1901-0193:",
       "sheet": 193,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6000956,
@@ -3530,7 +3530,7 @@
         ]
       ],
       "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "note": "Four Buchanan and Walker checks have 2.77 m original RMSE. A 1.10 m translation improves those checks and worsens the Filmore join to 200. The east seam toward 194 remains unchecked."
+      "note": "Four Buchanan and Walker checks have 2.77 m original RMSE. A 1.10 m translation improves those checks and worsens the Filmore join to 200. The east seam toward 194 remains unchecked. Owner visually approved this unchanged placement on 2026-12-21; see docs/review-20261221-east-residential.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0196:",
@@ -9367,10 +9367,6 @@
   ],
   "unchangedReview": [
     "g02629190102:02629_02_1901-0160:a",
-    "g02629190101:02629_01_1901-0068:",
-    "g02629190102:02629_02_1901-0193:",
-    "g02629190102:02629_02_1901-0200:",
-    "g02629190102:02629_02_1901-0201:",
-    "g02629190102:02629_02_1901-0202:"
+    "g02629190101:02629_01_1901-0068:"
   ]
 }

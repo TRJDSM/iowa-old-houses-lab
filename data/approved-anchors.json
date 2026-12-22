@@ -1008,6 +1008,82 @@
       ],
       "report": "docs/runs/20261222T054410Z-sheets-219a-220/220.json",
       "approvalRecord": "docs/review-20261221-sheet220.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0201:",
+      "anchors": [
+        [
+          41.6055029,
+          -93.6086148
+        ],
+        [
+          41.6055348,
+          -93.6045321
+        ],
+        [
+          41.6019656,
+          -93.6086379
+        ]
+      ],
+      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+      "approvalRecord": "docs/review-20261221-east-residential.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0202:",
+      "anchors": [
+        [
+          41.6053598,
+          -93.6049343
+        ],
+        [
+          41.6053909,
+          -93.6008839
+        ],
+        [
+          41.6018216,
+          -93.6049247
+        ]
+      ],
+      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+      "approvalRecord": "docs/review-20261221-east-residential.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0200:",
+      "anchors": [
+        [
+          41.60293,
+          -93.6049954
+        ],
+        [
+          41.6029568,
+          -93.6009434
+        ],
+        [
+          41.5993978,
+          -93.6049571
+        ]
+      ],
+      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+      "approvalRecord": "docs/review-20261221-east-residential.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0193:",
+      "anchors": [
+        [
+          41.6000956,
+          -93.6047532
+        ],
+        [
+          41.6009148,
+          -93.6008893
+        ],
+        [
+          41.596645,
+          -93.6035239
+        ]
+      ],
+      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+      "approvalRecord": "docs/review-20261221-east-residential.md"
     }
   ],
   "sheet65": {
