@@ -12,8 +12,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from lab_candidate import evaluate_controls, recommendation
-from lab_candidate_replay import evaluate_pair
+from lab_candidate_replay import candidate_report, evaluate_pair
 from lab_coordinates import WEB
+from lab_evidence import build_index
 
 KEY = "g02629190102:02629_02_1901-0162:"
 PEER = "g02629190102:02629_02_1901-0171:"
@@ -139,7 +140,23 @@ class CandidateTests(unittest.TestCase):
         self.assertEqual(summary["all"]["rigid"]["changes_vs_original"]["worsened"], 8)
         self.assertEqual(len(result["relative"]["pairs"]), 7)
         self.assertIsNone(result["rendered_visibility"])
-        contrast = replay("g02629190102:02629_02_1901-0157:")
+        key = "g02629190102:02629_02_1901-0157:"
+        # Use the tracker and locks from the checkpoint that introduced this replay.
+        archived_registries = {"data/placement-tracker.json", "data/approved-anchors.json"}
+
+        def read(path):
+            if path in archived_registries:
+                return json.loads(subprocess.check_output(
+                    ["git", "show", f"03f152d817c1c0f4f6caf64b8668ccaf50809d86:{path}"], cwd=ROOT, text=True,
+                ))
+            return json.loads((ROOT / path).read_text())
+
+        paths = subprocess.check_output(["git", "ls-files"], cwd=ROOT, text=True).splitlines()
+        contrast = candidate_report(read, build_index(ROOT, paths, key, read_json=read), key)
         self.assertEqual(contrast["diagnosis"]["rigid"]["label"], "retain original")
         self.assertIn("better_fit_worse_evaluation", contrast["diagnosis"]["rigid"]["findings"])
         self.assertFalse(contrast["relative"]["pairs"])
+        current = replay(key)
+        self.assertEqual(current["diagnosis"]["rigid"]["label"], "further review required")
+        self.assertIn("protected_placement", current["diagnosis"]["rigid"]["findings"])
+        self.assertEqual(current["absolute"]["summary"], contrast["absolute"]["summary"])
