@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "989dd549eac51ef049dc2f06c4304efff4ff7dc9",
+  "reviewBlob": "6c9049d5b906a28ab0ee2a638ab3adde5463f7c8",
   "approvedCount": 52,
   "entries": [
     {
@@ -9152,7 +9152,7 @@
       "key": "g02629190102:02629_02_1901-0219:a",
       "sheet": 219,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.58358254193717,
@@ -9181,8 +9181,8 @@
           -93.59090123020354
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T054410Z-sheets-219a-220/README.md",
+      "note": "Moderate-low confidence. The Maury corner agrees within 2.23 m, but the west interior is unsupported and the Agar seam against 220 differs by 4.59–5.86 m."
     },
     {
       "key": "g02629190102:02629_02_1901-0219:b",
@@ -9332,7 +9332,7 @@
       "key": "g02629190102:02629_02_1901-0220:",
       "sheet": 220,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5836987,
@@ -9361,12 +9361,13 @@
           -93.5877174
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T054410Z-sheets-219a-220/220.json",
+      "note": "Moderate confidence. Four cadastral frontage corners at Scott and Maury support the original for provisional review. Agar and stockyard joins and runtime coverage remain unresolved."
     }
   ],
   "unchangedReview": [
     "g02629190102:02629_02_1901-0160:a",
-    "g02629190101:02629_01_1901-0068:"
+    "g02629190101:02629_01_1901-0068:",
+    "g02629190102:02629_02_1901-0220:"
   ]
 }
