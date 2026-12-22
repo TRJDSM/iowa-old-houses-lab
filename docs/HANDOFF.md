@@ -4,12 +4,16 @@ Updated 2026-12-21. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 35 approved (including 47 and linked 65a/65c), 20 retained original (19 pending preliminary review), 103 deferred, 5 rejected, 97 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 52 approved (including 47 and linked 65a/65c), 3 retained original (2 pending preliminary review), 103 deferred, 5 rejected, 97 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
-- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): owner feedback publication commit `a0871d63e66b1b182516a636ce62c8cab02c02ed`; deployment verification follows push. Select 1901 Revised Only.
-- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, owner feedback publication commit `f99b892936ef267660c48370974d9e62ab806fd4`. Select 1901 Revised. Publish identical review membership on both sites.
+- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): owner approval publication commit `e8beb6509eca3501db965fdb1601b41783e26f9b`; deployment verification follows push. Select 1901 Revised Only.
+- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, owner approval publication commit `915db2be19942951ecbde445266cc3e331b0e5ca`. Select 1901 Revised. Publish identical review membership on both sites.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Owner approval — seventeen placements · December 21, 2026
+
+Tyler said “17 are approved” in response to the list of 16 moderate and one moderate-high pending placements. [Approval record](review-20261221-seventeen-originals.md). **15, 16, 18, 54a, 57b, 57c, 64s, 84a, 153, 156, 168, 173, 174, 175, 177a, 186, 188** now locked at the displayed originals. 52 approved (20% of 260); two pending (68 and 160a, both moderate-low); original 178 unqueued. All 35 earlier locks and 260 placement geometries preserved. Both sites retain the same 54 Revised entries. The research tracker is 52 approved, 3 retained original, 103 deferred, 5 rejected, 97 unexamined. No new geometry, fit, renderer replay, local Mac execution or full regression run. Exact cross-site anchor/mask, membership and inline syntax checks, unchanged Full Map source arrays. Starting verified research `8138142367d33fbaa851d02da3002579ddd1f98f`; current publication commits listed above. Prior count summaries below are historical. Proceed to fresh 219a/220 investigation only with owner's local-session authorization; leave 68 and 160a pending until surrounding evidence helps diagnosis.
 
 ## Owner feedback — December 21, 2026
 

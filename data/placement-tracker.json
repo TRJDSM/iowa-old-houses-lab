@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "bd64b278613e714cd8d4995c124b5503a96129d2",
-  "approvedCount": 35,
+  "reviewBlob": "989dd549eac51ef049dc2f06c4304efff4ff7dc9",
+  "approvedCount": 52,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -1268,7 +1268,7 @@
       "key": "g02629190101:02629_01_1901-0054:a",
       "sheet": 54,
       "part": "a",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6004853,
@@ -1298,7 +1298,7 @@
         ]
       ],
       "report": "data/controls/north-screen-02.json",
-      "note": "University, Brattleboro and Cottage Grove edges agree across the split. Keep this placement. Verify a continuous shared line with 54b before changing either."
+      "note": "University, Brattleboro and Cottage Grove edges agree across the split. Keep this placement. Verify a continuous shared line with 54b before changing either. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0054:b",
@@ -1700,7 +1700,7 @@
       "key": "g02629190101:02629_01_1901-0057:b",
       "sheet": 57,
       "part": "b",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6069039,
@@ -1730,13 +1730,13 @@
         ]
       ],
       "report": "data/controls/north-screen-02.json",
-      "note": "The straight Clark and Forest frontages align closely. Confirm continuity at the altered bend to the north before fitting."
+      "note": "The straight Clark and Forest frontages align closely. Confirm continuity at the altered bend to the north before fitting. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0057:c",
       "sheet": 57,
       "part": "c",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6069402,
@@ -1766,7 +1766,7 @@
         ]
       ],
       "report": "data/controls/north-screen-02.json",
-      "note": "Both sides of this narrow strip agree across the Clark and Forest blocks. Check the 57b boundary before adjusting either."
+      "note": "Both sides of this narrow strip agree across the Clark and Forest blocks. Check the 57b boundary before adjusting either. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0044:",
@@ -2924,7 +2924,7 @@
       "key": "g02629190102:02629_02_1901-0168:",
       "sheet": 168,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5924372,
@@ -2954,7 +2954,7 @@
         ]
       ],
       "report": "data/controls/east-screen-01.json",
-      "note": "Walnut and the two street grids above Court agree in the overlay. Verify their junction with 167 before changing either."
+      "note": "Walnut and the two street grids above Court agree in the overlay. Verify their junction with 167 before changing either. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0033:",
@@ -3572,7 +3572,7 @@
       "key": "g02629190102:02629_02_1901-0175:",
       "sheet": 175,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5843856,
@@ -3602,7 +3602,7 @@
         ]
       ],
       "report": "data/controls/east-screen-02.json",
-      "note": "The central grid from Raccoon to Shaw agrees. Keep the original while resolving the east join to 176."
+      "note": "The central grid from Raccoon to Shaw agrees. Keep the original while resolving the east join to 176. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0082:",
@@ -3860,7 +3860,7 @@
       "key": "g02629190101:02629_01_1901-0064:s",
       "sheet": 64,
       "part": "s",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6033665,
@@ -3890,7 +3890,7 @@
         ]
       ],
       "report": "data/controls/north-screen-02.json",
-      "note": "South strip grid aligns through the rotated mask. Keep the orientation and verify the join with 64n before any movement."
+      "note": "South strip grid aligns through the rotated mask. Keep the orientation and verify the join with 64n before any movement. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0064:n",
@@ -4076,7 +4076,7 @@
       "key": "g02629190102:02629_02_1901-0153:",
       "sheet": 153,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5918155,
@@ -4106,13 +4106,13 @@
         ]
       ],
       "report": "data/controls/east-screen-01.json",
-      "note": "Grand, Locust and central block sides align well. Preserve them and check the oblique eastern street before any change."
+      "note": "Grand, Locust and central block sides align well. Preserve them and check the oblique eastern street before any change. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0186:",
       "sheet": 186,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5981772,
@@ -4142,13 +4142,13 @@
         ]
       ],
       "report": "data/controls/east-screen-02.json",
-      "note": "Walker through Des Moines fronts agree. Check the eastern join when 187 is available."
+      "note": "Walker through Des Moines fronts agree. Check the eastern join when 187 is available. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0188:",
       "sheet": 188,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5993365,
@@ -4178,7 +4178,7 @@
         ]
       ],
       "report": "data/controls/east-screen-02.json",
-      "note": "Regular Maple and Lyon rows agree. Verify the diagonal east edge and 187 before any shift."
+      "note": "Regular Maple and Lyon rows agree. Verify the diagonal east edge and 187 before any shift. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0048:",
@@ -4724,7 +4724,7 @@
       "key": "g02629190102:02629_02_1901-0177:a",
       "sheet": 177,
       "part": "a",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5805031,
@@ -4754,7 +4754,7 @@
         ]
       ],
       "report": "data/controls/east-screen-02.json",
-      "note": "Shaw, Maury and Vale rows are close across the main grid. Check the separate fragments first."
+      "note": "Shaw, Maury and Vale rows are close across the main grid. Check the separate fragments first. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0177:b",
@@ -5120,7 +5120,7 @@
       "key": "g02629190101:02629_01_1901-0015:",
       "sheet": 15,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5881569,
@@ -5150,7 +5150,7 @@
         ]
       ],
       "report": "data/controls/south-screen-01.json",
-      "note": "Woodland and High agree across the 19th and 20th area. Preserve both. Check the altered park edge near Ingersoll separately."
+      "note": "Woodland and High agree across the 19th and 20th area. Preserve both. Check the altered park edge near Ingersoll separately. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0009:",
@@ -5264,7 +5264,7 @@
       "key": "g02629190102:02629_02_1901-0174:",
       "sheet": 174,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5839064,
@@ -5294,7 +5294,7 @@
         ]
       ],
       "report": "data/controls/east-screen-02.json",
-      "note": "Allen, Scott and Shaw edges agree across multiple blocks. Preserve while checking Raccoon with 172."
+      "note": "Allen, Scott and Shaw edges agree across multiple blocks. Preserve while checking Raccoon with 172. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0176:",
@@ -6200,7 +6200,7 @@
       "key": "g02629190102:02629_02_1901-0173:",
       "sheet": 173,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5830854,
@@ -6230,7 +6230,7 @@
         ]
       ],
       "report": "data/controls/east-screen-02.json",
-      "note": "Raccoon through Shaw aligns well along both block sides. Preserve pending resolution of 172."
+      "note": "Raccoon through Shaw aligns well along both block sides. Preserve pending resolution of 172. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0227:",
@@ -6704,7 +6704,7 @@
       "key": "g02629190102:02629_02_1901-0156:",
       "sheet": 156,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5938439,
@@ -6734,7 +6734,7 @@
         ]
       ],
       "report": "data/controls/east-screen-01.json",
-      "note": "Grand, Capitol and Walnut frontages are close. Preserve the E 13th join until the 165 conflict is understood."
+      "note": "Grand, Capitol and Walnut frontages are close. Preserve the E 13th join until the 165 conflict is understood. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0155:",
@@ -7820,7 +7820,7 @@
       "key": "g02629190101:02629_01_1901-0018:",
       "sheet": 18,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.586542,
@@ -7850,7 +7850,7 @@
         ]
       ],
       "report": "data/controls/south-screen-01.json",
-      "note": "Grand, Locust and Walnut edges agree. Keep them and verify the western Mulberry gaps against earlier block records."
+      "note": "Grand, Locust and Walnut edges agree. Keep them and verify the western Mulberry gaps against earlier block records. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0017:",
@@ -7892,7 +7892,7 @@
       "key": "g02629190101:02629_01_1901-0016:",
       "sheet": 16,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5881508,
@@ -7922,7 +7922,7 @@
         ]
       ],
       "report": "data/controls/south-screen-01.json",
-      "note": "High and Linden frontages line up. Keep the regular grid and review the Grand diagonal against earlier imagery."
+      "note": "High and Linden frontages line up. Keep the regular grid and review the Grand diagonal against earlier imagery. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0014:",
@@ -8504,7 +8504,7 @@
       "key": "g02629190101:02629_01_1901-0084:a",
       "sheet": 84,
       "part": "a",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6124552,
@@ -8534,7 +8534,7 @@
         ]
       ],
       "report": "data/controls/north-screen-02.json",
-      "note": "Franklin and Jefferson agree along the main mask. Preserve the grid while checking 84b separately."
+      "note": "Franklin and Jefferson agree along the main mask. Preserve the grid while checking 84b separately. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0084:b",
@@ -9366,24 +9366,7 @@
     }
   ],
   "unchangedReview": [
-    "g02629190101:02629_01_1901-0054:a",
-    "g02629190101:02629_01_1901-0057:b",
-    "g02629190101:02629_01_1901-0057:c",
     "g02629190102:02629_02_1901-0160:a",
-    "g02629190102:02629_02_1901-0168:",
-    "g02629190102:02629_02_1901-0175:",
-    "g02629190101:02629_01_1901-0064:s",
-    "g02629190102:02629_02_1901-0153:",
-    "g02629190102:02629_02_1901-0186:",
-    "g02629190102:02629_02_1901-0188:",
-    "g02629190102:02629_02_1901-0177:a",
-    "g02629190101:02629_01_1901-0015:",
-    "g02629190102:02629_02_1901-0174:",
-    "g02629190102:02629_02_1901-0173:",
-    "g02629190102:02629_02_1901-0156:",
-    "g02629190101:02629_01_1901-0018:",
-    "g02629190101:02629_01_1901-0016:",
-    "g02629190101:02629_01_1901-0068:",
-    "g02629190101:02629_01_1901-0084:a"
+    "g02629190101:02629_01_1901-0068:"
   ]
 }
