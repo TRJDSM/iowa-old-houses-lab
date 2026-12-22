@@ -1,0 +1,11 @@
+# Owner feedback — 68, 160a and 167 (2026-12-21)
+
+Tyler reviewed the three lower-confidence placements. He reported 68 matches in some locations but not others; 160a looks good where it loads but coverage east of E 18th inside the red outline is missing; 167 looks good to him. Interpreted the latter as approval of exactly the displayed 167 placement; lock unchanged anchors and preserve 166 seam evidence. No approval of 68 or 160a. 
+
+| Placement | Confidence | Disposition |
+| --- | --- | --- |
+| 68 | Moderate-low | Pending; compare distributed north/south controls and historical street/lot changes. Bounding-box neighbors 67, 50, 51, 71b, 72 are deferred/rejected, not trusted absolute controls. Investigate with original scan and independently supported historical references; do not assume drawing error. |
+| 160a | Moderate-low for displayed area; low for complete scan coverage | Pending. Exact static complementary masks for 160a and deferred 160b share a diagonal cut (u=0.876 at top, u=0.582 at bottom). Only 160a is in Revised. Approximate local-ground differences between same source cut endpoints under the two existing anchors are 13.5 m at top, 17.9 m midpoint, 22.5 m at bottom; 160b lies west/south relative to 160a. These are geometric comparisons, not absolute measurements of historical error. Diagnose before publishing 160b; do not remove clipping or extend coverage blindly. |
+| 167 | Moderate (owner visually approved; measured seam caution remains) | Approved at original anchors. Phase 8B reports 4.41 m relative Court mismatch against deferred 166; use 167 alongside approved 157/158 and other relevant neighbors when investigating 166. |
+
+Evidence: [batch 3 confidence table](review-20261220-screened-originals.md#per-placement-confidence), [Phase 8B](runs/20261220T120248Z-sheets-156-165-166-8b/README.md) (research branch), [original east screen](../data/controls/east-screen-01.json), [north screen](../data/controls/north-screen-02.json). Existing viewer data were inspected; not live rendered or re-fit. User direction: investigate low/moderate-low by comparing surrounding sheets before deciding on adjustments, distinguish original drafting distortion from registration, reference changes, and clipping; retain evidence and protect accepted placements. 

@@ -647,6 +647,25 @@
       ],
       "report": "data/controls/east-screen-02.json",
       "approvalRecord": "docs/review-20261220-twelve-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0167:",
+      "anchors": [
+        [
+          41.5918624,
+          -93.5975749
+        ],
+        [
+          41.5918743,
+          -93.5935796
+        ],
+        [
+          41.5883384,
+          -93.5975749
+        ]
+      ],
+      "report": "data/controls/east-screen-01.json",
+      "approvalRecord": "docs/review-20261221-owner-feedback.md"
     }
   ],
   "sheet65": {
