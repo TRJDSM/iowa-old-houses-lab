@@ -1,0 +1,11 @@
+# East Des Moines residential batch
+
+Start 2026-12-22 06:26 UTC. Local research d67d941481a6a1c13d328f3ae2c4e3401ed31b02 matches remote 8a1cc90cf33f9b8926693142716e4f4d15ab56aa by tree. Live lab main 379a063eeea0bcddc439bfc314f1be906260bfca and main project 6644a16c2d57c74def76d8e87edaceb79cee7567. Node preflight confirms 53 approvals. Original archive audit, disk guard and dependency check pass.
+
+Limit eight previously unexamined sheets in the contiguous east-side grid: 191, 192, 193, 196, 199, 200, 201, 202. Compare named residential blocks on original JP2 scans against a bounded 2017 cadastral export. Use other editions and neighbors to diagnose change and seams. Freeze identified controls by geographic group before fitting and record unsupported cases.
+
+Reference query returned 993 unique parcel IDs, all fetched with 4326 rings and matched to the ID inventory. Fit and check roles are frozen in picks.txt before fitting. Check rows are geographically withheld from the fit on each sheet, share 2017 cadastral lineage and were identified in baseline overlay inspection. They provide comparative evidence with no independent final validation. Keep cross-sheet streets as a single dependence family when interpreting aggregate results; no joint model is selected. Compare translation and rigid against unchanged. Use only named same-side corners of matching block forms and selected supporting lot edges. Exclude Sheet 200 east E 13th southern cross-lot line and Sheet 196 west/Pine redevelopment from fitting. Review contrary controls and source coverage independently. A one-lot alternative should disagree by the repeated lot frontage (roughly 50 ft on regular rows); matching named termini are preferred to periodic interior lines.
+16f62bb8a42ddf56a77f14f35569c6a2623bdaee1065e4bd5a3ffd9db968f79e  docs/runs/20261222T062644Z-east-residential/picks.txt
+
+V1 stopped before any fit because Walker's two street-corner vertices were absent and both proposed southern checks were unavailable within Sheet 191's mask. V2 freezes two Walker north-frontage lot divisions already visible on both sources. These checks remain exploratory supplements and depend on the same 2017 layer. V1 is retained verbatim.
+c076494ae84b57bbf75a504ab8baf4cbc316b81633dc9a4dd0436ab8f2853ac7
