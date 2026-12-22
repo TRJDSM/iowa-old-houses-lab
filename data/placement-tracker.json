@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "ab002e08671b71dd8c5e909252a78b6607f8edff",
+  "reviewBlob": "c581af54d3450c80c1813c507b0bdbe759eb135b",
   "approvedCount": 53,
   "entries": [
     {
@@ -2276,7 +2276,7 @@
       "key": "g02629190102:02629_02_1901-0192:",
       "sheet": 192,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5994599,
@@ -2305,14 +2305,14 @@
           -93.6070065
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+      "note": "Four withheld Buchanan and Walker checks have 0.82 m original RMSE and worsen under both fitted moves. Filmore dwellings are cut by the static mask."
     },
     {
       "key": "g02629190102:02629_02_1901-0191:",
       "sheet": 191,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5988655,
@@ -2341,14 +2341,14 @@
           -93.6096191
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+      "note": "The visible Walker check is 2.86 m at the original and worsens in both fitted moves. Static masking cuts sampled E 9th and Small Street dwellings."
     },
     {
       "key": "g02629190102:02629_02_1901-0201:",
       "sheet": 201,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6055029,
@@ -2377,14 +2377,14 @@
           -93.6086379
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+      "note": "Four withheld Hubbell and residential checks have 1.23 m original RMSE. Pennsylvania-side redevelopment and the join to 198a remain unresolved."
     },
     {
       "key": "g02629190102:02629_02_1901-0202:",
       "sheet": 202,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6053598,
@@ -2413,8 +2413,8 @@
           -93.6049247
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+      "note": "Four withheld Hubbell checks have 1.52 m original RMSE. The sampled E 13th join to Sheet 200 is 0.69 m. York and the north edge toward 204 lack coverage verification."
     },
     {
       "key": "g02629190102:02629_02_1901-0159:",
@@ -3356,7 +3356,7 @@
       "key": "g02629190102:02629_02_1901-0200:",
       "sheet": 200,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.60293,
@@ -3385,8 +3385,8 @@
           -93.6049571
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+      "note": "Hubbell fit points agree within 0.88 m, and southern checks have 2.04 m original RMSE. The E 13th/Filmore return is displaced 3.46 m and the east extension lacks controls."
     },
     {
       "key": "g02629190102:02629_02_1901-0210:",
@@ -3500,7 +3500,7 @@
       "key": "g02629190102:02629_02_1901-0193:",
       "sheet": 193,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6000956,
@@ -3529,14 +3529,14 @@
           -93.6035239
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+      "note": "Four Buchanan and Walker checks have 2.77 m original RMSE. A 1.10 m translation improves those checks and worsens the Filmore join to 200. The east seam toward 194 remains unchecked."
     },
     {
       "key": "g02629190102:02629_02_1901-0196:",
       "sheet": 196,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6006382,
@@ -3565,8 +3565,8 @@
           -93.6115006
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+      "note": "The 4.73 m northward translation improves held RMSE from 4.29 to 2.89 m and improves two east joins. Both Buchanan joins to 190 worsen to about 10 m."
     },
     {
       "key": "g02629190102:02629_02_1901-0175:",
@@ -4220,7 +4220,7 @@
       "key": "g02629190102:02629_02_1901-0199:",
       "sheet": 199,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6026603,
@@ -4249,8 +4249,8 @@
           -93.6085736
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+      "note": "The original Filmore held RMSE is 5.03 m. Translation and rigid trials worsen it to 7.15 and 6.81 m. The eastern bend behaves differently from the western returns."
     },
     {
       "key": "g02629190102:02629_02_1901-0216:",
@@ -9367,6 +9367,10 @@
   ],
   "unchangedReview": [
     "g02629190102:02629_02_1901-0160:a",
-    "g02629190101:02629_01_1901-0068:"
+    "g02629190101:02629_01_1901-0068:",
+    "g02629190102:02629_02_1901-0193:",
+    "g02629190102:02629_02_1901-0200:",
+    "g02629190102:02629_02_1901-0201:",
+    "g02629190102:02629_02_1901-0202:"
   ]
 }

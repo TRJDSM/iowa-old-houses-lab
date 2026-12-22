@@ -4,12 +4,20 @@ Updated 2026-12-21. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 53 approved (including 47 and linked 65a/65c), 3 retained original (2 pending preliminary review), 113 deferred, 5 rejected, 86 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 53 approved (including 47 and linked 65a/65c), 7 retained originals (6 pending preliminary review), 117 deferred, 5 rejected, 78 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
-- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): Sheet 220 approval commit `379a063eeea0bcddc439bfc314f1be906260bfca`. Select 1901 Revised Only.
-- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, Sheet 220 approval commit `6644a16c2d57c74def76d8e87edaceb79cee7567`. Select 1901 Revised. Publish identical review membership on both sites.
+- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): East residential publication `bc0253f3c2e869fb5fe590698092eb948bcaef8c`. Select 1901 Revised Only.
+- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, East residential publication `dfe2aa4ec3a0225fb32f0c6359729717ba127ac8`. Select 1901 Revised. Publish identical review membership on both sites.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## East Des Moines residential batch · December 21, 2026
+
+Eight placements evaluated with original JP2s, 993 bounded Iowa Parcels 2017 geometries, withheld street and lot checks, and evidenced historical joins. Sheets **193, 200, 201 and 202** entered preliminary review at their originals. **191 and 192** were deferred for demonstrated static dwelling clipping. **196 and 199** were deferred after translation and rigid trials. The best 196 translation improves the held RMSE from 4.29 to 2.89 m and worsens two Buchanan joins to about 10 m. The 199 trial worsens the western Filmore returns. Sheet 193's smaller tested shift gains about 1 m on held urban geometry and worsens the relative Filmore join. [Per-placement confidence, observations, fits and exact rollback anchors](runs/20261222T062644Z-east-residential/README.md)
+
+Started from remote research `8a1cc90cf33f9b8926693142716e4f4d15ab56aa`, with identical local tree at `d67d941481a6a1c13d328f3ae2c4e3401ed31b02`. Both published Git main commits above were read back and matched the prepared HTML byte for byte. Both Revised layers have the same 59 entries, including all 53 owner-approved placements and two prior provisional originals (68 and 160a). Full Map arrays and masks were preserved. Node integrity and renderer fixtures, 116 Python tests, 77 historical hashes, archive and disk guards, and dependency check passed. At first readback Pages still served the prior HTML. Actual browser rendering and property-wide coverage remain unverified. Original JP2 derivatives and parcel responses are local under `~/oih-results/20261222T062644Z-east-residential` and `~/oih-cache`; compact measurements and confidence history are in Git.
+
+Stop after these eight. Under a fresh grant, locate dated right-of-way geometry near Buchanan/E 7th and Filmore/E Center before revisiting 196/199, and verify adjacent building coverage before reconsidering 191/192.
 
 ## Southeast Maury and Hampton corridor · December 21, 2026
 

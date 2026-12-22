@@ -1365,7 +1365,7 @@
       "key": "g02629190102:02629_02_1901-0192:",
       "sheet": 192,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1373,6 +1373,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Four withheld Buchanan and Walker checks have 0.82 m original RMSE and worsen under both fitted moves. Filmore dwellings are cut by the static mask.",
+          "source": [
+            "docs/runs/20261222T062644Z-east-residential/README.md",
+            "docs/runs/20261222T062644Z-east-residential/observations.json",
+            "docs/runs/20261222T062644Z-east-residential/decisions.json"
+          ],
+          "basis": "Identified original scan features compared with separated 2017 parcel checks and selected historical scan joins.",
+          "measurements": {
+            "holdoutRMSEGridM": {
+              "original": 0.8217609037941359,
+              "translation": 2.0176290266854924,
+              "rigid": 1.725350942614339
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1384,7 +1404,7 @@
       "key": "g02629190102:02629_02_1901-0191:",
       "sheet": 191,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -1392,6 +1412,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "The visible Walker check is 2.86 m at the original and worsens in both fitted moves. Static masking cuts sampled E 9th and Small Street dwellings.",
+          "source": [
+            "docs/runs/20261222T062644Z-east-residential/README.md",
+            "docs/runs/20261222T062644Z-east-residential/observations.json",
+            "docs/runs/20261222T062644Z-east-residential/decisions.json"
+          ],
+          "basis": "Identified original scan features compared with separated 2017 parcel checks and selected historical scan joins.",
+          "measurements": {
+            "holdoutRMSEGridM": {
+              "original": 2.857464343656344,
+              "translation": 3.3316301222161044,
+              "rigid": 3.574349718355806
+            },
+            "heldPointCount": 1
+          },
+          "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1403,7 +1443,7 @@
       "key": "g02629190102:02629_02_1901-0201:",
       "sheet": 201,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1411,6 +1451,25 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Four withheld Hubbell and residential checks have 1.23 m original RMSE. Pennsylvania-side redevelopment and the join to 198a remain unresolved.",
+          "source": [
+            "docs/runs/20261222T062644Z-east-residential/README.md",
+            "docs/runs/20261222T062644Z-east-residential/observations.json",
+            "docs/runs/20261222T062644Z-east-residential/decisions.json"
+          ],
+          "basis": "Identified original scan features compared with separated 2017 parcel checks and selected historical scan joins.",
+          "measurements": {
+            "holdoutRMSEGridM": {
+              "original": 1.2272105335713814,
+              "translation": 1.1292016366676645
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1422,7 +1481,7 @@
       "key": "g02629190102:02629_02_1901-0202:",
       "sheet": 202,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1430,6 +1489,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Four withheld Hubbell checks have 1.52 m original RMSE. The sampled E 13th join to Sheet 200 is 0.69 m. York and the north edge toward 204 lack coverage verification.",
+          "source": [
+            "docs/runs/20261222T062644Z-east-residential/README.md",
+            "docs/runs/20261222T062644Z-east-residential/observations.json",
+            "docs/runs/20261222T062644Z-east-residential/decisions.json"
+          ],
+          "basis": "Identified original scan features compared with separated 2017 parcel checks and selected historical scan joins.",
+          "measurements": {
+            "holdoutRMSEGridM": {
+              "original": 1.5158818975718105,
+              "translation": 1.4653846130687562,
+              "rigid": 1.5215590388171727
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2178,7 +2257,7 @@
       "key": "g02629190102:02629_02_1901-0200:",
       "sheet": 200,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2186,6 +2265,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Hubbell fit points agree within 0.88 m, and southern checks have 2.04 m original RMSE. The E 13th/Filmore return is displaced 3.46 m and the east extension lacks controls.",
+          "source": [
+            "docs/runs/20261222T062644Z-east-residential/README.md",
+            "docs/runs/20261222T062644Z-east-residential/observations.json",
+            "docs/runs/20261222T062644Z-east-residential/decisions.json"
+          ],
+          "basis": "Identified original scan features compared with separated 2017 parcel checks and selected historical scan joins.",
+          "measurements": {
+            "holdoutRMSEGridM": {
+              "original": 2.037771868742387,
+              "translation": 1.863587630798639,
+              "rigid": 2.140671907369563
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2256,7 +2355,7 @@
       "key": "g02629190102:02629_02_1901-0193:",
       "sheet": 193,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -2264,6 +2363,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Four Buchanan and Walker checks have 2.77 m original RMSE. A 1.10 m translation improves those checks and worsens the Filmore join to 200. The east seam toward 194 remains unchecked.",
+          "source": [
+            "docs/runs/20261222T062644Z-east-residential/README.md",
+            "docs/runs/20261222T062644Z-east-residential/observations.json",
+            "docs/runs/20261222T062644Z-east-residential/decisions.json"
+          ],
+          "basis": "Identified original scan features compared with separated 2017 parcel checks and selected historical scan joins.",
+          "measurements": {
+            "holdoutRMSEGridM": {
+              "original": 2.771415574618482,
+              "translation": 1.7561840549728613,
+              "rigid": 2.471689537628009
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2275,7 +2394,7 @@
       "key": "g02629190102:02629_02_1901-0196:",
       "sheet": 196,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -2283,6 +2402,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "The 4.73 m northward translation improves held RMSE from 4.29 to 2.89 m and improves two east joins. Both Buchanan joins to 190 worsen to about 10 m.",
+          "source": [
+            "docs/runs/20261222T062644Z-east-residential/README.md",
+            "docs/runs/20261222T062644Z-east-residential/observations.json",
+            "docs/runs/20261222T062644Z-east-residential/decisions.json"
+          ],
+          "basis": "Identified original scan features compared with separated 2017 parcel checks and selected historical scan joins.",
+          "measurements": {
+            "holdoutRMSEGridM": {
+              "original": 4.294819702561758,
+              "translation": 2.885077998222805,
+              "rigid": 5.397800618430861
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2760,7 +2899,7 @@
       "key": "g02629190102:02629_02_1901-0199:",
       "sheet": 199,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -2768,6 +2907,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "The original Filmore held RMSE is 5.03 m. Translation and rigid trials worsen it to 7.15 and 6.81 m. The eastern bend behaves differently from the western returns.",
+          "source": [
+            "docs/runs/20261222T062644Z-east-residential/README.md",
+            "docs/runs/20261222T062644Z-east-residential/observations.json",
+            "docs/runs/20261222T062644Z-east-residential/decisions.json"
+          ],
+          "basis": "Identified original scan features compared with separated 2017 parcel checks and selected historical scan joins.",
+          "measurements": {
+            "holdoutRMSEGridM": {
+              "original": 5.032466130554715,
+              "translation": 7.146400905124863,
+              "rigid": 6.808030349580768
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
         }
       ],
       "initialTrackerStatus": "unexamined",
