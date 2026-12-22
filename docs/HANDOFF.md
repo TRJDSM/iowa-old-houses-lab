@@ -4,12 +4,20 @@ Updated 2026-12-21. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 52 approved (including 47 and linked 65a/65c), 3 retained original (2 pending preliminary review), 103 deferred, 5 rejected, 97 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 52 approved (including 47 and linked 65a/65c), 4 retained original (3 pending preliminary review), 104 deferred, 5 rejected, 95 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
-- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): owner approval publication commit `e8beb6509eca3501db965fdb1601b41783e26f9b`; deployment verification follows push. Select 1901 Revised Only.
-- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, owner approval publication commit `915db2be19942951ecbde445266cc3e331b0e5ca`. Select 1901 Revised. Publish identical review membership on both sites.
+- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): Sheet 220 provisional review commit `f135c465d1db6dfb7c66c6c266f3c885227416ec`. Select 1901 Revised Only.
+- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, Sheet 220 provisional review commit `b74d2f0d396b63c8b17079d9be7509efd183bb50`. Select 1901 Revised. Publish identical review membership on both sites.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Maury Street · Sheets 219a and 220 · December 21, 2026
+
+**220 retained original, moderate confidence, provisional review on both sites.** Scott and Maury same-side frontages agree within 0.85–2.66 m of 2017 cadastral corners about 238 m apart along SE 18th. **219a deferred at baseline, moderate-low confidence.** The cadastral corner agrees within 2.23 m, while the 219a–220 Agar and Maury overlap differs by 4.59–5.86 m and the west interior lacks stable controls. The stockyard duplicates differ by 82.50–83.85 m against fixed 219b. Historic legal-width continuity, industrial identities and browser coverage remain unresolved. [Report and measurements](runs/20261222T054410Z-sheets-219a-220/README.md)
+
+The Mac preserved its history and stashed the pre-sync handoff edit. Started from verified research `2ad9bed2931347ecb3c206ba490554c5018c3d7d` and incorporated the concurrent register checkpoint `612970eadabf2fa5a85b3d27577ee4425309b594`. The tracker, confidence history, two reports and observations record this cluster. Both publication commits were read back. Both Revised queues have 52 approved and 3 provisional entries (68, 160a and 220). All anchors, masks and locks stayed fixed. Exact source membership, inline syntax, Node viewer, renderer fixtures, archive and disk audit, dependency check and 77 historical hashes passed. The Python suite ran 109 tests with four failures and one setup error involving the offline Revised filter parser and a historical candidate expectation. Actual browser coverage remains unverified. The served pages still showed the prior revisions on the first readback after publishing. Original scan crops, parcel responses and previews are local under `~/oih-results/20261221-sheets-219a-220` and `~/oih-cache`. The historical and modern aerial requests timed out.
+
+Stop at this cluster. For later authorized work, use a dated aerial or industrial plat to locate the duplicated stockyard sheds and establish the Agar frontage and rail history before testing moves in any 219 part.
 
 ## Permanent confidence and evidence register · December 21, 2026
 

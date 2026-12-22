@@ -1,0 +1,575 @@
+{
+  "crs": "EPSG:26915",
+  "viewer_projection": "EPSG:3857",
+  "frame": "UV from outer edges of unrotated full source. Manual ink picks from grid crops. Allow about 1 m per endpoint.",
+  "placings": {
+    "219a": {
+      "key": "g02629190102:02629_02_1901-0219:a",
+      "anchors": [
+        [
+          41.58358254193717,
+          -93.59100964198812
+        ],
+        [
+          41.583650973504696,
+          -93.58701483299183
+        ],
+        [
+          41.58003566377583,
+          -93.59090123020354
+        ]
+      ],
+      "source_sha256": "ab207fe5185555cc8c390d93bddedf74d2590195d10fdf995cb8d35909dfaa49",
+      "scan_size": [
+        6672,
+        7913
+      ],
+      "mask": [
+        [
+          0.006,
+          0.421
+        ],
+        [
+          0.284,
+          0.421
+        ],
+        [
+          0.71,
+          0.563
+        ],
+        [
+          0.985,
+          0.563
+        ],
+        [
+          0.985,
+          0.997
+        ],
+        [
+          0.455,
+          0.997
+        ],
+        [
+          0.275,
+          0.735
+        ],
+        [
+          0.006,
+          0.735
+        ]
+      ]
+    },
+    "220": {
+      "key": "g02629190102:02629_02_1901-0220:",
+      "anchors": [
+        [
+          41.5836987,
+          -93.5877181
+        ],
+        [
+          41.5836988,
+          -93.5836617
+        ],
+        [
+          41.580097,
+          -93.5877174
+        ]
+      ],
+      "source_sha256": "8added5c96278c4770cbca8655033ae97b32225dad80a22a8b9faac6c938da4d",
+      "scan_size": [
+        6672,
+        7913
+      ],
+      "mask": null
+    },
+    "219b": {
+      "key": "g02629190102:02629_02_1901-0219:b",
+      "anchors": [
+        [
+          41.5811866,
+          -93.5837338
+        ],
+        [
+          41.581255,
+          -93.579739
+        ],
+        [
+          41.5776397,
+          -93.5836253
+        ]
+      ],
+      "source_sha256": "ab207fe5185555cc8c390d93bddedf74d2590195d10fdf995cb8d35909dfaa49",
+      "scan_size": [
+        6672,
+        7913
+      ],
+      "mask": [
+        [
+          0.006,
+          0.01
+        ],
+        [
+          0.46,
+          0.01
+        ],
+        [
+          0.46,
+          0.15
+        ],
+        [
+          0.98,
+          0.295
+        ],
+        [
+          0.985,
+          0.563
+        ],
+        [
+          0.71,
+          0.563
+        ],
+        [
+          0.284,
+          0.421
+        ],
+        [
+          0.006,
+          0.421
+        ]
+      ]
+    }
+  },
+  "measurements": [
+    {
+      "feature": "SE 18th / Maury NW frontage return",
+      "role": "relative_diagnostic",
+      "ends": [
+        {
+          "key": "g02629190102:02629_02_1901-0219:a",
+          "uv": [
+            0.9178260869565217,
+            0.6295652173913043
+          ],
+          "static": true,
+          "grid_m": [
+            451045.74637787027,
+            4603469.133904722
+          ]
+        },
+        {
+          "key": "g02629190102:02629_02_1901-0220:",
+          "uv": [
+            0.10478260869565217,
+            0.6456521739130434
+          ],
+          "static": true,
+          "grid_m": [
+            451044.23655878875,
+            4603464.803485055
+          ]
+        }
+      ],
+      "delta_east_north_m": [
+        -1.509819081518799,
+        -4.330419666133821
+      ],
+      "radial_m": 4.5860754620652315
+    },
+    {
+      "feature": "Agar packing west wing NW corner",
+      "role": "relative_diagnostic",
+      "ends": [
+        {
+          "key": "g02629190102:02629_02_1901-0219:a",
+          "uv": [
+            0.8973913043478261,
+            0.7004347826086956
+          ],
+          "static": true,
+          "grid_m": [
+            451039.3910762201,
+            4603441.11337717
+          ]
+        },
+        {
+          "key": "g02629190102:02629_02_1901-0220:",
+          "uv": [
+            0.08434782608695653,
+            0.7152173913043478
+          ],
+          "static": true,
+          "grid_m": [
+            451037.1416040526,
+            4603437.033202069
+          ]
+        }
+      ],
+      "delta_east_north_m": [
+        -2.2494721674593166,
+        -4.080175100825727
+      ],
+      "radial_m": 4.659179529227473
+    },
+    {
+      "feature": "Agar packing west wing SW corner",
+      "role": "relative_diagnostic",
+      "ends": [
+        {
+          "key": "g02629190102:02629_02_1901-0219:a",
+          "uv": [
+            0.8978260869565218,
+            0.7617391304347827
+          ],
+          "static": true,
+          "grid_m": [
+            451039.9256520453,
+            4603416.971246797
+          ]
+        },
+        {
+          "key": "g02629190102:02629_02_1901-0220:",
+          "uv": [
+            0.08478260869565217,
+            0.7782608695652173
+          ],
+          "static": true,
+          "grid_m": [
+            451037.1207749948,
+            4603411.822897237
+          ]
+        }
+      ],
+      "delta_east_north_m": [
+        -2.8048770505120046,
+        -5.148349559865892
+      ],
+      "radial_m": 5.862835360050651
+    },
+    {
+      "feature": "Agar west passage outer southwest elbow",
+      "role": "relative_diagnostic",
+      "ends": [
+        {
+          "key": "g02629190102:02629_02_1901-0219:a",
+          "uv": [
+            0.9617391304347827,
+            0.8978260869565218
+          ],
+          "static": true,
+          "grid_m": [
+            451062.0776873282,
+            4603363.714535138
+          ]
+        },
+        {
+          "key": "g02629190102:02629_02_1901-0220:",
+          "uv": [
+            0.15,
+            0.9069565217391304
+          ],
+          "static": true,
+          "grid_m": [
+            451058.8308375856,
+            4603360.211575516
+          ]
+        }
+      ],
+      "delta_east_north_m": [
+        -3.2468497426016256,
+        -3.5029596220701933
+      ],
+      "radial_m": 4.776270445115769
+    },
+    {
+      "feature": "Stockyard road west enclosure corner",
+      "role": "relative_diagnostic",
+      "ends": [
+        {
+          "key": "g02629190102:02629_02_1901-0219:b",
+          "uv": [
+            0.026086956521739132,
+            0.2530434782608696
+          ],
+          "static": true,
+          "grid_m": [
+            451351.0575245953,
+            4603342.547035203
+          ]
+        },
+        {
+          "key": "g02629190102:02629_02_1901-0220:",
+          "uv": [
+            0.7765217391304349,
+            0.9008695652173913
+          ],
+          "static": true,
+          "grid_m": [
+            451270.6998789463,
+            4603361.214890809
+          ]
+        }
+      ],
+      "delta_east_north_m": [
+        -80.35764564899728,
+        18.667855605483055
+      ],
+      "radial_m": 82.49751539990145
+    },
+    {
+      "feature": "Stockyard road next enclosure corner",
+      "role": "relative_diagnostic",
+      "ends": [
+        {
+          "key": "g02629190102:02629_02_1901-0219:b",
+          "uv": [
+            0.15173913043478263,
+            0.26869565217391306
+          ],
+          "static": true,
+          "grid_m": [
+            451393.0069628437,
+            4603337.054071704
+          ]
+        },
+        {
+          "key": "g02629190102:02629_02_1901-0220:",
+          "uv": [
+            0.893913043478261,
+            0.9256521739130434
+          ],
+          "static": true,
+          "grid_m": [
+            451310.3291161916,
+            4603351.037556349
+          ]
+        }
+      ],
+      "delta_east_north_m": [
+        -82.67784665210638,
+        13.98348464537412
+      ],
+      "radial_m": 83.85203736258667
+    },
+    {
+      "feature": "Stockyard freestanding divided shed NW corner",
+      "role": "relative_diagnostic",
+      "ends": [
+        {
+          "key": "g02629190102:02629_02_1901-0219:b",
+          "uv": [
+            0.17347826086956522,
+            0.11043478260869564
+          ],
+          "static": true,
+          "grid_m": [
+            451399.2368424505,
+            4603399.4991173465
+          ]
+        },
+        {
+          "key": "g02629190102:02629_02_1901-0220:",
+          "uv": [
+            0.9147826086956522,
+            0.7682608695652173
+          ],
+          "static": true,
+          "grid_m": [
+            451317.8025658744,
+            4603413.926733047
+          ]
+        }
+      ],
+      "delta_east_north_m": [
+        -81.43427657609573,
+        14.427615700289607
+      ],
+      "radial_m": 82.70246366504021
+    },
+    {
+      "feature": "Stockyard freestanding small shed NW corner",
+      "role": "relative_diagnostic",
+      "ends": [
+        {
+          "key": "g02629190102:02629_02_1901-0219:b",
+          "uv": [
+            0.13869565217391305,
+            0.16
+          ],
+          "static": true,
+          "grid_m": [
+            451387.9687459157,
+            4603379.7926978385
+          ]
+        },
+        {
+          "key": "g02629190102:02629_02_1901-0220:",
+          "uv": [
+            0.88,
+            0.8182608695652174
+          ],
+          "static": true,
+          "grid_m": [
+            451305.9088467052,
+            4603394.012281956
+          ]
+        }
+      ],
+      "delta_east_north_m": [
+        -82.05989921046421,
+        14.219584117643535
+      ],
+      "radial_m": 83.28279312625318
+    },
+    {
+      "feature": "Stockyard enclosure bend",
+      "role": "relative_diagnostic",
+      "ends": [
+        {
+          "key": "g02629190102:02629_02_1901-0219:b",
+          "uv": [
+            0.0891304347826087,
+            0.13869565217391305
+          ],
+          "static": true,
+          "grid_m": [
+            451371.32472458115,
+            4603387.918224749
+          ]
+        },
+        {
+          "key": "g02629190102:02629_02_1901-0220:",
+          "uv": [
+            0.8326086956521739,
+            0.7969565217391305
+          ],
+          "static": true,
+          "grid_m": [
+            451289.94038677734,
+            4603402.639243604
+          ]
+        }
+      ],
+      "delta_east_north_m": [
+        -81.38433780381456,
+        14.721018854528666
+      ],
+      "radial_m": 82.70501094783066
+    }
+  ],
+  "cadastral_reference": {
+    "source": "Iowa Parcels 2017",
+    "crs": "EPSG:4326",
+    "count": 39,
+    "query": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?geometry=-93.5912%2C41.5798%2C-93.5834%2C41.58395&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&f=json&returnIdsOnly=true",
+    "id_response_sha256": "f3cf5fdbf2496f87e70a07bdfacf3202e6662cd211ce3fcc9cee4b9451c03b34",
+    "pages": [
+      {
+        "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?objectIds=1730261%2C1730263%2C1730367%2C1730394%2C1730414%2C1730425%2C1730450%2C1730503%2C1730515%2C1730530%2C1730552%2C1730606%2C1730657%2C1730681%2C1730821%2C1730823%2C1732466%2C1736290%2C1738427%2C1749309%2C1763392%2C1763565%2C1772871%2C1774737%2C1776242%2C1776898%2C1777322%2C1777351%2C1777551%2C1779014%2C1779015%2C1782348%2C1784101%2C1799326%2C1799877%2C1805398%2C1805619%2C1806959%2C1816385&outFields=OBJECTID&returnGeometry=true&outSR=4326&f=json",
+        "sha256": "a8bff01685236c4901f4f62151cb1742a439c700e65b0ed071525502a84b9a9f"
+      }
+    ],
+    "limits": "Current parcel block corners corroborate street corridor. Continuity of legal width and lot boundaries to 1901 is unverified. All observations share one cadastral source; diagnostic only."
+  },
+  "frontage_checks": [
+    {
+      "key": "g02629190102:02629_02_1901-0220:",
+      "feature": "Scott / SE 18th SW",
+      "uv": [
+        0.1016949152542373,
+        0.05047619047619047
+      ],
+      "object_id": 1805619,
+      "target_lon_lat": [
+        -93.5873040934671,
+        41.5835244685841
+      ],
+      "reference_minus_scan_east_north_m": [
+        0.12706735194660723,
+        0.8377968119457364
+      ],
+      "radial_m": 0.8473780797478553,
+      "role": "diagnostic",
+      "manual_pick_uncertainty_m": 1
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0220:",
+      "feature": "Scott / SE 18th SE",
+      "uv": [
+        0.1751412429378531,
+        0.05142857142857143
+      ],
+      "object_id": 1738427,
+      "target_lon_lat": [
+        -93.5870116621977,
+        41.5835239451507
+      ],
+      "reference_minus_scan_east_north_m": [
+        -0.32896119449287653,
+        1.1628006678074598
+      ],
+      "radial_m": 1.2084373630998235,
+      "role": "diagnostic",
+      "manual_pick_uncertainty_m": 1
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0220:",
+      "feature": "Maury / SE 18th NW",
+      "uv": [
+        0.10508474576271186,
+        0.6457142857142857
+      ],
+      "object_id": 1799326,
+      "target_lon_lat": [
+        -93.5872920901782,
+        41.5813970462769
+      ],
+      "reference_minus_scan_east_north_m": [
+        -0.04089971474604681,
+        2.6629102332517505
+      ],
+      "radial_m": 2.663224304677171,
+      "role": "diagnostic",
+      "manual_pick_uncertainty_m": 1
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0220:",
+      "feature": "Maury / SE 18th NE",
+      "uv": [
+        0.17627118644067796,
+        0.6457142857142857
+      ],
+      "object_id": 1730367,
+      "target_lon_lat": [
+        -93.5869996750785,
+        41.5813962721881
+      ],
+      "reference_minus_scan_east_north_m": [
+        0.2631295052706264,
+        2.5741078229621053
+      ],
+      "radial_m": 2.5875216367749805,
+      "role": "diagnostic",
+      "manual_pick_uncertainty_m": 1
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0219:a",
+      "feature": "Maury / SE 18th NW",
+      "uv": [
+        0.9178260869565217,
+        0.6295652173913043
+      ],
+      "object_id": 1799326,
+      "target_lon_lat": [
+        -93.5872920901782,
+        41.5813970462769
+      ],
+      "reference_minus_scan_east_north_m": [
+        -1.4487205792102031,
+        -1.6930377278476954
+      ],
+      "radial_m": 2.2282657077967234,
+      "role": "diagnostic",
+      "manual_pick_uncertainty_m": 1
+    }
+  ]
+}

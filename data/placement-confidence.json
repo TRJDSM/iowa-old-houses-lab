@@ -5247,7 +5247,7 @@
       "key": "g02629190102:02629_02_1901-0219:a",
       "sheet": 219,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -5255,6 +5255,15 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "Maury corner is within 2.23 m of the cadastral reference; the interior lacks a stable external check and the Agar overlap disagrees by 4.59–5.86 m.",
+          "source": [
+            "docs/runs/20261222T054410Z-sheets-219a-220/README.md"
+          ],
+          "basis": "offline scan, relative ties and bounded cadastral diagnostic"
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5346,7 +5355,7 @@
       "key": "g02629190102:02629_02_1901-0220:",
       "sheet": 220,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -5354,6 +5363,15 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Four Scott and Maury frontage checks are within 0.85–2.66 m of cadastral corners. The adjoining Agar and stockyard geometries and full renderer coverage remain unresolved.",
+          "source": [
+            "docs/runs/20261222T054410Z-sheets-219a-220/README.md"
+          ],
+          "basis": "offline scan, relative ties and bounded cadastral diagnostic"
         }
       ],
       "initialTrackerStatus": "unexamined",
