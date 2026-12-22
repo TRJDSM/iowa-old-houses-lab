@@ -666,6 +666,329 @@
       ],
       "report": "data/controls/east-screen-01.json",
       "approvalRecord": "docs/review-20261221-owner-feedback.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0015:",
+      "anchors": [
+        [
+          41.5881569,
+          -93.6448666
+        ],
+        [
+          41.5881964,
+          -93.640851
+        ],
+        [
+          41.5846043,
+          -93.6448047
+        ]
+      ],
+      "report": "data/controls/south-screen-01.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0016:",
+      "anchors": [
+        [
+          41.5881508,
+          -93.6410795
+        ],
+        [
+          41.5881516,
+          -93.6370471
+        ],
+        [
+          41.5846118,
+          -93.6410774
+        ]
+      ],
+      "report": "data/controls/south-screen-01.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0018:",
+      "anchors": [
+        [
+          41.586542,
+          -93.6314021
+        ],
+        [
+          41.583636,
+          -93.6303104
+        ],
+        [
+          41.585584,
+          -93.6359526
+        ]
+      ],
+      "report": "data/controls/south-screen-01.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0054:a",
+      "anchors": [
+        [
+          41.6004853,
+          -93.6584529
+        ],
+        [
+          41.6004964,
+          -93.6568378
+        ],
+        [
+          41.5975691,
+          -93.6584172
+        ]
+      ],
+      "report": "data/controls/north-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0057:b",
+      "anchors": [
+        [
+          41.6069039,
+          -93.6496307
+        ],
+        [
+          41.6068989,
+          -93.6481328
+        ],
+        [
+          41.6035063,
+          -93.6496504
+        ]
+      ],
+      "report": "data/controls/north-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0057:c",
+      "anchors": [
+        [
+          41.6069402,
+          -93.6481533
+        ],
+        [
+          41.6069371,
+          -93.6466771
+        ],
+        [
+          41.6034984,
+          -93.6481737
+        ]
+      ],
+      "report": "data/controls/north-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0064:s",
+      "anchors": [
+        [
+          41.6033665,
+          -93.6341283
+        ],
+        [
+          41.6002825,
+          -93.6341385
+        ],
+        [
+          41.6033648,
+          -93.6390582
+        ]
+      ],
+      "report": "data/controls/north-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0084:a",
+      "anchors": [
+        [
+          41.6124552,
+          -93.620036
+        ],
+        [
+          41.6124517,
+          -93.6159997
+        ],
+        [
+          41.6089278,
+          -93.6200426
+        ]
+      ],
+      "report": "data/controls/north-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0153:",
+      "anchors": [
+        [
+          41.5918155,
+          -93.6120171
+        ],
+        [
+          41.5925936,
+          -93.608168
+        ],
+        [
+          41.5883761,
+          -93.610809
+        ]
+      ],
+      "report": "data/controls/east-screen-01.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0156:",
+      "anchors": [
+        [
+          41.5938439,
+          -93.602073
+        ],
+        [
+          41.5946246,
+          -93.5981954
+        ],
+        [
+          41.5904134,
+          -93.6008443
+        ]
+      ],
+      "report": "data/controls/east-screen-01.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0168:",
+      "anchors": [
+        [
+          41.5924372,
+          -93.5945584
+        ],
+        [
+          41.5924174,
+          -93.590529
+        ],
+        [
+          41.5889045,
+          -93.5946038
+        ]
+      ],
+      "report": "data/controls/east-screen-01.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0173:",
+      "anchors": [
+        [
+          41.5830854,
+          -93.6105318
+        ],
+        [
+          41.583845,
+          -93.6066567
+        ],
+        [
+          41.579669,
+          -93.6093349
+        ]
+      ],
+      "report": "data/controls/east-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0174:",
+      "anchors": [
+        [
+          41.5839064,
+          -93.6070815
+        ],
+        [
+          41.5846873,
+          -93.6032154
+        ],
+        [
+          41.5804776,
+          -93.6058906
+        ]
+      ],
+      "report": "data/controls/east-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0175:",
+      "anchors": [
+        [
+          41.5843856,
+          -93.6039875
+        ],
+        [
+          41.5851575,
+          -93.6001032
+        ],
+        [
+          41.5809589,
+          -93.6027973
+        ]
+      ],
+      "report": "data/controls/east-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0177:a",
+      "anchors": [
+        [
+          41.5805031,
+          -93.6081098
+        ],
+        [
+          41.581284,
+          -93.6042551
+        ],
+        [
+          41.5783901,
+          -93.6073461
+        ]
+      ],
+      "report": "data/controls/east-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0186:",
+      "anchors": [
+        [
+          41.5981772,
+          -93.5974522
+        ],
+        [
+          41.5989618,
+          -93.5935454
+        ],
+        [
+          41.5947576,
+          -93.5962446
+        ]
+      ],
+      "report": "data/controls/east-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0188:",
+      "anchors": [
+        [
+          41.5993365,
+          -93.591618
+        ],
+        [
+          41.6001198,
+          -93.5877408
+        ],
+        [
+          41.5959245,
+          -93.5904141
+        ]
+      ],
+      "report": "data/controls/east-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
     }
   ],
   "sheet65": {
