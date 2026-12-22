@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "37397fb5b524db682f8389ea10c80e1e61503203",
-  "approvedCount": 34,
+  "reviewBlob": "bd64b278613e714cd8d4995c124b5503a96129d2",
+  "approvedCount": 35,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -3176,7 +3176,7 @@
       "key": "g02629190102:02629_02_1901-0167:",
       "sheet": 167,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5918624,
@@ -3206,7 +3206,7 @@
         ]
       ],
       "report": "data/controls/east-screen-01.json",
-      "note": "Court and Vine block edges and the bend below Walnut look close. Preserve them. Check the changed diagonal frontage separately."
+      "note": "Court and Vine block edges and the bend below Walnut look close. Preserve them. Check the changed diagonal frontage separately. Owner reported it looks good on 2026-12-21; see docs/review-20261221-owner-feedback.md. The 166 relative seam remains unresolved."
     },
     {
       "key": "g02629190101:02629_01_1901-0074:",
@@ -9371,7 +9371,6 @@
     "g02629190101:02629_01_1901-0057:c",
     "g02629190102:02629_02_1901-0160:a",
     "g02629190102:02629_02_1901-0168:",
-    "g02629190102:02629_02_1901-0167:",
     "g02629190102:02629_02_1901-0175:",
     "g02629190101:02629_01_1901-0064:s",
     "g02629190102:02629_02_1901-0153:",

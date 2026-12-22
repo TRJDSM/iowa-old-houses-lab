@@ -18,6 +18,8 @@ Tyler requires the same pending review and approved membership in **1901 Revised
 
 For every placement (including split parts) reported or proposed for review, provide an individual evidence-based confidence level (high, moderate-high, moderate, moderate-low, low, or unassessed) and a short reason, identifying known seams/coverage limitations. Confidence describes geographic support, not owner approval, calibrated probability or survey accuracy. Do not fabricate numerical probabilities. Include ratings in the review batch report and user-facing sheet list; carry forward or revise when evidence changes.
 
+For low or moderate-low placements, prioritize surrounding-sheet comparison and diagnose the discrepancy before moving anything. Separate absolute controls from relative joins; unapproved neighbors are witnesses, not truth. Check original scan geometry, historical redevelopment and reference registration, masks and split-sheet visibility. Do not force a global adjustment to fix a local mismatch.
+
 ## Cross-agent handoff
 
 Read [the living handoff](docs/HANDOFF.md) at the start of each authorized session, after checking the actual branch head. Keep it current in every substantive authorized research checkpoint, following its closeout requirements; link detailed reports rather than repeating them. Record observed tests, local-only work, publication state, unresolved evidence and the next proposed task. The handoff is not authorization. Use one writing agent at a time, and preserve all existing approval and run-policy safeguards.
