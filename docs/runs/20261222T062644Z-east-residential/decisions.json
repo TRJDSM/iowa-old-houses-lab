@@ -1,0 +1,290 @@
+{
+  "schema": "oih-unchanged-review-and-deferrals-v1",
+  "evidence": "docs/runs/20261222T062644Z-east-residential/observations.json",
+  "entries": [
+    {
+      "key": "g02629190102:02629_02_1901-0191:",
+      "sheet": 191,
+      "status": "deferred",
+      "confidence": "moderate",
+      "reason": "The visible Walker check is 2.86 m at the original and worsens in both fitted moves. Static masking cuts sampled E 9th and Small Street dwellings.",
+      "anchorBefore": [
+        [
+          41.5988655,
+          -93.6096843
+        ],
+        [
+          41.5987941,
+          -93.6056525
+        ],
+        [
+          41.5953282,
+          -93.6096191
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5988655,
+          -93.6096843
+        ],
+        [
+          41.5987941,
+          -93.6056525
+        ],
+        [
+          41.5953282,
+          -93.6096191
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0192:",
+      "sheet": 192,
+      "status": "deferred",
+      "confidence": "moderate-high",
+      "reason": "Four withheld Buchanan and Walker checks have 0.82 m original RMSE and worsen under both fitted moves. Filmore dwellings are cut by the static mask.",
+      "anchorBefore": [
+        [
+          41.5994599,
+          -93.6082103
+        ],
+        [
+          41.6002347,
+          -93.604315
+        ],
+        [
+          41.595985,
+          -93.6070065
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5994599,
+          -93.6082103
+        ],
+        [
+          41.6002347,
+          -93.604315
+        ],
+        [
+          41.595985,
+          -93.6070065
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0193:",
+      "sheet": 193,
+      "status": "retained_original",
+      "confidence": "moderate",
+      "reason": "Four Buchanan and Walker checks have 2.77 m original RMSE. A 1.10 m translation improves those checks and worsens the Filmore join to 200. The east seam toward 194 remains unchecked.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.6000956,
+          -93.6047532
+        ],
+        [
+          41.6009148,
+          -93.6008893
+        ],
+        [
+          41.596645,
+          -93.6035239
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6000956,
+          -93.6047532
+        ],
+        [
+          41.6009148,
+          -93.6008893
+        ],
+        [
+          41.596645,
+          -93.6035239
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0196:",
+      "sheet": 196,
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "The 4.73 m northward translation improves held RMSE from 4.29 to 2.89 m and improves two east joins. Both Buchanan joins to 190 worsen to about 10 m.",
+      "anchorBefore": [
+        [
+          41.6006382,
+          -93.6114322
+        ],
+        [
+          41.6006465,
+          -93.6076264
+        ],
+        [
+          41.5971248,
+          -93.6115006
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6006382,
+          -93.6114322
+        ],
+        [
+          41.6006465,
+          -93.6076264
+        ],
+        [
+          41.5971248,
+          -93.6115006
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0199:",
+      "sheet": 199,
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "The original Filmore held RMSE is 5.03 m. Translation and rigid trials worsen it to 7.15 and 6.81 m. The eastern bend behaves differently from the western returns.",
+      "anchorBefore": [
+        [
+          41.6026603,
+          -93.6085826
+        ],
+        [
+          41.6026336,
+          -93.6045147
+        ],
+        [
+          41.5992048,
+          -93.6085736
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6026603,
+          -93.6085826
+        ],
+        [
+          41.6026336,
+          -93.6045147
+        ],
+        [
+          41.5992048,
+          -93.6085736
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0200:",
+      "sheet": 200,
+      "status": "retained_original",
+      "confidence": "moderate-high",
+      "reason": "Hubbell fit points agree within 0.88 m, and southern checks have 2.04 m original RMSE. The E 13th/Filmore return is displaced 3.46 m and the east extension lacks controls.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.60293,
+          -93.6049954
+        ],
+        [
+          41.6029568,
+          -93.6009434
+        ],
+        [
+          41.5993978,
+          -93.6049571
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.60293,
+          -93.6049954
+        ],
+        [
+          41.6029568,
+          -93.6009434
+        ],
+        [
+          41.5993978,
+          -93.6049571
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0201:",
+      "sheet": 201,
+      "status": "retained_original",
+      "confidence": "moderate-high",
+      "reason": "Four withheld Hubbell and residential checks have 1.23 m original RMSE. Pennsylvania-side redevelopment and the join to 198a remain unresolved.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.6055029,
+          -93.6086148
+        ],
+        [
+          41.6055348,
+          -93.6045321
+        ],
+        [
+          41.6019656,
+          -93.6086379
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6055029,
+          -93.6086148
+        ],
+        [
+          41.6055348,
+          -93.6045321
+        ],
+        [
+          41.6019656,
+          -93.6086379
+        ]
+      ]
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0202:",
+      "sheet": 202,
+      "status": "retained_original",
+      "confidence": "moderate-high",
+      "reason": "Four withheld Hubbell checks have 1.52 m original RMSE. The sampled E 13th join to Sheet 200 is 0.69 m. York and the north edge toward 204 lack coverage verification.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.6053598,
+          -93.6049343
+        ],
+        [
+          41.6053909,
+          -93.6008839
+        ],
+        [
+          41.6018216,
+          -93.6049247
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6053598,
+          -93.6049343
+        ],
+        [
+          41.6053909,
+          -93.6008839
+        ],
+        [
+          41.6018216,
+          -93.6049247
+        ]
+      ]
+    }
+  ]
+}

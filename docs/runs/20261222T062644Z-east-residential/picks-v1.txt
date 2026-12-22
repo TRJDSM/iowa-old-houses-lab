@@ -1,0 +1,61 @@
+191|fit|Fremont-Pennsylvania southeast|302 148|301 151
+191|fit|Fremont-E Center southeast|712 151|711 142
+191|fit|Buchanan-E Center northeast|713 624|712 617
+191|fit|Buchanan-E Center northwest|615 623|615 624
+191|check|Walker-Pennsylvania southeast|300 850|300 853
+191|check|Walker-E 9th northwest|1025 816|1025 812
+191|check|Small-E 9th northwest|1029 1500|1026 1503
+192|fit|Fremont-E 12th southwest|1188 614|1186 617
+192|fit|Fremont-E 12th northwest|1186 516|1184 518
+192|fit|Fremont-E 9th southeast|493 550|487 553
+192|fit|Fremont-E 9th northeast|510 477|503 490
+192|check|Buchanan-E 11th southeast|818 1103|816 1107
+192|check|Buchanan-E 12th southwest|1187 1103|1187 1104
+192|check|Walker-E 11th northeast|817 1497|816 1493
+192|check|Walker-E 11th northwest|720 1497|718 1494
+193|fit|Fremont-E 12th northeast|78 510|77 502
+193|fit|Fremont-E 13th northwest|452 510|451 505
+193|fit|Fremont-York northwest|932 512|933 511
+193|fit|Fremont-E 13th southeast|535 609|535 606
+193|check|Buchanan-E 12th southeast|77 1103|77 1090
+193|check|Buchanan-E 13th northeast|534 1004|535 997
+193|check|Buchanan-E 13th southeast|534 1105|535 1097
+193|check|Walker-E 13th northwest|450 1497|450 1482
+196|fit|East North-Pennsylvania southeast|955 145|936 120
+196|fit|Filmore-Pennsylvania northeast|956 527|946 509
+196|fit|Filmore-E Center northwest|1262 526|1279 509
+196|fit|Filmore-E Center southwest|1268 576|1280 557
+196|check|Fremont-Pennsylvania northeast|956 886|954 873
+196|check|Fremont-E Center northwest|1270 886|1288 874
+196|check|Buchanan-Pennsylvania northwest alley rear|693 1445|689 1430
+199|fit|Hubbell-E 9th southeast|727 194|726 180
+199|fit|Hubbell-E 12th southwest|1238 198|1238 176
+199|fit|E 12th south of Hubbell long-block lot line at 1304|1227 786|1224 786
+199|fit|E 9th west long-block shared line at 1310|627 705|627 705
+199|check|Filmore-E Center northeast|281 1417|283 1445
+199|check|Filmore-E 9th northwest|641 1418|643 1443
+199|check|Filmore-E 9th northeast church frontage|720 1272|721 1286
+199|check|Filmore-E 12th northwest|1262 1192|1260 1194
+200|fit|Hubbell-E 12th southeast|118 304|119 304
+200|fit|Hubbell-E 13th southwest|512 305|511 305
+200|fit|Hubbell-E 13th southeast|586 307|583 306
+200|fit|Hubbell east block 2 alley west side|782 308|779 306
+200|check|Filmore-E 12th northeast|147 1276|148 1274
+200|check|Filmore-E 13th northwest 1222 return|518 1185|505 1180
+200|check|E 12th east end of regular block before bend|112 1124|110 1124
+201|fit|Polk-Pennsylvania southeast|94 234|104 235
+201|fit|Polk-E 9th southwest|646 236|646 237
+201|fit|Polk-E 9th southeast|745 238|743 238
+201|fit|Polk-E 12th southwest|1240 241|1235 239
+201|check|Hubbell-E 9th northeast|740 1415|741 1415
+201|check|Hubbell-E 12th northwest|1236 1417|1237 1416
+201|check|E 9th east lot corner at 1333|741 1044|743 1044
+201|check|Pennsylvania east serial lot edge below 1333|89 1192|95 1192
+202|fit|Polk-E 12th southeast|101 162|105 162
+202|fit|Polk-E 13th southwest|497 162|497 163
+202|fit|Polk-E 13th southeast|571 163|570 164
+202|fit|Polk-York southeast|1059 166|1050 166
+202|check|Hubbell-E 12th northeast|98 1343|99 1342
+202|check|Hubbell-E 13th northwest|493 1344|492 1343
+202|check|Hubbell-E 13th northeast|568 1344|564 1344
+202|check|Hubbell-York northwest|982 1345|971 1344
