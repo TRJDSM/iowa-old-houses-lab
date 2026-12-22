@@ -332,8 +332,8 @@
           "basis": "offline original scan, cached references, and relative checks where identifiable",
           "measurements": {
             "historicalFootprintOverlapPct": {
-              "1891": 0.0,
-              "1957": 0.0
+              "1891": 0,
+              "1957": 0
             },
             "intersectingCachedParcelRings": 0,
             "verifiedAbsoluteChecks": 0
@@ -389,8 +389,8 @@
           "basis": "offline original scan, cached references, and relative checks where identifiable",
           "measurements": {
             "historicalFootprintOverlapPct": {
-              "1891": 0.0,
-              "1957": 0.0
+              "1891": 0,
+              "1957": 0
             },
             "intersectingCachedParcelRings": 0,
             "verifiedAbsoluteChecks": 0
@@ -1470,6 +1470,18 @@
             "heldPointCount": 4
           },
           "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Tyler confirmed it looks good on the published map. Prior measured support and limitations remain: Four withheld Hubbell and residential checks have 1.23 m original RMSE. Pennsylvania-side redevelopment and the join to 198a remain unresolved.",
+          "source": [
+            "docs/review-20261221-east-residential.md",
+            "docs/runs/20261222T062644Z-east-residential/README.md",
+            "docs/runs/20261222T062644Z-east-residential/observations.json",
+            "docs/runs/20261222T062644Z-east-residential/decisions.json"
+          ],
+          "basis": "owner visual approval; no change in measured confidence"
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1509,6 +1521,18 @@
             "heldPointCount": 4
           },
           "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Tyler confirmed it looks good on the published map. Prior measured support and limitations remain: Four withheld Hubbell checks have 1.52 m original RMSE. The sampled E 13th join to Sheet 200 is 0.69 m. York and the north edge toward 204 lack coverage verification.",
+          "source": [
+            "docs/review-20261221-east-residential.md",
+            "docs/runs/20261222T062644Z-east-residential/README.md",
+            "docs/runs/20261222T062644Z-east-residential/observations.json",
+            "docs/runs/20261222T062644Z-east-residential/decisions.json"
+          ],
+          "basis": "owner visual approval; no change in measured confidence"
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2285,6 +2309,18 @@
             "heldPointCount": 3
           },
           "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Tyler confirmed it looks good on the published map. Prior measured support and limitations remain: Hubbell fit points agree within 0.88 m, and southern checks have 2.04 m original RMSE. The E 13th/Filmore return is displaced 3.46 m and the east extension lacks controls.",
+          "source": [
+            "docs/review-20261221-east-residential.md",
+            "docs/runs/20261222T062644Z-east-residential/README.md",
+            "docs/runs/20261222T062644Z-east-residential/observations.json",
+            "docs/runs/20261222T062644Z-east-residential/decisions.json"
+          ],
+          "basis": "owner visual approval; no change in measured confidence"
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2383,6 +2419,18 @@
             "heldPointCount": 4
           },
           "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Tyler confirmed it looks good on the published map. Prior measured support and limitations remain: Four Buchanan and Walker checks have 2.77 m original RMSE. A 1.10 m translation improves those checks and worsens the Filmore join to 200. The east seam toward 194 remains unchecked.",
+          "source": [
+            "docs/review-20261221-east-residential.md",
+            "docs/runs/20261222T062644Z-east-residential/README.md",
+            "docs/runs/20261222T062644Z-east-residential/observations.json",
+            "docs/runs/20261222T062644Z-east-residential/decisions.json"
+          ],
+          "basis": "owner visual approval; no change in measured confidence"
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3385,7 +3433,7 @@
           "basis": "offline original scan, cached references, and relative checks where identifiable",
           "measurements": {
             "historicalFootprintOverlapPct": {
-              "1891": 0.0,
+              "1891": 0,
               "1957": 73.575896
             },
             "intersectingCachedParcelRings": 0,
@@ -3437,7 +3485,7 @@
           "basis": "offline original scan, cached references, and relative checks where identifiable",
           "measurements": {
             "historicalFootprintOverlapPct": {
-              "1891": 0.0,
+              "1891": 0,
               "1957": 99.949296
             },
             "intersectingCachedParcelRings": 0,
@@ -3494,8 +3542,8 @@
           "basis": "offline original scan, cached references, and relative checks where identifiable",
           "measurements": {
             "historicalFootprintOverlapPct": {
-              "1891": 0.0,
-              "1957": 0.0
+              "1891": 0,
+              "1957": 0
             },
             "intersectingCachedParcelRings": 0,
             "verifiedAbsoluteChecks": 0,
@@ -3542,7 +3590,7 @@
           "basis": "offline original scan, cached references, and relative checks where identifiable",
           "measurements": {
             "historicalFootprintOverlapPct": {
-              "1891": 0.0,
+              "1891": 0,
               "1957": 10.178737
             },
             "intersectingCachedParcelRings": 0,
@@ -3590,7 +3638,7 @@
           "basis": "offline original scan, cached references, and relative checks where identifiable",
           "measurements": {
             "historicalFootprintOverlapPct": {
-              "1891": 0.0,
+              "1891": 0,
               "1957": 47.987988
             },
             "intersectingCachedParcelRings": 0,
@@ -6228,8 +6276,8 @@
           "basis": "offline original scan, cached references, and relative checks where identifiable",
           "measurements": {
             "historicalFootprintOverlapPct": {
-              "1891": 0.0,
-              "1957": 0.0
+              "1891": 0,
+              "1957": 0
             },
             "intersectingCachedParcelRings": 0,
             "verifiedAbsoluteChecks": 0

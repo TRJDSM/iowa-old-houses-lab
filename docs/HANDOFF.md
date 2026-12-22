@@ -4,12 +4,16 @@ Updated 2026-12-21. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 53 approved (including 47 and linked 65a/65c), 7 retained originals (6 pending preliminary review), 117 deferred, 5 rejected, 78 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 57 approved (including 47 and linked 65a/65c), 3 retained originals (2 pending preliminary review), 117 deferred, 5 rejected, 78 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
-- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): East residential publication `bc0253f3c2e869fb5fe590698092eb948bcaef8c`. Select 1901 Revised Only.
-- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, East residential publication `dfe2aa4ec3a0225fb32f0c6359729717ba127ac8`. Select 1901 Revised. Publish identical review membership on both sites.
+- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): East residential approval commit `db930d65d98112b63ccfe5da615c25ab1c8b7b78`. Select 1901 Revised Only.
+- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, East residential approval commit `f91feb60968e54f47e0284cfda900d1a03cb77cf`. Select 1901 Revised. Publish identical review membership on both sites.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## East residential owner approvals · December 21, 2026
+
+Tyler confirmed 193 (moderate), 200/201/202 (moderate-high) all look good. [Approval record](review-20261221-east-residential.md), [confidence register](../data/placement-confidence.json) updated without changing ratings. 57 approved, two pending (68 and 160a), one retained original unqueued (178), 117 deferred, 5 rejected, 78 unexamined; both Revised maps retain identical 59 entries and original geometry. Starting research `69a2845c1e3ed7cf1afcdf39fca2bc3fbfe46a73`. Prior counts below are historical. Exact source membership, locks, anchor/mask and syntax checks; no new local re-fit or full regression/browser replay. Next proposed local task, with authorization: diagnose 191/192 clipping using existing feature coverage tools and adjacent sheets; preserve 57 locks and continue productive residential batch (194 remains unexamined).
 
 ## East Des Moines residential batch · December 21, 2026
 
