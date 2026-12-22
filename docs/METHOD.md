@@ -86,4 +86,7 @@ Record identity confidence separately from geographic confidence. Prioritize sur
 
 ## Mandatory candidate publication check
 
+Owner-directed preliminary review of unchanged originals is a separate reversible review queue, not formal geographic certification. Publish suitable retained-original entries under Revised 1901 on **both the lab and the main project**, using exact baseline anchors, the tracked `unchangedReview` membership, and a prominent provisional status. Record evidence and unresolved joins/coverage; do not imply full renderer validation. The following full checks remain required for a validated changed-geometry candidate and complete-coverage claims. Only Tyler's explicit approval can create a protected placement.
+
+
 Before listing any candidate on Revised 1901, record external geographic evidence and inspect every visible adjoining placement in the actual renderer at two or more property-scale zooms, cold and warm in both directions. Check duplicate buildings, outbuildings, broken alleys, displaced lots, missing structures, clipping, overlapping ink, gaps and load history. Compare isolated scans with the composite. Resolve defects without unsupported geographic distortion. A numerical gain alone fails. Preserve unresolved trials and exact rollback off the review list, distinguishing uncertain neighboring geography from demonstrated display failures. Never change an approval without explicit authorization.

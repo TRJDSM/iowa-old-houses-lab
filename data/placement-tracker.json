@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "ef51d5703f700cfbb735e09f01b4b827862d0962",
-  "approvedCount": 15,
+  "reviewBlob": "989dd549eac51ef049dc2f06c4304efff4ff7dc9",
+  "approvedCount": 52,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -1268,7 +1268,7 @@
       "key": "g02629190101:02629_01_1901-0054:a",
       "sheet": 54,
       "part": "a",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6004853,
@@ -1298,7 +1298,7 @@
         ]
       ],
       "report": "data/controls/north-screen-02.json",
-      "note": "University, Brattleboro and Cottage Grove edges agree across the split. Keep this placement. Verify a continuous shared line with 54b before changing either."
+      "note": "University, Brattleboro and Cottage Grove edges agree across the split. Keep this placement. Verify a continuous shared line with 54b before changing either. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0054:b",
@@ -1700,7 +1700,7 @@
       "key": "g02629190101:02629_01_1901-0057:b",
       "sheet": 57,
       "part": "b",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6069039,
@@ -1730,13 +1730,13 @@
         ]
       ],
       "report": "data/controls/north-screen-02.json",
-      "note": "The straight Clark and Forest frontages align closely. Confirm continuity at the altered bend to the north before fitting."
+      "note": "The straight Clark and Forest frontages align closely. Confirm continuity at the altered bend to the north before fitting. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0057:c",
       "sheet": 57,
       "part": "c",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6069402,
@@ -1766,7 +1766,7 @@
         ]
       ],
       "report": "data/controls/north-screen-02.json",
-      "note": "Both sides of this narrow strip agree across the Clark and Forest blocks. Check the 57b boundary before adjusting either."
+      "note": "Both sides of this narrow strip agree across the Clark and Forest blocks. Check the 57b boundary before adjusting either. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0044:",
@@ -1808,7 +1808,7 @@
       "key": "g02629190101:02629_01_1901-0043:",
       "sheet": 43,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6003587,
@@ -1838,13 +1838,13 @@
         ]
       ],
       "report": "data/controls/university-screen-01.json",
-      "note": "University fit already within one metre per corner. Apparent improvement along Cottage Grove is smaller than diagonal picking uncertainty. Preserve seams with 33 and 34."
+      "note": "University fit already within one metre per corner. Apparent improvement along Cottage Grove is smaller than diagonal picking uncertainty. Preserve seams with 33 and 34. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
     },
     {
       "key": "g02629190101:02629_01_1901-0034:",
       "sheet": 34,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5980322,
@@ -1874,7 +1874,7 @@
         ]
       ],
       "report": "data/controls/university-screen-01.json",
-      "note": "Fitting Atkins makes the western School corner at 25th worse and gives little overall gain. Verify changes near the Cottage Grove diagonal and 23rd before moving."
+      "note": "Fitting Atkins makes the western School corner at 25th worse and gives little overall gain. Verify changes near the Cottage Grove diagonal and 23rd before moving. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0035:",
@@ -2600,7 +2600,7 @@
       "key": "g02629190102:02629_02_1901-0214:",
       "sheet": 214,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5940861,
@@ -2630,13 +2630,13 @@
         ]
       ],
       "report": "docs/runs/20261221T021337Z-sheets-214-215-8d/README.md",
-      "note": "Phase 8D measured original. Translation improved held parcel RMSE only 0.15 m and worsened north Dean corners by 1.34 m. Retained at baseline."
+      "note": "Phase 8D measured original. Translation improved held parcel RMSE only 0.15 m and worsened north Dean corners by 1.34 m. Retained at baseline. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
     },
     {
       "key": "g02629190101:02629_01_1901-0081:",
       "sheet": 81,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6123417,
@@ -2666,7 +2666,7 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Franklin and Jefferson fit worsens the withheld Washington blocks. Keep original street grid."
+      "note": "Franklin and Jefferson fit worsens the withheld Washington blocks. Keep original street grid. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0203:",
@@ -2708,7 +2708,7 @@
       "key": "g02629190102:02629_02_1901-0215:",
       "sheet": 215,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5941241,
@@ -2738,13 +2738,13 @@
         ]
       ],
       "report": "docs/runs/20261221T021337Z-sheets-214-215-8d/README.md",
-      "note": "Phase 8D measured original. Translation worsened held parcel RMSE and outward frontage checks at Logan and Dean. Retained at baseline."
+      "note": "Phase 8D measured original. Translation worsened held parcel RMSE and outward frontage checks at Logan and Dean. Retained at baseline. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
     },
     {
       "key": "g02629190101:02629_01_1901-0066:",
       "sheet": 66,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6027651,
@@ -2774,7 +2774,7 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Mary and Indiana fit worsens University and North. No change. Check the 8th frontage separately as the corner at Indiana is ambiguous."
+      "note": "Mary and Indiana fit worsens University and North. No change. Check the 8th frontage separately as the corner at Indiana is ambiguous. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0071:a",
@@ -2888,7 +2888,7 @@
       "key": "g02629190101:02629_01_1901-0069:",
       "sheet": 69,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6060441,
@@ -2918,13 +2918,13 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Clark fit worsens Forest and Mary. Verify whether the east edge by 10th changed before further work."
+      "note": "Clark fit worsens Forest and Mary. Verify whether the east edge by 10th changed before further work. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0168:",
       "sheet": 168,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5924372,
@@ -2954,13 +2954,13 @@
         ]
       ],
       "report": "data/controls/east-screen-01.json",
-      "note": "Walnut and the two street grids above Court agree in the overlay. Verify their junction with 167 before changing either."
+      "note": "Walnut and the two street grids above Court agree in the overlay. Verify their junction with 167 before changing either. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0033:",
       "sheet": 33,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5985606,
@@ -2990,7 +2990,7 @@
         ]
       ],
       "report": "data/controls/university-screen-01.json",
-      "note": "Kingman fit worsens School. The east frontage of 28th is less consistent than 26th and 27th. Check historic widths along 28th before revisiting."
+      "note": "Kingman fit worsens School. The east frontage of 28th is less consistent than 26th and 27th. Check historic widths along 28th before revisiting. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0209:",
@@ -3032,7 +3032,7 @@
       "key": "g02629190101:02629_01_1901-0076:",
       "sheet": 76,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.609154,
@@ -3062,7 +3062,7 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Translation gain at Clark is below picking precision. Rotation worsens Clark. Preserve through the bend near 5th."
+      "note": "Translation gain at Clark is below picking precision. Rotation worsens Clark. Preserve through the bend near 5th. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
     },
     {
       "key": "g02629190101:02629_01_1901-0065:a",
@@ -3176,7 +3176,7 @@
       "key": "g02629190102:02629_02_1901-0167:",
       "sheet": 167,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5918624,
@@ -3206,13 +3206,13 @@
         ]
       ],
       "report": "data/controls/east-screen-01.json",
-      "note": "Court and Vine block edges and the bend below Walnut look close. Preserve them. Check the changed diagonal frontage separately."
+      "note": "Court and Vine block edges and the bend below Walnut look close. Preserve them. Check the changed diagonal frontage separately. Owner reported it looks good on 2026-12-21; see docs/review-20261221-owner-feedback.md. The 166 relative seam remains unresolved."
     },
     {
       "key": "g02629190101:02629_01_1901-0074:",
       "sheet": 74,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.60918,
@@ -3242,13 +3242,13 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Original Clark checks beat both models fitted to Washington and College. Preserve 13th seam until 73 is resolved."
+      "note": "Original Clark checks beat both models fitted to Washington and College. Preserve 13th seam until 73 is resolved. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0075:",
       "sheet": 75,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6091599,
@@ -3278,7 +3278,7 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Both fits worsen held-out Clark checks. Recheck the west end at 10th before any future adjustment."
+      "note": "Both fits worsen held-out Clark checks. Recheck the west end at 10th before any future adjustment. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0178:",
@@ -3572,7 +3572,7 @@
       "key": "g02629190102:02629_02_1901-0175:",
       "sheet": 175,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5843856,
@@ -3602,13 +3602,13 @@
         ]
       ],
       "report": "data/controls/east-screen-02.json",
-      "note": "The central grid from Raccoon to Shaw agrees. Keep the original while resolving the east join to 176."
+      "note": "The central grid from Raccoon to Shaw agrees. Keep the original while resolving the east join to 176. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0082:",
       "sheet": 82,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6123569,
@@ -3638,7 +3638,7 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Small translation gain near 7th is below precision. Rotation regresses southern frontage. Verify the former 6th right-of-way before moving."
+      "note": "Small translation gain near 7th is below precision. Rotation regresses southern frontage. Verify the former 6th right-of-way before moving. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0083:",
@@ -3860,7 +3860,7 @@
       "key": "g02629190101:02629_01_1901-0064:s",
       "sheet": 64,
       "part": "s",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6033665,
@@ -3890,7 +3890,7 @@
         ]
       ],
       "report": "data/controls/north-screen-02.json",
-      "note": "South strip grid aligns through the rotated mask. Keep the orientation and verify the join with 64n before any movement."
+      "note": "South strip grid aligns through the rotated mask. Keep the orientation and verify the join with 64n before any movement. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0064:n",
@@ -4076,7 +4076,7 @@
       "key": "g02629190102:02629_02_1901-0153:",
       "sheet": 153,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5918155,
@@ -4106,13 +4106,13 @@
         ]
       ],
       "report": "data/controls/east-screen-01.json",
-      "note": "Grand, Locust and central block sides align well. Preserve them and check the oblique eastern street before any change."
+      "note": "Grand, Locust and central block sides align well. Preserve them and check the oblique eastern street before any change. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0186:",
       "sheet": 186,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5981772,
@@ -4142,13 +4142,13 @@
         ]
       ],
       "report": "data/controls/east-screen-02.json",
-      "note": "Walker through Des Moines fronts agree. Check the eastern join when 187 is available."
+      "note": "Walker through Des Moines fronts agree. Check the eastern join when 187 is available. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0188:",
       "sheet": 188,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5993365,
@@ -4178,7 +4178,7 @@
         ]
       ],
       "report": "data/controls/east-screen-02.json",
-      "note": "Regular Maple and Lyon rows agree. Verify the diagonal east edge and 187 before any shift."
+      "note": "Regular Maple and Lyon rows agree. Verify the diagonal east edge and 187 before any shift. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0048:",
@@ -4256,7 +4256,7 @@
       "key": "g02629190102:02629_02_1901-0216:",
       "sheet": 216,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5941869,
@@ -4286,7 +4286,7 @@
         ]
       ],
       "report": "docs/runs/20261221T030117Z-sheets-216-217-8e/README.md",
-      "note": "Phase 8E measured original. A 0.73 m trial shift did not improve the held E 29th/Dean corner RMSE and worsened the two Walnut joins with fixed 215."
+      "note": "Phase 8E measured original. A 0.73 m trial shift did not improve the held E 29th/Dean corner RMSE and worsened the two Walnut joins with fixed 215. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
     },
     {
       "key": "g02629190101:02629_01_1901-0077:",
@@ -4328,7 +4328,7 @@
       "key": "g02629190101:02629_01_1901-0079:",
       "sheet": 79,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6119372,
@@ -4358,7 +4358,7 @@
         ]
       ],
       "report": "data/controls/north-screen-01.json",
-      "note": "Jefferson already aligns closely and the tiny gain farther south is below precision. Verify the Spring Creek edge separately."
+      "note": "Jefferson already aligns closely and the tiny gain farther south is below precision. Verify the Spring Creek edge separately. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
     },
     {
       "key": "g02629190101:02629_01_1901-0085:",
@@ -4688,7 +4688,7 @@
       "key": "g02629190102:02629_02_1901-0158:",
       "sheet": 158,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5949994,
@@ -4718,13 +4718,13 @@
         ]
       ],
       "report": "data/controls/east-screen-01.json",
-      "note": "The original E 15th to E 16th comparison at Capitol and Walnut is close. A 0.07 m gain is below picking precision. Check 159 when available."
+      "note": "The original E 15th to E 16th comparison at Capitol and Walnut is close. A 0.07 m gain is below picking precision. Check 159 when available. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
     },
     {
       "key": "g02629190102:02629_02_1901-0177:a",
       "sheet": 177,
       "part": "a",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5805031,
@@ -4754,7 +4754,7 @@
         ]
       ],
       "report": "data/controls/east-screen-02.json",
-      "note": "Shaw, Maury and Vale rows are close across the main grid. Check the separate fragments first."
+      "note": "Shaw, Maury and Vale rows are close across the main grid. Check the separate fragments first. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0177:b",
@@ -5120,7 +5120,7 @@
       "key": "g02629190101:02629_01_1901-0015:",
       "sheet": 15,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5881569,
@@ -5150,13 +5150,13 @@
         ]
       ],
       "report": "data/controls/south-screen-01.json",
-      "note": "Woodland and High agree across the 19th and 20th area. Preserve both. Check the altered park edge near Ingersoll separately."
+      "note": "Woodland and High agree across the 19th and 20th area. Preserve both. Check the altered park edge near Ingersoll separately. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0009:",
       "sheet": 9,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5866511,
@@ -5186,7 +5186,7 @@
         ]
       ],
       "report": "data/controls/south-screen-01.json",
-      "note": "Walnut and Court agree well. The gain on south Court and Vine is below corner-picking precision. Verify changed railway boundaries separately."
+      "note": "Walnut and Court agree well. The gain on south Court and Vine is below corner-picking precision. Verify changed railway boundaries separately. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0067:",
@@ -5264,7 +5264,7 @@
       "key": "g02629190102:02629_02_1901-0174:",
       "sheet": 174,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5839064,
@@ -5294,7 +5294,7 @@
         ]
       ],
       "report": "data/controls/east-screen-02.json",
-      "note": "Allen, Scott and Shaw edges agree across multiple blocks. Preserve while checking Raccoon with 172."
+      "note": "Allen, Scott and Shaw edges agree across multiple blocks. Preserve while checking Raccoon with 172. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0176:",
@@ -6128,7 +6128,7 @@
       "key": "g02629190102:02629_02_1901-0157:",
       "sheet": 157,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.594493,
@@ -6158,7 +6158,7 @@
         ]
       ],
       "report": "data/controls/east-screen-01.json",
-      "note": "Des Moines and Grand fit worsens Capitol and Walnut checks. Keep the Franklin Square block and verify its former edges before moving."
+      "note": "Des Moines and Grand fit worsens Capitol and Walnut checks. Keep the Franklin Square block and verify its former edges before moving. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0088:",
@@ -6200,7 +6200,7 @@
       "key": "g02629190102:02629_02_1901-0173:",
       "sheet": 173,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5830854,
@@ -6230,7 +6230,7 @@
         ]
       ],
       "report": "data/controls/east-screen-02.json",
-      "note": "Raccoon through Shaw aligns well along both block sides. Preserve pending resolution of 172."
+      "note": "Raccoon through Shaw aligns well along both block sides. Preserve pending resolution of 172. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0227:",
@@ -6632,7 +6632,7 @@
       "key": "g02629190102:02629_02_1901-0185:",
       "sheet": 185,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5975977,
@@ -6662,7 +6662,7 @@
         ]
       ],
       "report": "data/controls/east-screen-02.json",
-      "note": "The Walker and Maple translation worsens withheld Lyon and Des Moines checks. Preserve the original and verify the eastern frontage separately."
+      "note": "The Walker and Maple translation worsens withheld Lyon and Des Moines checks. Preserve the original and verify the eastern frontage separately. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0089:",
@@ -6704,7 +6704,7 @@
       "key": "g02629190102:02629_02_1901-0156:",
       "sheet": 156,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5938439,
@@ -6734,7 +6734,7 @@
         ]
       ],
       "report": "data/controls/east-screen-01.json",
-      "note": "Grand, Capitol and Walnut frontages are close. Preserve the E 13th join until the 165 conflict is understood."
+      "note": "Grand, Capitol and Walnut frontages are close. Preserve the E 13th join until the 165 conflict is understood. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0155:",
@@ -7820,7 +7820,7 @@
       "key": "g02629190101:02629_01_1901-0018:",
       "sheet": 18,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.586542,
@@ -7850,7 +7850,7 @@
         ]
       ],
       "report": "data/controls/south-screen-01.json",
-      "note": "Grand, Locust and Walnut edges agree. Keep them and verify the western Mulberry gaps against earlier block records."
+      "note": "Grand, Locust and Walnut edges agree. Keep them and verify the western Mulberry gaps against earlier block records. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0017:",
@@ -7892,7 +7892,7 @@
       "key": "g02629190101:02629_01_1901-0016:",
       "sheet": 16,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5881508,
@@ -7922,7 +7922,7 @@
         ]
       ],
       "report": "data/controls/south-screen-01.json",
-      "note": "High and Linden frontages line up. Keep the regular grid and review the Grand diagonal against earlier imagery."
+      "note": "High and Linden frontages line up. Keep the regular grid and review the Grand diagonal against earlier imagery. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0014:",
@@ -8036,7 +8036,7 @@
       "key": "g02629190101:02629_01_1901-0037:",
       "sheet": 37,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5969525,
@@ -8066,7 +8066,7 @@
         ]
       ],
       "report": "data/controls/west-screen-01.json",
-      "note": "Original held-out agreement on End and Crocker is better than either fit to the northern blocks. Preserve the join with 21. Recheck School against pre-freeway mapping before any future change."
+      "note": "Original held-out agreement on End and Crocker is better than either fit to the northern blocks. Preserve the join with 21. Recheck School against pre-freeway mapping before any future change. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0038:",
@@ -8504,7 +8504,7 @@
       "key": "g02629190101:02629_01_1901-0084:a",
       "sheet": 84,
       "part": "a",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6124552,
@@ -8534,7 +8534,7 @@
         ]
       ],
       "report": "data/controls/north-screen-02.json",
-      "note": "Franklin and Jefferson agree along the main mask. Preserve the grid while checking 84b separately."
+      "note": "Franklin and Jefferson agree along the main mask. Preserve the grid while checking 84b separately. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0084:b",
@@ -9365,5 +9365,8 @@
       "note": null
     }
   ],
-  "unchangedReview": []
+  "unchangedReview": [
+    "g02629190102:02629_02_1901-0160:a",
+    "g02629190101:02629_01_1901-0068:"
+  ]
 }

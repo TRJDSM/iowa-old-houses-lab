@@ -91,14 +91,17 @@ const rollback = Object.fromEntries(tracker.entries.filter(comparison)
 const full = 'window.SHEETS_=SHEETS.map(s=>{const a='+JSON.stringify(rollback)+'[s.id+":"+(s.part||"")];return a?{...s,a}:s});const san=new SCV(window.SHEETS_.filter';
 const legacy = 'window.SHEETS_=SHEETS;const san=new SCV(SHEETS.filter';
 const priorNote = "Approved: 11, 19, 20, 21, 22, 24, 26a and 27. Sheet 28 is a new candidate awaiting visual review. Unchanged 1901 sheets are hidden.";
+const unchanged=tracker.unchangedReview;
+assert.ok(Array.isArray(unchanged));
+assert.equal(new Set(unchanged).size,unchanged.length);
+assert.ok(unchanged.every(k=>tracker.entries.some(e=>e.key===k&&e.status==='retained_original')));
+const unchangedNames=tracker.entries.filter(e=>unchanged.includes(e.key)).sort((a,b)=>a.sheet-b.sheet||String(a.part||'').localeCompare(String(b.part||''))).map(e=>String(e.sheet)+(e.part||''));
 const names = tracker.entries.filter(e=>e.status==='candidate_pending_review')
   .sort((a,b)=>a.sheet-b.sheet).map(e=>String(e.sheet)+(e.part||''));
 const currentNote = tracker.approvedCount+' approved placements.'+(names.length
   ? ' '+(names.length===1?'Sheet ':'Sheets ')+new Intl.ListFormat('en').format(names)
     +(names.length===1?' awaits human review. Choose 1901 Full Map to compare its original.':' await human review. Choose 1901 Full Map to compare their originals.')
-  : ' No pending candidates.');
-const unchanged=tracker.unchangedReview;
-assert.deepEqual(unchanged,[]);
+  : unchanged.length?'':' No pending candidates.')+(unchanged.length?' '+unchanged.length+' provisional unchanged placements await human review: '+new Intl.ListFormat('en').format(unchangedNames)+'. No coordinate changes; preliminary review is not certification.':'');
 assert.ok(html.includes(full) && html.includes(currentNote));
 // Pin the reviewed search block separately and still verify every other viewer byte.
 const search = h => h.slice(h.indexOf('var RX='),h.indexOf("M.on('click',function(ev){var b=document.querySelector('button[data-k="));
@@ -178,11 +181,14 @@ sheets.forEach((s,i)=>{
   if(e.status!=='unexamined') assert.ok(fs.existsSync(e.report));
   if(unchanged.includes(e.key)){
     assert.equal(e.status,'retained_original');
-    const r=JSON.parse(read(e.report));
+    const saved=JSON.parse(read(e.report));
+    const r=Array.isArray(saved.entries)?saved.entries.find(v=>v.key===e.key):saved;
+    assert.ok(r);
     assert.equal(r.key,e.key);
-    assert.equal(r.review,'pending');
+    assert.ok(r.review==='pending'||r.status==='retained_original');
     assert.deepEqual(r.anchorBefore,b.a);
-    assert.deepEqual(r.anchorAfter,b.a);
+    if(r.anchorAfter)assert.deepEqual(r.anchorAfter,b.a);
+    assert.deepEqual(e.currentAnchors,b.a);
   }
   if(unchanged.includes(e.key)||['approved','candidate_pending_review'].includes(e.status)) expected.push(e.key);
   counts[e.status]=(counts[e.status]||0)+1;
