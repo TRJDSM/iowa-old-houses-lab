@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "6c9049d5b906a28ab0ee2a638ab3adde5463f7c8",
-  "approvedCount": 52,
+  "reviewBlob": "ab002e08671b71dd8c5e909252a78b6607f8edff",
+  "approvedCount": 53,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -9332,7 +9332,7 @@
       "key": "g02629190102:02629_02_1901-0220:",
       "sheet": 220,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5836987,
@@ -9362,12 +9362,11 @@
         ]
       ],
       "report": "docs/runs/20261222T054410Z-sheets-219a-220/220.json",
-      "note": "Moderate confidence. Four cadastral frontage corners at Scott and Maury support the original for provisional review. Agar and stockyard joins and runtime coverage remain unresolved."
+      "note": "Moderate confidence. Four cadastral frontage corners at Scott and Maury support the original for provisional review. Agar and stockyard joins and runtime coverage remain unresolved. Owner visually reviewed the sheet and said it looks very accurate on 2026-12-21; see docs/review-20261221-sheet220.md. Stockyard join remains unresolved."
     }
   ],
   "unchangedReview": [
     "g02629190102:02629_02_1901-0160:a",
-    "g02629190101:02629_01_1901-0068:",
-    "g02629190102:02629_02_1901-0220:"
+    "g02629190101:02629_01_1901-0068:"
   ]
 }
