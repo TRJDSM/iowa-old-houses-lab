@@ -5894,6 +5894,16 @@
             "docs/runs/20261222T054410Z-sheets-219a-220/README.md"
           ],
           "basis": "offline scan, relative ties and bounded cadastral diagnostic"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Owner described alignment as exceptionally accurate from visual review; Scott/Maury checks 0.85–2.66 m. Relative 219b stockyard discrepancy 82.50–83.85 m remains unresolved, not attributed to 220 alone. Retain moderate overall confidence, owner-approved.",
+          "source": [
+            "docs/review-20261221-sheet220.md",
+            "docs/runs/20261222T054410Z-sheets-219a-220/README.md"
+          ],
+          "basis": "owner visual approval and existing measurements"
         }
       ],
       "initialTrackerStatus": "unexamined",

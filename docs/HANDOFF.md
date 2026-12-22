@@ -4,12 +4,16 @@ Updated 2026-12-21. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 52 approved (including 47 and linked 65a/65c), 4 retained original (3 pending preliminary review), 104 deferred, 5 rejected, 95 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 53 approved (including 47 and linked 65a/65c), 3 retained original (2 pending preliminary review), 104 deferred, 5 rejected, 95 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
-- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): Sheet 220 provisional review commit `f135c465d1db6dfb7c66c6c266f3c885227416ec`. Select 1901 Revised Only.
-- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, Sheet 220 provisional review commit `b74d2f0d396b63c8b17079d9be7509efd183bb50`. Select 1901 Revised. Publish identical review membership on both sites.
+- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): Sheet 220 approval commit `379a063eeea0bcddc439bfc314f1be906260bfca`. Select 1901 Revised Only.
+- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, Sheet 220 approval commit `6644a16c2d57c74def76d8e87edaceb79cee7567`. Select 1901 Revised. Publish identical review membership on both sites.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Sheet 220 owner approval · December 21, 2026
+
+Tyler described Sheet 220 as exceptional and very accurate, and approved the displayed original. [Approval and historical lead](review-20261221-sheet220.md); [confidence register](../data/placement-confidence.json) updated, confidence remains moderate overall because the stockyard overlap with 219b remains unresolved despite excellent owner visual feedback. Owner noticed a distillery in disrepair, vacant since 1884, reportedly owned by Hubbell; this is a map-reading research lead, not independently verified evidence of operation. 53 approved, 2 pending (68 and 160a), 1 retained original not queued (178), 104 deferred, 5 rejected, 95 unexamined; 55 displayed Revised entries in both maps. Exact source membership, geometry, prior locks and inline syntax checked; no new local run, full regressions, or live rendering. Starting verified research `ed0916f66f3cf785dfd2ae545e7688c058b65a8d`; current publication commits above. Prior counts below are historical. Next authorized local run remains the 8–12 placement batch after targeted test fixes. Preserve all 53 locks.
 
 ## Approved confidence reassessment · December 21, 2026
 
