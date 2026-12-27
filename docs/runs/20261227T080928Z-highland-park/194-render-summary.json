@@ -1,0 +1,795 @@
+{
+  "key": "g02629190102:02629_02_1901-0194:",
+  "anchors": [
+    [
+      41.6007915,
+      -93.6013299
+    ],
+    [
+      41.6015553,
+      -93.597436
+    ],
+    [
+      41.5973922,
+      -93.6001234
+    ]
+  ],
+  "region": "full",
+  "addedAreaGridM2": 1756.7863779460333,
+  "ordinaryStaticOverlap": [
+    {
+      "key": "g02629190102:02629_02_1901-0186:",
+      "addedAreaGridM2": 17.657013551456487
+    }
+  ],
+  "states": 18,
+  "errors": [],
+  "seconds": 14.87,
+  "rendererSHA256": "92cd050b6f749f2fc4a51b517aa0d2a26779a64bc4fda9d4f3c04b707162fb15",
+  "responses": {
+    "184/2400,/0/default.jpg": {
+      "sha256": "dc5f68f40f7a98527f36f858e1dc16ed676b5ce9d7be29e23dc6247e5353d888",
+      "bytes": 1234549,
+      "pixels": [
+        2400,
+        2827
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0184:",
+      "source_sha256": "e34166beb12c113069a0decf4d2bd8867302370dde6fa34b269d63af4510690a"
+    },
+    "185/2400,/0/default.jpg": {
+      "sha256": "cc74b1aa22675b2d248ba2fb3226d6ed4ecbba185e38447593c397de6ebb8736",
+      "bytes": 1168478,
+      "pixels": [
+        2400,
+        2827
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0185:",
+      "source_sha256": "010112168194bd95d87b2992e4b302242a87f6a22fd1640a40e07243faaa7f06"
+    },
+    "186/2400,/0/default.jpg": {
+      "sha256": "cea7adc0a4bf483b16a82191a1cc341e3f347e8410f386ec91a73f0ea3187040",
+      "bytes": 1068332,
+      "pixels": [
+        2400,
+        2827
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0186:",
+      "source_sha256": "d8e5432d829e0dd314090d9b53d83a978e4a384db23cd03f9c6a8545773ecd57"
+    },
+    "193/2400,/0/default.jpg": {
+      "sha256": "bd2ea10df0c9febd2a654de7cb369cf6138578e7dfd33b7caf7f2f4f72560ad8",
+      "bytes": 1190151,
+      "pixels": [
+        2400,
+        2827
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0193:",
+      "source_sha256": "f96c6042262b970041d5937339af3ea2edbce5999e590d0d025ac83b63cb5552"
+    },
+    "194/2400,/0/default.jpg": {
+      "sha256": "f92b5ceda751bd766a6e84108fa4a9e2b2dae8a8cc21490bf458c4f68e415ef3",
+      "bytes": 1080856,
+      "pixels": [
+        2400,
+        2827
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0194:",
+      "source_sha256": "ba63a33dd55e7c39c1093fbb99d694c48b6fff06cde6d9fe61080b8a5d4abce0"
+    },
+    "200/2400,/0/default.jpg": {
+      "sha256": "ba963c6db3f516e139bc87aa0a9b46b160c20030fbffab2f5b68e1e66451788e",
+      "bytes": 948425,
+      "pixels": [
+        2400,
+        2827
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0200:",
+      "source_sha256": "143e26b322fca6ff6344aa11184ce8257a4d58e54212d7eb8ed6499c16a4dd6e"
+    },
+    "184/500,/0/default.jpg": {
+      "sha256": "b16be2b074717ebf423d55010bd82c44069fe1fbf35c2a62612174dd5f5cae0c",
+      "bytes": 87085,
+      "pixels": [
+        500,
+        589
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0184:",
+      "source_sha256": "e34166beb12c113069a0decf4d2bd8867302370dde6fa34b269d63af4510690a"
+    },
+    "186/500,/0/default.jpg": {
+      "sha256": "c0671446843ff3563348d3661f24fbdb434f3095a9299b552bfe3e4cdd95c24b",
+      "bytes": 71047,
+      "pixels": [
+        500,
+        589
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0186:",
+      "source_sha256": "d8e5432d829e0dd314090d9b53d83a978e4a384db23cd03f9c6a8545773ecd57"
+    },
+    "193/500,/0/default.jpg": {
+      "sha256": "858253a7c050d5f2a33f46c96a7d9f86129ed594761135cccc9917b0f364ceb1",
+      "bytes": 86662,
+      "pixels": [
+        500,
+        589
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0193:",
+      "source_sha256": "f96c6042262b970041d5937339af3ea2edbce5999e590d0d025ac83b63cb5552"
+    },
+    "185/500,/0/default.jpg": {
+      "sha256": "82821ad1930fdcccc11c3781b5710d3d86bda38fd064a8b9b750b99aa5743b96",
+      "bytes": 83353,
+      "pixels": [
+        500,
+        589
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0185:",
+      "source_sha256": "010112168194bd95d87b2992e4b302242a87f6a22fd1640a40e07243faaa7f06"
+    },
+    "194/500,/0/default.jpg": {
+      "sha256": "e5ca6926a4a43efff4841d2201b741f81315b289f6ef6d2e8705c2074fe4448d",
+      "bytes": 76560,
+      "pixels": [
+        500,
+        589
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0194:",
+      "source_sha256": "ba63a33dd55e7c39c1093fbb99d694c48b6fff06cde6d9fe61080b8a5d4abce0"
+    },
+    "200/500,/0/default.jpg": {
+      "sha256": "7192302c3b7827b34d0f5092d928109d27b6d72f6bd7ba721e0e815252691dff",
+      "bytes": 62331,
+      "pixels": [
+        500,
+        589
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0200:",
+      "source_sha256": "143e26b322fca6ff6344aa11184ce8257a4d58e54212d7eb8ed6499c16a4dd6e"
+    },
+    "184/1000,/0/default.jpg": {
+      "sha256": "5f03b5654a6896ff7863efba96104eceaaa08e08e06c1751fb268fd763f334ad",
+      "bytes": 276137,
+      "pixels": [
+        1000,
+        1178
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0184:",
+      "source_sha256": "e34166beb12c113069a0decf4d2bd8867302370dde6fa34b269d63af4510690a"
+    },
+    "185/900,/0/default.jpg": {
+      "sha256": "02fda83d0c91189023b7516b7808b843209a391d133b61ea435788e136d62c21",
+      "bytes": 217998,
+      "pixels": [
+        900,
+        1060
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0185:",
+      "source_sha256": "010112168194bd95d87b2992e4b302242a87f6a22fd1640a40e07243faaa7f06"
+    },
+    "186/900,/0/default.jpg": {
+      "sha256": "29ea113639cdb2b4b2e474ada609eb80e590ec4bd677a6f8e6c311d2c9a7d47f",
+      "bytes": 192669,
+      "pixels": [
+        900,
+        1060
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0186:",
+      "source_sha256": "d8e5432d829e0dd314090d9b53d83a978e4a384db23cd03f9c6a8545773ecd57"
+    },
+    "193/900,/0/default.jpg": {
+      "sha256": "c5d7a1127f0d601c61f6e9b520a42f8317d455d75876cb34c2541933317b9ecb",
+      "bytes": 225933,
+      "pixels": [
+        900,
+        1060
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0193:",
+      "source_sha256": "f96c6042262b970041d5937339af3ea2edbce5999e590d0d025ac83b63cb5552"
+    },
+    "194/900,/0/default.jpg": {
+      "sha256": "7bb4f83df286f53d9a5c0b319219b9bf5710d17c54d521aca87eb2099aac775b",
+      "bytes": 202155,
+      "pixels": [
+        900,
+        1060
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0194:",
+      "source_sha256": "ba63a33dd55e7c39c1093fbb99d694c48b6fff06cde6d9fe61080b8a5d4abce0"
+    },
+    "200/900,/0/default.jpg": {
+      "sha256": "b969d577e2aa2612fffb295368714aa174e1b1e9db80dad739436e0103375266",
+      "bytes": 170335,
+      "pixels": [
+        900,
+        1060
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0200:",
+      "source_sha256": "143e26b322fca6ff6344aa11184ce8257a4d58e54212d7eb8ed6499c16a4dd6e"
+    }
+  },
+  "localMaskPath": "scratch/20261227T075604Z-collection-closeout/coverage-followup/194-local-mask.json",
+  "rollback": "Discard trial override and use original active mask [[0,0],[0.955,0],[0.955,1],[0,1]]. Neither publication was changed.",
+  "failedFirstReplay": "0 states from cold on-demand archive decoding, incomplete image load in state 0-0. Prewarming local derivatives before Safari resolved the timeout.",
+  "features": [
+    {
+      "name": "E 15th dwelling at east edge",
+      "priorFraction": 0.5323255813953477,
+      "trialFraction": 1.0,
+      "pixelCounts": [
+        {
+          "state": "state-0-0.json",
+          "zoom": 17,
+          "DPR": 1,
+          "priorOwner": 158,
+          "trialOwner": 272,
+          "tested": 272,
+          "priorComposite": 158,
+          "trialComposite": 272
+        },
+        {
+          "state": "state-0-1.json",
+          "zoom": 20,
+          "DPR": 1,
+          "priorOwner": 9306,
+          "trialOwner": 17283,
+          "tested": 17283,
+          "priorComposite": 9306,
+          "trialComposite": 17283
+        },
+        {
+          "state": "state-0-2.json",
+          "zoom": 17,
+          "DPR": 1,
+          "priorOwner": 158,
+          "trialOwner": 272,
+          "tested": 272,
+          "priorComposite": 158,
+          "trialComposite": 272
+        },
+        {
+          "state": "state-1-0.json",
+          "zoom": 20,
+          "DPR": 1,
+          "priorOwner": 9306,
+          "trialOwner": 17283,
+          "tested": 17283,
+          "priorComposite": 9306,
+          "trialComposite": 17283
+        },
+        {
+          "state": "state-1-1.json",
+          "zoom": 17,
+          "DPR": 1,
+          "priorOwner": 158,
+          "trialOwner": 272,
+          "tested": 272,
+          "priorComposite": 158,
+          "trialComposite": 272
+        },
+        {
+          "state": "state-1-2.json",
+          "zoom": 20,
+          "DPR": 1,
+          "priorOwner": 9306,
+          "trialOwner": 17283,
+          "tested": 17283,
+          "priorComposite": 9306,
+          "trialComposite": 17283
+        },
+        {
+          "state": "state-2-0.json",
+          "zoom": 17,
+          "DPR": 2,
+          "priorOwner": 601,
+          "trialOwner": 1081,
+          "tested": 1081,
+          "priorComposite": 601,
+          "trialComposite": 1081
+        },
+        {
+          "state": "state-2-1.json",
+          "zoom": 20,
+          "DPR": 2,
+          "priorOwner": 37015,
+          "trialOwner": 69138,
+          "tested": 69138,
+          "priorComposite": 37015,
+          "trialComposite": 69138
+        },
+        {
+          "state": "state-2-2.json",
+          "zoom": 17,
+          "DPR": 2,
+          "priorOwner": 601,
+          "trialOwner": 1081,
+          "tested": 1081,
+          "priorComposite": 601,
+          "trialComposite": 1081
+        },
+        {
+          "state": "state-3-0.json",
+          "zoom": 20,
+          "DPR": 2,
+          "priorOwner": 37015,
+          "trialOwner": 69138,
+          "tested": 69138,
+          "priorComposite": 37015,
+          "trialComposite": 69138
+        },
+        {
+          "state": "state-3-1.json",
+          "zoom": 17,
+          "DPR": 2,
+          "priorOwner": 601,
+          "trialOwner": 1081,
+          "tested": 1081,
+          "priorComposite": 601,
+          "trialComposite": 1081
+        },
+        {
+          "state": "state-3-2.json",
+          "zoom": 20,
+          "DPR": 2,
+          "priorOwner": 37015,
+          "trialOwner": 69138,
+          "tested": 69138,
+          "priorComposite": 37015,
+          "trialComposite": 69138
+        },
+        {
+          "state": "state-4-0.json",
+          "zoom": 17,
+          "DPR": 3,
+          "priorOwner": 601,
+          "trialOwner": 1081,
+          "tested": 1081,
+          "priorComposite": 601,
+          "trialComposite": 1081
+        },
+        {
+          "state": "state-4-1.json",
+          "zoom": 20,
+          "DPR": 3,
+          "priorOwner": 37018,
+          "trialOwner": 69138,
+          "tested": 69138,
+          "priorComposite": 37015,
+          "trialComposite": 69138
+        },
+        {
+          "state": "state-4-2.json",
+          "zoom": 17,
+          "DPR": 3,
+          "priorOwner": 601,
+          "trialOwner": 1081,
+          "tested": 1081,
+          "priorComposite": 601,
+          "trialComposite": 1081
+        },
+        {
+          "state": "state-5-0.json",
+          "zoom": 20,
+          "DPR": 3,
+          "priorOwner": 37018,
+          "trialOwner": 69138,
+          "tested": 69138,
+          "priorComposite": 37015,
+          "trialComposite": 69138
+        },
+        {
+          "state": "state-5-1.json",
+          "zoom": 17,
+          "DPR": 3,
+          "priorOwner": 601,
+          "trialOwner": 1081,
+          "tested": 1081,
+          "priorComposite": 601,
+          "trialComposite": 1081
+        },
+        {
+          "state": "state-5-2.json",
+          "zoom": 20,
+          "DPR": 3,
+          "priorOwner": 37018,
+          "trialOwner": 69138,
+          "tested": 69138,
+          "priorComposite": 37015,
+          "trialComposite": 69138
+        }
+      ]
+    },
+    {
+      "name": "E 15th small eastern outbuilding",
+      "priorFraction": 0.0,
+      "trialFraction": 1.0,
+      "pixelCounts": [
+        {
+          "state": "state-0-0.json",
+          "zoom": 17,
+          "DPR": 1,
+          "priorOwner": 0,
+          "trialOwner": 113,
+          "tested": 113,
+          "priorComposite": 0,
+          "trialComposite": 113
+        },
+        {
+          "state": "state-0-1.json",
+          "zoom": 20,
+          "DPR": 1,
+          "priorOwner": 0,
+          "trialOwner": 7140,
+          "tested": 7140,
+          "priorComposite": 0,
+          "trialComposite": 7140
+        },
+        {
+          "state": "state-0-2.json",
+          "zoom": 17,
+          "DPR": 1,
+          "priorOwner": 0,
+          "trialOwner": 113,
+          "tested": 113,
+          "priorComposite": 0,
+          "trialComposite": 113
+        },
+        {
+          "state": "state-1-0.json",
+          "zoom": 20,
+          "DPR": 1,
+          "priorOwner": 0,
+          "trialOwner": 7140,
+          "tested": 7140,
+          "priorComposite": 0,
+          "trialComposite": 7140
+        },
+        {
+          "state": "state-1-1.json",
+          "zoom": 17,
+          "DPR": 1,
+          "priorOwner": 0,
+          "trialOwner": 113,
+          "tested": 113,
+          "priorComposite": 0,
+          "trialComposite": 113
+        },
+        {
+          "state": "state-1-2.json",
+          "zoom": 20,
+          "DPR": 1,
+          "priorOwner": 0,
+          "trialOwner": 7140,
+          "tested": 7140,
+          "priorComposite": 0,
+          "trialComposite": 7140
+        },
+        {
+          "state": "state-2-0.json",
+          "zoom": 17,
+          "DPR": 2,
+          "priorOwner": 0,
+          "trialOwner": 446,
+          "tested": 446,
+          "priorComposite": 0,
+          "trialComposite": 446
+        },
+        {
+          "state": "state-2-1.json",
+          "zoom": 20,
+          "DPR": 2,
+          "priorOwner": 0,
+          "trialOwner": 28554,
+          "tested": 28554,
+          "priorComposite": 0,
+          "trialComposite": 28554
+        },
+        {
+          "state": "state-2-2.json",
+          "zoom": 17,
+          "DPR": 2,
+          "priorOwner": 0,
+          "trialOwner": 446,
+          "tested": 446,
+          "priorComposite": 0,
+          "trialComposite": 446
+        },
+        {
+          "state": "state-3-0.json",
+          "zoom": 20,
+          "DPR": 2,
+          "priorOwner": 0,
+          "trialOwner": 28554,
+          "tested": 28554,
+          "priorComposite": 0,
+          "trialComposite": 28554
+        },
+        {
+          "state": "state-3-1.json",
+          "zoom": 17,
+          "DPR": 2,
+          "priorOwner": 0,
+          "trialOwner": 446,
+          "tested": 446,
+          "priorComposite": 0,
+          "trialComposite": 446
+        },
+        {
+          "state": "state-3-2.json",
+          "zoom": 20,
+          "DPR": 2,
+          "priorOwner": 0,
+          "trialOwner": 28554,
+          "tested": 28554,
+          "priorComposite": 0,
+          "trialComposite": 28554
+        },
+        {
+          "state": "state-4-0.json",
+          "zoom": 17,
+          "DPR": 3,
+          "priorOwner": 0,
+          "trialOwner": 446,
+          "tested": 446,
+          "priorComposite": 0,
+          "trialComposite": 446
+        },
+        {
+          "state": "state-4-1.json",
+          "zoom": 20,
+          "DPR": 3,
+          "priorOwner": 0,
+          "trialOwner": 28554,
+          "tested": 28554,
+          "priorComposite": 0,
+          "trialComposite": 28554
+        },
+        {
+          "state": "state-4-2.json",
+          "zoom": 17,
+          "DPR": 3,
+          "priorOwner": 0,
+          "trialOwner": 446,
+          "tested": 446,
+          "priorComposite": 0,
+          "trialComposite": 446
+        },
+        {
+          "state": "state-5-0.json",
+          "zoom": 20,
+          "DPR": 3,
+          "priorOwner": 0,
+          "trialOwner": 28554,
+          "tested": 28554,
+          "priorComposite": 0,
+          "trialComposite": 28554
+        },
+        {
+          "state": "state-5-1.json",
+          "zoom": 17,
+          "DPR": 3,
+          "priorOwner": 0,
+          "trialOwner": 446,
+          "tested": 446,
+          "priorComposite": 0,
+          "trialComposite": 446
+        },
+        {
+          "state": "state-5-2.json",
+          "zoom": 20,
+          "DPR": 3,
+          "priorOwner": 0,
+          "trialOwner": 28554,
+          "tested": 28554,
+          "priorComposite": 0,
+          "trialComposite": 28554
+        }
+      ]
+    },
+    {
+      "name": "E 15th southeastern dwelling",
+      "priorFraction": 0.0,
+      "trialFraction": 1.0,
+      "pixelCounts": [
+        {
+          "state": "state-0-0.json",
+          "zoom": 17,
+          "DPR": 1,
+          "priorOwner": 7,
+          "trialOwner": 125,
+          "tested": 125,
+          "priorComposite": 7,
+          "trialComposite": 125
+        },
+        {
+          "state": "state-0-1.json",
+          "zoom": 20,
+          "DPR": 1,
+          "priorOwner": 33,
+          "trialOwner": 8019,
+          "tested": 8019,
+          "priorComposite": 34,
+          "trialComposite": 8019
+        },
+        {
+          "state": "state-0-2.json",
+          "zoom": 17,
+          "DPR": 1,
+          "priorOwner": 7,
+          "trialOwner": 125,
+          "tested": 125,
+          "priorComposite": 7,
+          "trialComposite": 125
+        },
+        {
+          "state": "state-1-0.json",
+          "zoom": 20,
+          "DPR": 1,
+          "priorOwner": 33,
+          "trialOwner": 8019,
+          "tested": 8019,
+          "priorComposite": 34,
+          "trialComposite": 8019
+        },
+        {
+          "state": "state-1-1.json",
+          "zoom": 17,
+          "DPR": 1,
+          "priorOwner": 7,
+          "trialOwner": 125,
+          "tested": 125,
+          "priorComposite": 7,
+          "trialComposite": 125
+        },
+        {
+          "state": "state-1-2.json",
+          "zoom": 20,
+          "DPR": 1,
+          "priorOwner": 33,
+          "trialOwner": 8019,
+          "tested": 8019,
+          "priorComposite": 34,
+          "trialComposite": 8019
+        },
+        {
+          "state": "state-2-0.json",
+          "zoom": 17,
+          "DPR": 2,
+          "priorOwner": 13,
+          "trialOwner": 501,
+          "tested": 501,
+          "priorComposite": 13,
+          "trialComposite": 501
+        },
+        {
+          "state": "state-2-1.json",
+          "zoom": 20,
+          "DPR": 2,
+          "priorOwner": 18,
+          "trialOwner": 32082,
+          "tested": 32082,
+          "priorComposite": 16,
+          "trialComposite": 32082
+        },
+        {
+          "state": "state-2-2.json",
+          "zoom": 17,
+          "DPR": 2,
+          "priorOwner": 13,
+          "trialOwner": 501,
+          "tested": 501,
+          "priorComposite": 13,
+          "trialComposite": 501
+        },
+        {
+          "state": "state-3-0.json",
+          "zoom": 20,
+          "DPR": 2,
+          "priorOwner": 18,
+          "trialOwner": 32082,
+          "tested": 32082,
+          "priorComposite": 16,
+          "trialComposite": 32082
+        },
+        {
+          "state": "state-3-1.json",
+          "zoom": 17,
+          "DPR": 2,
+          "priorOwner": 13,
+          "trialOwner": 501,
+          "tested": 501,
+          "priorComposite": 13,
+          "trialComposite": 501
+        },
+        {
+          "state": "state-3-2.json",
+          "zoom": 20,
+          "DPR": 2,
+          "priorOwner": 18,
+          "trialOwner": 32082,
+          "tested": 32082,
+          "priorComposite": 16,
+          "trialComposite": 32082
+        },
+        {
+          "state": "state-4-0.json",
+          "zoom": 17,
+          "DPR": 3,
+          "priorOwner": 13,
+          "trialOwner": 501,
+          "tested": 501,
+          "priorComposite": 13,
+          "trialComposite": 501
+        },
+        {
+          "state": "state-4-1.json",
+          "zoom": 20,
+          "DPR": 3,
+          "priorOwner": 18,
+          "trialOwner": 32082,
+          "tested": 32082,
+          "priorComposite": 16,
+          "trialComposite": 32082
+        },
+        {
+          "state": "state-4-2.json",
+          "zoom": 17,
+          "DPR": 3,
+          "priorOwner": 13,
+          "trialOwner": 501,
+          "tested": 501,
+          "priorComposite": 13,
+          "trialComposite": 501
+        },
+        {
+          "state": "state-5-0.json",
+          "zoom": 20,
+          "DPR": 3,
+          "priorOwner": 18,
+          "trialOwner": 32082,
+          "tested": 32082,
+          "priorComposite": 16,
+          "trialComposite": 32082
+        },
+        {
+          "state": "state-5-1.json",
+          "zoom": 17,
+          "DPR": 3,
+          "priorOwner": 13,
+          "trialOwner": 501,
+          "tested": 501,
+          "priorComposite": 13,
+          "trialComposite": 501
+        },
+        {
+          "state": "state-5-2.json",
+          "zoom": 20,
+          "DPR": 3,
+          "priorOwner": 18,
+          "trialOwner": 32082,
+          "tested": 32082,
+          "priorComposite": 16,
+          "trialComposite": 32082
+        }
+      ]
+    }
+  ]
+}

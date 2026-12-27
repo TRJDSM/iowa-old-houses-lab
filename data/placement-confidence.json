@@ -1405,6 +1405,17 @@
           ],
           "basis": "Prior geographic checks plus a new bounded static-mask and SCV/PBX replay.",
           "limitations": "Scoped Safari replay used verified archive derivatives. The geographic joins and live source equivalence remain limited."
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Sheets 199 and 200 show outline where sampled building coverage is missing. Neither viewer has another footprint at the sampled rear shed. The verified bounded mask trial remains unpublished.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/clipping-neighbors.json"
+          ],
+          "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
+          "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1456,6 +1467,17 @@
           ],
           "basis": "Prior geographic checks plus a new bounded static-mask and SCV/PBX replay.",
           "limitations": "Scoped Safari replay used verified archive derivatives. The geographic joins and live source equivalence remain limited."
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "Full Map Sheet 182 shows outline or opposite frontage at the two missing Small Street dwelling locations. No alternate footprint covers the sampled E 9th loss. The verified bounded mask trial remains unpublished.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/clipping-neighbors.json"
+          ],
+          "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
+          "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2031,7 +2053,7 @@
       "key": "g02629190102:02629_02_1901-0209:",
       "sheet": 209,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2039,6 +2061,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Original held RMSE is 1.32 m. The 0.08 m translation gain increases worst held error and worsens both Boston ties in the paired comparison.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.3222494810620917,
+              "translation": 1.2415358071018783,
+              "rigid": 1.3113772331099316,
+              "similarity_diagnostic": 1.0735145730852655
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2376,7 +2418,7 @@
       "key": "g02629190102:02629_02_1901-0210:",
       "sheet": 210,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -2384,6 +2426,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "Original held RMSE is 2.52 m, with 3.41 m worst. Both fit trials increase held RMSE. Boston margin ties to 212 differ by 2.8–3.7 m.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 2.5168049630620257,
+              "translation": 2.56108420329044,
+              "rigid": 3.2545273393276264,
+              "similarity_diagnostic": 3.4724085059547196
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2395,7 +2457,7 @@
       "key": "g02629190102:02629_02_1901-0212:",
       "sheet": 212,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2403,6 +2465,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Five original checks give 1.57 m RMSE with 3.16 m worst. The rigid trial improves only 0.28 m and worsens the paired Boston joins to 210.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.5715575920225597,
+              "translation": 1.4962170733213205,
+              "rigid": 1.2915799919412638,
+              "similarity_diagnostic": 1.6825418996189432
+            },
+            "heldPointCount": 5
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2610,7 +2692,7 @@
       "key": "g02629190102:02629_02_1901-0207:",
       "sheet": 207,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2618,6 +2700,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Four original Euclid and Ovid checks give 0.70 m RMSE. Sampled Vassar and Ovid joins agree within 1.64 m, and the original far-east trim excludes paper and outline margin.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.7010823943643969,
+              "translation": 0.7729478208845911,
+              "rigid": 0.824898997787383,
+              "similarity_diagnostic": 0.8290811097925419
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2629,7 +2731,7 @@
       "key": "g02629190102:02629_02_1901-0208:a",
       "sheet": 208,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -2637,6 +2739,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "Four withheld checks give 1.16 m RMSE. The original Ovid ties to 210 agree within 2.2 m. Two dwelling envelopes cross the discontinuous split with 208b.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.1634007449980521,
+              "translation": 1.9475964780085515,
+              "rigid": 2.0358347135000203,
+              "similarity_diagnostic": 1.0208431855062954
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2648,7 +2770,7 @@
       "key": "g02629190102:02629_02_1901-0208:b",
       "sheet": 208,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -2656,6 +2778,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "Three checks give 0.59 m RMSE on a narrow block. The cut separates from 208a by 1.28–2.83 m, and neither crop includes the school inset building.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.591739122080692,
+              "translation": 0.7175008953953556,
+              "rigid": 0.6021147647532183,
+              "similarity_diagnostic": 0.5853230305903155
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4033,7 +4175,7 @@
       "key": "g02629190102:02629_02_1901-0211:",
       "sheet": 211,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4041,6 +4183,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Five original held checks give 0.60 m RMSE. The translation gain is only 0.11 m, and Corning/Vassar ties already agree within 0.8 m.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.6006065592132798,
+              "translation": 0.48653438121496395,
+              "rigid": 0.5261814539096822,
+              "similarity_diagnostic": 0.6685122586495581
+            },
+            "heldPointCount": 5
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4113,7 +4275,7 @@
       "key": "g02629190102:02629_02_1901-0206:",
       "sheet": 206,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4121,6 +4283,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Original holds 0.89 m RMSE across three Euclid checks. Bowman ties to 208b differ by 0.4 and 6.4 m, and campus redevelopment limits the interior checks.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.893388201699247,
+              "translation": 0.9369304307293665,
+              "rigid": 0.8955951269383648,
+              "similarity_diagnostic": 2.0625890938950966
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4928,6 +5110,17 @@
             "heldPointCount": 4
           },
           "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Four prior held checks give 1.40 m at the original. No alternate footprint covers the three sampled losses. A local mask extension restored all three in 18 bounded SCV/PBX states, but the unapproved 186 edge and duplicate ink at approved 193 remain open.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/clipping-neighbors.json"
+          ],
+          "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
+          "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
         }
       ],
       "initialTrackerStatus": "unexamined",

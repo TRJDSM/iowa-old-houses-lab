@@ -1,0 +1,552 @@
+{
+  "scope": "Projected static footprint intersection bounds replacement before PBX. Intersecting paper cannot verify object identity or ink. No effective linked-inset or Sheet 47 rendering variants are near these sampled features.",
+  "inputs": [
+    "coverage-static.json",
+    "joins-and-footprints.json"
+  ],
+  "grid": "NAD83 / UTM zone 15N (EPSG:26915)",
+  "method": "Compare the portion outside the current owner static mask against all other static footprints independently for Revised and Full Map.",
+  "records": [
+    {
+      "key": "g02629190102:02629_02_1901-0191:",
+      "feature": "Small Street east-end dwelling",
+      "sourceEnvelopeUV": [
+        [
+          0.7488954344624448,
+          0.875
+        ],
+        [
+          0.7488954344624448,
+          0.93375
+        ],
+        [
+          0.719440353460972,
+          0.93375
+        ],
+        [
+          0.719440353460972,
+          0.875
+        ],
+        [
+          0.7488954344624448,
+          0.875
+        ]
+      ],
+      "ownerAnchors": [
+        [
+          41.5988655,
+          -93.6096843
+        ],
+        [
+          41.5987941,
+          -93.6056525
+        ],
+        [
+          41.5953282,
+          -93.6096191
+        ]
+      ],
+      "envelopeAreaGridM2": 228.29300441640248,
+      "clippedGridM2": 228.29300441640248,
+      "revised": {
+        "maxPossibleCoveredFraction": 0.0,
+        "touching": []
+      },
+      "fullMap": {
+        "maxPossibleCoveredFraction": 1.0,
+        "touching": [
+          {
+            "key": "g02629190102:02629_02_1901-0182:",
+            "intersectGridM2": 228.29300441640248,
+            "fractionOfMissing": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0191:",
+      "feature": "E 9th dwelling with rear addition",
+      "sourceEnvelopeUV": [
+        [
+          0.7547864506627393,
+          0.13875
+        ],
+        [
+          0.7547864506627393,
+          0.16875
+        ],
+        [
+          0.7164948453608248,
+          0.16875
+        ],
+        [
+          0.7164948453608248,
+          0.13875
+        ],
+        [
+          0.7547864506627393,
+          0.13875
+        ]
+      ],
+      "ownerAnchors": [
+        [
+          41.5988655,
+          -93.6096843
+        ],
+        [
+          41.5987941,
+          -93.6056525
+        ],
+        [
+          41.5953282,
+          -93.6096191
+        ]
+      ],
+      "envelopeAreaGridM2": 151.5353224711937,
+      "clippedGridM2": 75.35625887026373,
+      "revised": {
+        "maxPossibleCoveredFraction": 0.0,
+        "touching": []
+      },
+      "fullMap": {
+        "maxPossibleCoveredFraction": 0.0,
+        "touching": []
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0191:",
+      "feature": "Small Street interior dwelling",
+      "sourceEnvelopeUV": [
+        [
+          0.44477172312223856,
+          0.88375
+        ],
+        [
+          0.44477172312223856,
+          0.923125
+        ],
+        [
+          0.40868924889543445,
+          0.923125
+        ],
+        [
+          0.40868924889543445,
+          0.88375
+        ],
+        [
+          0.44477172312223856,
+          0.88375
+        ]
+      ],
+      "ownerAnchors": [
+        [
+          41.5988655,
+          -93.6096843
+        ],
+        [
+          41.5987941,
+          -93.6056525
+        ],
+        [
+          41.5953282,
+          -93.6096191
+        ]
+      ],
+      "envelopeAreaGridM2": 187.4308878584947,
+      "clippedGridM2": 104.29809474790551,
+      "revised": {
+        "maxPossibleCoveredFraction": 0.0,
+        "touching": []
+      },
+      "fullMap": {
+        "maxPossibleCoveredFraction": 1.0,
+        "touching": [
+          {
+            "key": "g02629190102:02629_02_1901-0182:",
+            "intersectGridM2": 104.29809474790551,
+            "fractionOfMissing": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0192:",
+      "feature": "Filmore/E Center west dwelling",
+      "sourceEnvelopeUV": [
+        [
+          0.20618556701030927,
+          0.04625
+        ],
+        [
+          0.20618556701030927,
+          0.075
+        ],
+        [
+          0.1634756995581738,
+          0.075
+        ],
+        [
+          0.1634756995581738,
+          0.04625
+        ],
+        [
+          0.20618556701030927,
+          0.04625
+        ]
+      ],
+      "ownerAnchors": [
+        [
+          41.5994599,
+          -93.6082103
+        ],
+        [
+          41.6002347,
+          -93.604315
+        ],
+        [
+          41.595985,
+          -93.6070065
+        ]
+      ],
+      "envelopeAreaGridM2": 164.37629974039447,
+      "clippedGridM2": 164.3762997403945,
+      "revised": {
+        "maxPossibleCoveredFraction": 0.0,
+        "touching": []
+      },
+      "fullMap": {
+        "maxPossibleCoveredFraction": 0.9999999999999998,
+        "touching": [
+          {
+            "key": "g02629190102:02629_02_1901-0199:",
+            "intersectGridM2": 164.37629974039447,
+            "fractionOfMissing": 0.9999999999999998
+          }
+        ]
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0192:",
+      "feature": "Filmore near E 12th dwelling",
+      "sourceEnvelopeUV": [
+        [
+          0.8600883652430045,
+          0.085
+        ],
+        [
+          0.8600883652430045,
+          0.13
+        ],
+        [
+          0.833578792341679,
+          0.13
+        ],
+        [
+          0.833578792341679,
+          0.085
+        ],
+        [
+          0.8600883652430045,
+          0.085
+        ]
+      ],
+      "ownerAnchors": [
+        [
+          41.5994599,
+          -93.6082103
+        ],
+        [
+          41.6002347,
+          -93.604315
+        ],
+        [
+          41.595985,
+          -93.6070065
+        ]
+      ],
+      "envelopeAreaGridM2": 159.69210970384086,
+      "clippedGridM2": 78.30068488203136,
+      "revised": {
+        "maxPossibleCoveredFraction": 1.0,
+        "touching": [
+          {
+            "key": "g02629190102:02629_02_1901-0200:",
+            "intersectGridM2": 78.30068488203136,
+            "fractionOfMissing": 1.0
+          }
+        ]
+      },
+      "fullMap": {
+        "maxPossibleCoveredFraction": 1.0000000000000002,
+        "touching": [
+          {
+            "key": "g02629190102:02629_02_1901-0199:",
+            "intersectGridM2": 78.30068488203136,
+            "fractionOfMissing": 1.0
+          },
+          {
+            "key": "g02629190102:02629_02_1901-0200:",
+            "intersectGridM2": 78.30068488203136,
+            "fractionOfMissing": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0192:",
+      "feature": "Filmore public corner row",
+      "sourceEnvelopeUV": [
+        [
+          0.5051546391752577,
+          0.06
+        ],
+        [
+          0.5051546391752577,
+          0.086875
+        ],
+        [
+          0.46097201767304863,
+          0.086875
+        ],
+        [
+          0.46097201767304863,
+          0.06
+        ],
+        [
+          0.5051546391752577,
+          0.06
+        ]
+      ],
+      "ownerAnchors": [
+        [
+          41.5994599,
+          -93.6082103
+        ],
+        [
+          41.6002347,
+          -93.604315
+        ],
+        [
+          41.595985,
+          -93.6070065
+        ]
+      ],
+      "envelopeAreaGridM2": 158.95364173867415,
+      "clippedGridM2": 20.346757126878437,
+      "revised": {
+        "maxPossibleCoveredFraction": 0.0,
+        "touching": []
+      },
+      "fullMap": {
+        "maxPossibleCoveredFraction": 1.0000000000000002,
+        "touching": [
+          {
+            "key": "g02629190102:02629_02_1901-0199:",
+            "intersectGridM2": 20.34675712687844,
+            "fractionOfMissing": 1.0000000000000002
+          }
+        ]
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0192:",
+      "feature": "E 9th western rear shed",
+      "sourceEnvelopeUV": [
+        [
+          0.3394698085419735,
+          0.155625
+        ],
+        [
+          0.3394698085419735,
+          0.178125
+        ],
+        [
+          0.3114874815905744,
+          0.178125
+        ],
+        [
+          0.3114874815905744,
+          0.155625
+        ],
+        [
+          0.3394698085419735,
+          0.155625
+        ]
+      ],
+      "ownerAnchors": [
+        [
+          41.5994599,
+          -93.6082103
+        ],
+        [
+          41.6002347,
+          -93.604315
+        ],
+        [
+          41.595985,
+          -93.6070065
+        ]
+      ],
+      "envelopeAreaGridM2": 84.28356313858139,
+      "clippedGridM2": 84.28356313858137,
+      "revised": {
+        "maxPossibleCoveredFraction": 0.0,
+        "touching": []
+      },
+      "fullMap": {
+        "maxPossibleCoveredFraction": 0.0,
+        "touching": []
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0194:",
+      "feature": "E 15th dwelling at east edge",
+      "sourceEnvelopeUV": [
+        [
+          0.9698085419734904,
+          0.689375
+        ],
+        [
+          0.9698085419734904,
+          0.74125
+        ],
+        [
+          0.9381443298969072,
+          0.74125
+        ],
+        [
+          0.9381443298969072,
+          0.689375
+        ],
+        [
+          0.9698085419734904,
+          0.689375
+        ]
+      ],
+      "ownerAnchors": [
+        [
+          41.6007915,
+          -93.6013299
+        ],
+        [
+          41.6015553,
+          -93.597436
+        ],
+        [
+          41.5973922,
+          -93.6001234
+        ]
+      ],
+      "envelopeAreaGridM2": 215.17557640290474,
+      "clippedGridM2": 100.62041390657288,
+      "revised": {
+        "maxPossibleCoveredFraction": 0.0,
+        "touching": []
+      },
+      "fullMap": {
+        "maxPossibleCoveredFraction": 0.0,
+        "touching": []
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0194:",
+      "feature": "E 15th small eastern outbuilding",
+      "sourceEnvelopeUV": [
+        [
+          0.9845360824742269,
+          0.7525
+        ],
+        [
+          0.9845360824742269,
+          0.794375
+        ],
+        [
+          0.9683357879234168,
+          0.794375
+        ],
+        [
+          0.9683357879234168,
+          0.7525
+        ],
+        [
+          0.9845360824742269,
+          0.7525
+        ]
+      ],
+      "ownerAnchors": [
+        [
+          41.6007915,
+          -93.6013299
+        ],
+        [
+          41.6015553,
+          -93.597436
+        ],
+        [
+          41.5973922,
+          -93.6001234
+        ]
+      ],
+      "envelopeAreaGridM2": 88.86818426101289,
+      "clippedGridM2": 88.86818426101287,
+      "revised": {
+        "maxPossibleCoveredFraction": 0.0,
+        "touching": []
+      },
+      "fullMap": {
+        "maxPossibleCoveredFraction": 0.0,
+        "touching": []
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0194:",
+      "feature": "E 15th southeastern dwelling",
+      "sourceEnvelopeUV": [
+        [
+          0.9815905743740795,
+          0.88625
+        ],
+        [
+          0.9815905743740795,
+          0.915
+        ],
+        [
+          0.9550810014727541,
+          0.915
+        ],
+        [
+          0.9550810014727541,
+          0.88625
+        ],
+        [
+          0.9815905743740795,
+          0.88625
+        ]
+      ],
+      "ownerAnchors": [
+        [
+          41.6007915,
+          -93.6013299
+        ],
+        [
+          41.6015553,
+          -93.597436
+        ],
+        [
+          41.5973922,
+          -93.6001234
+        ]
+      ],
+      "envelopeAreaGridM2": 99.84239799135847,
+      "clippedGridM2": 99.84239799135847,
+      "revised": {
+        "maxPossibleCoveredFraction": 0.0,
+        "touching": []
+      },
+      "fullMap": {
+        "maxPossibleCoveredFraction": 0.0,
+        "touching": []
+      }
+    }
+  ]
+}

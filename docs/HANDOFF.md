@@ -1,6 +1,6 @@
 # Current handoff — Des Moines 1901 lab
 
-Updated 2026-12-26. This is the single living entry point for ChatGPT, Codex, Claude and any successor. Read [AGENTS.md](../AGENTS.md) first. This file is context, not authorization to start a run, change billing, install software or publish. Follow Tyler's current instructions. Do not auto-resume. The authoritative current research checkpoint is the verified remote head of `research/second-run-preparation`, not a SHA in an old report.
+Updated 2026-12-27. This is the single living entry point for ChatGPT, Codex, Claude and any successor. Read [AGENTS.md](../AGENTS.md) first. This file is context, not authorization to start a run, change billing, install software or publish. Follow Tyler's current instructions. Do not auto-resume. The authoritative current research checkpoint is the verified remote head of `research/second-run-preparation`, not a SHA in an old report.
 
 ## Goal and state
 
@@ -10,6 +10,16 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): East residential approval commit `db930d65d98112b63ccfe5da615c25ab1c8b7b78`. Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, East residential approval commit `f91feb60968e54f47e0284cfda900d1a03cb77cf`. Select 1901 Revised. Publish identical review membership on both sites.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Highland Park and east clipping checks · December 27, 2026
+
+Started from verified research `143e7cf69c5fa8e5045a8232e91d380d97b4bb4c`. The earlier 198b/203/204 checkpoint was verified at lab `e06ecee8421c94f9b04839dfddb66d219233b01f` and main `305ea60bfa2ab12846fc9fd31742c9b245241d65`. Both Pages responses matched those exact files before this update.
+
+[Highland Park and coverage report](runs/20261227T080928Z-highland-park/README.md) records 62 geographic comparisons and 14 relative ties; six unchanged originals entered preliminary review: 206, 207, 209, 211 and 212 at moderate-high, and 210 at moderate. 208a and 208b are deferred at moderate confidence. Their identical-source cut differs by 1.28–2.83 m and the index school building is outside both crops. Fit and withheld checks share the same cadastral lineage and the screen does not certify property accuracy. Current research tracker across 260 keys has 57 approved, 11 pending preliminary, one retained unqueued, 124 deferred, five rejected and 62 unexamined. Both prepared Revised updates have 68 entries.
+
+Static projection and witness source crops found no complementary building coverage for the recorded losses on 191, 192 and 194. A local 194 mask extension passed 18 bounded Safari SCV/PBX states at unchanged anchors, with all three sampled losses restored. Existing masks remain published. The exact trial, source hashes, reference archive query and renderer artifacts are saved in `scratch/20261227T075604Z-collection-closeout`. Combined scope and asset verification are in the report. Node viewer, production scope and syntax checks and the historical 77-hash verification passed. Verify the remote commits and both deployed viewers from the ledger.
+
+Next investigation: quantify 160a/160b on their common full scan, then match outward oblique Grand/Capitol lot boundaries against 188/213a. Revisit 68 and 178 with independent neighboring witnesses and a historically identified block before fitting.
 
 ## East clipping interruption recovery · December 26, 2026
 

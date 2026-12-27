@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "59d6d9a7914a1014c36b3c59efae88dc952edc77",
+  "reviewBlob": "857e1075f60f73798ace81d80a9d1d60893c29ef",
   "approvedCount": 57,
   "entries": [
     {
@@ -2305,8 +2305,8 @@
           -93.6070065
         ]
       ],
-      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
-      "note": "The repaired Revised mask restores the sampled Filmore dwellings and rear shed. Prior held RMSE was 0.82 m at the original; the outline ties to 193 differ by 3–4 m. Mask trial remains local pending explicit mask review."
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Sheets 199 and 200 show outline where sampled building coverage is missing. Neither viewer has another footprint at the sampled rear shed. The verified bounded mask trial remains unpublished."
     },
     {
       "key": "g02629190102:02629_02_1901-0191:",
@@ -2341,8 +2341,8 @@
           -93.6096191
         ]
       ],
-      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
-      "note": "The repaired Revised mask restores sampled Small Street and E 9th buildings at unchanged anchors. The prior Walker check was 2.86 m; east-margin joins to 192 still differ by 7–9 m. Mask trial remains local pending explicit mask review."
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Full Map Sheet 182 shows outline or opposite frontage at the two missing Small Street dwelling locations. No alternate footprint covers the sampled E 9th loss. The verified bounded mask trial remains unpublished."
     },
     {
       "key": "g02629190102:02629_02_1901-0201:",
@@ -2996,7 +2996,7 @@
       "key": "g02629190102:02629_02_1901-0209:",
       "sheet": 209,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6261926,
@@ -3025,8 +3025,8 @@
           -93.6262557
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Original held RMSE is 1.32 m. The 0.08 m translation gain increases worst held error and worsens both Boston ties in the paired comparison."
     },
     {
       "key": "g02629190101:02629_01_1901-0076:",
@@ -3392,7 +3392,7 @@
       "key": "g02629190102:02629_02_1901-0210:",
       "sheet": 210,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6262333,
@@ -3421,14 +3421,14 @@
           -93.6225865
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Original held RMSE is 2.52 m, with 3.41 m worst. Both fit trials increase held RMSE. Boston margin ties to 212 differ by 2.8–3.7 m."
     },
     {
       "key": "g02629190102:02629_02_1901-0212:",
       "sheet": 212,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6233839,
@@ -3457,8 +3457,8 @@
           -93.6225674
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Five original checks give 1.57 m RMSE with 3.16 m worst. The rigid trial improves only 0.28 m and worsens the paired Boston joins to 210."
     },
     {
       "key": "g02629190101:02629_01_1901-0086:",
@@ -3680,7 +3680,7 @@
       "key": "g02629190102:02629_02_1901-0207:",
       "sheet": 207,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6293288,
@@ -3709,14 +3709,14 @@
           -93.6260596
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Four original Euclid and Ovid checks give 0.70 m RMSE. Sampled Vassar and Ovid joins agree within 1.64 m, and the original far-east trim excludes paper and outline margin."
     },
     {
       "key": "g02629190102:02629_02_1901-0208:a",
       "sheet": 208,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6293333,
@@ -3745,14 +3745,14 @@
           -93.6225647
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Four withheld checks give 1.16 m RMSE. The original Ovid ties to 210 agree within 2.2 m. Two dwelling envelopes cross the discontinuous split with 208b."
     },
     {
       "key": "g02629190102:02629_02_1901-0208:b",
       "sheet": 208,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6279235,
@@ -3781,8 +3781,8 @@
           -93.6195581
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Three checks give 0.59 m RMSE on a narrow block. The cut separates from 208a by 1.28–2.83 m, and neither crop includes the school inset building."
     },
     {
       "key": "g02629190101:02629_01_1901-0063:",
@@ -5516,7 +5516,7 @@
       "key": "g02629190102:02629_02_1901-0211:",
       "sheet": 211,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6233565,
@@ -5545,8 +5545,8 @@
           -93.6261119
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Five original held checks give 0.60 m RMSE. The translation gain is only 0.11 m, and Corning/Vassar ties already agree within 0.8 m."
     },
     {
       "key": "g02629190102:02629_02_1901-0224:",
@@ -5660,7 +5660,7 @@
       "key": "g02629190102:02629_02_1901-0206:",
       "sheet": 206,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6305494,
@@ -5689,8 +5689,8 @@
           -93.6201251
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Original holds 0.89 m RMSE across three Euclid checks. Bowman ties to 208b differ by 0.4 and 6.4 m, and campus redevelopment limits the interior checks."
     },
     {
       "key": "g02629190102:02629_02_1901-0223:",
@@ -7021,8 +7021,8 @@
           -93.6001234
         ]
       ],
-      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
-      "note": "Four Buchanan and Walker checks give 1.40 m held RMSE. Both fitted alternatives worsen it. The east mask removes sampled dwellings and an outbuilding, and the western fringe repeats part of 193."
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Four prior held checks give 1.40 m at the original. No alternate footprint covers the three sampled losses. A local mask extension restored all three in 18 bounded SCV/PBX states, but the unapproved 186 edge and duplicate ink at approved 193 remain open."
     },
     {
       "key": "g02629190102:02629_02_1901-0217:",
@@ -9370,6 +9370,12 @@
     "g02629190101:02629_01_1901-0068:",
     "g02629190102:02629_02_1901-0203:",
     "g02629190102:02629_02_1901-0204:",
-    "g02629190102:02629_02_1901-0198:b"
+    "g02629190102:02629_02_1901-0198:b",
+    "g02629190102:02629_02_1901-0206:",
+    "g02629190102:02629_02_1901-0207:",
+    "g02629190102:02629_02_1901-0209:",
+    "g02629190102:02629_02_1901-0210:",
+    "g02629190102:02629_02_1901-0211:",
+    "g02629190102:02629_02_1901-0212:"
   ]
 }
