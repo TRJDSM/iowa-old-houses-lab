@@ -1,0 +1,732 @@
+{
+  "schema": "oih-unchanged-review-and-deferrals-v1",
+  "geography": "docs/runs/20261227T083257Z-south-residential/south-observations.json",
+  "entries": [
+    {
+      "key": "g02629190102:02629_02_1901-0205:",
+      "sheet": 205,
+      "part": null,
+      "status": "retained_original",
+      "confidence": "moderate-high",
+      "reason": "Original held RMSE is 0.62 m across four Hull and Morton corners. Translation and rigid worsen them. Former Grand View college interior and outward ties remain unverified.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.6228037,
+          -93.6072499
+        ],
+        [
+          41.6227977,
+          -93.6032195
+        ],
+        [
+          41.6192518,
+          -93.6073026
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6228037,
+          -93.6072499
+        ],
+        [
+          41.6227977,
+          -93.6032195
+        ],
+        [
+          41.6192518,
+          -93.6073026
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0205:",
+        "sheet": 205,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6228037,
+            -93.6072499
+          ],
+          [
+            41.6227977,
+            -93.6032195
+          ],
+          [
+            41.6192518,
+            -93.6073026
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6228037,
+            -93.6072499
+          ],
+          [
+            41.6227977,
+            -93.6032195
+          ],
+          [
+            41.6192518,
+            -93.6073026
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0223:",
+      "sheet": 223,
+      "part": null,
+      "status": "retained_original",
+      "confidence": "moderate",
+      "reason": "Five S 2nd and 4th checks give 1.48 m at the original. Minor gains do not establish northern coverage near the changed river and rail area.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.580376,
+          -93.615553
+        ],
+        [
+          41.5794515,
+          -93.6118112
+        ],
+        [
+          41.5770531,
+          -93.6170168
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.580376,
+          -93.615553
+        ],
+        [
+          41.5794515,
+          -93.6118112
+        ],
+        [
+          41.5770531,
+          -93.6170168
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0223:",
+        "sheet": 223,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.580376,
+            -93.615553
+          ],
+          [
+            41.5794515,
+            -93.6118112
+          ],
+          [
+            41.5770531,
+            -93.6170168
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.580376,
+            -93.615553
+          ],
+          [
+            41.5794515,
+            -93.6118112
+          ],
+          [
+            41.5770531,
+            -93.6170168
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0224:",
+      "sheet": 224,
+      "part": null,
+      "status": "retained_original",
+      "confidence": "moderate-high",
+      "reason": "Five S 4th and 7th checks give 1.31 m at the original. S 7th outline ties to 227 agree within 0.9 m. Clay and the old rail blocks limit continuity claims.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.5778736,
+          -93.6167608
+        ],
+        [
+          41.5769134,
+          -93.6129306
+        ],
+        [
+          41.574498,
+          -93.6183251
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5778736,
+          -93.6167608
+        ],
+        [
+          41.5769134,
+          -93.6129306
+        ],
+        [
+          41.574498,
+          -93.6183251
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0224:",
+        "sheet": 224,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5778736,
+            -93.6167608
+          ],
+          [
+            41.5769134,
+            -93.6129306
+          ],
+          [
+            41.574498,
+            -93.6183251
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5778736,
+            -93.6167608
+          ],
+          [
+            41.5769134,
+            -93.6129306
+          ],
+          [
+            41.574498,
+            -93.6183251
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0225:",
+      "sheet": 225,
+      "part": null,
+      "status": "retained_original",
+      "confidence": "moderate-high",
+      "reason": "Five original held corners give 0.50 m RMSE and both fitted models worsen them. S 7th ties to 228 agree within 0.25 m. 226 has a separately measured Garfield discrepancy.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.5771535,
+          -93.6131774
+        ],
+        [
+          41.5762379,
+          -93.6093717
+        ],
+        [
+          41.573794,
+          -93.614751
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5771535,
+          -93.6131774
+        ],
+        [
+          41.5762379,
+          -93.6093717
+        ],
+        [
+          41.573794,
+          -93.614751
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0225:",
+        "sheet": 225,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5771535,
+            -93.6131774
+          ],
+          [
+            41.5762379,
+            -93.6093717
+          ],
+          [
+            41.573794,
+            -93.614751
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5771535,
+            -93.6131774
+          ],
+          [
+            41.5762379,
+            -93.6093717
+          ],
+          [
+            41.573794,
+            -93.614751
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0226:",
+      "sheet": 226,
+      "part": null,
+      "status": "deferred",
+      "confidence": "low",
+      "reason": "At current anchors held RMSE is 19.34 m. A 3.51 degree rigid trial gives 7.90 m and substantially improves middle and south Garfield ties. The original mask clips two churches. A local corrected-geometry mask replay restores them, with far-east geographic and publication safeguards still open.",
+      "anchorBefore": [
+        [
+          41.576455,
+          -93.6101339
+        ],
+        [
+          41.5755394,
+          -93.6063282
+        ],
+        [
+          41.5729703,
+          -93.6117661
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.576455,
+          -93.6101339
+        ],
+        [
+          41.5755394,
+          -93.6063282
+        ],
+        [
+          41.5729703,
+          -93.6117661
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0226:",
+        "sheet": 226,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.576455,
+            -93.6101339
+          ],
+          [
+            41.5755394,
+            -93.6063282
+          ],
+          [
+            41.5729703,
+            -93.6117661
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.576455,
+            -93.6101339
+          ],
+          [
+            41.5755394,
+            -93.6063282
+          ],
+          [
+            41.5729703,
+            -93.6117661
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0227:",
+      "sheet": 227,
+      "part": null,
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "Original held S 8th RMSE is 5.37 m and the translation worsens it. Good S 7th ties do not locate the altered Indianola and Bloomfield blocks.",
+      "anchorBefore": [
+        [
+          41.5750085,
+          -93.618002
+        ],
+        [
+          41.5740538,
+          -93.6141917
+        ],
+        [
+          41.5714343,
+          -93.6195231
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5750085,
+          -93.618002
+        ],
+        [
+          41.5740538,
+          -93.6141917
+        ],
+        [
+          41.5714343,
+          -93.6195231
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0227:",
+        "sheet": 227,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5750085,
+            -93.618002
+          ],
+          [
+            41.5740538,
+            -93.6141917
+          ],
+          [
+            41.5714343,
+            -93.6195231
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5750085,
+            -93.618002
+          ],
+          [
+            41.5740538,
+            -93.6141917
+          ],
+          [
+            41.5714343,
+            -93.6195231
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0228:",
+      "sheet": 228,
+      "part": null,
+      "status": "deferred",
+      "confidence": "moderate",
+      "reason": "S 7th checks give 0.69 m at original anchors with good ties to 225. The existing mask entirely excludes two sampled edge dwellings, and the projected east replacement is sheet frame.",
+      "anchorBefore": [
+        [
+          41.5741989,
+          -93.6146295
+        ],
+        [
+          41.5732731,
+          -93.6107859
+        ],
+        [
+          41.5707788,
+          -93.6162541
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5741989,
+          -93.6146295
+        ],
+        [
+          41.5732731,
+          -93.6107859
+        ],
+        [
+          41.5707788,
+          -93.6162541
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0228:",
+        "sheet": 228,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5741989,
+            -93.6146295
+          ],
+          [
+            41.5732731,
+            -93.6107859
+          ],
+          [
+            41.5707788,
+            -93.6162541
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5741989,
+            -93.6146295
+          ],
+          [
+            41.5732731,
+            -93.6107859
+          ],
+          [
+            41.5707788,
+            -93.6162541
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0229:p1",
+      "sheet": 229,
+      "part": "p1",
+      "status": "retained_original",
+      "confidence": "moderate",
+      "reason": "Five usable points place the Hillside panel. Original held RMSE of 2.34 m changes only to 2.08 m translated. School envelope is inside the crop and the Indianola join remains incomplete.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.5713994,
+          -93.6173758
+        ],
+        [
+          41.5714088,
+          -93.6137558
+        ],
+        [
+          41.5696999,
+          -93.6173402
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5713994,
+          -93.6173758
+        ],
+        [
+          41.5714088,
+          -93.6137558
+        ],
+        [
+          41.5696999,
+          -93.6173402
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0229:p1",
+        "sheet": 229,
+        "part": "p1",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5713994,
+            -93.6173758
+          ],
+          [
+            41.5714088,
+            -93.6137558
+          ],
+          [
+            41.5696999,
+            -93.6173402
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5713994,
+            -93.6173758
+          ],
+          [
+            41.5714088,
+            -93.6137558
+          ],
+          [
+            41.5696999,
+            -93.6173402
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0229:p2",
+      "sheet": 229,
+      "part": "p2",
+      "status": "retained_original",
+      "confidence": "moderate",
+      "reason": "Three held points give 3.13 m at the original. The translation gain uses common cadastral and periodic alley evidence. The original frame includes the tested strip and the separate p3 panel is unresolved.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.5708688,
+          -93.6139301
+        ],
+        [
+          41.5708688,
+          -93.6101025
+        ],
+        [
+          41.5697007,
+          -93.6139194
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5708688,
+          -93.6139301
+        ],
+        [
+          41.5708688,
+          -93.6101025
+        ],
+        [
+          41.5697007,
+          -93.6139194
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0229:p2",
+        "sheet": 229,
+        "part": "p2",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5708688,
+            -93.6139301
+          ],
+          [
+            41.5708688,
+            -93.6101025
+          ],
+          [
+            41.5697007,
+            -93.6139194
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5708688,
+            -93.6139301
+          ],
+          [
+            41.5708688,
+            -93.6101025
+          ],
+          [
+            41.5697007,
+            -93.6139194
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0229:p3",
+      "sheet": 229,
+      "part": "p3",
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "Only one ambiguous-lineage held frontage was identifiable at 9.54 m. Two ties were excluded, and Hartford lot repetition and the historic waterfront leave no reliable correction.",
+      "anchorBefore": [
+        [
+          41.5699461,
+          -93.6128529
+        ],
+        [
+          41.5699329,
+          -93.6088429
+        ],
+        [
+          41.5693007,
+          -93.6128506
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5699461,
+          -93.6128529
+        ],
+        [
+          41.5699329,
+          -93.6088429
+        ],
+        [
+          41.5693007,
+          -93.6128506
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0229:p3",
+        "sheet": 229,
+        "part": "p3",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5699461,
+            -93.6128529
+          ],
+          [
+            41.5699329,
+            -93.6088429
+          ],
+          [
+            41.5693007,
+            -93.6128506
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5699461,
+            -93.6128529
+          ],
+          [
+            41.5699329,
+            -93.6088429
+          ],
+          [
+            41.5693007,
+            -93.6128506
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    }
+  ]
+}

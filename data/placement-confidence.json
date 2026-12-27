@@ -2988,7 +2988,7 @@
       "key": "g02629190102:02629_02_1901-0229:p1",
       "sheet": 229,
       "part": "p1",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -2996,6 +2996,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "Five usable points place the Hillside panel. Original held RMSE of 2.34 m changes only to 2.08 m translated. School envelope is inside the crop and the Indianola join remains incomplete.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 2.3402116567115394,
+              "translation": 2.0813242551495317,
+              "rigid": 2.103954994130746,
+              "similarity_diagnostic": 2.2324390779461973
+            },
+            "heldPointCount": 2
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3007,7 +3027,7 @@
       "key": "g02629190102:02629_02_1901-0229:p2",
       "sheet": 229,
       "part": "p2",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -3015,6 +3035,24 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "Three held points give 3.13 m at the original. The translation gain uses common cadastral and periodic alley evidence. The original frame includes the tested strip and the separate p3 panel is unresolved.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 3.1313226928535443,
+              "translation": 2.5275000694854546
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3026,7 +3064,7 @@
       "key": "g02629190102:02629_02_1901-0229:p3",
       "sheet": 229,
       "part": "p3",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -3034,6 +3072,23 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-low",
+          "reason": "Only one ambiguous-lineage held frontage was identifiable at 9.54 m. Two ties were excluded, and Hartford lot repetition and the historic waterfront leave no reliable correction.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 9.536322193646965
+            },
+            "heldPointCount": 1
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3720,7 +3775,7 @@
       "key": "g02629190102:02629_02_1901-0205:",
       "sheet": 205,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -3728,6 +3783,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Original held RMSE is 0.62 m across four Hull and Morton corners. Translation and rigid worsen them. Former Grand View college interior and outward ties remain unverified.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.6218783766140434,
+              "translation": 1.079401422068904,
+              "rigid": 1.0961845710631328,
+              "similarity_diagnostic": 1.0882920399274867
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4179,7 +4254,7 @@
       "key": "g02629190102:02629_02_1901-0225:",
       "sheet": 225,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4187,6 +4262,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Five original held corners give 0.50 m RMSE and both fitted models worsen them. S 7th ties to 228 agree within 0.25 m. 226 has a separately measured Garfield discrepancy.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.5030517741543574,
+              "translation": 0.7204108973372171,
+              "rigid": 0.7381928146385373,
+              "similarity_diagnostic": 0.9269248424935626
+            },
+            "heldPointCount": 5
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4198,7 +4293,7 @@
       "key": "g02629190102:02629_02_1901-0226:",
       "sheet": 226,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "low",
       "history": [
         {
           "date": "2026-12-21",
@@ -4206,6 +4301,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "low",
+          "reason": "At current anchors held RMSE is 19.34 m. A 3.51 degree rigid trial gives 7.90 m and substantially improves middle and south Garfield ties. The original mask clips two churches. A local corrected-geometry mask replay restores them, with far-east geographic and publication safeguards still open.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 19.339410806631978,
+              "translation": 14.53797239881082,
+              "rigid": 7.89824813757421,
+              "similarity_diagnostic": 6.761432363555173
+            },
+            "heldPointCount": 6
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4217,7 +4332,7 @@
       "key": "g02629190102:02629_02_1901-0228:",
       "sheet": 228,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -4225,6 +4340,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "S 7th checks give 0.69 m at original anchors with good ties to 225. The existing mask entirely excludes two sampled edge dwellings, and the projected east replacement is sheet frame.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.6931483149958082,
+              "translation": 1.6833812732746967,
+              "rigid": 2.1061112311505914,
+              "similarity_diagnostic": 2.1338962589317974
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4296,7 +4431,7 @@
       "key": "g02629190102:02629_02_1901-0224:",
       "sheet": 224,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4304,6 +4439,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Five S 4th and 7th checks give 1.31 m at the original. S 7th outline ties to 227 agree within 0.9 m. Clay and the old rail blocks limit continuity claims.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.3109075430159391,
+              "translation": 1.1750621315365135,
+              "rigid": 1.2038220473812336,
+              "similarity_diagnostic": 1.1527117244216938
+            },
+            "heldPointCount": 5
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4396,7 +4551,7 @@
       "key": "g02629190102:02629_02_1901-0223:",
       "sheet": 223,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -4404,6 +4559,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "Five S 2nd and 4th checks give 1.48 m at the original. Minor gains do not establish northern coverage near the changed river and rail area.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.4779122885712415,
+              "translation": 1.385496858270815,
+              "rigid": 1.3351649895559279,
+              "similarity_diagnostic": 1.1833513692279218
+            },
+            "heldPointCount": 5
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4711,7 +4886,7 @@
       "key": "g02629190102:02629_02_1901-0227:",
       "sheet": 227,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -4719,6 +4894,24 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-low",
+          "reason": "Original held S 8th RMSE is 5.37 m and the translation worsens it. Good S 7th ties do not locate the altered Indianola and Bloomfield blocks.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 5.374097705565987,
+              "translation": 5.676388363671147
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",

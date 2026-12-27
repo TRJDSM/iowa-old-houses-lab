@@ -11,6 +11,14 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, East residential approval commit `f91feb60968e54f47e0284cfda900d1a03cb77cf`. Select 1901 Revised. Publish identical review membership on both sites.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
+## South residential and Grand View checks · December 27, 2026
+
+Started from verified research `c9c2543d6921a3bbad66aa318bf6a52ab258e50f`. Both previous Pages responses matched lab `5e6f39d6acab56a7c5d7e055e2694b06b3502726` and main `0a9805754c2c6651873837cb1f1d26402b57016e`. The prepared 76-entry Revised update adds unchanged 205, 223, 224, 225, 229p1 and 229p2. Current research counts are 57 approved, 19 pending preliminary, 128 deferred, five rejected and 51 unexamined. Node integrity, production scope and script syntax, and historical 77-hash checks passed. See the ledger for commit and deployment verification.
+
+[South residential report](runs/20261227T083257Z-south-residential/README.md) records 74 accepted point ties, ten dispositions and the local 226 correction. The 3.51° rigid trial improves held RMSE from 19.34 to 7.90 m, and resolves much of both S 5th and S 6th Garfield disagreement. A local enlarged west mask restores both church envelopes in all 18 in-view Safari states. No trial geometry or mask was published. The stronger diagnostic affine fit requires independent corroboration and far-east checks. Existing crop loss also prevents posting 228. The 229p3 strip still needs a reliable lot identity. Local source and renderer artifacts are in `scratch/20261227T075604Z-collection-closeout/south`.
+
+Next cluster: review the remaining inset source frames 232–240 and the independent 230/231a panels. Group by legible map titles and actual present-day controls. The collection queue includes historic reference region quality and first-run evidence; browse only narrowly scoped missing sources when a specific feature can resolve identity.
+
 ## Indiana, E 17th–18th, and Shaw controls · December 27, 2026
 
 Starting research `2d15c2dea299de6a5bb942819a399537194dae39`. The Highland Park Pages responses matched lab `5e1a496e8b65ded1395e40fca2e23b9e69ef3f1d` and main `c2bebdcf781b1b6b8a119bdc81edaa6c18c150f0` byte for byte. The prepared new checkpoint updates both Revised maps with Sheets 159 and 178 at their originals, both moderate-high. Research now has 57 approved, 13 preliminary pending, 124 deferred, five rejected and 61 unexamined. Neither publication changes Full Map or any lock, anchor, crop or mask. Node viewer integrity, production scope and syntax, and historical 77-hash checks passed.

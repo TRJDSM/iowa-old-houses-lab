@@ -1,0 +1,283 @@
+{
+  "phase": "Local trials",
+  "key": "g02629190102:02629_02_1901-0226:",
+  "originalAnchors": [
+    [
+      41.576455,
+      -93.6101339
+    ],
+    [
+      41.5755394,
+      -93.6063282
+    ],
+    [
+      41.5729703,
+      -93.6117661
+    ]
+  ],
+  "trialRigidAnchors": [
+    [
+      41.57642545179439,
+      -93.61016357418194
+    ],
+    [
+      41.57568661463528,
+      -93.60629032796554
+    ],
+    [
+      41.572872221731,
+      -93.61150845990338
+    ]
+  ],
+  "rigidTranslationModel": {
+    "rotation_degrees_x_toward_y": 3.511767462249557,
+    "rotation_row_vector": [
+      [
+        0.9981222391629153,
+        0.061253536129827715
+      ],
+      [
+        -0.061253536129827715,
+        0.9981222391629153
+      ]
+    ],
+    "scale_ratio": 1.0,
+    "translation": [
+      282786.73360749,
+      -18871.24759849813
+    ],
+    "source_pivot": [
+      449187.4004317816,
+      4602679.984308512
+    ],
+    "target_pivot": [
+      449200.24281735264,
+      4602680.3211512575
+    ]
+  },
+  "originalMask": [
+    [
+      0.123,
+      0.008
+    ],
+    [
+      0.992,
+      0.008
+    ],
+    [
+      0.992,
+      0.992
+    ],
+    [
+      0.118,
+      0.992
+    ]
+  ],
+  "trialMask": [
+    [
+      0.992,
+      0.992
+    ],
+    [
+      0.992,
+      0.008
+    ],
+    [
+      0.123,
+      0.008
+    ],
+    [
+      0.12085569105691056,
+      0.43
+    ],
+    [
+      0.085,
+      0.43
+    ],
+    [
+      0.085,
+      0.932
+    ],
+    [
+      0.11830487804878048,
+      0.932
+    ],
+    [
+      0.118,
+      0.992
+    ]
+  ],
+  "evidence": {
+    "226": [
+      {
+        "name": "Garfield east dwelling south of S 5th",
+        "sourcePx": [
+          153,
+          671,
+          185,
+          743
+        ],
+        "retainedFraction": 1.0,
+        "proposedFraction": 1.0,
+        "missingGridM2": 0.0,
+        "ordinaryNeighbors": []
+      },
+      {
+        "name": "Garfield worship building north of S 6th",
+        "sourcePx": [
+          143,
+          895,
+          180,
+          954
+        ],
+        "retainedFraction": 0.7652776404453235,
+        "proposedFraction": 1.0,
+        "missingGridM2": 36.869311956997535,
+        "ordinaryNeighbors": [
+          {
+            "key": "g02629190102:02629_02_1901-0225:",
+            "areaGridM2": 36.869311956997535
+          }
+        ]
+      },
+      {
+        "name": "Garfield worship building south of S 6th",
+        "sourcePx": [
+          121,
+          1080,
+          168,
+          1141
+        ],
+        "retainedFraction": 0.36409203280862634,
+        "proposedFraction": 1.0,
+        "missingGridM2": 131.22370285704034,
+        "ordinaryNeighbors": [
+          {
+            "key": "g02629190102:02629_02_1901-0225:",
+            "areaGridM2": 131.22370285704034
+          }
+        ]
+      }
+    ],
+    "228": [
+      {
+        "name": "East street-edge dwelling lower right",
+        "sourcePx": [
+          1223,
+          1030,
+          1253,
+          1099
+        ],
+        "retainedFraction": 0.0,
+        "proposedFraction": null,
+        "missingGridM2": 147.93623219918425,
+        "ordinaryNeighbors": [
+          {
+            "key": "g02629190102:02629_02_1901-0229:p2",
+            "areaGridM2": 76.88499422638502
+          }
+        ]
+      },
+      {
+        "name": "West dwelling along Indianola Road",
+        "sourcePx": [
+          23,
+          1124,
+          59,
+          1178
+        ],
+        "retainedFraction": 0.0,
+        "proposedFraction": null,
+        "missingGridM2": 138.92862884842157,
+        "ordinaryNeighbors": [
+          {
+            "key": "g02629190102:02629_02_1901-0227:",
+            "areaGridM2": 138.92862884842157
+          }
+        ]
+      }
+    ]
+  },
+  "affineDiagnostic": {
+    "matrix": [
+      [
+        0.9837007809753445,
+        0.03749989128466958
+      ],
+      [
+        -0.09305394909876112,
+        0.9705822889210308
+      ]
+    ],
+    "axisScale": [
+      0.9844152926168228,
+      0.9750328286832511
+    ],
+    "trialAnchors": [
+      [
+        41.576373404083476,
+        -93.6102503774623
+      ],
+      [
+        41.57559253475836,
+        -93.60639187187077
+      ],
+      [
+        41.572946506061946,
+        -93.61142523510388
+      ]
+    ],
+    "heldRMSEGridM": 2.5600368391520427,
+    "heldChecks": [
+      {
+        "name": "S 4th/Garfield NE",
+        "signedEastNorthM": [
+          -1.1604886415298097,
+          -4.065714510157704
+        ],
+        "normM": 4.228092757405708
+      },
+      {
+        "name": "S 4th/Jackson NW",
+        "signedEastNorthM": [
+          -0.7745424544555135,
+          0.5587552348151803
+        ],
+        "normM": 0.9550515306449902
+      },
+      {
+        "name": "S 4th/Jackson NE",
+        "signedEastNorthM": [
+          -0.4554977898369543,
+          -0.4459997620433569
+        ],
+        "normM": 0.6374904111350077
+      },
+      {
+        "name": "S 7th/Garfield NE",
+        "signedEastNorthM": [
+          1.5190531593980268,
+          -1.115586943924427
+        ],
+        "normM": 1.8846900887232811
+      },
+      {
+        "name": "S 7th/Jackson NW",
+        "signedEastNorthM": [
+          -0.6003775179269724,
+          -2.8427846301347017
+        ],
+        "normM": 2.9054909425710216
+      },
+      {
+        "name": "S 7th/Jackson NE",
+        "signedEastNorthM": [
+          -1.0532400001538917,
+          -2.650320177897811
+        ],
+        "normM": 2.851931195400137
+      }
+    ]
+  },
+  "decision": "Local rigid geometry and reversible west coverage trial. A scope-limited geographic improvement is shown; west building ink clips under current masks. Do not publish a changed mask unattended. Affine is a diagnostic and requires independently established scale and block identities."
+}

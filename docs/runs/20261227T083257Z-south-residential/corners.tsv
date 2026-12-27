@@ -1,0 +1,77 @@
+label	role	group	feature	x	y	target_x	target_y
+205	fit	Boyd	Boyd/E 9th NE	285	580	284	579
+205	fit	Boyd	Boyd/E 13th NW	1154	577	1154	577
+205	fit	Grand-View	Grand View/E 9th NE	288	965	288	958
+205	fit	Grand-View	Grand View/E 13th NW	1156	964	1158	958
+205	check	Hull	Hull/E 9th SE	283	253	284	254
+205	check	Hull	Hull/E 13th SW	1153	252	1154	253
+205	check	Morton	Morton/E 9th NE	290	1347	290	1346
+205	check	Morton	Morton/E 13th NW	1157	1347	1159	1346
+223	fit	S3	S 3rd/Madison NE	465	915	464	915
+223	fit	S3	S 3rd/Monroe NW	789	915	791	914
+223	fit	S3	S 3rd/Monroe SE	870	989	869	989
+223	fit	S3	S 3rd/Clay SW	1195	989	1198	989
+223	check	S2	S 2nd/Madison SE	466	611	468	603
+223	check	S2	S 2nd/Monroe SW	790	610	795	602
+223	check	S4	S 4th/Madison NE	461	1302	461	1300
+223	check	S4	S 4th/Monroe NW	788	1301	791	1300
+223	check	S4	S 4th/Clay NW	1196	1300	1195	1301
+224	fit	S5	S 5th/Monroe NE	879	532	877	533
+224	fit	S5	S 5th/Clay NW	1199	530	1200	532
+224	fit	S6	S 6th/Monroe NE	880	912	880	913
+224	fit	S6	S 6th/Clay SW	1199	988	1200	987
+224	check	S4	S 4th/Monroe SE	877	221	878	227
+224	check	S4	S 4th/Clay SW	1198	221	1199	226
+224	check	S7	S 7th/Madison NE	480	1297	482	1297
+224	check	S7	S 7th/Monroe NE	879	1294	878	1294
+224	check	S7	S 7th/Clay NW	1197	1293	1200	1293
+225	fit	S5	S 5th/Clay NE	117	606	117	607
+225	fit	S5	S 5th/Garfield NW	1121	606	1122	606
+225	fit	S6	S 6th/Clay NE	119	989	118	988
+225	fit	S6	S 6th/Garfield NW	1122	991	1121	989
+225	check	S4	S 4th/Clay NE	119	223	118	223
+225	check	S4	S 4th/Garfield NW	1121	224	1121	225
+225	check	S7	S 7th/Clay NE	121	1370	120	1370
+225	check	S7	S 7th/Harrison NW	445	1370	446	1369
+225	check	S7	S 7th/Garfield NW	1123	1370	1121	1370
+226	fit	S5	S 5th/Garfield NE	164	592	190	600
+226	fit	S5	S 5th/Jackson NW	726	592	750	578
+226	fit	S6	S 6th/Garfield NE	131	973	190	970
+226	fit	S6	S 6th/Jackson NW	726	967	784	932
+226	fit	S6	S 6th/Jackson NE	785	965	842	929
+226	check	S4	S 4th/Garfield NE	195	232	190	238
+226	check	S4	S 4th/Jackson NW	723	235	721	238
+226	check	S4	S 4th/Jackson NE	783	238	778	232
+226	check	S7	S 7th/Garfield NE	107	1343	191	1320
+226	check	S7	S 7th/Jackson NW	727	1343	815	1285
+226	check	S7	S 7th/Jackson NE	783	1342	877	1281
+227	fit	S7	S 7th/Jefferson SE	58	104	56	104
+227	fit	S7	S 7th/Madison SE	454	102	454	102
+227	fit	S7	S 7th/Monroe SE	852	99	851	98
+227	fit	S7	S 7th/Clay SW	1175	98	1175	97
+227	check	S8	S 8th/Jefferson NE	58	410	50	393
+227	check	S8	S 8th/Madison NE	451	409	448	392
+227	check	S8	S 8th/Monroe SW	778	480	766	465
+227	check	S8	S 8th/Clay NW	1174	408	1171	388
+228	fit	S8	S 8th/Harrison NE	536	424	536	416
+228	fit	S8	S 8th/Garfield NW	1131	421	1132	414
+228	fit	S8	S 8th/Harrison SE	538	479	538	471
+228	fit	S8	S 8th/Garfield SW	1132	479	1132	473
+228	check	S7	S 7th/Clay SE	139	119	141	116
+228	check	S7	S 7th/Harrison SE	536	118	536	116
+228	check	S7	S 7th/Garfield SW	1132	118	1133	117
+229p1	fit	Hillside	Hillside/Bloomfield SE	112	320	117	325
+229p1	fit	Hillside	Hillside/Indianola SW	1074	327	1056	334
+229p1	fit	Hartford	Hartford/Bloomfield NE	108	631	112	631
+229p1	check	Adams	Hillside/Adams NW	693	250	694	252
+229p1	check	Hartford	Hartford/Indianola NW	1107	641	1095	639
+229p2	fit	East-alley	Below Hillside alley south edge and rear lot join	404	983	411	983
+229p2	fit	East-alley	Below Hillside alley west join at interior lot	690	984	690	984
+229p2	fit	East-alley	Below Hillside alley east join at interior lot	1066	984	1066	985
+229p2	check	Hillside	Hillside/Indianola SE	121	826	137	825
+229p2	check	Hartford	Hartford/Indianola NE	153	1138	166	1137
+229p2	check	Hartford	Hartford at lot division east of Indianola	404	1139	404	1139
+229p3	fit	Hartford-west	Hartford west end 618–620 recurring lot division	116	1303	142	1322
+229p3	fit	Hartford-west	Hartford western frontage lot division	319	1304	290	1323
+229p3	check	Hartford-east	Hartford eastern frontage lot division	891	1306	870	1324
+229p3	check	Hartford-east	Hartford eastern frontage lot division near right boundary	1067	1307	1070	1324
