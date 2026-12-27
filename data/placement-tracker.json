@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "857e1075f60f73798ace81d80a9d1d60893c29ef",
+  "reviewBlob": "51aa2eca9b91bcbb580b6f66711d1fd4004741ca",
   "approvedCount": 57,
   "entries": [
     {
@@ -2420,7 +2420,7 @@
       "key": "g02629190102:02629_02_1901-0159:",
       "sheet": 159,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5955395,
@@ -2449,8 +2449,8 @@
           -93.5923617
         ]
       ],
-      "report": "data/controls/source-159-01.json",
-      "note": "LOC timed out after 76,559 of 506,146 bytes. No retry. The Library was inaccessible in the signed-out session. Obtain the original volume 2 scan from the ZIP before examining corners."
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "note": "Four held checks give 1.74 m at baseline. Small model gains worsen all five E 16th joins to approved 158. The separately supported 160a conflict is documented."
     },
     {
       "key": "g02629190101:02629_01_1901-0070:a",
@@ -2557,8 +2557,8 @@
           -93.5891951
         ]
       ],
-      "report": "data/controls/east-screen-01.json",
-      "note": "Most Des Moines, Grand and Capitol frontages agree. Verify the eastern diagonal with 160b and the west join with 159 before adjusting."
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "note": "E 17th joins differ by 11.8–14.8 m at baseline; preliminary status is preserved. Translation reduces them to 0.23–2.19 m but worsens four plausible interior parcel divisions to 11.2–12.8 m. The existing split needs historical adjudication."
     },
     {
       "key": "g02629190101:02629_01_1901-0021:",
@@ -3313,8 +3313,8 @@
           -93.6034591
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Maury through Railroad grid looks close. Check the apparent one-lot offset in the north against Shaw."
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "note": "Eight held points give 1.78 m at the original and 13.65–16.14 m under one-lot shifts. Four Shaw ties to approved 174 and 175 agree within 2.12 m. Exact historic interior lot identities and full west composite remain open."
     },
     {
       "key": "g02629190102:02629_02_1901-0187:",
@@ -4436,7 +4436,7 @@
       "key": "g02629190102:02629_02_1901-0213:a",
       "sheet": 213,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5933357,
@@ -4465,8 +4465,8 @@
           -93.5906252
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "note": "Three Walnut checks give 0.50 m at baseline. A west dwelling envelope is only 56.7% retained and not replaced by approved 168 where sampled. Local crop trial restores the envelope and needs renderer and outward checks."
     },
     {
       "key": "g02629190102:02629_02_1901-0213:b",
@@ -7417,8 +7417,8 @@
           -93.589419
         ]
       ],
-      "report": "data/controls/east-screen-01.json",
-      "note": "The narrow diagonal strip contains little independent street evidence. Check oblique lot endpoints on both sides of Grand and the split with 160a."
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "note": "Original held RMSE is 4.09 m against 6.45 m translated. Shared source cut differs from 160a by 13.48–22.49 m. Copying 160a anchors would displace the held east-side corners by 13.96–20.55 m."
     },
     {
       "key": "g02629190101:02629_01_1901-0001:",
@@ -8425,8 +8425,8 @@
           -93.624726
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "Indiana, Creighton and University grid matches well in the north. Keep it fixed and verify former divisions in the redeveloped south."
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "note": "Original 1.85 m held RMSE and worst University diagnostic 3.85 m. Creighton agrees more closely, while the 67 joins differ by about 5 m and southern historical lot divisions remain unresolved."
     },
     {
       "key": "g02629190101:02629_01_1901-0072:",
@@ -8461,8 +8461,8 @@
           -93.6236083
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "Clark fit worsens agreement at Indiana, especially 4th. Confirm the intermediate row and the former eastern boundary before any further fit."
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "note": "Three Forest diagnostics differ by 16.4 m at baseline. Indiana-only fits worsen them. Historic frontage identity and highway or parcel changes need independent corroboration."
     },
     {
       "key": "g02629190101:02629_01_1901-0078:",
@@ -9376,6 +9376,8 @@
     "g02629190102:02629_02_1901-0209:",
     "g02629190102:02629_02_1901-0210:",
     "g02629190102:02629_02_1901-0211:",
-    "g02629190102:02629_02_1901-0212:"
+    "g02629190102:02629_02_1901-0212:",
+    "g02629190102:02629_02_1901-0159:",
+    "g02629190102:02629_02_1901-0178:"
   ]
 }

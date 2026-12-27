@@ -1,0 +1,136 @@
+{
+  "sheet213a": {
+    "key": "g02629190102:02629_02_1901-0213:a",
+    "trialRegion": "pct:9.6,0,90.4,48.708",
+    "trialAnchors": [
+      [
+        41.593336468176474,
+        -93.59066349037373
+      ],
+      [
+        41.593303399999996,
+        -93.58704359999999
+      ],
+      [
+        41.59163106819677,
+        -93.59070929037372
+      ]
+    ],
+    "originalRegion": "pct:11.7,0,88.3,48.708",
+    "originalAnchors": [
+      [
+        41.5933357,
+        -93.5905794
+      ],
+      [
+        41.5933034,
+        -93.5870436
+      ],
+      [
+        41.5916303,
+        -93.5906252
+      ]
+    ],
+    "dwellingVisibleFraction": {
+      "current": 0.5668636363636363,
+      "trial": 1.0
+    },
+    "method": "Extend left crop in unchanged scan georeferencing using SCV continuous Web Mercator axes.",
+    "safeguard": "Local proposal. Exact IIIF rounding, PBX, overlapping ink and adjoining map coverage still need replay."
+  },
+  "sheet160a": {
+    "key": "g02629190102:02629_02_1901-0160:a",
+    "originalAnchors": [
+      [
+        41.5961953,
+        -93.5904975
+      ],
+      [
+        41.5969701,
+        -93.5865313
+      ],
+      [
+        41.5927856,
+        -93.5891951
+      ]
+    ],
+    "trialAnchors": {
+      "translation": [
+        [
+          41.59616497025962,
+          -93.59064294864534
+        ],
+        [
+          41.596939775258186,
+          -93.58667675229562
+        ],
+        [
+          41.59275527193541,
+          -93.58934054163785
+        ]
+      ],
+      "rigid": [
+        [
+          41.59617294131719,
+          -93.59063277808015
+        ],
+        [
+          41.59693228264326,
+          -93.58666127772706
+        ],
+        [
+          41.59275821443755,
+          -93.58935396342436
+        ]
+      ]
+    },
+    "gapsToOriginal160bGridM": [
+      {
+        "uv": [
+          0.876,
+          0
+        ],
+        "original": 13.480115439989087,
+        "translation": 1.343271064012562,
+        "rigid": 2.7178191879054006
+      },
+      {
+        "uv": [
+          0.8025,
+          0.25
+        ],
+        "original": 15.653808338729764,
+        "translation": 3.073061401569004,
+        "rigid": 3.685110614655016
+      },
+      {
+        "uv": [
+          0.729,
+          0.5
+        ],
+        "original": 17.892525207572962,
+        "translation": 5.371593964192941,
+        "rigid": 5.300767916346152
+      },
+      {
+        "uv": [
+          0.6555,
+          0.75
+        ],
+        "original": 20.174655787348918,
+        "translation": 7.748310710630639,
+        "rigid": 7.137334605910224
+      },
+      {
+        "uv": [
+          0.582,
+          1
+        ],
+        "original": 22.48700835614261,
+        "translation": 10.148477401514723,
+        "rigid": 9.061509698565072
+      }
+    ],
+    "safeguard": "Candidate improves outward registered joins while degrading several plausible interior lot correspondences. Leave viewer unchanged."
+  }
+}

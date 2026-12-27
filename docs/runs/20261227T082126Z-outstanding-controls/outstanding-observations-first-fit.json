@@ -1,0 +1,4956 @@
+{
+  "frozenManifestSHA256": "c2444cca697d2ddea3ab25918946a4bf827f41fc6afe6dce9e0ca942adac96a3",
+  "grid": "NAD83 / UTM zone 15N, EPSG:26915",
+  "units": "grid metres",
+  "measurements": {
+    "68": {
+      "scanSHA256": "bd9c18c2e2feb0a6e8b137f7e09e63462da456841308a59f1ab6c174effed3fe",
+      "region": "full",
+      "previewSize": [
+        1278,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Indiana/5th NE",
+            "group": "Indiana",
+            "fullPreviewPx": [
+              116.0,
+              169.0
+            ],
+            "cropUV": [
+              0.09076682316118936,
+              0.11266666666666666
+            ],
+            "currentGridM": [
+              447967.2285712366,
+              4605809.280681415
+            ],
+            "parcelObjectID": 1735053,
+            "parcelVertexLonLat": [
+              -93.6244650081507,
+              41.6022978898104
+            ],
+            "targetGridM": [
+              447962.3989568673,
+              4605809.6367110545
+            ],
+            "targetPickDistancePx": 2.1832992591680953,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Indiana/4th NW",
+            "group": "Indiana",
+            "fullPreviewPx": [
+              424.0,
+              169.0
+            ],
+            "cropUV": [
+              0.3317683881064163,
+              0.11266666666666666
+            ],
+            "currentGridM": [
+              448046.60398318287,
+              4605809.110800845
+            ],
+            "parcelObjectID": 1733487,
+            "parcelVertexLonLat": [
+              -93.62349377212338,
+              41.60229801744
+            ],
+            "targetGridM": [
+              448043.3339917591,
+              4605809.065632207
+            ],
+            "targetPickDistancePx": 0.36949457535102265,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Indiana/4th SE",
+            "group": "Indiana",
+            "fullPreviewPx": [
+              482.0,
+              227.0
+            ],
+            "cropUV": [
+              0.37715179968701096,
+              0.15133333333333332
+            ],
+            "currentGridM": [
+              448061.586154408,
+              4605793.917979704
+            ],
+            "parcelObjectID": 1814063,
+            "parcelVertexLonLat": [
+              -93.6232731674492,
+              41.6021608289505
+            ],
+            "targetGridM": [
+              448061.6073840606,
+              4605793.701895983
+            ],
+            "targetPickDistancePx": 0.19125817423402558,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Indiana/3rd SW",
+            "group": "Indiana",
+            "fullPreviewPx": [
+              1007.0,
+              229.0
+            ],
+            "cropUV": [
+              0.7879499217527387,
+              0.15266666666666667
+            ],
+            "currentGridM": [
+              448196.8866210469,
+              4605793.107925015
+            ],
+            "parcelObjectID": 1814063,
+            "parcelVertexLonLat": [
+              -93.62163560785649,
+              41.602161019723496
+            ],
+            "targetGridM": [
+              448198.0687543681,
+              4605792.738725846
+            ],
+            "targetPickDistancePx": 2.1157014035441355,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Creighton/4th NE",
+            "group": "Creighton",
+            "fullPreviewPx": [
+              481.0,
+              560.0
+            ],
+            "cropUV": [
+              0.3763693270735524,
+              0.37333333333333335
+            ],
+            "currentGridM": [
+              448061.5285648124,
+              4605706.873273214
+            ],
+            "parcelObjectID": 1733253,
+            "parcelVertexLonLat": [
+              -93.62326659088299,
+              41.6013787126275
+            ],
+            "targetGridM": [
+              448061.5282555039,
+              4605706.865880279
+            ],
+            "targetPickDistancePx": 0.028313199966518217,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Creighton/4th SE",
+            "group": "Creighton",
+            "fullPreviewPx": [
+              480.0,
+              618.0
+            ],
+            "cropUV": [
+              0.3755868544600939,
+              0.412
+            ],
+            "currentGridM": [
+              448061.30570683395,
+              4605691.712680251
+            ],
+            "parcelObjectID": 1814063,
+            "parcelVertexLonLat": [
+              -93.62326492989808,
+              41.601240750348005
+            ],
+            "targetGridM": [
+              448061.5560418888,
+              4605691.548044352
+            ],
+            "targetPickDistancePx": 1.0388635129861559,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Creighton/3rd NW",
+            "group": "Creighton",
+            "fullPreviewPx": [
+              1007.0,
+              562.0
+            ],
+            "cropUV": [
+              0.7879499217527387,
+              0.37466666666666665
+            ],
+            "currentGridM": [
+              448197.08838524116,
+              4605706.062689792
+            ],
+            "parcelObjectID": 1733373,
+            "parcelVertexLonLat": [
+              -93.62162932054788,
+              41.6013788946701
+            ],
+            "targetGridM": [
+              448197.96716204233,
+              4605705.901928164
+            ],
+            "targetPickDistancePx": 0.7323704968994391,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Creighton/3rd SE",
+            "group": "Creighton",
+            "fullPreviewPx": [
+              1074.0,
+              620.0
+            ],
+            "cropUV": [
+              0.8403755868544601,
+              0.41333333333333333
+            ],
+            "currentGridM": [
+              448214.3905361025,
+              4605690.865077854
+            ],
+            "parcelObjectID": 1733355,
+            "parcelVertexLonLat": [
+              -93.62140883265468,
+              41.60124168944821
+            ],
+            "targetGridM": [
+              448216.2314004588,
+              4605690.536805171
+            ],
+            "targetPickDistancePx": 0.2787166343504695,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "University/4th NW traffic-side lot return",
+            "group": "University",
+            "fullPreviewPx": [
+              423.0,
+              933.0
+            ],
+            "cropUV": [
+              0.33098591549295775,
+              0.622
+            ],
+            "currentGridM": [
+              448046.80502157344,
+              4605609.402775165
+            ],
+            "parcelObjectID": 1733262,
+            "parcelVertexLonLat": [
+              -93.62347755663419,
+              41.6004868163691
+            ],
+            "targetGridM": [
+              448043.23240322986,
+              4605607.972857143
+            ],
+            "targetPickDistancePx": 6.558048057474744,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "University/3rd NW parcel return at north margin",
+            "group": "University",
+            "fullPreviewPx": [
+              1006.0,
+              938.0
+            ],
+            "cropUV": [
+              0.7871674491392802,
+              0.6253333333333333
+            ],
+            "currentGridM": [
+              448197.05851025134,
+              4605607.776667012
+            ],
+            "parcelObjectID": 1729491,
+            "parcelVertexLonLat": [
+              -93.6216221421104,
+              41.6004869997578
+            ],
+            "targetGridM": [
+              448197.85206506477,
+              4605606.877749657
+            ],
+            "targetPickDistancePx": 3.5956590765956595,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6026915,
+              -93.6247708
+            ],
+            [
+              41.6027066,
+              -93.6208186
+            ],
+            [
+              41.59916,
+              -93.624726
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 2.9886328925408066,
+            "max": 4.84271949013733,
+            "individual": [
+              {
+                "name": "Indiana/5th NE",
+                "signedEastNorthGridM": [
+                  4.829614369315095,
+                  -0.35602963902056217
+                ],
+                "errorGridM": 4.84271949013733
+              },
+              {
+                "name": "Indiana/4th NW",
+                "signedEastNorthGridM": [
+                  3.269991423760075,
+                  0.04516863729804754
+                ],
+                "errorGridM": 3.270303367771835
+              },
+              {
+                "name": "Indiana/4th SE",
+                "signedEastNorthGridM": [
+                  -0.021229652629699558,
+                  0.21608372125774622
+                ],
+                "errorGridM": 0.21712409526207144
+              },
+              {
+                "name": "Indiana/3rd SW",
+                "signedEastNorthGridM": [
+                  -1.182133321184665,
+                  0.3691991688683629
+                ],
+                "errorGridM": 1.2384454833977054
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.8542974366379679,
+            "max": 3.848151163636652,
+            "individual": [
+              {
+                "name": "Creighton/4th NE",
+                "signedEastNorthGridM": [
+                  0.00030930846696719527,
+                  0.0073929354548454285
+                ],
+                "errorGridM": 0.007399403108849265
+              },
+              {
+                "name": "Creighton/4th SE",
+                "signedEastNorthGridM": [
+                  -0.2503350548213348,
+                  0.16463589947670698
+                ],
+                "errorGridM": 0.2996207921171444
+              },
+              {
+                "name": "Creighton/3rd NW",
+                "signedEastNorthGridM": [
+                  -0.8787768011679873,
+                  0.16076162829995155
+                ],
+                "errorGridM": 0.8933604912937957
+              },
+              {
+                "name": "Creighton/3rd SE",
+                "signedEastNorthGridM": [
+                  -1.8408643562579527,
+                  0.3282726835459471
+                ],
+                "errorGridM": 1.8699049529062872
+              },
+              {
+                "name": "University/4th NW traffic-side lot return",
+                "signedEastNorthGridM": [
+                  3.5726183435763232,
+                  1.4299180218949914
+                ],
+                "errorGridM": 3.848151163636652
+              },
+              {
+                "name": "University/3rd NW parcel return at north margin",
+                "signedEastNorthGridM": [
+                  -0.7935548134264536,
+                  0.8989173546433449
+                ],
+                "errorGridM": 1.1990753322420082
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.60269076965618,
+              -93.62479148216715
+            ],
+            [
+              41.602705870366854,
+              -93.62083928222523
+            ],
+            [
+              41.59915926967157,
+              -93.62474668104062
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -1.7240607048152015,
+              -0.06860547210089862
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              -1.7240607048152015,
+              -0.06860547210089862
+            ]
+          },
+          "fit": {
+            "rmse": 2.440252966546202,
+            "max": 3.1344502785715616,
+            "individual": [
+              {
+                "name": "Indiana/5th NE",
+                "signedEastNorthGridM": [
+                  3.1055536657804623,
+                  -0.42463511135429144
+                ],
+                "errorGridM": 3.1344502785715616
+              },
+              {
+                "name": "Indiana/4th NW",
+                "signedEastNorthGridM": [
+                  1.545930718712043,
+                  -0.023436836898326874
+                ],
+                "errorGridM": 1.5461083637253026
+              },
+              {
+                "name": "Indiana/4th SE",
+                "signedEastNorthGridM": [
+                  -1.7452903554076329,
+                  0.14747824985533953
+                ],
+                "errorGridM": 1.7515102794044046
+              },
+              {
+                "name": "Indiana/3rd SW",
+                "signedEastNorthGridM": [
+                  -2.906194025359582,
+                  0.30059369560331106
+                ],
+                "errorGridM": 2.9216981847672403
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.5409985834473128,
+            "max": 3.574369558643109,
+            "individual": [
+              {
+                "name": "Creighton/4th NE",
+                "signedEastNorthGridM": [
+                  -1.723751395358704,
+                  -0.061212535947561264
+                ],
+                "errorGridM": 1.7248379192139216
+              },
+              {
+                "name": "Creighton/4th SE",
+                "signedEastNorthGridM": [
+                  -1.974395759170875,
+                  0.09603042900562286
+                ],
+                "errorGridM": 1.9767297380084459
+              },
+              {
+                "name": "Creighton/3rd NW",
+                "signedEastNorthGridM": [
+                  -2.602837504760828,
+                  0.09215615782886744
+                ],
+                "errorGridM": 2.604468435903064
+              },
+              {
+                "name": "Creighton/3rd SE",
+                "signedEastNorthGridM": [
+                  -3.5649250596179627,
+                  0.2596672121435404
+                ],
+                "errorGridM": 3.574369558643109
+              },
+              {
+                "name": "University/4th NW traffic-side lot return",
+                "signedEastNorthGridM": [
+                  1.848557640449144,
+                  1.3613125504925847
+                ],
+                "errorGridM": 2.2957215010082415
+              },
+              {
+                "name": "University/3rd NW parcel return at north margin",
+                "signedEastNorthGridM": [
+                  -2.5176155169610865,
+                  0.8303118841722608
+                ],
+                "errorGridM": 2.6510008895209616
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.602691085252665,
+              -93.62479131798345
+            ],
+            [
+              41.60270539378044,
+              -93.62083911281474
+            ],
+            [
+              41.59915957641437,
+              -93.62474777324127
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.01530051402503309,
+            "rotation_row_vector": [
+              [
+                0.9999999643436586,
+                -0.00026704434381045604
+              ],
+              [
+                0.00026704434381045604,
+                0.9999999643436586
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -1231.6612846293137,
+              119.74966597929597
+            ],
+            "source_pivot": [
+              448068.0763324686,
+              4605801.354346745
+            ],
+            "target_pivot": [
+              448066.3522717638,
+              4605801.285741272
+            ]
+          },
+          "fit": {
+            "rmse": 2.44014985053112,
+            "max": 3.1330188438913638,
+            "individual": [
+              {
+                "name": "Indiana/5th NE",
+                "signedEastNorthGridM": [
+                  3.107674068363849,
+                  -0.3977046152576804
+                ],
+                "errorGridM": 3.1330188438913638
+              },
+              {
+                "name": "Indiana/4th NW",
+                "signedEastNorthGridM": [
+                  1.5480026474688202,
+                  -0.017703221179544926
+                ],
+                "errorGridM": 1.5481038726812255
+              },
+              {
+                "name": "Indiana/4th SE",
+                "signedEastNorthGridM": [
+                  -1.7472760630771518,
+                  0.1492114095017314
+                ],
+                "errorGridM": 1.75363556228992
+              },
+              {
+                "name": "Indiana/3rd SW",
+                "signedEastNorthGridM": [
+                  -2.9084007356432267,
+                  0.26619536243379116
+                ],
+                "errorGridM": 2.920557277313924
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.5593089043269277,
+            "max": 3.6011982240552705,
+            "individual": [
+              {
+                "name": "Creighton/4th NE",
+                "signedEastNorthGridM": [
+                  -1.7489815874723718,
+                  -0.05946128349751234
+                ],
+                "errorGridM": 1.74999206785418
+              },
+              {
+                "name": "Creighton/4th SE",
+                "signedEastNorthGridM": [
+                  -2.0036744684912264,
+                  0.0978416670113802
+                ],
+                "errorGridM": 2.0060619051981337
+              },
+              {
+                "name": "Creighton/3rd NW",
+                "signedEastNorthGridM": [
+                  -2.6282888454734348,
+                  0.05770622193813324
+                ],
+                "errorGridM": 2.6289222626944397
+              },
+              {
+                "name": "Creighton/3rd SE",
+                "signedEastNorthGridM": [
+                  -3.594435359700583,
+                  0.22059713024646044
+                ],
+                "errorGridM": 3.6011982240552705
+              },
+              {
+                "name": "University/4th NW traffic-side lot return",
+                "signedEastNorthGridM": [
+                  1.7972990619018674,
+                  1.3669988065958023
+                ],
+                "errorGridM": 2.258089824419675
+              },
+              {
+                "name": "University/3rd NW parcel return at north margin",
+                "signedEastNorthGridM": [
+                  -2.5693135674810037,
+                  0.7958724936470389
+                ],
+                "errorGridM": 2.6897556086354606
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.60270310811377,
+              -93.624832323255
+            ],
+            [
+              41.60271778893385,
+              -93.62077718476844
+            ],
+            [
+              41.59907962349401,
+              -93.62478764220381
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.01530051402503309,
+            "rotation_row_vector": [
+              [
+                0.9999999643436586,
+                -0.00026704434381045604
+              ],
+              [
+                0.00026704434381045604,
+                0.9999999643436586
+              ]
+            ],
+            "scale_ratio": 1.026044332754496,
+            "translation": [
+              -12933.328255626024,
+              -119832.15282080323
+            ],
+            "source_pivot": [
+              448068.0763324686,
+              4605801.354346745
+            ],
+            "target_pivot": [
+              448066.3522717638,
+              4605801.285741272
+            ]
+          },
+          "fit": {
+            "rmse": 1.1353218946485213,
+            "max": 1.9168479205145204,
+            "individual": [
+              {
+                "name": "Indiana/5th NE",
+                "signedEastNorthGridM": [
+                  0.48122115031583235,
+                  -0.19055534712970257
+                ],
+                "errorGridM": 0.5175762125822769
+              },
+              {
+                "name": "Indiana/4th NW",
+                "signedEastNorthGridM": [
+                  0.9888414646848105,
+                  0.18444172013550997
+                ],
+                "errorGridM": 1.0058957154728054
+              },
+              {
+                "name": "Indiana/4th SE",
+                "signedEastNorthGridM": [
+                  -1.9163329561706632,
+                  -0.044429173693060875
+                ],
+                "errorGridM": 1.9168479205145204
+              },
+              {
+                "name": "Indiana/3rd SW",
+                "signedEastNorthGridM": [
+                  0.44637716677971184,
+                  0.05053084436804056
+                ],
+                "errorGridM": 0.4492281616893912
+              }
+            ]
+          },
+          "check": {
+            "rmse": 3.398890156851248,
+            "max": 4.319233196067801,
+            "individual": [
+              {
+                "name": "Creighton/4th NE",
+                "signedEastNorthGridM": [
+                  -1.920104333490599,
+                  -2.5200921054929495
+                ],
+                "errorGridM": 3.1682274021378682
+              },
+              {
+                "name": "Creighton/4th SE",
+                "signedEastNorthGridM": [
+                  -2.1807000623084605,
+                  -2.757632616907358
+                ],
+                "errorGridM": 3.5156778025842255
+              },
+              {
+                "name": "Creighton/3rd NW",
+                "signedEastNorthGridM": [
+                  0.7312218020670116,
+                  -2.4249636232852936
+                ],
+                "errorGridM": 2.532811461217567
+              },
+              {
+                "name": "Creighton/3rd SE",
+                "signedEastNorthGridM": [
+                  0.2156174425035715,
+                  -2.657995341345668
+                ],
+                "errorGridM": 2.6667264794363623
+              },
+              {
+                "name": "University/4th NW traffic-side lot return",
+                "signedEastNorthGridM": [
+                  1.2420648938277736,
+                  -3.6320801051333547
+                ],
+                "errorGridM": 3.838584516535349
+              },
+              {
+                "name": "University/3rd NW parcel return at north margin",
+                "signedEastNorthGridM": [
+                  0.7888299715123139,
+                  -4.246589534915984
+                ],
+                "errorGridM": 4.319233196067801
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "72": {
+      "scanSHA256": "3fae8235e6db2073e1011a1a3749ab774386cb64ea4affc69f155c0d8cb6b09c",
+      "region": "full",
+      "previewSize": [
+        1274,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Indiana/4th NE",
+            "group": "Indiana",
+            "fullPreviewPx": [
+              112.0,
+              1457.0
+            ],
+            "cropUV": [
+              0.08791208791208792,
+              0.9713333333333334
+            ],
+            "currentGridM": [
+              448062.47552660666,
+              4605824.005177875
+            ],
+            "parcelObjectID": 1735181,
+            "parcelVertexLonLat": [
+              -93.62327561895158,
+              41.60243525668939
+            ],
+            "targetGridM": [
+              448061.6231603042,
+              4605824.170869307
+            ],
+            "targetPickDistancePx": 1.4452902933940002,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Indiana/3rd NW",
+            "group": "Indiana",
+            "fullPreviewPx": [
+              634.0,
+              1457.0
+            ],
+            "cropUV": [
+              0.4976452119309262,
+              0.9713333333333334
+            ],
+            "currentGridM": [
+              448196.05268766824,
+              4605823.032512888
+            ],
+            "parcelObjectID": 1733493,
+            "parcelVertexLonLat": [
+              -93.6216378159155,
+              41.60243545552239
+            ],
+            "targetGridM": [
+              448198.10424537736,
+              4605823.208442848
+            ],
+            "targetPickDistancePx": 0.29073414036404654,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Indiana/3rd NE",
+            "group": "Indiana",
+            "fullPreviewPx": [
+              705.0,
+              1458.0
+            ],
+            "cropUV": [
+              0.5533751962323391,
+              0.972
+            ],
+            "currentGridM": [
+              448214.2212419919,
+              4605822.631520573
+            ],
+            "parcelObjectID": 1735115,
+            "parcelVertexLonLat": [
+              -93.6214184347467,
+              41.602435477017906
+            ],
+            "targetGridM": [
+              448216.38566984504,
+              4605823.079153654
+            ],
+            "targetPickDistancePx": 1.3565022170466483,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Forest/4th SE historic frontage in former reservation",
+            "group": "Forest",
+            "fullPreviewPx": [
+              113.0,
+              989.0
+            ],
+            "cropUV": [
+              0.08869701726844584,
+              0.6593333333333333
+            ],
+            "currentGridM": [
+              448062.7277207714,
+              4605949.841212994
+            ],
+            "parcelObjectID": 1814063,
+            "parcelVertexLonLat": [
+              -93.623284392797,
+              41.6034155026451
+            ],
+            "targetGridM": [
+              448061.6781058058,
+              4605933.004961972
+            ],
+            "targetPickDistancePx": 1.1037317268591462,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Forest/3rd SW historic frontage in former reservation",
+            "group": "Forest",
+            "fullPreviewPx": [
+              634.0,
+              991.0
+            ],
+            "cropUV": [
+              0.4976452119309262,
+              0.6606666666666666
+            ],
+            "currentGridM": [
+              448196.04667938786,
+              4605948.332628298
+            ],
+            "parcelObjectID": 1814063,
+            "parcelVertexLonLat": [
+              -93.62164570132708,
+              41.60341571893989
+            ],
+            "targetGridM": [
+              448198.23117268074,
+              4605932.04392286
+            ],
+            "targetPickDistancePx": 0.745358781529063,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Forest/3rd SE historic frontage in former reservation",
+            "group": "Forest",
+            "fullPreviewPx": [
+              705.0,
+              993.0
+            ],
+            "cropUV": [
+              0.5533751962323391,
+              0.662
+            ],
+            "currentGridM": [
+              448214.21493056684,
+              4605947.662755683
+            ],
+            "parcelObjectID": 1814063,
+            "parcelVertexLonLat": [
+              -93.6214263174633,
+              41.6034157491674
+            ],
+            "targetGridM": [
+              448216.5125519924,
+              4605931.915599277
+            ],
+            "targetPickDistancePx": 2.0388625728773064,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6059623,
+              -93.6236434
+            ],
+            [
+              41.6059621,
+              -93.6197312
+            ],
+            [
+              41.6023297,
+              -93.6236083
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 1.81465751179926,
+            "max": 2.2102315052318273,
+            "individual": [
+              {
+                "name": "Indiana/4th NE",
+                "signedEastNorthGridM": [
+                  0.8523663024534471,
+                  -0.16569143161177635
+                ],
+                "errorGridM": 0.868321348388787
+              },
+              {
+                "name": "Indiana/3rd NW",
+                "signedEastNorthGridM": [
+                  -2.0515577091136947,
+                  -0.1759299598634243
+                ],
+                "errorGridM": 2.059087269787606
+              },
+              {
+                "name": "Indiana/3rd NE",
+                "signedEastNorthGridM": [
+                  -2.164427853131201,
+                  -0.44763308111578226
+                ],
+                "errorGridM": 2.2102315052318273
+              }
+            ]
+          },
+          "check": {
+            "rmse": 16.4104334182106,
+            "max": 16.868937134912866,
+            "individual": [
+              {
+                "name": "Forest/4th SE historic frontage in former reservation",
+                "signedEastNorthGridM": [
+                  1.049614965566434,
+                  16.836251022294164
+                ],
+                "errorGridM": 16.868937134912866
+              },
+              {
+                "name": "Forest/3rd SW historic frontage in former reservation",
+                "signedEastNorthGridM": [
+                  -2.184493292879779,
+                  16.28870543744415
+                ],
+                "errorGridM": 16.4345348511742
+              },
+              {
+                "name": "Forest/3rd SE historic frontage in former reservation",
+                "signedEastNorthGridM": [
+                  -2.2976214255322702,
+                  15.747156405821443
+                ],
+                "errorGridM": 15.913893272372674
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.60596474252794,
+              -93.62362996804917
+            ],
+            [
+              41.60596454207183,
+              -93.61971776789608
+            ],
+            [
+              41.60233214252015,
+              -93.62359486879949
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              1.121206419930483,
+              0.2630848241969943
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              1.121206419930483,
+              0.2630848241969943
+            ]
+          },
+          "fit": {
+            "rmse": 1.4023781324327174,
+            "max": 1.9759743837292043,
+            "individual": [
+              {
+                "name": "Indiana/4th NE",
+                "signedEastNorthGridM": [
+                  1.9735727230436169,
+                  0.09739338792860508
+                ],
+                "errorGridM": 1.9759743837292043
+              },
+              {
+                "name": "Indiana/3rd NW",
+                "signedEastNorthGridM": [
+                  -0.9303512897458859,
+                  0.08715485595166683
+                ],
+                "errorGridM": 0.9344246846310242
+              },
+              {
+                "name": "Indiana/3rd NE",
+                "signedEastNorthGridM": [
+                  -1.043221433996223,
+                  -0.18454826530069113
+                ],
+                "errorGridM": 1.059419191148919
+              }
+            ]
+          },
+          "check": {
+            "rmse": 16.632336655410626,
+            "max": 17.236581789522553,
+            "individual": [
+              {
+                "name": "Forest/4th SE historic frontage in former reservation",
+                "signedEastNorthGridM": [
+                  2.1708213863312267,
+                  17.09933584369719
+                ],
+                "errorGridM": 17.236581789522553
+              },
+              {
+                "name": "Forest/3rd SW historic frontage in former reservation",
+                "signedEastNorthGridM": [
+                  -1.0632868724642321,
+                  16.551790256984532
+                ],
+                "errorGridM": 16.585907864339617
+              },
+              {
+                "name": "Forest/3rd SE historic frontage in former reservation",
+                "signedEastNorthGridM": [
+                  -1.1764150038943626,
+                  16.010241226293147
+                ],
+                "errorGridM": 16.053403887820316
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.60596321790894,
+              -93.62363624038007
+            ],
+            [
+              41.60596693514283,
+              -93.61972404332923
+            ],
+            [
+              41.60233065628304,
+              -93.62359468392415
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.07644172550820143,
+            "rotation_row_vector": [
+              [
+                0.9999991100089514,
+                0.0013341594002270684
+              ],
+              [
+                -0.0013341594002270684,
+                0.9999991100089514
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              6146.422411500884,
+              -593.5514260809869
+            ],
+            "source_pivot": [
+              448157.5831520889,
+              4605823.2230704455
+            ],
+            "target_pivot": [
+              448158.70435850887,
+              4605823.48615527
+            ]
+          },
+          "fit": {
+            "rmse": 1.3994091675771199,
+            "max": 1.9728347372425934,
+            "individual": [
+              {
+                "name": "Indiana/4th NE",
+                "signedEastNorthGridM": [
+                  1.9726142567233182,
+                  -0.02949397638440132
+                ],
+                "errorGridM": 1.9728347372425934
+              },
+              {
+                "name": "Indiana/3rd NW",
+                "signedEastNorthGridM": [
+                  -0.9301293839816935,
+                  0.13849122542887926
+                ],
+                "errorGridM": 0.9403831615181959
+              },
+              {
+                "name": "Indiana/3rd NE",
+                "signedEastNorthGridM": [
+                  -1.0424807432573289,
+                  -0.10897047258913517
+                ],
+                "errorGridM": 1.0481606098106588
+              }
+            ]
+          },
+          "check": {
+            "rmse": 16.631341626149464,
+            "max": 17.09033366172294,
+            "individual": [
+              {
+                "name": "Forest/4th SE historic frontage in former reservation",
+                "signedEastNorthGridM": [
+                  2.001974388898816,
+                  16.972672247327864
+                ],
+                "errorGridM": 17.09033366172294
+              },
+              {
+                "name": "Forest/3rd SW historic frontage in former reservation",
+                "signedEastNorthGridM": [
+                  -1.2302382298512384,
+                  16.603003297001123
+                ],
+                "errorGridM": 16.64851959131555
+              },
+              {
+                "name": "Forest/3rd SE historic frontage in former reservation",
+                "signedEastNorthGridM": [
+                  -1.3424888474401087,
+                  16.08569511398673
+                ],
+                "errorGridM": 16.141618989606886
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.60603576140046,
+              -93.62366761393326
+            ],
+            [
+              41.606039554796396,
+              -93.61967496455723
+            ],
+            [
+              41.60232850221389,
+              -93.62362520111873
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.07644172550820143,
+            "rotation_row_vector": [
+              [
+                0.9999991100089514,
+                0.0013341594002270684
+              ],
+              [
+                -0.0013341594002270684,
+                0.9999991100089514
+              ]
+            ],
+            "scale_ratio": 1.020563342021115,
+            "translation": [
+              -2942.827319709002,
+              -95316.880461758
+            ],
+            "source_pivot": [
+              448157.5831520889,
+              4605823.2230704455
+            ],
+            "target_pivot": [
+              448158.70435850887,
+              4605823.48615527
+            ]
+          },
+          "fit": {
+            "rmse": 0.15000743949086048,
+            "max": 0.19409725270134512,
+            "individual": [
+              {
+                "name": "Indiana/4th NE",
+                "signedEastNorthGridM": [
+                  0.01689661730779335,
+                  -0.01602595206350088
+                ],
+                "errorGridM": 0.02328791137022919
+              },
+              {
+                "name": "Indiana/3rd NW",
+                "signedEastNorthGridM": [
+                  -0.13887703971704468,
+                  0.13559834565967321
+                ],
+                "errorGridM": 0.19409725270134512
+              },
+              {
+                "name": "Indiana/3rd NE",
+                "signedEastNorthGridM": [
+                  0.12240938341710716,
+                  -0.11961006745696068
+                ],
+                "errorGridM": 0.17114504195452182
+              }
+            ]
+          },
+          "check": {
+            "rmse": 19.138019689685958,
+            "max": 19.57385923541787,
+            "individual": [
+              {
+                "name": "Forest/4th SE historic frontage in former reservation",
+                "signedEastNorthGridM": [
+                  0.04797912860522047,
+                  19.573800432495773
+                ],
+                "errorGridM": 19.57385923541787
+              },
+              {
+                "name": "Forest/3rd SW historic frontage in former reservation",
+                "signedEastNorthGridM": [
+                  -0.4426073080394417,
+                  19.176742561161518
+                ],
+                "errorGridM": 19.181849662798253
+              },
+              {
+                "name": "Forest/3rd SE historic frontage in former reservation",
+                "signedEastNorthGridM": [
+                  -0.18122550268890336,
+                  18.646158542484045
+                ],
+                "errorGridM": 18.64703920396682
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "159": {
+      "scanSHA256": "372e2c9a612d21820899516b06a6d53e7285028979f38cca58d3257cdf964965",
+      "region": "full",
+      "previewSize": [
+        1270,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Grand/16th NE",
+            "group": "Grand",
+            "fullPreviewPx": [
+              235.0,
+              466.0
+            ],
+            "cropUV": [
+              0.18503937007874016,
+              0.31066666666666665
+            ],
+            "currentGridM": [
+              450618.8827801377,
+              4604938.570435926
+            ],
+            "parcelObjectID": 1767199,
+            "parcelVertexLonLat": [
+              -93.59252574688868,
+              41.594618962472396
+            ],
+            "targetGridM": [
+              450618.1034943017,
+              4604938.340145719
+            ],
+            "targetPickDistancePx": 2.3870110684533867,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Grand/17th NW",
+            "group": "Grand",
+            "fullPreviewPx": [
+              1045.0,
+              470.0
+            ],
+            "cropUV": [
+              0.8228346456692913,
+              0.31333333333333335
+            ],
+            "currentGridM": [
+              450822.35747105395,
+              4604991.85730054
+            ],
+            "parcelObjectID": 1767199,
+            "parcelVertexLonLat": [
+              -93.59005501693798,
+              41.595119563751304
+            ],
+            "targetGridM": [
+              450824.39832807775,
+              4604992.506987645
+            ],
+            "targetPickDistancePx": 0.8524753446543042,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Capitol/16th NE",
+            "group": "Capitol",
+            "fullPreviewPx": [
+              230.0,
+              885.0
+            ],
+            "cropUV": [
+              0.18110236220472442,
+              0.59
+            ],
+            "currentGridM": [
+              450645.96955127595,
+              4604831.826134503
+            ],
+            "parcelObjectID": 1723047,
+            "parcelVertexLonLat": [
+              -93.59218189335749,
+              41.5936596063031
+            ],
+            "targetGridM": [
+              450646.030023624,
+              4604831.6341034565
+            ],
+            "targetPickDistancePx": 1.231862446475604,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Capitol/17th NW",
+            "group": "Capitol",
+            "fullPreviewPx": [
+              1044.0,
+              888.0
+            ],
+            "cropUV": [
+              0.8220472440944881,
+              0.592
+            ],
+            "currentGridM": [
+              450850.38287217985,
+              4604885.636733915
+            ],
+            "parcelObjectID": 1767199,
+            "parcelVertexLonLat": [
+              -93.58971119574619,
+              41.5941602022578
+            ],
+            "targetGridM": [
+              450852.3249772915,
+              4604885.801189263
+            ],
+            "targetPickDistancePx": 0.4941167623663652,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Des Moines/16th SE",
+            "group": "Des-Moines",
+            "fullPreviewPx": [
+              235.0,
+              98.0
+            ],
+            "cropUV": [
+              0.18503937007874016,
+              0.06533333333333333
+            ],
+            "currentGridM": [
+              450593.9919843696,
+              4605032.026412531
+            ],
+            "parcelObjectID": 1767199,
+            "parcelVertexLonLat": [
+              -93.59282781528448,
+              41.5954617220155
+            ],
+            "targetGridM": [
+              450593.57130103395,
+              4605032.077640683
+            ],
+            "targetPickDistancePx": 0.7917126823279338,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Des Moines/17th SW",
+            "group": "Des-Moines",
+            "fullPreviewPx": [
+              1045.0,
+              101.0
+            ],
+            "cropUV": [
+              0.8228346456692913,
+              0.06733333333333333
+            ],
+            "currentGridM": [
+              450797.39659416105,
+              4605085.565798809
+            ],
+            "parcelObjectID": 1725271,
+            "parcelVertexLonLat": [
+              -93.59035705479108,
+              41.5959623288505
+            ],
+            "targetGridM": [
+              450799.8662078829,
+              4605086.244364702
+            ],
+            "targetPickDistancePx": 0.8655327045425006,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Walnut/16th NE",
+            "group": "Walnut",
+            "fullPreviewPx": [
+              229.0,
+              1399.0
+            ],
+            "cropUV": [
+              0.18031496062992125,
+              0.9326666666666666
+            ],
+            "currentGridM": [
+              450680.4867687425,
+              4604701.22184163
+            ],
+            "parcelObjectID": 1719858,
+            "parcelVertexLonLat": [
+              -93.59176396654469,
+              41.5924935342589
+            ],
+            "targetGridM": [
+              450679.9736374369,
+              4604701.935921939
+            ],
+            "targetPickDistancePx": 1.3826804960627357,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Walnut/17th NW",
+            "group": "Walnut",
+            "fullPreviewPx": [
+              1041.0,
+              1401.0
+            ],
+            "cropUV": [
+              0.8196850393700787,
+              0.934
+            ],
+            "currentGridM": [
+              450884.3341120818,
+              4604755.154310601
+            ],
+            "parcelObjectID": 1719825,
+            "parcelVertexLonLat": [
+              -93.58929331025578,
+              41.59299411977369
+            ],
+            "targetGridM": [
+              450886.2685657481,
+              4604756.102864659
+            ],
+            "targetPickDistancePx": 0.6025236947454842,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5955395,
+              -93.5936104
+            ],
+            [
+              41.596326,
+              -93.5897947
+            ],
+            [
+              41.5921147,
+              -93.5923617
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 1.5072210665331298,
+            "max": 2.141772799757691,
+            "individual": [
+              {
+                "name": "Grand/16th NE",
+                "signedEastNorthGridM": [
+                  0.7792858360335231,
+                  0.23029020708054304
+                ],
+                "errorGridM": 0.8126007591183179
+              },
+              {
+                "name": "Grand/17th NW",
+                "signedEastNorthGridM": [
+                  -2.0408570237923414,
+                  -0.649687104858458
+                ],
+                "errorGridM": 2.141772799757691
+              },
+              {
+                "name": "Capitol/16th NE",
+                "signedEastNorthGridM": [
+                  -0.06047234806464985,
+                  0.19203104637563229
+                ],
+                "errorGridM": 0.20132766241272557
+              },
+              {
+                "name": "Capitol/17th NW",
+                "signedEastNorthGridM": [
+                  -1.9421051116660237,
+                  -0.16445534862577915
+                ],
+                "errorGridM": 1.9490556242577903
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.7431381624425537,
+            "max": 2.5611410751101986,
+            "individual": [
+              {
+                "name": "Des Moines/16th SE",
+                "signedEastNorthGridM": [
+                  0.42068333562929183,
+                  -0.051228152588009834
+                ],
+                "errorGridM": 0.4237909773623877
+              },
+              {
+                "name": "Des Moines/17th SW",
+                "signedEastNorthGridM": [
+                  -2.469613721827045,
+                  -0.6785658933222294
+                ],
+                "errorGridM": 2.5611410751101986
+              },
+              {
+                "name": "Walnut/16th NE",
+                "signedEastNorthGridM": [
+                  0.5131313055753708,
+                  -0.7140803094953299
+                ],
+                "errorGridM": 0.8793261199182193
+              },
+              {
+                "name": "Walnut/17th NW",
+                "signedEastNorthGridM": [
+                  -1.9344536663265899,
+                  -0.9485540585592389
+                ],
+                "errorGridM": 2.1544989647650308
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.59554043281954,
+              -93.59360061694646
+            ],
+            [
+              41.596326932495856,
+              -93.58978491676913
+            ],
+            [
+              41.59211563271057,
+              -93.59235191744379
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.816037161872373,
+              0.09795530000701547
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.816037161872373,
+              0.09795530000701547
+            ]
+          },
+          "fit": {
+            "rmse": 1.2634094566146472,
+            "max": 1.6287420257772478,
+            "individual": [
+              {
+                "name": "Grand/16th NE",
+                "signedEastNorthGridM": [
+                  1.5953229998704046,
+                  0.3282455066218972
+                ],
+                "errorGridM": 1.6287420257772478
+              },
+              {
+                "name": "Grand/17th NW",
+                "signedEastNorthGridM": [
+                  -1.2248198613524437,
+                  -0.5517318062484264
+                ],
+                "errorGridM": 1.3433509142400473
+              },
+              {
+                "name": "Capitol/16th NE",
+                "signedEastNorthGridM": [
+                  0.7555648168781772,
+                  0.28998634591698647
+                ],
+                "errorGridM": 0.8093023374008255
+              },
+              {
+                "name": "Capitol/17th NW",
+                "signedEastNorthGridM": [
+                  -1.1260679485858418,
+                  -0.06650005094707012
+                ],
+                "errorGridM": 1.1280298230136865
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.4768004005982927,
+            "max": 1.7525478886089643,
+            "individual": [
+              {
+                "name": "Des Moines/16th SE",
+                "signedEastNorthGridM": [
+                  1.2367204981273971,
+                  0.04672714788466692
+                ],
+                "errorGridM": 1.2376029318153352
+              },
+              {
+                "name": "Des Moines/17th SW",
+                "signedEastNorthGridM": [
+                  -1.653576560143847,
+                  -0.5806105937808752
+                ],
+                "errorGridM": 1.7525478886089643
+              },
+              {
+                "name": "Walnut/16th NE",
+                "signedEastNorthGridM": [
+                  1.329168470168952,
+                  -0.6161250099539757
+                ],
+                "errorGridM": 1.4650252045552181
+              },
+              {
+                "name": "Walnut/17th NW",
+                "signedEastNorthGridM": [
+                  -1.1184165020822547,
+                  -0.8505987608805299
+                ],
+                "errorGridM": 1.4051240956376057
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.595539339818565,
+              -93.59360151563453
+            ],
+            [
+              41.59632751927749,
+              -93.58978643062788
+            ],
+            [
+              41.59211509005633,
+              -93.59235014071155
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.033603195382292374,
+            "rotation_row_vector": [
+              [
+                0.999999828016857,
+                0.0005864863649900315
+              ],
+              [
+                -0.0005864863649900315,
+                0.999999828016857
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              2701.6116398195736,
+              -263.45965622365475
+            ],
+            "source_pivot": [
+              450734.39816866186,
+              4604911.972651221
+            ],
+            "target_pivot": [
+              450735.2142058237,
+              4604912.070606521
+            ]
+          },
+          "fit": {
+            "rmse": 1.2614651907799201,
+            "max": 1.601075761718061,
+            "individual": [
+              {
+                "name": "Grand/16th NE",
+                "signedEastNorthGridM": [
+                  1.5797427140641958,
+                  0.2604929022490978
+                ],
+                "errorGridM": 1.601075761718061
+              },
+              {
+                "name": "Grand/17th NW",
+                "signedEastNorthGridM": [
+                  -1.2716882774257101,
+                  -0.5001566484570503
+                ],
+                "errorGridM": 1.3665093296197284
+              },
+              {
+                "name": "Capitol/16th NE",
+                "signedEastNorthGridM": [
+                  0.802583517623134,
+                  0.23813847359269857
+                ],
+                "errorGridM": 0.8371679851531494
+              },
+              {
+                "name": "Capitol/17th NW",
+                "signedEastNorthGridM": [
+                  -1.1106456615380011,
+                  0.0015318747609853745
+                ],
+                "errorGridM": 1.11064671796817
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.4919762673873822,
+            "max": 1.8376674038381968,
+            "individual": [
+              {
+                "name": "Des Moines/16th SE",
+                "signedEastNorthGridM": [
+                  1.1663349252776243,
+                  -0.03563955891877413
+                ],
+                "errorGridM": 1.166879315131726
+              },
+              {
+                "name": "Des Moines/17th SW",
+                "signedEastNorthGridM": [
+                  -1.755397499888204,
+                  -0.5436921045184135
+                ],
+                "errorGridM": 1.8376674038381968
+              },
+              {
+                "name": "Walnut/16th NE",
+                "signedEastNorthGridM": [
+                  1.4527795178000815,
+                  -0.647705415263772
+                ],
+                "errorGridM": 1.590625861823406
+              },
+              {
+                "name": "Walnut/17th NW",
+                "signedEastNorthGridM": [
+                  -1.0264744214364327,
+                  -0.7626293571665883
+                ],
+                "errorGridM": 1.2787702194982424
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.59555044461584,
+              -93.59362549904016
+            ],
+            [
+              41.596346237038595,
+              -93.58977356452884
+            ],
+            [
+              41.592093121315585,
+              -93.59236203663973
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.033603195382292374,
+            "rotation_row_vector": [
+              [
+                0.999999828016857,
+                0.0005864863649900315
+              ],
+              [
+                -0.0005864863649900315,
+                0.999999828016857
+              ]
+            ],
+            "scale_ratio": 1.0096586814085549,
+            "translation": [
+              -1625.8021876925486,
+              -44743.38293350395
+            ],
+            "source_pivot": [
+              450734.39816866186,
+              4604911.972651221
+            ],
+            "target_pivot": [
+              450735.2142058237,
+              4604912.070606521
+            ]
+          },
+          "fit": {
+            "rmse": 0.5217169156812432,
+            "max": 0.6944118061527084,
+            "individual": [
+              {
+                "name": "Grand/16th NE",
+                "signedEastNorthGridM": [
+                  0.4638687502592802,
+                  0.5167528800666332
+                ],
+                "errorGridM": 0.6944118061527084
+              },
+              {
+                "name": "Grand/17th NW",
+                "signedEastNorthGridM": [
+                  -0.42253715347032994,
+                  0.271955169737339
+                ],
+                "errorGridM": 0.5024910550543901
+              },
+              {
+                "name": "Capitol/16th NE",
+                "signedEastNorthGridM": [
+                  -0.05105744971660897,
+                  -0.5364500377327204
+                ],
+                "errorGridM": 0.5388742953184918
+              },
+              {
+                "name": "Capitol/17th NW",
+                "signedEastNorthGridM": [
+                  0.00982875976478681,
+                  -0.252125034108758
+                ],
+                "errorGridM": 0.2523165419524774
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.081644111366704,
+            "max": 2.8412313763124226,
+            "individual": [
+              {
+                "name": "Des Moines/16th SE",
+                "signedEastNorthGridM": [
+                  -0.1904792653513141,
+                  1.1231229417026043
+                ],
+                "errorGridM": 1.1391608721806978
+              },
+              {
+                "name": "Des Moines/17th SW",
+                "signedEastNorthGridM": [
+                  -1.147888719686307,
+                  1.1333467811346054
+                ],
+                "errorGridM": 1.6131098657844853
+              },
+              {
+                "name": "Walnut/16th NE",
+                "signedEastNorthGridM": [
+                  0.9332880601286888,
+                  -2.683573947288096
+                ],
+                "errorGridM": 2.8412313763124226
+              },
+              {
+                "name": "Walnut/17th NW",
+                "signedEastNorthGridM": [
+                  0.4227152676321566,
+                  -2.2763729840517044
+                ],
+                "errorGridM": 2.315288785445519
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "160a": {
+      "scanSHA256": "a93bd1bdaf0334c9e61d9218d1b5041233b4a0a54522275534a1182af54ea6b6",
+      "region": "full",
+      "previewSize": [
+        1270,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Grand/17th NE",
+            "group": "Grand",
+            "fullPreviewPx": [
+              112.0,
+              475.0
+            ],
+            "cropUV": [
+              0.08818897637795275,
+              0.31666666666666665
+            ],
+            "currentGridM": [
+              450851.09284253296,
+              4604999.468857439
+            ],
+            "parcelObjectID": 1725102,
+            "parcelVertexLonLat": [
+              -93.5898432436014,
+              41.59516246883501
+            ],
+            "targetGridM": [
+              450842.0802981978,
+              4604997.149736696
+            ],
+            "targetPickDistancePx": 1.6117007584383312,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Grand/17th SE",
+            "group": "Grand",
+            "fullPreviewPx": [
+              112.0,
+              568.0
+            ],
+            "cropUV": [
+              0.08818897637795275,
+              0.37866666666666665
+            ],
+            "currentGridM": [
+              450857.6621724,
+              4604975.952943506
+            ],
+            "parcelObjectID": 1723189,
+            "parcelVertexLonLat": [
+              -93.5897672596031,
+              41.5949504590633
+            ],
+            "targetGridM": [
+              450848.25203333853,
+              4604973.5687718475
+            ],
+            "targetPickDistancePx": 2.1455771521858713,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Capitol/17th NE",
+            "group": "Capitol",
+            "fullPreviewPx": [
+              114.0,
+              895.0
+            ],
+            "cropUV": [
+              0.08976377952755905,
+              0.5966666666666667
+            ],
+            "currentGridM": [
+              450881.28261287074,
+              4604893.399317027
+            ],
+            "parcelObjectID": 1723024,
+            "parcelVertexLonLat": [
+              -93.58949942600279,
+              41.5942031073074
+            ],
+            "targetGridM": [
+              450870.0068895669,
+              4604890.444006557
+            ],
+            "targetPickDistancePx": 0.5157322917759585,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Capitol/17th SE",
+            "group": "Capitol",
+            "fullPreviewPx": [
+              114.0,
+              986.0
+            ],
+            "cropUV": [
+              0.08976377952755905,
+              0.6573333333333333
+            ],
+            "currentGridM": [
+              450887.71086259175,
+              4604870.388815604
+            ],
+            "parcelObjectID": 1723091,
+            "parcelVertexLonLat": [
+              -93.58942344469939,
+              41.5939910916973
+            ],
+            "targetGridM": [
+              450876.17858625075,
+              4604866.862424535
+            ],
+            "targetPickDistancePx": 1.2604609352579215,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Des Moines/17th SE",
+            "group": "Des-Moines",
+            "fullPreviewPx": [
+              112.0,
+              105.0
+            ],
+            "cropUV": [
+              0.08818897637795275,
+              0.07
+            ],
+            "currentGridM": [
+              450824.9572352984,
+              4605093.026104982
+            ],
+            "parcelObjectID": 1725142,
+            "parcelVertexLonLat": [
+              -93.5901452760645,
+              41.5960052353894
+            ],
+            "targetGridM": [
+              450817.54841602844,
+              4605090.887210761
+            ],
+            "targetPickDistancePx": 1.0290881571960955,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Walnut/17th NE",
+            "group": "Walnut",
+            "fullPreviewPx": [
+              114.0,
+              1403.0
+            ],
+            "cropUV": [
+              0.08976377952755905,
+              0.9353333333333333
+            ],
+            "currentGridM": [
+              450917.16832666897,
+              4604764.944236563
+            ],
+            "parcelObjectID": 1728261,
+            "parcelVertexLonLat": [
+              -93.5890815405124,
+              41.59303702358301
+            ],
+            "targetGridM": [
+              450903.95077078964,
+              4604760.745629308
+            ],
+            "targetPickDistancePx": 2.226424900054278,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Des Moines/18th SW",
+            "group": "Des-Moines",
+            "fullPreviewPx": [
+              1078.0,
+              99.0
+            ],
+            "cropUV": [
+              0.8488188976377953,
+              0.066
+            ],
+            "currentGridM": [
+              451076.3990924656,
+              4605158.257991256
+            ],
+            "parcelObjectID": 1767199,
+            "parcelVertexLonLat": [
+              -93.5872181570337,
+              41.5965982211516
+            ],
+            "targetGridM": [
+              451061.942233693,
+              4605155.057518155
+            ],
+            "targetPickDistancePx": 11.012171078465308,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Walnut/18th NW",
+            "group": "Walnut",
+            "fullPreviewPx": [
+              745.0,
+              1400.0
+            ],
+            "cropUV": [
+              0.5866141732283464,
+              0.9333333333333333
+            ],
+            "currentGridM": [
+              451081.48479462374,
+              4604807.32507389
+            ],
+            "parcelObjectID": 1722971,
+            "parcelVertexLonLat": [
+              -93.587191614512,
+              41.5934199015816
+            ],
+            "targetGridM": [
+              451061.75346951955,
+              4604802.180014823
+            ],
+            "targetPickDistancePx": 4.860481549803589,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5961953,
+              -93.5904975
+            ],
+            [
+              41.5969701,
+              -93.5865313
+            ],
+            [
+              41.5927856,
+              -93.5891951
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 10.748766157653632,
+            "max": 12.059387695045196,
+            "individual": [
+              {
+                "name": "Grand/17th NE",
+                "signedEastNorthGridM": [
+                  9.012544335157145,
+                  2.3191207433119416
+                ],
+                "errorGridM": 9.306141865200255
+              },
+              {
+                "name": "Grand/17th SE",
+                "signedEastNorthGridM": [
+                  9.410139061452355,
+                  2.384171658195555
+                ],
+                "errorGridM": 9.707470919431815
+              },
+              {
+                "name": "Capitol/17th NE",
+                "signedEastNorthGridM": [
+                  11.275723303842824,
+                  2.9553104704245925
+                ],
+                "errorGridM": 11.656577370799088
+              },
+              {
+                "name": "Capitol/17th SE",
+                "signedEastNorthGridM": [
+                  11.532276340993121,
+                  3.526391069404781
+                ],
+                "errorGridM": 12.059387695045196
+              }
+            ]
+          },
+          "check": {
+            "rmse": 14.889914158453704,
+            "max": 20.391096664427575,
+            "individual": [
+              {
+                "name": "Des Moines/17th SE",
+                "signedEastNorthGridM": [
+                  7.408819269970991,
+                  2.138894220814109
+                ],
+                "errorGridM": 7.711385832840001
+              },
+              {
+                "name": "Walnut/17th NE",
+                "signedEastNorthGridM": [
+                  13.217555879324209,
+                  4.198607254773378
+                ],
+                "errorGridM": 13.868384415745535
+              },
+              {
+                "name": "Des Moines/18th SW",
+                "signedEastNorthGridM": [
+                  14.456858772609849,
+                  3.2004731008782983
+                ],
+                "errorGridM": 14.80688331961294
+              },
+              {
+                "name": "Walnut/18th NW",
+                "signedEastNorthGridM": [
+                  19.731325104192365,
+                  5.145059067755938
+                ],
+                "errorGridM": 20.391096664427575
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.59616947938765,
+              -93.59062094722903
+            ],
+            [
+              41.596944283630094,
+              -93.58665475033196
+            ],
+            [
+              41.5927597808099,
+              -93.58931854128316
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -10.307670760361361,
+              -2.7962484853342175
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              -10.307670760361361,
+              -2.7962484853342175
+            ]
+          },
+          "fit": {
+            "rmse": 1.2119784713437078,
+            "max": 1.4257513805890922,
+            "individual": [
+              {
+                "name": "Grand/17th NE",
+                "signedEastNorthGridM": [
+                  -1.295126430457458,
+                  -0.4771277466788888
+                ],
+                "errorGridM": 1.380218590484982
+              },
+              {
+                "name": "Grand/17th SE",
+                "signedEastNorthGridM": [
+                  -0.8975317042204551,
+                  -0.4120768327265978
+                ],
+                "errorGridM": 0.9876084629805777
+              },
+              {
+                "name": "Capitol/17th NE",
+                "signedEastNorthGridM": [
+                  0.9680525363655761,
+                  0.15906198136508465
+                ],
+                "errorGridM": 0.9810333465686126
+              },
+              {
+                "name": "Capitol/17th SE",
+                "signedEastNorthGridM": [
+                  1.2246055733412504,
+                  0.7301425812765956
+                ],
+                "errorGridM": 1.4257513805890922
+              }
+            ]
+          },
+          "check": {
+            "rmse": 5.72212431793563,
+            "max": 9.711960258494164,
+            "individual": [
+              {
+                "name": "Des Moines/17th SE",
+                "signedEastNorthGridM": [
+                  -2.8988514891825616,
+                  -0.6573542673140764
+                ],
+                "errorGridM": 2.97244925761433
+              },
+              {
+                "name": "Walnut/17th NE",
+                "signedEastNorthGridM": [
+                  2.90988511510659,
+                  1.402358771301806
+                ],
+                "errorGridM": 3.230176698969579
+              },
+              {
+                "name": "Des Moines/18th SW",
+                "signedEastNorthGridM": [
+                  4.149188009731006,
+                  0.4042246174067259
+                ],
+                "errorGridM": 4.168831812560104
+              },
+              {
+                "name": "Walnut/18th NW",
+                "signedEastNorthGridM": [
+                  9.42365432169754,
+                  2.34881061129272
+                ],
+                "errorGridM": 9.711960258494164
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {
+        "rigid": "Fitting correspondences favor a reflection",
+        "similarity_diagnostic": "Fitting correspondences favor a reflection"
+      }
+    },
+    "160b": {
+      "scanSHA256": "a93bd1bdaf0334c9e61d9218d1b5041233b4a0a54522275534a1182af54ea6b6",
+      "region": "full",
+      "previewSize": [
+        1270,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Capitol/18th NE",
+            "group": "Capitol",
+            "fullPreviewPx": [
+              921.0,
+              953.0
+            ],
+            "cropUV": [
+              0.7251968503937007,
+              0.6353333333333333
+            ],
+            "currentGridM": [
+              451077.65483779466,
+              4604925.49019264
+            ],
+            "parcelObjectID": 1723187,
+            "parcelVertexLonLat": [
+              -93.5870183124257,
+              41.594557717149506
+            ],
+            "targetGridM": [
+              451077.0562238238,
+              4604928.403961414
+            ],
+            "targetPickDistancePx": 0.5383323739212182,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Capitol/18th SE",
+            "group": "Capitol",
+            "fullPreviewPx": [
+              899.0,
+              1041.0
+            ],
+            "cropUV": [
+              0.7078740157480315,
+              0.694
+            ],
+            "currentGridM": [
+              451077.69531060115,
+              4604901.42685077
+            ],
+            "parcelObjectID": 1723221,
+            "parcelVertexLonLat": [
+              -93.58701657508398,
+              41.5943490994124
+            ],
+            "targetGridM": [
+              451077.0434828824,
+              4604905.241882369
+            ],
+            "targetPickDistancePx": 1.9198373240880444,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "South Capitol alley east of 18th north return",
+            "group": "E18-alley",
+            "fullPreviewPx": [
+              858.0,
+              1190.0
+            ],
+            "cropUV": [
+              0.6755905511811023,
+              0.7933333333333333
+            ],
+            "currentGridM": [
+              451076.79641395394,
+              4604860.440274189
+            ],
+            "parcelObjectID": 1722986,
+            "parcelVertexLonLat": [
+              -93.58701359177888,
+              41.59399225663489
+            ],
+            "targetGridM": [
+              451077.0226568362,
+              4604865.622904156
+            ],
+            "targetPickDistancePx": 6.228433925996428,
+            "alternatePickDistancesPx": [
+              12.963603315831968,
+              12.963603315831968
+            ]
+          }
+        ],
+        "check": [
+          {
+            "name": "Des Moines/18th SE",
+            "group": "Des-Moines",
+            "fullPreviewPx": [
+              1106.0,
+              200.0
+            ],
+            "cropUV": [
+              0.8708661417322835,
+              0.13333333333333333
+            ],
+            "currentGridM": [
+              451076.4701753788,
+              4605131.182165271
+            ],
+            "parcelObjectID": 1793143,
+            "parcelVertexLonLat": [
+              -93.58703360354849,
+              41.5963890436856
+            ],
+            "targetGridM": [
+              451077.1647972485,
+              4605131.729636533
+            ],
+            "targetPickDistancePx": 0.6369337544054778,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Walnut/18th NE",
+            "group": "Walnut",
+            "fullPreviewPx": [
+              804.0,
+              1397.0
+            ],
+            "cropUV": [
+              0.6330708661417322,
+              0.9313333333333333
+            ],
+            "currentGridM": [
+              451076.3111601599,
+              4604803.690426161
+            ],
+            "parcelObjectID": 1728278,
+            "parcelVertexLonLat": [
+              -93.5870091136772,
+              41.593455310211
+            ],
+            "targetGridM": [
+              451076.9904182299,
+              4604806.007672602
+            ],
+            "targetPickDistancePx": 3.788394114484869,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Grand/18th SE",
+            "group": "Grand",
+            "fullPreviewPx": [
+              999.0,
+              590.0
+            ],
+            "cropUV": [
+              0.7866141732283465,
+              0.3933333333333333
+            ],
+            "currentGridM": [
+              451074.19872299413,
+              4605023.925196803
+            ],
+            "parcelObjectID": 1793143,
+            "parcelVertexLonLat": [
+              -93.5870250542819,
+              41.5953647367138
+            ],
+            "targetGridM": [
+              451077.10376740614,
+              4605018.0044687465
+            ],
+            "targetPickDistancePx": 1.3338423090588023,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5961843,
+              -93.5906195
+            ],
+            [
+              41.5969449,
+              -93.5866952
+            ],
+            [
+              41.5927146,
+              -93.589419
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 4.112524441663999,
+            "max": 5.187565827798429,
+            "individual": [
+              {
+                "name": "Capitol/18th NE",
+                "signedEastNorthGridM": [
+                  0.5986139708547853,
+                  -2.9137687738984823
+                ],
+                "errorGridM": 2.9746238676256866
+              },
+              {
+                "name": "Capitol/18th SE",
+                "signedEastNorthGridM": [
+                  0.6518277187715285,
+                  -3.815031599253416
+                ],
+                "errorGridM": 3.8703159403672682
+              },
+              {
+                "name": "South Capitol alley east of 18th north return",
+                "signedEastNorthGridM": [
+                  -0.2262428822577931,
+                  -5.182629967108369
+                ],
+                "errorGridM": 5.187565827798429
+              }
+            ]
+          },
+          "check": {
+            "rmse": 4.086871284147903,
+            "max": 6.595021133933633,
+            "individual": [
+              {
+                "name": "Des Moines/18th SE",
+                "signedEastNorthGridM": [
+                  -0.6946218697121367,
+                  -0.5474712625145912
+                ],
+                "errorGridM": 0.8844344662900158
+              },
+              {
+                "name": "Walnut/18th NE",
+                "signedEastNorthGridM": [
+                  -0.6792580700130202,
+                  -2.317246441729367
+                ],
+                "errorGridM": 2.4147510425269982
+              },
+              {
+                "name": "Grand/18th SE",
+                "signedEastNorthGridM": [
+                  -2.9050444120075554,
+                  5.920728056691587
+                ],
+                "errorGridM": 6.595021133933633
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.596220040339745,
+              -93.59062392232383
+            ],
+            [
+              41.59698064049971,
+              -93.58669962021729
+            ],
+            [
+              41.59275034041332,
+              -93.58942342140308
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -0.34139960245617357,
+              3.9704767800867558
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              -0.34139960245617357,
+              3.9704767800867558
+            ]
+          },
+          "fit": {
+            "rmse": 1.0156858442837458,
+            "max": 1.3384817194779586,
+            "individual": [
+              {
+                "name": "Capitol/18th NE",
+                "signedEastNorthGridM": [
+                  0.25721437751781195,
+                  1.056708013638854
+                ],
+                "errorGridM": 1.0875619808040589
+              },
+              {
+                "name": "Capitol/18th SE",
+                "signedEastNorthGridM": [
+                  0.3104281254927628,
+                  0.1554451873525977
+                ],
+                "errorGridM": 0.3471726189779872
+              },
+              {
+                "name": "South Capitol alley east of 18th north return",
+                "signedEastNorthGridM": [
+                  -0.5676424738485366,
+                  -1.2121531814336777
+                ],
+                "errorGridM": 1.3384817194779586
+              }
+            ]
+          },
+          "check": {
+            "rmse": 6.453437115502595,
+            "max": 10.410347348436282,
+            "individual": [
+              {
+                "name": "Des Moines/18th SE",
+                "signedEastNorthGridM": [
+                  -1.0360214704996906,
+                  3.4230055194348097
+                ],
+                "errorGridM": 3.576353907741446
+              },
+              {
+                "name": "Walnut/18th NE",
+                "signedEastNorthGridM": [
+                  -1.0206576599157415,
+                  1.6532303420826793
+                ],
+                "errorGridM": 1.9429134367561234
+              },
+              {
+                "name": "Grand/18th SE",
+                "signedEastNorthGridM": [
+                  -3.2464440084295347,
+                  9.891204841434956
+                ],
+                "errorGridM": 10.410347348436282
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {
+        "rigid": "Fitting correspondences favor a reflection",
+        "similarity_diagnostic": "Fitting correspondences favor a reflection"
+      }
+    },
+    "178": {
+      "scanSHA256": "f4d9c07b5758e77d7d59ee2f4f8ad32a02571e5404f1e5166351bfb465fbcf08",
+      "region": "full",
+      "previewSize": [
+        1270,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Maury/8th NW",
+            "group": "Maury",
+            "fullPreviewPx": [
+              262.0,
+              452.0
+            ],
+            "cropUV": [
+              0.2062992125984252,
+              0.30133333333333334
+            ],
+            "currentGridM": [
+              449691.16795688216,
+              4603359.54148726
+            ],
+            "parcelObjectID": 1728713,
+            "parcelVertexLonLat": [
+              -93.60351315701149,
+              41.5803389765126
+            ],
+            "targetGridM": [
+              449691.3090221616,
+              4603359.298400981
+            ],
+            "targetPickDistancePx": 0.2923602349038583,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Maury/9th NE",
+            "group": "Maury",
+            "fullPreviewPx": [
+              796.0,
+              450.0
+            ],
+            "cropUV": [
+              0.6267716535433071,
+              0.3
+            ],
+            "currentGridM": [
+              449825.73797889147,
+              4603394.546134586
+            ],
+            "parcelObjectID": 1730340,
+            "parcelVertexLonLat": [
+              -93.6018898438009,
+              41.58066713018999
+            ],
+            "targetGridM": [
+              449826.8825777306,
+              4603394.7857706
+            ],
+            "targetPickDistancePx": 0.5248653954565761,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Vale/8th NE",
+            "group": "Vale",
+            "fullPreviewPx": [
+              354.0,
+              871.0
+            ],
+            "cropUV": [
+              0.27874015748031494,
+              0.5806666666666667
+            ],
+            "currentGridM": [
+              449741.86815987795,
+              4603259.298523163
+            ],
+            "parcelObjectID": 1730230,
+            "parcelVertexLonLat": [
+              -93.60289261069468,
+              41.579442804052796
+            ],
+            "targetGridM": [
+              449742.34299175406,
+              4603259.442589303
+            ],
+            "targetPickDistancePx": 1.2875780142925732,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Vale/10th NW",
+            "group": "Vale",
+            "fullPreviewPx": [
+              1140.0,
+              865.0
+            ],
+            "cropUV": [
+              0.8976377952755905,
+              0.5766666666666667
+            ],
+            "currentGridM": [
+              449939.7444734616,
+              4603311.599685804
+            ],
+            "parcelObjectID": 1809561,
+            "parcelVertexLonLat": [
+              -93.60049283327838,
+              41.579927905153504
+            ],
+            "targetGridM": [
+              449942.76604851347,
+              4603311.904940627
+            ],
+            "targetPickDistancePx": 0.5904555612069874,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Shaw/8th SW",
+            "group": "Shaw",
+            "fullPreviewPx": [
+              263.0,
+              126.0
+            ],
+            "cropUV": [
+              0.20708661417322835,
+              0.084
+            ],
+            "currentGridM": [
+              449670.0301772809,
+              4603442.222688152
+            ],
+            "parcelObjectID": 1809561,
+            "parcelVertexLonLat": [
+              -93.6037760912002,
+              41.5810800756309
+            ],
+            "targetGridM": [
+              449669.9662524039,
+              4603441.729575358
+            ],
+            "targetPickDistancePx": 1.787530878736324,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Shaw/8th SE",
+            "group": "Shaw",
+            "fullPreviewPx": [
+              354.0,
+              126.0
+            ],
+            "cropUV": [
+              0.27874015748031494,
+              0.084
+            ],
+            "currentGridM": [
+              449692.9847359217,
+              4603448.101223105
+            ],
+            "parcelObjectID": 1809561,
+            "parcelVertexLonLat": [
+              -93.6034937309435,
+              41.581137156869794
+            ],
+            "targetGridM": [
+              449693.5478644227,
+              4603447.902236553
+            ],
+            "targetPickDistancePx": 1.5578128968782083,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Shaw/9th SW",
+            "group": "Shaw",
+            "fullPreviewPx": [
+              704.0,
+              125.0
+            ],
+            "cropUV": [
+              0.5543307086614173,
+              0.08333333333333333
+            ],
+            "currentGridM": [
+              449781.20552386856,
+              4603470.9650270445
+            ],
+            "parcelObjectID": 1809561,
+            "parcelVertexLonLat": [
+              -93.60243519753519,
+              41.58135113916751
+            ],
+            "targetGridM": [
+              449781.95201237494,
+              4603471.042554126
+            ],
+            "targetPickDistancePx": 0.9483288178060926,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Shaw/9th SE",
+            "group": "Shaw",
+            "fullPreviewPx": [
+              796.0,
+              124.0
+            ],
+            "cropUV": [
+              0.6267716535433071,
+              0.08266666666666667
+            ],
+            "currentGridM": [
+              449804.34652318904,
+              4603477.161914984
+            ],
+            "parcelObjectID": 1809561,
+            "parcelVertexLonLat": [
+              -93.60215284176999,
+              41.5814082121034
+            ],
+            "targetGridM": [
+              449805.5330462104,
+              4603477.214661667
+            ],
+            "targetPickDistancePx": 1.0378946983203716,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Shaw/10th SW",
+            "group": "Shaw",
+            "fullPreviewPx": [
+              1139.0,
+              121.0
+            ],
+            "cropUV": [
+              0.8968503937007875,
+              0.08066666666666666
+            ],
+            "currentGridM": [
+              449890.6696329906,
+              4603500.081577799
+            ],
+            "parcelObjectID": 1809561,
+            "parcelVertexLonLat": [
+              -93.6010942355982,
+              41.5816221982065
+            ],
+            "targetGridM": [
+              449893.9425227495,
+              4603500.356729878
+            ],
+            "targetPickDistancePx": 0.4410353336052092,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Railroad/8th NE",
+            "group": "Railroad",
+            "fullPreviewPx": [
+              355.0,
+              1289.0
+            ],
+            "cropUV": [
+              0.2795275590551181,
+              0.8593333333333333
+            ],
+            "currentGridM": [
+              449769.5487823007,
+              4603153.428885629
+            ],
+            "parcelObjectID": 1728697,
+            "parcelVertexLonLat": [
+              -93.60255453512738,
+              41.578489850115695
+            ],
+            "targetGridM": [
+              449769.78696461103,
+              4603153.447518765
+            ],
+            "targetPickDistancePx": 0.916924375887387,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Railroad/9th NW",
+            "group": "Railroad",
+            "fullPreviewPx": [
+              703.0,
+              1288.0
+            ],
+            "cropUV": [
+              0.5535433070866141,
+              0.8586666666666667
+            ],
+            "currentGridM": [
+              449857.26839807915,
+              4603176.16539458
+            ],
+            "parcelObjectID": 1728760,
+            "parcelVertexLonLat": [
+              -93.60149573132618,
+              41.5787038324496
+            ],
+            "targetGridM": [
+              449858.2169881977,
+              4603176.588638943
+            ],
+            "targetPickDistancePx": 1.1477906517844454,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Railroad/10th NW",
+            "group": "Railroad",
+            "fullPreviewPx": [
+              1139.0,
+              1287.0
+            ],
+            "cropUV": [
+              0.8968503937007875,
+              0.858
+            ],
+            "currentGridM": [
+              449967.1857761559,
+              4603204.588675851
+            ],
+            "parcelObjectID": 1736270,
+            "parcelVertexLonLat": [
+              -93.6001545555901,
+              41.578974858922
+            ],
+            "targetGridM": [
+              449970.2295209859,
+              4603205.900286147
+            ],
+            "targetPickDistancePx": 2.051807904127721,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5812144,
+              -93.6046716
+            ],
+            [
+              41.5819735,
+              -93.6008356
+            ],
+            [
+              41.5777967,
+              -93.6034591
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 1.651956335460347,
+            "max": 3.0369551035345683,
+            "individual": [
+              {
+                "name": "Maury/8th NW",
+                "signedEastNorthGridM": [
+                  -0.1410652794293128,
+                  0.24308627843856812
+                ],
+                "errorGridM": 0.28105222259498885
+              },
+              {
+                "name": "Maury/9th NE",
+                "signedEastNorthGridM": [
+                  -1.1445988391060382,
+                  -0.2396360132843256
+                ],
+                "errorGridM": 1.1694152048548436
+              },
+              {
+                "name": "Vale/8th NE",
+                "signedEastNorthGridM": [
+                  -0.47483187611214817,
+                  -0.14406613912433386
+                ],
+                "errorGridM": 0.496205968338123
+              },
+              {
+                "name": "Vale/10th NW",
+                "signedEastNorthGridM": [
+                  -3.0215750518837012,
+                  -0.3052548225969076
+                ],
+                "errorGridM": 3.0369551035345683
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.7848700168222105,
+            "max": 3.3143180534969297,
+            "individual": [
+              {
+                "name": "Shaw/8th SW",
+                "signedEastNorthGridM": [
+                  0.06392487697303295,
+                  0.49311279412359
+                ],
+                "errorGridM": 0.4972389944728706
+              },
+              {
+                "name": "Shaw/8th SE",
+                "signedEastNorthGridM": [
+                  -0.5631285010022111,
+                  0.1989865517243743
+                ],
+                "errorGridM": 0.5972515018048548
+              },
+              {
+                "name": "Shaw/9th SW",
+                "signedEastNorthGridM": [
+                  -0.7464885063818656,
+                  -0.07752708159387112
+                ],
+                "errorGridM": 0.7505035233366272
+              },
+              {
+                "name": "Shaw/9th SE",
+                "signedEastNorthGridM": [
+                  -1.1865230213734321,
+                  -0.05274668335914612
+                ],
+                "errorGridM": 1.187694865213506
+              },
+              {
+                "name": "Shaw/10th SW",
+                "signedEastNorthGridM": [
+                  -3.2728897588676773,
+                  -0.2751520788297057
+                ],
+                "errorGridM": 3.2844354218320735
+              },
+              {
+                "name": "Railroad/8th NE",
+                "signedEastNorthGridM": [
+                  -0.23818231030600145,
+                  -0.018633135594427586
+                ],
+                "errorGridM": 0.23891003889494616
+              },
+              {
+                "name": "Railroad/9th NW",
+                "signedEastNorthGridM": [
+                  -0.9485901185544208,
+                  -0.42324436269700527
+                ],
+                "errorGridM": 1.0387295141536532
+              },
+              {
+                "name": "Railroad/10th NW",
+                "signedEastNorthGridM": [
+                  -3.043744830007199,
+                  -1.311610296368599
+                ],
+                "errorGridM": 3.3143180534969297
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.581215479391204,
+              -93.60465726826905
+            ],
+            [
+              41.58197457891442,
+              -93.60082126803178
+            ],
+            [
+              41.57779777923578,
+              -93.603444769002
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              1.1955177616328,
+              0.11146767414174974
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              1.1955177616328,
+              0.11146767414174974
+            ]
+          },
+          "fit": {
+            "rmse": 1.1345800854260524,
+            "max": 1.836311157185389,
+            "individual": [
+              {
+                "name": "Maury/8th NW",
+                "signedEastNorthGridM": [
+                  1.054452482785564,
+                  0.3545539518818259
+                ],
+                "errorGridM": 1.1124650750687233
+              },
+              {
+                "name": "Maury/9th NE",
+                "signedEastNorthGridM": [
+                  0.050918924855068326,
+                  -0.12816834170371294
+                ],
+                "errorGridM": 0.1379125111201874
+              },
+              {
+                "name": "Vale/8th NE",
+                "signedEastNorthGridM": [
+                  0.7206858893041499,
+                  -0.03259846568107605
+                ],
+                "errorGridM": 0.7214227685669989
+              },
+              {
+                "name": "Vale/10th NW",
+                "signedEastNorthGridM": [
+                  -1.826057284255512,
+                  -0.1937871528789401
+                ],
+                "errorGridM": 1.836311157185389
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.2716209918743095,
+            "max": 2.2036981652401644,
+            "individual": [
+              {
+                "name": "Shaw/8th SW",
+                "signedEastNorthGridM": [
+                  1.2594426373834722,
+                  0.6045804675668478
+                ],
+                "errorGridM": 1.397037329001192
+              },
+              {
+                "name": "Shaw/8th SE",
+                "signedEastNorthGridM": [
+                  0.6323892612708732,
+                  0.3104542251676321
+                ],
+                "errorGridM": 0.7044842111042345
+              },
+              {
+                "name": "Shaw/9th SW",
+                "signedEastNorthGridM": [
+                  0.44902925635688007,
+                  0.03394058905541897
+                ],
+                "errorGridM": 0.45031015605895625
+              },
+              {
+                "name": "Shaw/9th SE",
+                "signedEastNorthGridM": [
+                  0.00899474328616634,
+                  0.05872098729014397
+                ],
+                "errorGridM": 0.05940588990254488
+              },
+              {
+                "name": "Shaw/10th SW",
+                "signedEastNorthGridM": [
+                  -2.0773719933931716,
+                  -0.16368440724909306
+                ],
+                "errorGridM": 2.083810688165028
+              },
+              {
+                "name": "Railroad/8th NE",
+                "signedEastNorthGridM": [
+                  0.9573354533058591,
+                  0.0928345350548625
+                ],
+                "errorGridM": 0.961826086699247
+              },
+              {
+                "name": "Railroad/9th NW",
+                "signedEastNorthGridM": [
+                  0.24692764674546197,
+                  -0.3117766920477152
+                ],
+                "errorGridM": 0.3977159393731504
+              },
+              {
+                "name": "Railroad/10th NW",
+                "signedEastNorthGridM": [
+                  -1.8482270613312721,
+                  -1.2001426303759217
+                ],
+                "errorGridM": 2.2036981652401644
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.58121211182014,
+              -93.60465998510308
+            ],
+            [
+              41.581976458066585,
+              -93.60082583343775
+            ],
+            [
+              41.577796076141105,
+              -93.60343919446876
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.10439601326070809,
+            "rotation_row_vector": [
+              [
+                0.999998340059783,
+                0.0018220531491879148
+              ],
+              [
+                -0.0018220531491879148,
+                0.999998340059783
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              8389.456352619804,
+              -811.806109351106
+            ],
+            "source_pivot": [
+              449799.6296422783,
+              4603331.246457703
+            ],
+            "target_pivot": [
+              449800.82516003994,
+              4603331.357925378
+            ]
+          },
+          "fit": {
+            "rmse": 1.117562422125736,
+            "max": 1.7915617629644665,
+            "individual": [
+              {
+                "name": "Maury/8th NW",
+                "signedEastNorthGridM": [
+                  1.0030748341814615,
+                  0.15688485838472843
+                ],
+                "errorGridM": 1.0152694133866944
+              },
+              {
+                "name": "Maury/9th NE",
+                "signedEastNorthGridM": [
+                  -0.06446365412557498,
+                  -0.08069776371121407
+                ],
+                "errorGridM": 0.10328451854567894
+              },
+              {
+                "name": "Vale/8th NE",
+                "signedEastNorthGridM": [
+                  0.8518703320296481,
+                  -0.13771994318813086
+                ],
+                "errorGridM": 0.8629309620960677
+              },
+              {
+                "name": "Vale/10th NW",
+                "signedEastNorthGridM": [
+                  -1.7905039876350202,
+                  0.06155502237379551
+                ],
+                "errorGridM": 1.7915617629644665
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.2562015899122456,
+            "max": 2.3851517943989875,
+            "individual": [
+              {
+                "name": "Shaw/8th SW",
+                "signedEastNorthGridM": [
+                  1.0574535516789183,
+                  0.36826000548899174
+                ],
+                "errorGridM": 1.1197425800607526
+              },
+              {
+                "name": "Shaw/8th SE",
+                "signedEastNorthGridM": [
+                  0.41965141211403534,
+                  0.11594885215163231
+                ],
+                "errorGridM": 0.43537506130299314
+              },
+              {
+                "name": "Shaw/9th SW",
+                "signedEastNorthGridM": [
+                  0.19448608480161056,
+                  0.000141192227602005
+                ],
+                "errorGridM": 0.19448613605268728
+              },
+              {
+                "name": "Shaw/9th SE",
+                "signedEastNorthGridM": [
+                  -0.25687814253615215,
+                  0.06707551050931215
+                ],
+                "errorGridM": 0.26549106241624887
+              },
+              {
+                "name": "Shaw/10th SW",
+                "signedEastNorthGridM": [
+                  -2.3851510240347125,
+                  0.0019169952720403671
+                ],
+                "errorGridM": 2.3851517943989875
+              },
+              {
+                "name": "Railroad/8th NE",
+                "signedEastNorthGridM": [
+                  1.281374855840113,
+                  0.0383277703076601
+                ],
+                "errorGridM": 1.2819479471320305
+              },
+              {
+                "name": "Railroad/9th NW",
+                "signedEastNorthGridM": [
+                  0.5293909787433222,
+                  -0.20648444071412086
+                ],
+                "errorGridM": 0.5682346633494263
+              },
+              {
+                "name": "Railroad/10th NW",
+                "signedEastNorthGridM": [
+                  -1.6177416287828237,
+                  -0.8946149973198771
+                ],
+                "errorGridM": 1.8486275911947616
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.58122194005613,
+              -93.60468163879476
+            ],
+            [
+              41.581993006515695,
+              -93.60081377696135
+            ],
+            [
+              41.57777587114167,
+              -93.6034501143408
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.10439601326070809,
+            "rotation_row_vector": [
+              [
+                0.999998340059783,
+                0.0018220531491879148
+              ],
+              [
+                -0.0018220531491879148,
+                0.999998340059783
+              ]
+            ],
+            "scale_ratio": 1.0087918905834872,
+            "translation": [
+              4508.6158957576845,
+              -41290.929038254544
+            ],
+            "source_pivot": [
+              449799.6296422783,
+              4603331.246457703
+            ],
+            "target_pivot": [
+              449800.82516003994,
+              4603331.357925378
+            ]
+          },
+          "fit": {
+            "rmse": 0.6034698310142942,
+            "max": 0.8449200860494344,
+            "individual": [
+              {
+                "name": "Maury/8th NW",
+                "signedEastNorthGridM": [
+                  0.04904391529271379,
+                  0.4039263129234314
+                ],
+                "errorGridM": 0.40689282606007776
+              },
+              {
+                "name": "Maury/9th NE",
+                "signedEastNorthGridM": [
+                  0.16408743854844943,
+                  0.4762618485838175
+                ],
+                "errorGridM": 0.5037360776298103
+              },
+              {
+                "name": "Vale/8th NE",
+                "signedEastNorthGridM": [
+                  0.34520861046621576,
+                  -0.77118153963238
+                ],
+                "errorGridM": 0.8449200860494344
+              },
+              {
+                "name": "Vale/10th NW",
+                "signedEastNorthGridM": [
+                  -0.5582539680181071,
+                  -0.10887651424854994
+                ],
+                "errorGridM": 0.5687720001572479
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.67494837180568,
+            "max": 2.1756317495330397,
+            "individual": [
+              {
+                "name": "Shaw/8th SW",
+                "signedEastNorthGridM": [
+                  -0.08374238508986309,
+                  1.3418712290003896
+                ],
+                "errorGridM": 1.3444817523044168
+              },
+              {
+                "name": "Shaw/8th SE",
+                "signedEastNorthGridM": [
+                  -0.5198229882516898,
+                  1.141609470359981
+                ],
+                "errorGridM": 1.2543875485393312
+              },
+              {
+                "name": "Shaw/9th SW",
+                "signedEastNorthGridM": [
+                  0.03027638007188216,
+                  1.228229864500463
+                ],
+                "errorGridM": 1.2286029705486972
+              },
+              {
+                "name": "Shaw/9th SE",
+                "signedEastNorthGridM": [
+                  -0.21773395780473948,
+                  1.3500183271244168
+                ],
+                "errorGridM": 1.3674639154117103
+              },
+              {
+                "name": "Shaw/10th SW",
+                "signedEastNorthGridM": [
+                  -1.5874337547575124,
+                  1.4877592492848635
+                ],
+                "errorGridM": 2.1756317495330397
+              },
+              {
+                "name": "Railroad/8th NE",
+                "signedEastNorthGridM": [
+                  1.019790422753431,
+                  -1.5254868604242802
+                ],
+                "errorGridM": 1.8349612169380443
+              },
+              {
+                "name": "Railroad/9th NW",
+                "signedEastNorthGridM": [
+                  1.038696374045685,
+                  -1.5689811296761036
+                ],
+                "errorGridM": 1.8816460726543012
+              },
+              {
+                "name": "Railroad/10th NW",
+                "signedEastNorthGridM": [
+                  -0.1424760902300477,
+                  -2.0054243206977844
+                ],
+                "errorGridM": 2.010479082789326
+              }
+            ]
+          }
+        },
+        "one_lot_east": {
+          "anchors": [
+            [
+              41.58124847182823,
+              -93.60449943351047
+            ],
+            [
+              41.58200756610632,
+              -93.60066342941438
+            ],
+            [
+              41.5778307699763,
+              -93.6032869419077
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              14.378110216988716,
+              3.6821942841634154
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              14.378110216988716,
+              3.6821942841634154
+            ]
+          },
+          "fit": {
+            "rmse": 13.704674556187284,
+            "max": 14.768252306678518,
+            "individual": [
+              {
+                "name": "Maury/8th NW",
+                "signedEastNorthGridM": [
+                  14.237044943147339,
+                  3.9252805607393384
+                ],
+                "errorGridM": 14.768252306678518
+              },
+              {
+                "name": "Maury/9th NE",
+                "signedEastNorthGridM": [
+                  13.233511390106287,
+                  3.4425582587718964
+                ],
+                "errorGridM": 13.673954478391078
+              },
+              {
+                "name": "Vale/8th NE",
+                "signedEastNorthGridM": [
+                  13.903278354962822,
+                  3.5381281385198236
+                ],
+                "errorGridM": 14.346410691882603
+              },
+              {
+                "name": "Vale/10th NW",
+                "signedEastNorthGridM": [
+                  11.35653520206688,
+                  3.3769394364207983
+                ],
+                "errorGridM": 11.847979226561728
+              }
+            ]
+          },
+          "check": {
+            "rmse": 13.653213096255287,
+            "max": 15.033481524542513,
+            "individual": [
+              {
+                "name": "Shaw/8th SW",
+                "signedEastNorthGridM": [
+                  14.44203509169165,
+                  4.1753070736303926
+                ],
+                "errorGridM": 15.033481524542513
+              },
+              {
+                "name": "Shaw/8th SE",
+                "signedEastNorthGridM": [
+                  13.814981715404429,
+                  3.8811808302998543
+                ],
+                "errorGridM": 14.349818271826503
+              },
+              {
+                "name": "Shaw/9th SW",
+                "signedEastNorthGridM": [
+                  13.631621709966566,
+                  3.6046671932563186
+                ],
+                "errorGridM": 14.100167942892389
+              },
+              {
+                "name": "Shaw/9th SE",
+                "signedEastNorthGridM": [
+                  13.191587196255568,
+                  3.6294475933536887
+                ],
+                "errorGridM": 13.681771178809955
+              },
+              {
+                "name": "Shaw/10th SW",
+                "signedEastNorthGridM": [
+                  11.105220461729914,
+                  3.4070421988144517
+                ],
+                "errorGridM": 11.616103393484718
+              },
+              {
+                "name": "Railroad/8th NE",
+                "signedEastNorthGridM": [
+                  14.139927919954062,
+                  3.6635611318051815
+                ],
+                "errorGridM": 14.606821753823453
+              },
+              {
+                "name": "Railroad/9th NW",
+                "signedEastNorthGridM": [
+                  13.429520124162082,
+                  3.2589498925954103
+                ],
+                "errorGridM": 13.819289604307523
+              },
+              {
+                "name": "Railroad/10th NW",
+                "signedEastNorthGridM": [
+                  11.334365435643122,
+                  2.370583943091333
+                ],
+                "errorGridM": 11.579616058399516
+              }
+            ]
+          }
+        },
+        "one_lot_west": {
+          "anchors": [
+            [
+              41.58118032791493,
+              -93.60484376630563
+            ],
+            [
+              41.58193943363681,
+              -93.60100777040175
+            ],
+            [
+              41.57776262976692,
+              -93.60363125790845
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -14.378110216988716,
+              -3.6821942841634154
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              -14.378110216988716,
+              -3.6821942841634154
+            ]
+          },
+          "fit": {
+            "rmse": 16.06913289209537,
+            "max": 17.850736647405917,
+            "individual": [
+              {
+                "name": "Maury/8th NW",
+                "signedEastNorthGridM": [
+                  -14.519175503170118,
+                  -3.43910800665617
+                ],
+                "errorGridM": 14.920922262826176
+              },
+              {
+                "name": "Maury/9th NE",
+                "signedEastNorthGridM": [
+                  -15.52270906715421,
+                  -3.921830289065838
+                ],
+                "errorGridM": 16.010473122295473
+              },
+              {
+                "name": "Vale/8th NE",
+                "signedEastNorthGridM": [
+                  -14.852942105964758,
+                  -3.826260417699814
+                ],
+                "errorGridM": 15.337866800412538
+              },
+              {
+                "name": "Vale/10th NW",
+                "signedEastNorthGridM": [
+                  -17.399685303738806,
+                  -3.987449082545936
+                ],
+                "errorGridM": 17.850736647405917
+              }
+            ]
+          },
+          "check": {
+            "rmse": 16.141205370527533,
+            "max": 18.123441135355517,
+            "individual": [
+              {
+                "name": "Shaw/8th SW",
+                "signedEastNorthGridM": [
+                  -14.31418533984106,
+                  -3.1890814900398254
+                ],
+                "errorGridM": 14.665133572301187
+              },
+              {
+                "name": "Shaw/8th SE",
+                "signedEastNorthGridM": [
+                  -14.941238716070075,
+                  -3.4832077315077186
+                ],
+                "errorGridM": 15.341882233657854
+              },
+              {
+                "name": "Shaw/9th SW",
+                "signedEastNorthGridM": [
+                  -15.124598720401991,
+                  -3.7597213638946414
+                ],
+                "errorGridM": 15.584896252054786
+              },
+              {
+                "name": "Shaw/9th SE",
+                "signedEastNorthGridM": [
+                  -15.564633236499503,
+                  -3.734940964728594
+                ],
+                "errorGridM": 16.00648592904616
+              },
+              {
+                "name": "Shaw/10th SW",
+                "signedEastNorthGridM": [
+                  -17.65099997719517,
+                  -3.957346362993121
+                ],
+                "errorGridM": 18.08917882137381
+              },
+              {
+                "name": "Railroad/8th NE",
+                "signedEastNorthGridM": [
+                  -14.61629254143918,
+                  -3.7008274057880044
+                ],
+                "errorGridM": 15.077537303696587
+              },
+              {
+                "name": "Railroad/9th NW",
+                "signedEastNorthGridM": [
+                  -15.32670036132913,
+                  -4.105438616126776
+                ],
+                "errorGridM": 15.867021465818702
+              },
+              {
+                "name": "Railroad/10th NW",
+                "signedEastNorthGridM": [
+                  -17.42185509140836,
+                  -4.993804537691176
+                ],
+                "errorGridM": 18.123441135355517
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "213a": {
+      "scanSHA256": "c5e7840421506fbbfb3a6b8be1fff2e28d11ff61f319cd30c6f60138a4bc8873",
+      "region": "pct:11.7,0,88.3,48.708",
+      "previewSize": [
+        1274,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Hewitt/17th NE",
+            "group": "Hewitt",
+            "fullPreviewPx": [
+              771.0,
+              617.0
+            ],
+            "cropUV": [
+              0.5528658366386889,
+              0.8444882428622267
+            ],
+            "currentGridM": [
+              450937.9343890656,
+              4604631.792719344
+            ],
+            "parcelObjectID": 1725701,
+            "parcelVertexLonLat": [
+              -93.58866367208998,
+              41.591870940292
+            ],
+            "targetGridM": [
+              450937.89450368955,
+              4604631.047506939
+            ],
+            "targetPickDistancePx": 1.3880129252399558,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Hewitt/18th NW",
+            "group": "Hewitt",
+            "fullPreviewPx": [
+              1189.0,
+              501.0
+            ],
+            "cropUV": [
+              0.9244405489349673,
+              0.6857189784019053
+            ],
+            "currentGridM": [
+              451048.23606260295,
+              4604659.771108896
+            ],
+            "parcelObjectID": 1719767,
+            "parcelVertexLonLat": [
+              -93.5873271702884,
+              41.592141704572896
+            ],
+            "targetGridM": [
+              451049.4901243387,
+              4604660.349333084
+            ],
+            "targetPickDistancePx": 3.953322783578601,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "17th east alley south return",
+            "group": "Alley-17-18",
+            "fullPreviewPx": [
+              715.0,
+              426.0
+            ],
+            "cropUV": [
+              0.5030854924076085,
+              0.5830664367249733
+            ],
+            "currentGridM": [
+              450924.60132163827,
+              4604681.5614328915
+            ],
+            "parcelObjectID": 1719927,
+            "parcelVertexLonLat": [
+              -93.58882607042538,
+              41.592324125066696
+            ],
+            "targetGridM": [
+              450924.7026293308,
+              4604681.453156861
+            ],
+            "targetPickDistancePx": 1.5334696558633318,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Walnut/17th SE",
+            "group": "Walnut",
+            "fullPreviewPx": [
+              654.0,
+              212.0
+            ],
+            "cropUV": [
+              0.4488604745844675,
+              0.29016451780679425
+            ],
+            "currentGridM": [
+              450910.1196011231,
+              4604737.314189893
+            ],
+            "parcelObjectID": 1723061,
+            "parcelVertexLonLat": [
+              -93.5890055645989,
+              41.5928250101892
+            ],
+            "targetGridM": [
+              450910.1222515588,
+              4604737.16433224
+            ],
+            "targetPickDistancePx": 1.8545169709019362,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Walnut/17th SW",
+            "group": "Walnut",
+            "fullPreviewPx": [
+              588.0,
+              233.0
+            ],
+            "cropUV": [
+              0.39019078316926564,
+              0.31890722947633515
+            ],
+            "currentGridM": [
+              450892.68493051175,
+              4604732.201328142
+            ],
+            "parcelObjectID": 1767199,
+            "parcelVertexLonLat": [
+              -93.58921733434228,
+              41.59278210623901
+            ],
+            "targetGridM": [
+              450892.4399930113,
+              4604732.521536487
+            ],
+            "targetPickDistancePx": 1.244582570270896,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Walnut/18th SW",
+            "group": "Walnut",
+            "fullPreviewPx": [
+              1182.0,
+              64.0
+            ],
+            "cropUV": [
+              0.9182180059060823,
+              0.08759683556431525
+            ],
+            "currentGridM": [
+              451049.4562917137,
+              4604773.036333014
+            ],
+            "parcelObjectID": 1719776,
+            "parcelVertexLonLat": [
+              -93.5873357087752,
+              41.5931633081911
+            ],
+            "targetGridM": [
+              451049.5503233627,
+              4604773.7743038
+            ],
+            "targetPickDistancePx": 1.987457163621427,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5933357,
+              -93.5905794
+            ],
+            [
+              41.5933034,
+              -93.5870436
+            ],
+            [
+              41.5916303,
+              -93.5906252
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 0.9102991026132609,
+            "max": 1.380946794569857,
+            "individual": [
+              {
+                "name": "Hewitt/17th NE",
+                "signedEastNorthGridM": [
+                  0.03988537605619058,
+                  0.7452124049887061
+                ],
+                "errorGridM": 0.7462790173736598
+              },
+              {
+                "name": "Hewitt/18th NW",
+                "signedEastNorthGridM": [
+                  -1.2540617357590236,
+                  -0.5782241886481643
+                ],
+                "errorGridM": 1.380946794569857
+              },
+              {
+                "name": "17th east alley south return",
+                "signedEastNorthGridM": [
+                  -0.1013076925300993,
+                  0.10827603098005056
+                ],
+                "errorGridM": 0.1482799630785158
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.49613000211540575,
+            "max": 0.7439373846319789,
+            "individual": [
+              {
+                "name": "Walnut/17th SE",
+                "signedEastNorthGridM": [
+                  -0.002650435722898692,
+                  0.1498576533049345
+                ],
+                "errorGridM": 0.14988108974644923
+              },
+              {
+                "name": "Walnut/17th SW",
+                "signedEastNorthGridM": [
+                  0.24493750045076013,
+                  -0.3202083455398679
+                ],
+                "errorGridM": 0.40314732255150293
+              },
+              {
+                "name": "Walnut/18th SW",
+                "signedEastNorthGridM": [
+                  -0.09403164900140837,
+                  -0.7379707861691713
+                ],
+                "errorGridM": 0.7439373846319789
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.593334900605925,
+              -93.59057413141
+            ],
+            [
+              41.59330260044356,
+              -93.5870383314544
+            ],
+            [
+              41.591629500606864,
+              -93.59061993154839
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.4384946840776441,
+              -0.09175474910686413
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.4384946840776441,
+              -0.09175474910686413
+            ]
+          },
+          "fit": {
+            "rmse": 0.7924316599778072,
+            "max": 1.0554721220604055,
+            "individual": [
+              {
+                "name": "Hewitt/17th NE",
+                "signedEastNorthGridM": [
+                  0.4783800592413172,
+                  0.6534576546400785
+                ],
+                "errorGridM": 0.809848373146133
+              },
+              {
+                "name": "Hewitt/18th NW",
+                "signedEastNorthGridM": [
+                  -0.8155670530395582,
+                  -0.6699789417907596
+                ],
+                "errorGridM": 1.0554721220604055
+              },
+              {
+                "name": "17th east alley south return",
+                "signedEastNorthGridM": [
+                  0.337186990538612,
+                  0.016521279700100422
+                ],
+                "errorGridM": 0.33759149762903534
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.7387441025929146,
+            "max": 0.8983870261033483,
+            "individual": [
+              {
+                "name": "Walnut/17th SE",
+                "signedEastNorthGridM": [
+                  0.43584424833534285,
+                  0.05810290388762951
+                ],
+                "errorGridM": 0.43970007533223726
+              },
+              {
+                "name": "Walnut/17th SW",
+                "signedEastNorthGridM": [
+                  0.6834321845090017,
+                  -0.41196309495717287
+                ],
+                "errorGridM": 0.7979931969819284
+              },
+              {
+                "name": "Walnut/18th SW",
+                "signedEastNorthGridM": [
+                  0.3444630353478715,
+                  -0.8297255365177989
+                ],
+                "errorGridM": 0.8983870261033483
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.593323742103095,
+              -93.5905845766619
+            ],
+            [
+              41.59330854403009,
+              -93.58704857302149
+            ],
+            [
+              41.59161815597792,
+              -93.59061573949701
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.3691464775567304,
+            "rotation_row_vector": [
+              [
+                0.999979245097641,
+                0.006442776882065882
+              ],
+              [
+                -0.006442776882065882,
+                0.999979245097641
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              29676.580571977538,
+              -2810.0232815742493
+            ],
+            "source_pivot": [
+              450970.25725776894,
+              4604657.708420377
+            ],
+            "target_pivot": [
+              450970.695752453,
+              4604657.616665628
+            ]
+          },
+          "fit": {
+            "rmse": 0.6940723172794143,
+            "max": 0.8472161935661967,
+            "individual": [
+              {
+                "name": "Hewitt/17th NE",
+                "signedEastNorthGridM": [
+                  0.646027973445598,
+                  0.4457695987075567
+                ],
+                "errorGridM": 0.7848966031307069
+              },
+              {
+                "name": "Hewitt/18th NW",
+                "signedEastNorthGridM": [
+                  -0.8304750467068516,
+                  -0.1675902009010315
+                ],
+                "errorGridM": 0.8472161935661967
+              },
+              {
+                "name": "17th east alley south return",
+                "signedEastNorthGridM": [
+                  0.18446103477617726,
+                  -0.27811025734990835
+                ],
+                "errorGridM": 0.33372322153834355
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.646842886278923,
+            "max": 0.9360325400816562,
+            "individual": [
+              {
+                "name": "Walnut/17th SE",
+                "signedEastNorthGridM": [
+                  -0.07578338478924707,
+                  -0.3309963755309582
+                ],
+                "errorGridM": 0.33956107259923973
+              },
+              {
+                "name": "Walnut/17th SW",
+                "signedEastNorthGridM": [
+                  0.20510687760543078,
+                  -0.9132842300459743
+                ],
+                "errorGridM": 0.9360325400816562
+              },
+              {
+                "name": "Walnut/18th SW",
+                "signedEastNorthGridM": [
+                  -0.40021103143226355,
+                  -0.3218534616753459
+                ],
+                "errorGridM": 0.5135742599395725
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.59333678932336,
+              -93.59060947992376
+            ],
+            [
+              41.59332142775657,
+              -93.58703539339145
+            ],
+            [
+              41.591612834314944,
+              -93.59064097771096
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.3691464775567304,
+            "rotation_row_vector": [
+              [
+                0.999979245097641,
+                0.006442776882065882
+              ],
+              [
+                -0.006442776882065882,
+                0.999979245097641
+              ]
+            ],
+            "scale_ratio": 1.0107698354352077,
+            "translation": [
+              25139.312281662365,
+              -52431.691536850296
+            ],
+            "source_pivot": [
+              450970.25725776894,
+              4604657.708420377
+            ],
+            "target_pivot": [
+              450970.695752453,
+              4604657.616665628
+            ]
+          },
+          "fit": {
+            "rmse": 0.27842216475406745,
+            "max": 0.3418885419927136,
+            "individual": [
+              {
+                "name": "Hewitt/17th NE",
+                "signedEastNorthGridM": [
+                  0.29976090794662014,
+                  0.16441159695386887
+                ],
+                "errorGridM": 0.3418885419927136
+              },
+              {
+                "name": "Hewitt/18th NW",
+                "signedEastNorthGridM": [
+                  0.009236936457455158,
+                  -0.13996446505188942
+                ],
+                "errorGridM": 0.1402689291054175
+              },
+              {
+                "name": "17th east alley south return",
+                "signedEastNorthGridM": [
+                  -0.30886593234026805,
+                  -0.02440069057047367
+                ],
+                "errorGridM": 0.30982827156465087
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.871025718925431,
+            "max": 1.0269695238327876,
+            "individual": [
+              {
+                "name": "Walnut/17th SE",
+                "signedEastNorthGridM": [
+                  -0.7289552092552185,
+                  0.5221432195976377
+                ],
+                "errorGridM": 0.8966656226666139
+              },
+              {
+                "name": "Walnut/17th SW",
+                "signedEastNorthGridM": [
+                  -0.6354752954794094,
+                  -0.11641699261963367
+                ],
+                "errorGridM": 0.6460509015048601
+              },
+              {
+                "name": "Walnut/18th SW",
+                "signedEastNorthGridM": [
+                  0.4447363172657788,
+                  0.9256759751588106
+                ],
+                "errorGridM": 1.0269695238327876
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    }
+  },
+  "splitBoundary160": [
+    {
+      "uv": [
+        0.876,
+        0.0
+      ],
+      "fullPreviewPx": [
+        1112.52,
+        0.0
+      ],
+      "originalGapGridM": 13.480115439989087,
+      "translationGapGridM": 13.663373146812395,
+      "signedEastNorthGridM": [
+        -13.243939632957336,
+        -2.5122848711907864
+      ]
+    },
+    {
+      "uv": [
+        0.8025,
+        0.25
+      ],
+      "fullPreviewPx": [
+        1019.175,
+        375.0
+      ],
+      "originalGapGridM": 15.653808338729764,
+      "translationGapGridM": 15.462692759519934,
+      "signedEastNorthGridM": [
+        -15.121093883470166,
+        -4.048979534767568
+      ]
+    },
+    {
+      "uv": [
+        0.729,
+        0.5
+      ],
+      "fullPreviewPx": [
+        925.8299999999999,
+        750.0
+      ],
+      "originalGapGridM": 17.892525207572962,
+      "translationGapGridM": 17.4147693015843,
+      "signedEastNorthGridM": [
+        -16.998300030070823,
+        -5.5857187891379
+      ]
+    },
+    {
+      "uv": [
+        0.6555,
+        0.75
+      ],
+      "fullPreviewPx": [
+        832.485,
+        1125.0
+      ],
+      "originalGapGridM": 20.174655787348918,
+      "translationGapGridM": 19.473744598271402,
+      "signedEastNorthGridM": [
+        -18.875558068277314,
+        -7.1225026324391365
+      ]
+    },
+    {
+      "uv": [
+        0.582,
+        1.0
+      ],
+      "fullPreviewPx": [
+        739.14,
+        1500.0
+      ],
+      "originalGapGridM": 22.48700835614261,
+      "translationGapGridM": 21.60910640861584,
+      "signedEastNorthGridM": [
+        -20.7528680030955,
+        -8.659331062808633
+      ]
+    }
+  ],
+  "diagnostic160bAt160aAnchors": [
+    {
+      "role": "fit",
+      "name": "Capitol/18th NE",
+      "signedEastNorthGridM": [
+        18.739157072617672,
+        3.5597620652988553
+      ],
+      "errorGridM": 19.074273610121505
+    },
+    {
+      "role": "fit",
+      "name": "Capitol/18th SE",
+      "signedEastNorthGridM": [
+        19.232640180096496,
+        3.0190173368901014
+      ],
+      "errorGridM": 19.468151272719894
+    },
+    {
+      "role": "fit",
+      "name": "South Capitol alley east of 18th north return",
+      "signedEastNorthGridM": [
+        19.089691040688194,
+        2.257259734906256
+      ],
+      "errorGridM": 19.222682579176094
+    },
+    {
+      "role": "check",
+      "name": "Des Moines/18th SE",
+      "signedEastNorthGridM": [
+        13.669770673441235,
+        2.8372967774048448
+      ],
+      "errorGridM": 13.96112041591025
+    },
+    {
+      "role": "check",
+      "name": "Walnut/18th NE",
+      "signedEastNorthGridM": [
+        19.66612755547976,
+        5.967946843244135
+      ],
+      "errorGridM": 20.55171434582011
+    },
+    {
+      "role": "check",
+      "name": "Grand/18th SE",
+      "signedEastNorthGridM": [
+        13.384257242258172,
+        10.89155155327171
+      ],
+      "errorGridM": 17.255846463286456
+    }
+  ]
+}
