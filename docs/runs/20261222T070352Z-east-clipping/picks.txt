@@ -1,0 +1,44 @@
+194|fit|Fremont-E 14th northeast|276 508|279 507
+194|fit|Fremont-E 15th northwest|1140 508|1138 505
+194|fit|Fremont-E 14th southeast|276 607|277 609
+194|fit|Fremont-E 15th southwest|1140 607|1138 604
+194|check|Buchanan-E 14th southeast|276 1102|277 1106
+194|check|Buchanan-E 15th southwest|1140 1102|1139 1100
+194|check|Walker-E 14th northeast|276 1493|277 1503
+194|check|Walker-E 15th northwest|1140 1493|1140 1497
+197a|fit|Washington-Pennsylvania northwest|682 724|683 724
+197a|fit|Washington-Pennsylvania southwest|682 803|683 802
+197a|fit|Washington south frontage division by 711|348 689|349 688
+197a|check|Washington north frontage division by 710|369 618|370 618
+197a|check|Washington north frontage division by 712|425 637|425 637
+197a|check|Pennsylvania west end of Washington south block|683 1047|682 1040
+197b|fit|Rail-north and Pennsylvania west|686 469|692 466
+197b|fit|Rail-south and Pennsylvania west|688 662|691 665
+197b|check|Pennsylvania west long-lot division south of rail|690 994|690 991
+197b|check|River View-Pennsylvania northwest|690 1447|686 1445
+198a|fit|Forrest-Pennsylvania northwest|1236 240|1232 226
+198a|fit|Forrest-Pennsylvania southwest|1237 269|1229 257
+198a|fit|River View-Pennsylvania southwest|1235 43|1234 39
+198a|check|Pennsylvania west frontage at north end of Parnell block|1238 781|1211 776
+198a|check|Pennsylvania west frontage near 1309|1239 1200|1235 1197
+198a|check|East North-Pennsylvania northwest|1239 1518|1231 1555
+198b|fit|Washington-E 14th northwest|262 316|263 314
+198b|fit|Washington-E 14th southwest|264 381|262 377
+198b|check|School parcel west corner on Washington|67 316|51 313
+198b|check|Washington south vacant block northwest|106 381|93 377
+203|fit|Washington-E 9th southeast|741 373|756 372
+203|fit|Washington-E 12th southwest|1251 373|1246 372
+203|fit|Washington-E 9th southwest|642 372|659 374
+203|fit|Washington-Pennsylvania southeast|87 373|120 375
+203|check|Polk-E 9th northeast|746 1493|746 1497
+203|check|Polk-E 12th northwest|1243 1494|1242 1497
+203|check|Polk-Pennsylvania northeast|92 1498|112 1497
+203|check|Polk-E 9th northwest|648 1496|653 1498
+204|fit|Washington-E 12th southeast|102 358|106 359
+204|fit|Washington-E 13th southwest|504 358|503 359
+204|fit|Washington-York southeast|1067 356|1064 357
+204|fit|Washington-E 13th southeast|579 356|578 357
+204|check|Polk-E 13th northwest|511 1486|511 1485
+204|check|Polk-E 13th northeast|585 1483|587 1481
+204|check|Polk-York northwest|997 1484|998 1482
+204|check|Polk-E 12th northeast|114 1486|112 1484
