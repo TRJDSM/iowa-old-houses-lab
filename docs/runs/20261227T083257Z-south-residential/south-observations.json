@@ -1,0 +1,6122 @@
+{
+  "frozenManifestSHA256": "5d8693d3550241ef2a1bc9ff0e22243ecd602e0ab24e2327a1c4bb92b09dafed",
+  "grid": "NAD83 / UTM zone 15N, EPSG:26915",
+  "units": "grid metres",
+  "measurements": {
+    "205": {
+      "scanSHA256": "f511116998182ebceb8ca4c5ea10850b1fa8a358e627298428a9e548751546f6",
+      "region": "full",
+      "previewSize": [
+        1274,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Boyd/E 9th NE",
+            "group": "Boyd",
+            "fullPreviewPx": [
+              285.0,
+              580.0
+            ],
+            "cropUV": [
+              0.2237048665620094,
+              0.38666666666666666
+            ],
+            "currentGridM": [
+              449485.32972678053,
+              4607922.855089392
+            ],
+            "parcelObjectID": 1701250,
+            "parcelVertexLonLat": [
+              -93.60636503045909,
+              41.621431868170696
+            ],
+            "targetGridM": [
+              449485.6341181537,
+              4607923.173660302
+            ],
+            "targetPickDistancePx": 2.144379934857325,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Boyd/E 13th NW",
+            "group": "Boyd",
+            "fullPreviewPx": [
+              1154.0,
+              577.0
+            ],
+            "cropUV": [
+              0.9058084772370487,
+              0.38466666666666666
+            ],
+            "currentGridM": [
+              449714.364956876,
+              4607921.583013847
+            ],
+            "parcelObjectID": 1770738,
+            "parcelVertexLonLat": [
+              -93.6036171253275,
+              41.621431733192104
+            ],
+            "targetGridM": [
+              449714.5543740254,
+              4607921.5531029105
+            ],
+            "targetPickDistancePx": 0.7286110777646784,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Grand View/E 9th NE",
+            "group": "Grand-View",
+            "fullPreviewPx": [
+              288.0,
+              965.0
+            ],
+            "cropUV": [
+              0.2260596546310832,
+              0.6433333333333333
+            ],
+            "currentGridM": [
+              449484.2820250477,
+              4607821.641885255
+            ],
+            "parcelObjectID": 1700822,
+            "parcelVertexLonLat": [
+              -93.6063700259904,
+              41.62053103620379
+            ],
+            "targetGridM": [
+              449484.514907705,
+              4607823.164196008
+            ],
+            "targetPickDistancePx": 1.4320947062755234,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Grand View/E 13th NW",
+            "group": "Grand-View",
+            "fullPreviewPx": [
+              1156.0,
+              964.0
+            ],
+            "cropUV": [
+              0.9073783359497645,
+              0.6426666666666667
+            ],
+            "currentGridM": [
+              449713.0473991751,
+              4607819.846427277
+            ],
+            "parcelObjectID": 1700822,
+            "parcelVertexLonLat": [
+              -93.60362180644849,
+              41.6205303257095
+            ],
+            "targetGridM": [
+              449713.46409580135,
+              4607821.479553099
+            ],
+            "targetPickDistancePx": 0.5774720183284584,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Hull/E 9th SE",
+            "group": "Hull",
+            "fullPreviewPx": [
+              283.0,
+              253.0
+            ],
+            "cropUV": [
+              0.22213500784929358,
+              0.16866666666666666
+            ],
+            "currentGridM": [
+              449486.3640225066,
+              4608008.818176831
+            ],
+            "parcelObjectID": 1695432,
+            "parcelVertexLonLat": [
+              -93.606360741902,
+              41.6221999173384
+            ],
+            "targetGridM": [
+              449486.59080407344,
+              4608008.441706071
+            ],
+            "targetPickDistancePx": 0.4391279057021385,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Hull/E 13th SW",
+            "group": "Hull",
+            "fullPreviewPx": [
+              1153.0,
+              252.0
+            ],
+            "cropUV": [
+              0.9050235478806907,
+              0.168
+            ],
+            "currentGridM": [
+              449715.650521656,
+              4608007.018002607
+            ],
+            "parcelObjectID": 1701916,
+            "parcelVertexLonLat": [
+              -93.60361315387559,
+              41.6221972191416
+            ],
+            "targetGridM": [
+              449715.47993500985,
+              4608006.536765463
+            ],
+            "targetPickDistancePx": 1.8178398711108839,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Morton/E 9th NE",
+            "group": "Morton",
+            "fullPreviewPx": [
+              290.0,
+              1347.0
+            ],
+            "cropUV": [
+              0.22762951334379905,
+              0.898
+            ],
+            "currentGridM": [
+              449482.9850888381,
+              4607721.218276963
+            ],
+            "parcelObjectID": 1692690,
+            "parcelVertexLonLat": [
+              -93.60637510686169,
+              41.61961373790441
+            ],
+            "targetGridM": [
+              449483.37573781906,
+              4607721.32666843
+            ],
+            "targetPickDistancePx": 1.5824401302251723,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Morton/E 13th NW",
+            "group": "Morton",
+            "fullPreviewPx": [
+              1157.0,
+              1347.0
+            ],
+            "cropUV": [
+              0.9081632653061225,
+              0.898
+            ],
+            "currentGridM": [
+              449711.4853408647,
+              4607719.162292289
+            ],
+            "parcelObjectID": 1770738,
+            "parcelVertexLonLat": [
+              -93.60362656572279,
+              41.6196124572505
+            ],
+            "targetGridM": [
+              449712.35451995325,
+              4607719.578530359
+            ],
+            "targetPickDistancePx": 1.4090091430958807,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6228037,
+              -93.6072499
+            ],
+            [
+              41.6227977,
+              -93.6032195
+            ],
+            [
+              41.6192518,
+              -93.6073026
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 1.1665456957797866,
+            "max": 1.6854483169138668,
+            "individual": [
+              {
+                "name": "Boyd/E 9th NE",
+                "signedEastNorthGridM": [
+                  -0.3043913731817156,
+                  -0.3185709100216627
+                ],
+                "errorGridM": 0.44061494842944304
+              },
+              {
+                "name": "Boyd/E 13th NW",
+                "signedEastNorthGridM": [
+                  -0.18941714940592647,
+                  0.029910936020314693
+                ],
+                "errorGridM": 0.19176423176045743
+              },
+              {
+                "name": "Grand View/E 9th NE",
+                "signedEastNorthGridM": [
+                  -0.23288265732116997,
+                  -1.5223107524216175
+                ],
+                "errorGridM": 1.5400208956437704
+              },
+              {
+                "name": "Grand View/E 13th NW",
+                "signedEastNorthGridM": [
+                  -0.41669662622734904,
+                  -1.6331258220598102
+                ],
+                "errorGridM": 1.6854483169138668
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.6218783766140434,
+            "max": 0.9637045290451359,
+            "individual": [
+              {
+                "name": "Hull/E 9th SE",
+                "signedEastNorthGridM": [
+                  -0.22678156686015427,
+                  0.37647076044231653
+                ],
+                "errorGridM": 0.43949984361267147
+              },
+              {
+                "name": "Hull/E 13th SW",
+                "signedEastNorthGridM": [
+                  0.17058664612704888,
+                  0.4812371442094445
+                ],
+                "errorGridM": 0.5105771173914248
+              },
+              {
+                "name": "Morton/E 9th NE",
+                "signedEastNorthGridM": [
+                  -0.39064898097421974,
+                  -0.10839146748185158
+                ],
+                "errorGridM": 0.40540761778618023
+              },
+              {
+                "name": "Morton/E 13th NW",
+                "signedEastNorthGridM": [
+                  -0.869179088564124,
+                  -0.41623807046562433
+                ],
+                "errorGridM": 0.9637045290451359
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.62281147315775,
+              -93.60724654161932
+            ],
+            [
+              41.62280547304322,
+              -93.60321614113418
+            ],
+            [
+              41.61925957316281,
+              -93.60729924180488
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.28584695153404027,
+              0.8610241371206939
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.28584695153404027,
+              0.8610241371206939
+            ]
+          },
+          "fit": {
+            "rmse": 0.7333197227990444,
+            "max": 0.8961383845172524,
+            "individual": [
+              {
+                "name": "Boyd/E 9th NE",
+                "signedEastNorthGridM": [
+                  -0.018544421182014048,
+                  0.5424532238394022
+                ],
+                "errorGridM": 0.5427701130411812
+              },
+              {
+                "name": "Boyd/E 13th NW",
+                "signedEastNorthGridM": [
+                  0.09642980410717428,
+                  0.890935068950057
+                ],
+                "errorGridM": 0.8961383845172524
+              },
+              {
+                "name": "Grand View/E 9th NE",
+                "signedEastNorthGridM": [
+                  0.052964294620323926,
+                  -0.6612866185605526
+                ],
+                "errorGridM": 0.6634042571403037
+              },
+              {
+                "name": "Grand View/E 13th NW",
+                "signedEastNorthGridM": [
+                  -0.13084967259783298,
+                  -0.7721016891300678
+                ],
+                "errorGridM": 0.7831108830660343
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.079401422068904,
+            "max": 1.417743618721391,
+            "individual": [
+              {
+                "name": "Hull/E 9th SE",
+                "signedEastNorthGridM": [
+                  0.05906538630370051,
+                  1.237494895234704
+                ],
+                "errorGridM": 1.2389036829355042
+              },
+              {
+                "name": "Hull/E 13th SW",
+                "signedEastNorthGridM": [
+                  0.4564335984759964,
+                  1.3422612780705094
+                ],
+                "errorGridM": 1.417743618721391
+              },
+              {
+                "name": "Morton/E 9th NE",
+                "signedEastNorthGridM": [
+                  -0.10480202734470367,
+                  0.7526326682418585
+                ],
+                "errorGridM": 0.7598943336019945
+              },
+              {
+                "name": "Morton/E 13th NW",
+                "signedEastNorthGridM": [
+                  -0.5833321327227168,
+                  0.44478606153279543
+                ],
+                "errorGridM": 0.7335605071162766
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.62281203872742,
+              -93.60724572537134
+            ],
+            [
+              41.62280502670019,
+              -93.60321532778342
+            ],
+            [
+              41.619260152163086,
+              -93.60730000937174
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.019170880953791807,
+            "rotation_row_vector": [
+              [
+                0.9999999440230958,
+                -0.0003345949869083406
+              ],
+              [
+                0.0003345949869083406,
+                0.9999999440230958
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -1541.459683936555,
+              151.55261570122093
+            ],
+            "source_pivot": [
+              449599.2560269698,
+              4607871.481603943
+            ],
+            "target_pivot": [
+              449599.54187392135,
+              4607872.3426280795
+            ]
+          },
+          "fit": {
+            "rmse": 0.7321253658867372,
+            "max": 0.8598972012960395,
+            "individual": [
+              {
+                "name": "Boyd/E 9th NE",
+                "signedEastNorthGridM": [
+                  -0.001348329067695886,
+                  0.5805689729750156
+                ],
+                "errorGridM": 0.5805705386708313
+              },
+              {
+                "name": "Boyd/E 13th NW",
+                "signedEastNorthGridM": [
+                  0.11318765504984185,
+                  0.8524152459576726
+                ],
+                "errorGridM": 0.8598972012960395
+              },
+              {
+                "name": "Grand View/E 9th NE",
+                "signedEastNorthGridM": [
+                  0.03629497846122831,
+                  -0.6228150092065334
+                ],
+                "errorGridM": 0.623871670421438
+              },
+              {
+                "name": "Grand View/E 13th NW",
+                "signedEastNorthGridM": [
+                  -0.1481323386542499,
+                  -0.8101764051243663
+                ],
+                "errorGridM": 0.8236073076262854
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.0961845710631328,
+            "max": 1.3965641308690864,
+            "individual": [
+              {
+                "name": "Hull/E 9th SE",
+                "signedEastNorthGridM": [
+                  0.10502388974418864,
+                  1.2752600675448775
+                ],
+                "errorGridM": 1.2795773744840775
+              },
+              {
+                "name": "Hull/E 13th SW",
+                "signedEastNorthGridM": [
+                  0.501777155441232,
+                  1.303307737223804
+                ],
+                "errorGridM": 1.3965641308690864
+              },
+              {
+                "name": "Morton/E 9th NE",
+                "signedEastNorthGridM": [
+                  -0.1550730174058117,
+                  0.7915434958413243
+                ],
+                "errorGridM": 0.8065908172896886
+              },
+              {
+                "name": "Morton/E 13th NW",
+                "signedEastNorthGridM": [
+                  -0.6343036381294951,
+                  0.40723822824656963
+                ],
+                "errorGridM": 0.7537798616902144
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.62280802187766,
+              -93.60724078366212
+            ],
+            [
+              41.622801025215516,
+              -93.60321922933923
+            ],
+            [
+              41.61926392843826,
+              -93.60729494883289
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.019170880953791807,
+            "rotation_row_vector": [
+              [
+                0.9999999440230958,
+                -0.0003345949869083406
+              ],
+              [
+                0.0003345949869083406,
+                0.9999999440230958
+              ]
+            ],
+            "scale_ratio": 0.9978059196592645,
+            "translation": [
+              -551.6200815187185,
+              10261.262216665782
+            ],
+            "source_pivot": [
+              449599.2560269698,
+              4607871.481603943
+            ],
+            "target_pivot": [
+              449599.54187392135,
+              4607872.3426280795
+            ]
+          },
+          "fit": {
+            "rmse": 0.6786432979567516,
+            "max": 0.8023529317144185,
+            "individual": [
+              {
+                "name": "Boyd/E 9th NE",
+                "signedEastNorthGridM": [
+                  0.2485737976967357,
+                  0.46776523906737566
+                ],
+                "errorGridM": 0.5297105358411676
+              },
+              {
+                "name": "Boyd/E 13th NW",
+                "signedEastNorthGridM": [
+                  -0.1394215211039409,
+                  0.7425693105906248
+                ],
+                "errorGridM": 0.755544533153389
+              },
+              {
+                "name": "Grand View/E 9th NE",
+                "signedEastNorthGridM": [
+                  0.28858777845744044,
+                  -0.5135493911802769
+                ],
+                "errorGridM": 0.589080540381902
+              },
+              {
+                "name": "Grand View/E 13th NW",
+                "signedEastNorthGridM": [
+                  -0.3977854626136832,
+                  -0.6968048168346286
+                ],
+                "errorGridM": 0.8023529317144185
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.0882920399274867,
+            "max": 1.1511176796267921,
+            "individual": [
+              {
+                "name": "Hull/E 9th SE",
+                "signedEastNorthGridM": [
+                  0.3526156075531617,
+                  0.9738494241610169
+                ],
+                "errorGridM": 1.0357221961649898
+              },
+              {
+                "name": "Hull/E 13th SW",
+                "signedEastNorthGridM": [
+                  0.24629259924404323,
+                  1.0060137193650007
+                ],
+                "errorGridM": 1.0357237315003405
+              },
+              {
+                "name": "Morton/E 9th NE",
+                "signedEastNorthGridM": [
+                  0.10013677913229913,
+                  1.1211488991975784
+                ],
+                "errorGridM": 1.1256119352187648
+              },
+              {
+                "name": "Morton/E 13th NW",
+                "signedEastNorthGridM": [
+                  -0.8804648710647598,
+                  0.741521087475121
+                ],
+                "errorGridM": 1.1511176796267921
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "223": {
+      "scanSHA256": "49040a9e1b865873254ca7f393f1f0b1816e8fad4acc5bf703be39360132c7ec",
+      "region": "full",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "S 3rd/Madison NE",
+            "group": "S3",
+            "fullPreviewPx": [
+              465.0,
+              915.0
+            ],
+            "cropUV": [
+              0.3675889328063241,
+              0.61
+            ],
+            "currentGridM": [
+              448726.0470212757,
+              4603107.443531644
+            ],
+            "parcelObjectID": 1728646,
+            "parcelVertexLonLat": [
+              -93.6150735647247,
+              41.57801158173189
+            ],
+            "targetGridM": [
+              448725.7912253687,
+              4603107.709097909
+            ],
+            "targetPickDistancePx": 0.7063189193198952,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 3rd/Monroe NW",
+            "group": "S3",
+            "fullPreviewPx": [
+              789.0,
+              915.0
+            ],
+            "cropUV": [
+              0.6237154150197628,
+              0.61
+            ],
+            "currentGridM": [
+              448805.7530645019,
+              4603080.585309394
+            ],
+            "parcelObjectID": 1728605,
+            "parcelVertexLonLat": [
+              -93.6140980760728,
+              41.57777415205789
+            ],
+            "targetGridM": [
+              448806.92349450354,
+              4603080.770411563
+            ],
+            "targetPickDistancePx": 2.3285729661994607,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 3rd/Monroe SE",
+            "group": "S3",
+            "fullPreviewPx": [
+              870.0,
+              989.0
+            ],
+            "cropUV": [
+              0.6877470355731226,
+              0.6593333333333333
+            ],
+            "currentGridM": [
+              448819.5302169753,
+              4603055.713666068
+            ],
+            "parcelObjectID": 1730197,
+            "parcelVertexLonLat": [
+              -93.6139470360359,
+              41.5775469801436
+            ],
+            "targetGridM": [
+              448819.33535228064,
+              4603055.459907144
+            ],
+            "targetPickDistancePx": 1.3146894393877406,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 3rd/Clay SW",
+            "group": "S3",
+            "fullPreviewPx": [
+              1195.0,
+              989.0
+            ],
+            "cropUV": [
+              0.9446640316205533,
+              0.6593333333333333
+            ],
+            "currentGridM": [
+              448899.48317827145,
+              4603028.773410479
+            ],
+            "parcelObjectID": 1745710,
+            "parcelVertexLonLat": [
+              -93.61297156535039,
+              41.577309543385496
+            ],
+            "targetGridM": [
+              448900.4670445947,
+              4603028.521510086
+            ],
+            "targetPickDistancePx": 0.9468227761249266,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "S 2nd/Madison SE",
+            "group": "S2",
+            "fullPreviewPx": [
+              466.0,
+              611.0
+            ],
+            "cropUV": [
+              0.3683794466403162,
+              0.4073333333333333
+            ],
+            "currentGridM": [
+              448751.5562343217,
+              4603181.951317374
+            ],
+            "parcelObjectID": 1750686,
+            "parcelVertexLonLat": [
+              -93.6147596583301,
+              41.57869682302489
+            ],
+            "targetGridM": [
+              448752.50117225625,
+              4603183.59919379
+            ],
+            "targetPickDistancePx": 0.9989644015298833,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 2nd/Monroe SW",
+            "group": "S2",
+            "fullPreviewPx": [
+              790.0,
+              610.0
+            ],
+            "cropUV": [
+              0.6245059288537549,
+              0.4066666666666667
+            ],
+            "currentGridM": [
+              448831.34463791264,
+              4603155.33900651
+            ],
+            "parcelObjectID": 1750686,
+            "parcelVertexLonLat": [
+              -93.613784200221,
+              41.57845940124591
+            ],
+            "targetGridM": [
+              448833.630134535,
+              4603156.6616931595
+            ],
+            "targetPickDistancePx": 1.7388315792258553,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 4th/Madison NE",
+            "group": "S4",
+            "fullPreviewPx": [
+              461.0,
+              1302.0
+            ],
+            "cropUV": [
+              0.36442687747035574,
+              0.868
+            ],
+            "currentGridM": [
+              448692.90151551465,
+              4603012.818234378
+            ],
+            "parcelObjectID": 1730196,
+            "parcelVertexLonLat": [
+              -93.61546593267109,
+              41.5771550287954
+            ],
+            "targetGridM": [
+              448692.4042771352,
+              4603012.846467475
+            ],
+            "targetPickDistancePx": 3.11726857546254,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 4th/Monroe NW",
+            "group": "S4",
+            "fullPreviewPx": [
+              788.0,
+              1301.0
+            ],
+            "cropUV": [
+              0.6229249011857707,
+              0.8673333333333333
+            ],
+            "currentGridM": [
+              448773.42962814367,
+              4602985.955989401
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.6144904071884,
+              41.57691759126839
+            ],
+            "targetGridM": [
+              448773.54056914465,
+              4602985.906523572
+            ],
+            "targetPickDistancePx": 2.740813007106713,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 4th/Clay NW",
+            "group": "S4",
+            "fullPreviewPx": [
+              1196.0,
+              1300.0
+            ],
+            "cropUV": [
+              0.9454545454545454,
+              0.8666666666666667
+            ],
+            "currentGridM": [
+              448873.8853116278,
+              4602952.380151013
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.61328540616789,
+              41.5766242887173
+            ],
+            "targetGridM": [
+              448873.76358569396,
+              4602952.629368598
+            ],
+            "targetPickDistancePx": 1.7789689387727834,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.580376,
+              -93.615553
+            ],
+            [
+              41.5794515,
+              -93.6118112
+            ],
+            [
+              41.5770531,
+              -93.6170168
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 0.8176091333385515,
+            "max": 1.1849764562338383,
+            "individual": [
+              {
+                "name": "S 3rd/Madison NE",
+                "signedEastNorthGridM": [
+                  0.25579590699635446,
+                  -0.2655662652105093
+                ],
+                "errorGridM": 0.36872345633814263
+              },
+              {
+                "name": "S 3rd/Monroe NW",
+                "signedEastNorthGridM": [
+                  -1.1704300016281195,
+                  -0.18510216940194368
+                ],
+                "errorGridM": 1.1849764562338383
+              },
+              {
+                "name": "S 3rd/Monroe SE",
+                "signedEastNorthGridM": [
+                  0.19486469466937706,
+                  0.2537589240819216
+                ],
+                "errorGridM": 0.3199466217665128
+              },
+              {
+                "name": "S 3rd/Clay SW",
+                "signedEastNorthGridM": [
+                  -0.9838663232512772,
+                  0.2519003925845027
+                ],
+                "errorGridM": 1.0156016688703369
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.4779122885712415,
+            "max": 2.640642873361623,
+            "individual": [
+              {
+                "name": "S 2nd/Madison SE",
+                "signedEastNorthGridM": [
+                  -0.9449379345751368,
+                  -1.6478764163330197
+                ],
+                "errorGridM": 1.8995800545661878
+              },
+              {
+                "name": "S 2nd/Monroe SW",
+                "signedEastNorthGridM": [
+                  -2.2854966223821975,
+                  -1.3226866498589516
+                ],
+                "errorGridM": 2.640642873361623
+              },
+              {
+                "name": "S 4th/Madison NE",
+                "signedEastNorthGridM": [
+                  0.4972383794374764,
+                  -0.02823309786617756
+                ],
+                "errorGridM": 0.49803926933599213
+              },
+              {
+                "name": "S 4th/Monroe NW",
+                "signedEastNorthGridM": [
+                  -0.11094100098125637,
+                  0.04946582857519388
+                ],
+                "errorGridM": 0.12146923024105155
+              },
+              {
+                "name": "S 4th/Clay NW",
+                "signedEastNorthGridM": [
+                  0.12172593385912478,
+                  -0.24921758472919464
+                ],
+                "errorGridM": 0.2773564628995137
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.58037590352948,
+              -93.61554788981618
+            ],
+            [
+              41.5794514033626,
+              -93.61180608989265
+            ],
+            [
+              41.5770530035927,
+              -93.61701169007682
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.4259089308034163,
+              -0.013747720513492823
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.4259089308034163,
+              -0.013747720513492823
+            ]
+          },
+          "fit": {
+            "rmse": 0.6977802495398132,
+            "max": 0.7706185180383601,
+            "individual": [
+              {
+                "name": "S 3rd/Madison NE",
+                "signedEastNorthGridM": [
+                  0.6817048382363282,
+                  -0.27931398805230856
+                ],
+                "errorGridM": 0.736707398087262
+              },
+              {
+                "name": "S 3rd/Monroe NW",
+                "signedEastNorthGridM": [
+                  -0.7445210680016316,
+                  -0.19884989224374294
+                ],
+                "errorGridM": 0.7706185180383601
+              },
+              {
+                "name": "S 3rd/Monroe SE",
+                "signedEastNorthGridM": [
+                  0.6207736255018972,
+                  0.24001120310276747
+                ],
+                "errorGridM": 0.6655563625521189
+              },
+              {
+                "name": "S 3rd/Clay SW",
+                "signedEastNorthGridM": [
+                  -0.5579573912546039,
+                  0.23815266881138086
+                ],
+                "errorGridM": 0.6066573531390074
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.385496858270815,
+            "max": 2.2900050669971663,
+            "individual": [
+              {
+                "name": "S 2nd/Madison SE",
+                "signedEastNorthGridM": [
+                  -0.5190290043829009,
+                  -1.6616241382434964
+                ],
+                "errorGridM": 1.7408003573598403
+              },
+              {
+                "name": "S 2nd/Monroe SW",
+                "signedEastNorthGridM": [
+                  -1.8595876893377863,
+                  -1.3364343727007508
+                ],
+                "errorGridM": 2.2900050669971663
+              },
+              {
+                "name": "S 4th/Madison NE",
+                "signedEastNorthGridM": [
+                  0.9231473117833957,
+                  -0.04198082070797682
+                ],
+                "errorGridM": 0.9241013735301042
+              },
+              {
+                "name": "S 4th/Monroe NW",
+                "signedEastNorthGridM": [
+                  0.31496793107362464,
+                  0.03571810480207205
+                ],
+                "errorGridM": 0.31698671993547517
+              },
+              {
+                "name": "S 4th/Clay NW",
+                "signedEastNorthGridM": [
+                  0.5476348666707054,
+                  -0.26296530943363905
+                ],
+                "errorGridM": 0.6074987252323834
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.58037689139422,
+              -93.61554476691414
+            ],
+            [
+              41.57944996575354,
+              -93.61180403150281
+            ],
+            [
+              41.57705494168169,
+              -93.61701238760355
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.04946876711377647,
+            "rotation_row_vector": [
+              [
+                0.9999996272764052,
+                -0.0008633927557687253
+              ],
+              [
+                0.0008633927557687253,
+                0.9999996272764052
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -3973.6624848557403,
+              389.2035611672327
+            ],
+            "source_pivot": [
+              448812.7033702561,
+              4603068.128979396
+            ],
+            "target_pivot": [
+              448813.1292791869,
+              4603068.115231676
+            ]
+          },
+          "fit": {
+            "rmse": 0.6952836796911374,
+            "max": 0.7586884042893529,
+            "individual": [
+              {
+                "name": "S 3rd/Madison NE",
+                "signedEastNorthGridM": [
+                  0.715679524699226,
+                  -0.20451330579817295
+                ],
+                "errorGridM": 0.7443271285679484
+              },
+              {
+                "name": "S 3rd/Monroe NW",
+                "signedEastNorthGridM": [
+                  -0.7337667264509946,
+                  -0.19285872019827366
+                ],
+                "errorGridM": 0.7586884042893529
+              },
+              {
+                "name": "S 3rd/Monroe SE",
+                "signedEastNorthGridM": [
+                  0.6100481751491316,
+                  0.23411565460264683
+                ],
+                "errorGridM": 0.6534285850288548
+              },
+              {
+                "name": "S 3rd/Clay SW",
+                "signedEastNorthGridM": [
+                  -0.5919733666232787,
+                  0.16323366481810808
+                ],
+                "errorGridM": 0.6140665241822332
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.3351649895559279,
+            "max": 2.2390083829342275,
+            "individual": [
+              {
+                "name": "S 2nd/Madison SE",
+                "signedEastNorthGridM": [
+                  -0.4207336416002363,
+                  -1.6088748080655932
+                ],
+                "errorGridM": 1.6629777344277028
+              },
+              {
+                "name": "S 2nd/Monroe SW",
+                "signedEastNorthGridM": [
+                  -1.7842999040731229,
+                  -1.3525651153177023
+                ],
+                "errorGridM": 2.2390083829342275
+              },
+              {
+                "name": "S 4th/Madison NE",
+                "signedEastNorthGridM": [
+                  0.875433812092524,
+                  0.06147225107997656
+                ],
+                "errorGridM": 0.8775894239379188
+              },
+              {
+                "name": "S 4th/Monroe NW",
+                "signedEastNorthGridM": [
+                  0.24402968940557912,
+                  0.06965107377618551
+                ],
+                "errorGridM": 0.25377502120886336
+              },
+              {
+                "name": "S 4th/Clay NW",
+                "signedEastNorthGridM": [
+                  0.4476684533874504,
+                  -0.31575664691627026
+                ],
+                "errorGridM": 0.5478223290722258
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.580395045072116,
+              -93.61555494058287
+            ],
+            [
+              41.579461924529795,
+              -93.61178920422707
+            ],
+            [
+              41.57705089390491,
+              -93.61703236905761
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.04946876711377647,
+            "rotation_row_vector": [
+              [
+                0.9999996272764052,
+                -0.0008633927557687253
+              ],
+              [
+                0.0008633927557687253,
+                0.9999996272764052
+              ]
+            ],
+            "scale_ratio": 1.0066832044884426,
+            "translation": [
+              -6999.729203880706,
+              -30371.440800169483
+            ],
+            "source_pivot": [
+              448812.7033702561,
+              4603068.128979396
+            ],
+            "target_pivot": [
+              448813.1292791869,
+              4603068.115231676
+            ]
+          },
+          "fit": {
+            "rmse": 0.5257484118994314,
+            "max": 0.7877662311154723,
+            "individual": [
+              {
+                "name": "S 3rd/Madison NE",
+                "signedEastNorthGridM": [
+                  0.13678903982508928,
+                  0.05872187111526728
+                ],
+                "errorGridM": 0.1488606716481822
+              },
+              {
+                "name": "S 3rd/Monroe NW",
+                "signedEastNorthGridM": [
+                  -0.7801056924508885,
+                  -0.10959353763610125
+                ],
+                "errorGridM": 0.7877662311154723
+              },
+              {
+                "name": "S 3rd/Monroe SE",
+                "signedEastNorthGridM": [
+                  0.6556482199812308,
+                  0.15107401739805937
+                ],
+                "errorGridM": 0.6728283191850247
+              },
+              {
+                "name": "S 3rd/Clay SW",
+                "signedEastNorthGridM": [
+                  -0.012165880005341023,
+                  -0.10032188333570957
+                ],
+                "errorGridM": 0.10105685979847226
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.1833513692279218,
+            "max": 1.8290866737209108,
+            "individual": [
+              {
+                "name": "S 2nd/Madison SE",
+                "signedEastNorthGridM": [
+                  -0.8287179417093284,
+                  -0.8478308031335473
+                ],
+                "errorGridM": 1.1855760193479885
+              },
+              {
+                "name": "S 2nd/Monroe SW",
+                "signedEastNorthGridM": [
+                  -1.6591858455794863,
+                  -0.7698443932458758
+                ],
+                "errorGridM": 1.8290866737209108
+              },
+              {
+                "name": "S 4th/Madison NE",
+                "signedEastNorthGridM": [
+                  0.07448286557337269,
+                  -0.30751469917595387
+                ],
+                "errorGridM": 0.31640636446395715
+              },
+              {
+                "name": "S 4th/Monroe NW",
+                "signedEastNorthGridM": [
+                  -0.018869227613322437,
+                  -0.479342307895422
+                ],
+                "errorGridM": 0.4797135560824114
+              },
+              {
+                "name": "S 4th/Clay NW",
+                "signedEastNorthGridM": [
+                  0.8559736833558418,
+                  -1.0897360816597939
+                ],
+                "errorGridM": 1.3857184686179973
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "224": {
+      "scanSHA256": "3bcbce195f5acbf0a5380c66c78344eedd7e1adeefce7aa8988df529f50a5bbf",
+      "region": "full",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "S 5th/Monroe NE",
+            "group": "S5",
+            "fullPreviewPx": [
+              879.0,
+              532.0
+            ],
+            "cropUV": [
+              0.6948616600790514,
+              0.3546666666666667
+            ],
+            "currentGridM": [
+              448759.1725610848,
+              4602885.151737799
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.61465342176798,
+              41.576004741147
+            ],
+            "targetGridM": [
+              448759.2294152107,
+              4602884.657349093
+            ],
+            "targetPickDistancePx": 2.9095753944715987,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 5th/Clay NW",
+            "group": "S5",
+            "fullPreviewPx": [
+              1199.0,
+              530.0
+            ],
+            "cropUV": [
+              0.9478260869565217,
+              0.35333333333333333
+            ],
+            "currentGridM": [
+              448839.93168250617,
+              4602858.108257872
+            ],
+            "parcelObjectID": 1728490,
+            "parcelVertexLonLat": [
+              -93.61367811367748,
+              41.5757668074794
+            ],
+            "targetGridM": [
+              448840.3488865955,
+              4602857.663225761
+            ],
+            "targetPickDistancePx": 1.385709705548835,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 6th/Monroe NE",
+            "group": "S6",
+            "fullPreviewPx": [
+              880.0,
+              912.0
+            ],
+            "cropUV": [
+              0.6956521739130435,
+              0.608
+            ],
+            "currentGridM": [
+              448725.711099699,
+              4602790.359882799
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.6150488898005,
+              41.57514993370409
+            ],
+            "targetGridM": [
+              448725.58488067513,
+              4602789.990219535
+            ],
+            "targetPickDistancePx": 0.47704665124895784,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 6th/Clay SW",
+            "group": "S6",
+            "fullPreviewPx": [
+              1199.0,
+              988.0
+            ],
+            "cropUV": [
+              0.9478260869565217,
+              0.6586666666666666
+            ],
+            "currentGridM": [
+              448799.2993415649,
+              4602743.961868358
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.61415360812708,
+              41.5747416114844
+            ],
+            "targetGridM": [
+              448799.8991747944,
+              4602744.126411219
+            ],
+            "targetPickDistancePx": 0.9711586471161159,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "S 4th/Monroe SE",
+            "group": "S4",
+            "fullPreviewPx": [
+              877.0,
+              221.0
+            ],
+            "cropUV": [
+              0.6932806324110672,
+              0.14733333333333334
+            ],
+            "currentGridM": [
+              448786.25994435686,
+              4602962.832266922
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.6143393680497,
+              41.576690419701194
+            ],
+            "targetGridM": [
+              448785.9524072412,
+              4602960.596004822
+            ],
+            "targetPickDistancePx": 2.4851751586859336,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 4th/Clay SW",
+            "group": "S4",
+            "fullPreviewPx": [
+              1198.0,
+              221.0
+            ],
+            "cropUV": [
+              0.9470355731225296,
+              0.14733333333333334
+            ],
+            "currentGridM": [
+              448867.09267530474,
+              4602935.204855025
+            ],
+            "parcelObjectID": 1728678,
+            "parcelVertexLonLat": [
+              -93.6133638614316,
+              41.57645297845019
+            ],
+            "targetGridM": [
+              448867.0880502157,
+              4602933.656723863
+            ],
+            "targetPickDistancePx": 1.0812940749914008,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 7th/Madison NE",
+            "group": "S7",
+            "fullPreviewPx": [
+              480.0,
+              1297.0
+            ],
+            "cropUV": [
+              0.3794466403162055,
+              0.8646666666666667
+            ],
+            "currentGridM": [
+              448590.82469922176,
+              4602728.837218756
+            ],
+            "parcelObjectID": 1811277,
+            "parcelVertexLonLat": [
+              -93.616655118851,
+              41.57458909741129
+            ],
+            "targetGridM": [
+              448591.2339940197,
+              4602728.680560458
+            ],
+            "targetPickDistancePx": 0.35858466298975317,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 7th/Monroe NE",
+            "group": "S7",
+            "fullPreviewPx": [
+              879.0,
+              1294.0
+            ],
+            "cropUV": [
+              0.6948616600790514,
+              0.8626666666666667
+            ],
+            "currentGridM": [
+              448691.5676841166,
+              4602695.2406187095
+            ],
+            "parcelObjectID": 1728748,
+            "parcelVertexLonLat": [
+              -93.615450045067,
+              41.5742957923504
+            ],
+            "targetGridM": [
+              448691.4658822572,
+              4602695.400583191
+            ],
+            "targetPickDistancePx": 0.6263442097860369,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 7th/Clay NW",
+            "group": "S7",
+            "fullPreviewPx": [
+              1197.0,
+              1293.0
+            ],
+            "cropUV": [
+              0.9462450592885375,
+              0.862
+            ],
+            "currentGridM": [
+              448771.7363367462,
+              4602668.118614139
+            ],
+            "parcelObjectID": 1728384,
+            "parcelVertexLonLat": [
+              -93.61447451868588,
+              41.57405834364031
+            ],
+            "targetGridM": [
+              448772.60584288597,
+              4602668.459432208
+            ],
+            "targetPickDistancePx": 2.3090910664948536,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5778736,
+              -93.6167608
+            ],
+            [
+              41.5769134,
+              -93.6129306
+            ],
+            [
+              41.574498,
+              -93.6183251
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 0.5383358253758619,
+            "max": 0.6219921674826024,
+            "individual": [
+              {
+                "name": "S 5th/Monroe NE",
+                "signedEastNorthGridM": [
+                  -0.056854125927202404,
+                  0.4943887060508132
+                ],
+                "errorGridM": 0.4976470479220625
+              },
+              {
+                "name": "S 5th/Clay NW",
+                "signedEastNorthGridM": [
+                  -0.4172040893463418,
+                  0.4450321113690734
+                ],
+                "errorGridM": 0.6100105182018796
+              },
+              {
+                "name": "S 6th/Monroe NE",
+                "signedEastNorthGridM": [
+                  0.1262190238921903,
+                  0.36966326367110014
+                ],
+                "errorGridM": 0.39061767817172155
+              },
+              {
+                "name": "S 6th/Clay SW",
+                "signedEastNorthGridM": [
+                  -0.5998332294984721,
+                  -0.16454286128282547
+                ],
+                "errorGridM": 0.6219921674826024
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.3109075430159391,
+            "max": 2.2573097387329777,
+            "individual": [
+              {
+                "name": "S 4th/Monroe SE",
+                "signedEastNorthGridM": [
+                  0.3075371156446636,
+                  2.236262099817395
+                ],
+                "errorGridM": 2.2573097387329777
+              },
+              {
+                "name": "S 4th/Clay SW",
+                "signedEastNorthGridM": [
+                  0.0046250890591181815,
+                  1.5481311613693833
+                ],
+                "errorGridM": 1.548138070151277
+              },
+              {
+                "name": "S 7th/Madison NE",
+                "signedEastNorthGridM": [
+                  -0.4092947979224846,
+                  0.15665829740464687
+                ],
+                "errorGridM": 0.43825113091939677
+              },
+              {
+                "name": "S 7th/Monroe NE",
+                "signedEastNorthGridM": [
+                  0.1018018593895249,
+                  -0.15996448136866093
+                ],
+                "errorGridM": 0.1896107957757397
+              },
+              {
+                "name": "S 7th/Clay NW",
+                "signedEastNorthGridM": [
+                  -0.8695061397738755,
+                  -0.34081806894391775
+                ],
+                "errorGridM": 0.9339153512086239
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.57787103807834,
+              -93.61675793362991
+            ],
+            [
+              41.57691083798112,
+              -93.61292773382304
+            ],
+            [
+              41.57449543811527,
+              -93.61832223371944
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.2369181052199565,
+              -0.2861353049520403
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.2369181052199565,
+              -0.2861353049520403
+            ]
+          },
+          "fit": {
+            "rmse": 0.38961758167535815,
+            "max": 0.5786347722399449,
+            "individual": [
+              {
+                "name": "S 5th/Monroe NE",
+                "signedEastNorthGridM": [
+                  0.18006397999124601,
+                  0.20825339946895838
+                ],
+                "errorGridM": 0.2753044047607401
+              },
+              {
+                "name": "S 5th/Clay NW",
+                "signedEastNorthGridM": [
+                  -0.18028598476666957,
+                  0.15889680571854115
+                ],
+                "errorGridM": 0.24031485840630748
+              },
+              {
+                "name": "S 6th/Monroe NE",
+                "signedEastNorthGridM": [
+                  0.3631371280644089,
+                  0.08352795895189047
+                ],
+                "errorGridM": 0.3726197709536299
+              },
+              {
+                "name": "S 6th/Clay SW",
+                "signedEastNorthGridM": [
+                  -0.36291512596653774,
+                  -0.4506781678646803
+                ],
+                "errorGridM": 0.5786347722399449
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.1750621315365135,
+            "max": 2.024703928553354,
+            "individual": [
+              {
+                "name": "S 4th/Monroe SE",
+                "signedEastNorthGridM": [
+                  0.5444552218541503,
+                  1.9501267932355404
+                ],
+                "errorGridM": 2.024703928553354
+              },
+              {
+                "name": "S 4th/Clay SW",
+                "signedEastNorthGridM": [
+                  0.24154319433728233,
+                  1.261995855718851
+                ],
+                "errorGridM": 1.2849033639080463
+              },
+              {
+                "name": "S 7th/Madison NE",
+                "signedEastNorthGridM": [
+                  -0.17237669473979622,
+                  -0.12947700638324022
+                ],
+                "errorGridM": 0.21558761576533686
+              },
+              {
+                "name": "S 7th/Monroe NE",
+                "signedEastNorthGridM": [
+                  0.3387199632707052,
+                  -0.4460997870191932
+                ],
+                "errorGridM": 0.5601216238431412
+              },
+              {
+                "name": "S 7th/Clay NW",
+                "signedEastNorthGridM": [
+                  -0.6325880378717557,
+                  -0.6269533736631274
+                ],
+                "errorGridM": 0.8906391853079534
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.57786834184093,
+              -93.61676287049163
+            ],
+            [
+              41.57691248763774,
+              -93.61293074326464
+            ],
+            [
+              41.57449097126,
+              -93.61832037760836
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.08655387137347607,
+            "rotation_row_vector": [
+              [
+                0.9999988589684516,
+                0.0015106494612483305
+              ],
+              [
+                -0.0015106494612483305,
+                0.9999988589684516
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              6953.995631357073,
+              -672.9849923439324
+            ],
+            "source_pivot": [
+              448781.0286712137,
+              4602819.395436707
+            ],
+            "target_pivot": [
+              448781.26558931894,
+              4602819.109301402
+            ]
+          },
+          "fit": {
+            "rmse": 0.3749247415697249,
+            "max": 0.4908122018230844,
+            "individual": [
+              {
+                "name": "S 5th/Monroe NE",
+                "signedEastNorthGridM": [
+                  0.08075742848450318,
+                  0.175167721696198
+                ],
+                "errorGridM": 0.1928872545806651
+              },
+              {
+                "name": "S 5th/Clay NW",
+                "signedEastNorthGridM": [
+                  -0.23883149621542543,
+                  0.24784380663186312
+                ],
+                "errorGridM": 0.3441904067086576
+              },
+              {
+                "name": "S 6th/Monroe NE",
+                "signedEastNorthGridM": [
+                  0.40706891409354284,
+                  5.902722477912903e-06
+                ],
+                "errorGridM": 0.4070689141363392
+              },
+              {
+                "name": "S 6th/Clay SW",
+                "signedEastNorthGridM": [
+                  -0.24897409725235775,
+                  -0.4229757869616151
+                ],
+                "errorGridM": 0.4908122018230844
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.2038220473812336,
+            "max": 1.9851142291077477,
+            "individual": [
+              {
+                "name": "S 4th/Monroe SE",
+                "signedEastNorthGridM": [
+                  0.32776860671583563,
+                  1.9578677797690034
+                ],
+                "errorGridM": 1.9851142291077477
+              },
+              {
+                "name": "S 4th/Clay SW",
+                "signedEastNorthGridM": [
+                  0.06649877305608243,
+                  1.391880259849131
+                ],
+                "errorGridM": 1.393467884300047
+              },
+              {
+                "name": "S 7th/Madison NE",
+                "signedEastNorthGridM": [
+                  -0.03535162267507985,
+                  -0.41669842693954706
+                ],
+                "errorGridM": 0.41819530872506716
+              },
+              {
+                "name": "S 7th/Monroe NE",
+                "signedEastNorthGridM": [
+                  0.5263871648348868,
+                  -0.5810893559828401
+                ],
+                "errorGridM": 0.7840588542574225
+              },
+              {
+                "name": "S 7th/Clay NW",
+                "signedEastNorthGridM": [
+                  -0.40403831464936957,
+                  -0.640799343585968
+                ],
+                "errorGridM": 0.7575425786349639
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.5778670817149,
+              -93.61676164791926
+            ],
+            [
+              41.57691171862505,
+              -93.61293148971878
+            ],
+            [
+              41.57449144646227,
+              -93.61831835485792
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.08655387137347607,
+            "rotation_row_vector": [
+              [
+                0.9999988589684516,
+                0.0015106494612483305
+              ],
+              [
+                -0.0015106494612483305,
+                0.9999988589684516
+              ]
+            ],
+            "scale_ratio": 0.9994861958270748,
+            "translation": [
+              7181.008326373645,
+              1692.308455732651
+            ],
+            "source_pivot": [
+              448781.0286712137,
+              4602819.395436707
+            ],
+            "target_pivot": [
+              448781.26558931894,
+              4602819.109301402
+            ]
+          },
+          "fit": {
+            "rmse": 0.37318726906889443,
+            "max": 0.4630505727544192,
+            "individual": [
+              {
+                "name": "S 5th/Monroe NE",
+                "signedEastNorthGridM": [
+                  0.09203606721712276,
+                  0.14139996282756329
+                ],
+                "errorGridM": 0.1687145137693584
+              },
+              {
+                "name": "S 5th/Clay NW",
+                "signedEastNorthGridM": [
+                  -0.26906923757633194,
+                  0.22790838405489922
+                ],
+                "errorGridM": 0.35261946363243196
+              },
+              {
+                "name": "S 6th/Monroe NE",
+                "signedEastNorthGridM": [
+                  0.43546522193355486,
+                  0.014969483949244022
+                ],
+                "errorGridM": 0.43572244027975754
+              },
+              {
+                "name": "S 6th/Clay SW",
+                "signedEastNorthGridM": [
+                  -0.25842557760188356,
+                  -0.3842291682958603
+                ],
+                "errorGridM": 0.4630505727544192
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.1527117244216938,
+            "max": 1.9120228281518394,
+            "individual": [
+              {
+                "name": "S 4th/Monroe SE",
+                "signedEastNorthGridM": [
+                  0.325191397278104,
+                  1.884166088886559
+                ],
+                "errorGridM": 1.9120228281518394
+              },
+              {
+                "name": "S 4th/Clay SW",
+                "signedEastNorthGridM": [
+                  0.022367295518051833,
+                  1.3323105769231915
+                ],
+                "errorGridM": 1.332498318681941
+              },
+              {
+                "name": "S 7th/Madison NE",
+                "signedEastNorthGridM": [
+                  0.06230324547505006,
+                  -0.3700195187702775
+                ],
+                "errorGridM": 0.37522811550803614
+              },
+              {
+                "name": "S 7th/Monroe NE",
+                "signedEastNorthGridM": [
+                  0.5722517290851101,
+                  -0.5172251127660275
+                ],
+                "errorGridM": 0.7713584502141193
+              },
+              {
+                "name": "S 7th/Clay NW",
+                "signedEastNorthGridM": [
+                  -0.3993877736502327,
+                  -0.563061224296689
+                ],
+                "errorGridM": 0.6903249496054563
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "225": {
+      "scanSHA256": "647baf98b2125c5e13655d79899ed36d3a508cd4826308199555feb8d28b5d18",
+      "region": "full",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "S 5th/Clay NE",
+            "group": "S5",
+            "fullPreviewPx": [
+              117.0,
+              606.0
+            ],
+            "cropUV": [
+              0.09249011857707509,
+              0.404
+            ],
+            "currentGridM": [
+              448858.3931645547,
+              4602851.405229849
+            ],
+            "parcelObjectID": 1728487,
+            "parcelVertexLonLat": [
+              -93.61344866329269,
+              41.5757108296403
+            ],
+            "targetGridM": [
+              448859.4330890599,
+              4602851.312548771
+            ],
+            "targetPickDistancePx": 4.279394301976066,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 5th/Garfield NW",
+            "group": "S5",
+            "fullPreviewPx": [
+              1121.0,
+              606.0
+            ],
+            "cropUV": [
+              0.8861660079051383,
+              0.404
+            ],
+            "currentGridM": [
+              449109.6292854721,
+              4602768.9406553265
+            ],
+            "parcelObjectID": 1728946,
+            "parcelVertexLonLat": [
+              -93.61044388041398,
+              41.574977710957
+            ],
+            "targetGridM": [
+              449109.3545398999,
+              4602768.145192743
+            ],
+            "targetPickDistancePx": 3.3345824742562096,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 6th/Clay NE",
+            "group": "S6",
+            "fullPreviewPx": [
+              119.0,
+              989.0
+            ],
+            "cropUV": [
+              0.09407114624505929,
+              0.6593333333333333
+            ],
+            "currentGridM": [
+              448824.7206531971,
+              4602756.24544806
+            ],
+            "parcelObjectID": 1734888,
+            "parcelVertexLonLat": [
+              -93.61384381691478,
+              41.574856614389496
+            ],
+            "targetGridM": [
+              448825.81641323323,
+              4602756.710525862
+            ],
+            "targetPickDistancePx": 4.748271373883749,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 6th/Garfield NW",
+            "group": "S6",
+            "fullPreviewPx": [
+              1122.0,
+              991.0
+            ],
+            "cropUV": [
+              0.8869565217391304,
+              0.6606666666666666
+            ],
+            "currentGridM": [
+              449075.5310695183,
+              4602673.364723338
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.61084111543259,
+              41.5741256714448
+            ],
+            "targetGridM": [
+              449075.5689912798,
+              4602673.78482206
+            ],
+            "targetPickDistancePx": 0.7405407831987637,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "S 4th/Clay NE",
+            "group": "S4",
+            "fullPreviewPx": [
+              119.0,
+              223.0
+            ],
+            "cropUV": [
+              0.09407114624505929,
+              0.14866666666666667
+            ],
+            "currentGridM": [
+              448893.0657211938,
+              4602946.235355254
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.6130558991892,
+              41.5765684245176
+            ],
+            "targetGridM": [
+              448892.85237001436,
+              4602946.291360169
+            ],
+            "targetPickDistancePx": 0.17297532194591003,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 4th/Garfield NW",
+            "group": "S4",
+            "fullPreviewPx": [
+              1121.0,
+              224.0
+            ],
+            "cropUV": [
+              0.8861660079051383,
+              0.14933333333333335
+            ],
+            "currentGridM": [
+              449143.7092089709,
+              4602863.689250431
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.61004407531539,
+              41.57583525844769
+            ],
+            "targetGridM": [
+              449143.35780689615,
+              4602863.115717529
+            ],
+            "targetPickDistancePx": 1.5721064646876652,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 7th/Clay NE",
+            "group": "S7",
+            "fullPreviewPx": [
+              121.0,
+              1370.0
+            ],
+            "cropUV": [
+              0.09565217391304348,
+              0.9133333333333333
+            ],
+            "currentGridM": [
+              448791.22572526545,
+              4602661.58062959
+            ],
+            "parcelObjectID": 1726685,
+            "parcelVertexLonLat": [
+              -93.61424499014768,
+              41.5740024738612
+            ],
+            "targetGridM": [
+              448791.69709485536,
+              4602662.120532076
+            ],
+            "targetPickDistancePx": 3.199405799507818,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 7th/Harrison NW",
+            "group": "S7",
+            "fullPreviewPx": [
+              445.0,
+              1370.0
+            ],
+            "cropUV": [
+              0.35177865612648224,
+              0.9133333333333333
+            ],
+            "currentGridM": [
+              448872.3032216664,
+              4602634.966267232
+            ],
+            "parcelObjectID": 1726684,
+            "parcelVertexLonLat": [
+              -93.61327381969738,
+              41.57376607580199
+            ],
+            "targetGridM": [
+              448872.4754710967,
+              4602635.299743222
+            ],
+            "targetPickDistancePx": 0.9089981335369731,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 7th/Garfield NW",
+            "group": "S7",
+            "fullPreviewPx": [
+              1123.0,
+              1370.0
+            ],
+            "cropUV": [
+              0.8877470355731225,
+              0.9133333333333333
+            ],
+            "currentGridM": [
+              449041.96728730877,
+              4602579.27591979
+            ],
+            "parcelObjectID": 1726860,
+            "parcelVertexLonLat": [
+              -93.6112396143809,
+              41.573270882816
+            ],
+            "targetGridM": [
+              449041.67504964804,
+              4602579.12015132
+            ],
+            "targetPickDistancePx": 1.4695077018972582,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5771535,
+              -93.6131774
+            ],
+            [
+              41.5762379,
+              -93.6093717
+            ],
+            [
+              41.573794,
+              -93.614751
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 0.921030268770537,
+            "max": 1.1903728064590768,
+            "individual": [
+              {
+                "name": "S 5th/Clay NE",
+                "signedEastNorthGridM": [
+                  -1.0399245051667094,
+                  0.09268107824027538
+                ],
+                "errorGridM": 1.044046339349938
+              },
+              {
+                "name": "S 5th/Garfield NW",
+                "signedEastNorthGridM": [
+                  0.27474557218374684,
+                  0.7954625831916928
+                ],
+                "errorGridM": 0.8415734374922816
+              },
+              {
+                "name": "S 6th/Clay NE",
+                "signedEastNorthGridM": [
+                  -1.0957600361434743,
+                  -0.4650778016075492
+                ],
+                "errorGridM": 1.1903728064590768
+              },
+              {
+                "name": "S 6th/Garfield NW",
+                "signedEastNorthGridM": [
+                  -0.037921761511825025,
+                  -0.4200987219810486
+                ],
+                "errorGridM": 0.4218068233282507
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.5030517741543574,
+            "max": 0.7167175068199716,
+            "individual": [
+              {
+                "name": "S 4th/Clay NE",
+                "signedEastNorthGridM": [
+                  0.2133511794381775,
+                  -0.056004914455115795
+                ],
+                "errorGridM": 0.22057941021497507
+              },
+              {
+                "name": "S 4th/Garfield NW",
+                "signedEastNorthGridM": [
+                  0.3514020747388713,
+                  0.5735329017043114
+                ],
+                "errorGridM": 0.6726242691638108
+              },
+              {
+                "name": "S 7th/Clay NE",
+                "signedEastNorthGridM": [
+                  -0.4713695899117738,
+                  -0.5399024859070778
+                ],
+                "errorGridM": 0.7167175068199716
+              },
+              {
+                "name": "S 7th/Harrison NW",
+                "signedEastNorthGridM": [
+                  -0.1722494302666746,
+                  -0.33347599022090435
+                ],
+                "errorGridM": 0.375334653717195
+              },
+              {
+                "name": "S 7th/Garfield NW",
+                "signedEastNorthGridM": [
+                  0.29223766073118895,
+                  0.15576847083866596
+                ],
+                "errorGridM": 0.33115957914131644
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.57715352368626,
+              -93.61317170575201
+            ],
+            [
+              41.576237923497246,
+              -93.60936600582879
+            ],
+            [
+              41.57379402376218,
+              -93.61474530604858
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.47471518265956547,
+              -0.0007417844608426094
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.47471518265956547,
+              -0.0007417844608426094
+            ]
+          },
+          "fit": {
+            "rmse": 0.789266558783343,
+            "max": 1.0923701596501914,
+            "individual": [
+              {
+                "name": "S 5th/Clay NE",
+                "signedEastNorthGridM": [
+                  -0.5652093227836303,
+                  0.0919392928481102
+                ],
+                "errorGridM": 0.5726381162051131
+              },
+              {
+                "name": "S 5th/Garfield NW",
+                "signedEastNorthGridM": [
+                  0.7494607542757876,
+                  0.7947207959368825
+                ],
+                "errorGridM": 1.0923701596501914
+              },
+              {
+                "name": "S 6th/Clay NE",
+                "signedEastNorthGridM": [
+                  -0.6210448540514335,
+                  -0.4658195860683918
+                ],
+                "errorGridM": 0.7763276354147739
+              },
+              {
+                "name": "S 6th/Garfield NW",
+                "signedEastNorthGridM": [
+                  0.43679342133691534,
+                  -0.4208405101671815
+                ],
+                "errorGridM": 0.6065436735479001
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.7204108973372171,
+            "max": 1.0052658298776938,
+            "individual": [
+              {
+                "name": "S 4th/Clay NE",
+                "signedEastNorthGridM": [
+                  0.6880663630436175,
+                  -0.056746698915958405
+                ],
+                "errorGridM": 0.6904024245249503
+              },
+              {
+                "name": "S 4th/Garfield NW",
+                "signedEastNorthGridM": [
+                  0.8261172584607266,
+                  0.5727911172434688
+                ],
+                "errorGridM": 1.0052658298776938
+              },
+              {
+                "name": "S 7th/Clay NE",
+                "signedEastNorthGridM": [
+                  0.0033455927041359246,
+                  -0.540644271299243
+                ],
+                "errorGridM": 0.5406546227299194
+              },
+              {
+                "name": "S 7th/Harrison NW",
+                "signedEastNorthGridM": [
+                  0.3024657513014972,
+                  -0.3342177774757147
+                ],
+                "errorGridM": 0.4507627463435565
+              },
+              {
+                "name": "S 7th/Garfield NW",
+                "signedEastNorthGridM": [
+                  0.7669528418336995,
+                  0.15502668265253305
+                ],
+                "errorGridM": 0.7824640144639476
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.57715549435235,
+              -93.61316406777328
+            ],
+            [
+              41.576232569798016,
+              -93.60936150702487
+            ],
+            [
+              41.573799035233264,
+              -93.61474913447667
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.14690921531269124,
+            "rotation_row_vector": [
+              [
+                0.9999967128268593,
+                -0.0025640466992355587
+              ],
+              [
+                0.0025640466992355587,
+                0.9999967128268593
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -11799.747419650492,
+              1166.3018656065688
+            ],
+            "source_pivot": [
+              448967.06854318554,
+              4602762.489014143
+            ],
+            "target_pivot": [
+              448967.5432583682,
+              4602762.488272359
+            ]
+          },
+          "fit": {
+            "rmse": 0.7013506003719062,
+            "max": 0.8776123477698593,
+            "individual": [
+              {
+                "name": "S 5th/Clay NE",
+                "signedEastNorthGridM": [
+                  -0.3368639053660445,
+                  0.3702911539003253
+                ],
+                "errorGridM": 0.5005924783646852
+              },
+              {
+                "name": "S 5th/Garfield NW",
+                "signedEastNorthGridM": [
+                  0.76552788564004,
+                  0.4291508933529258
+                ],
+                "errorGridM": 0.8776123477698593
+              },
+              {
+                "name": "S 6th/Clay NE",
+                "signedEastNorthGridM": [
+                  -0.6365839472855441,
+                  -0.10081764496862888
+                ],
+                "errorGridM": 0.644517896942098
+              },
+              {
+                "name": "S 6th/Garfield NW",
+                "signedEastNorthGridM": [
+                  0.20790463336743414,
+                  -0.6986749889329076
+                ],
+                "errorGridM": 0.7289520400794869
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.7381928146385373,
+            "max": 1.166979235932478,
+            "individual": [
+              {
+                "name": "S 4th/Clay NE",
+                "signedEastNorthGridM": [
+                  1.1594448242685758,
+                  0.1323942467570305
+                ],
+                "errorGridM": 1.166979235932478
+              },
+              {
+                "name": "S 4th/Garfield NW",
+                "signedEastNorthGridM": [
+                  1.0850161302951165,
+                  0.11953758168965578
+                ],
+                "errorGridM": 1.091581071857148
+              },
+              {
+                "name": "S 7th/Clay NE",
+                "signedEastNorthGridM": [
+                  -0.2548123368178494,
+                  -0.08944699261337519
+                ],
+                "errorGridM": 0.270055719217628
+              },
+              {
+                "name": "S 7th/Harrison NW",
+                "signedEastNorthGridM": [
+                  -0.024208103655837476,
+                  -0.0908265532925725
+                ],
+                "errorGridM": 0.0939973141404598
+              },
+              {
+                "name": "S 7th/Garfield NW",
+                "signedEastNorthGridM": [
+                  0.29691672697663307,
+                  -0.03644523397088051
+                ],
+                "errorGridM": 0.2991451116727611
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.57714550553812,
+              -93.61315951592259
+            ],
+            [
+              41.57622670079615,
+              -93.60937392919206
+            ],
+            [
+              41.573804028856316,
+              -93.6147375076739
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.14690921531269124,
+            "rotation_row_vector": [
+              [
+                0.9999967128268593,
+                -0.0025640466992355587
+              ],
+              [
+                0.0025640466992355587,
+                0.9999967128268593
+              ]
+            ],
+            "scale_ratio": 0.9955362691532127,
+            "translation": [
+              -9743.006251060404,
+              21706.588707328774
+            ],
+            "source_pivot": [
+              448967.06854318554,
+              4602762.489014143
+            ],
+            "target_pivot": [
+              448967.5432583682,
+              4602762.488272359
+            ]
+          },
+          "fit": {
+            "rmse": 0.3048734147351488,
+            "max": 0.4222095723867945,
+            "individual": [
+              {
+                "name": "S 5th/Clay NE",
+                "signedEastNorthGridM": [
+                  0.14720642304746434,
+                  -0.02785417716950178
+                ],
+                "errorGridM": 0.1498185107796064
+              },
+              {
+                "name": "S 5th/Garfield NW",
+                "signedEastNorthGridM": [
+                  0.12907494191313162,
+                  0.40199574921280146
+                ],
+                "errorGridM": 0.4222095723867945
+              },
+              {
+                "name": "S 6th/Clay NE",
+                "signedEastNorthGridM": [
+                  -0.0011210376396775246,
+                  -0.07458025775849819
+                ],
+                "errorGridM": 0.07458868260475984
+              },
+              {
+                "name": "S 6th/Garfield NW",
+                "signedEastNorthGridM": [
+                  -0.27526389074046165,
+                  -0.29958472214639187
+                ],
+                "errorGridM": 0.40684298603897256
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.9269248424935626,
+            "max": 1.6393243609033694,
+            "individual": [
+              {
+                "name": "S 4th/Clay NE",
+                "signedEastNorthGridM": [
+                  1.487666359927971,
+                  -0.6886458899825811
+                ],
+                "errorGridM": 1.6393243609033694
+              },
+              {
+                "name": "S 4th/Garfield NW",
+                "signedEastNorthGridM": [
+                  0.2953736925846897,
+                  -0.33016524836421013
+                ],
+                "errorGridM": 0.44300644408238055
+              },
+              {
+                "name": "S 7th/Clay NE",
+                "signedEastNorthGridM": [
+                  0.5312486974871717,
+                  0.3589706076309085
+                ],
+                "errorGridM": 0.641159165671614
+              },
+              {
+                "name": "S 7th/Harrison NW",
+                "signedEastNorthGridM": [
+                  0.4002383481711149,
+                  0.4773334255442023
+                ],
+                "errorGridM": 0.6229269094271856
+              },
+              {
+                "name": "S 7th/Garfield NW",
+                "signedEastNorthGridM": [
+                  -0.03536584507673979,
+                  0.7822630601003766
+                ],
+                "errorGridM": 0.7830620908942006
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "226": {
+      "scanSHA256": "f68b76db632a5293ad910bbd00e418a13f9c3a300339bdc42d5c9785a51cfe85",
+      "region": "full",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "S 5th/Garfield NE",
+            "group": "S5",
+            "fullPreviewPx": [
+              164.0,
+              592.0
+            ],
+            "cropUV": [
+              0.12964426877470356,
+              0.39466666666666667
+            ],
+            "currentGridM": [
+              449122.6128608766,
+              4602766.198698834
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.6102144138595,
+              41.57492172638581
+            ],
+            "targetGridM": [
+              449128.44055006746,
+              4602761.794477205
+            ],
+            "targetPickDistancePx": 0.8243572365321229,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 5th/Jackson NW",
+            "group": "S5",
+            "fullPreviewPx": [
+              726.0,
+              592.0
+            ],
+            "cropUV": [
+              0.5739130434782609,
+              0.39466666666666667
+            ],
+            "currentGridM": [
+              449263.2476265055,
+              4602720.042435611
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.6084989900947,
+              41.5745707303508
+            ],
+            "targetGridM": [
+              449271.17577298696,
+              4602721.817078564
+            ],
+            "targetPickDistancePx": 2.3880771910527283,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 6th/Garfield NE",
+            "group": "S6",
+            "fullPreviewPx": [
+              131.0,
+              973.0
+            ],
+            "cropUV": [
+              0.10355731225296443,
+              0.6486666666666666
+            ],
+            "currentGridM": [
+              449079.09762633103,
+              4602670.8866428975
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.6106125660581,
+              41.57406772179619
+            ],
+            "targetGridM": [
+              449094.57721865055,
+              4602667.216395049
+            ],
+            "targetPickDistancePx": 2.171403366309278,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 6th/Jackson NW",
+            "group": "S6",
+            "fullPreviewPx": [
+              726.0,
+              967.0
+            ],
+            "cropUV": [
+              0.5739130434782609,
+              0.6446666666666667
+            ],
+            "currentGridM": [
+              449228.5472740726,
+              4602623.562388221
+            ],
+            "parcelObjectID": 1726663,
+            "parcelVertexLonLat": [
+              -93.6087912354128,
+              41.57371811558679
+            ],
+            "targetGridM": [
+              449246.14455079683,
+              4602627.330384356
+            ],
+            "targetPickDistancePx": 1.8241316856180607,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 6th/Jackson NE",
+            "group": "S6",
+            "fullPreviewPx": [
+              785.0,
+              965.0
+            ],
+            "cropUV": [
+              0.6205533596837944,
+              0.6433333333333333
+            ],
+            "currentGridM": [
+              449243.4967711223,
+              4602619.231376999
+            ],
+            "parcelObjectID": 1728515,
+            "parcelVertexLonLat": [
+              -93.60861421340289,
+              41.57368407783099
+            ],
+            "targetGridM": [
+              449260.87599426135,
+              4602623.447421112
+            ],
+            "targetPickDistancePx": 1.544689166372722,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "S 4th/Garfield NE",
+            "group": "S4",
+            "fullPreviewPx": [
+              195.0,
+              232.0
+            ],
+            "cropUV": [
+              0.1541501976284585,
+              0.15466666666666667
+            ],
+            "currentGridM": [
+              449163.6832556966,
+              4602856.271281908
+            ],
+            "parcelObjectID": 1728488,
+            "parcelVertexLonLat": [
+              -93.6098237221694,
+              41.5757597103746
+            ],
+            "targetGridM": [
+              449161.6685023077,
+              4602854.598488388
+            ],
+            "targetPickDistancePx": 2.114991388163819,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 4th/Jackson NW",
+            "group": "S4",
+            "fullPreviewPx": [
+              723.0,
+              235.0
+            ],
+            "cropUV": [
+              0.5715415019762846,
+              0.15666666666666668
+            ],
+            "currentGridM": [
+              449295.53079909144,
+              4602812.136762631
+            ],
+            "parcelObjectID": 1728671,
+            "parcelVertexLonLat": [
+              -93.60821980268749,
+              41.575385249459096
+            ],
+            "targetGridM": [
+              449295.08797883807,
+              4602812.082104446
+            ],
+            "targetPickDistancePx": 2.355738571567874,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 4th/Jackson NE",
+            "group": "S4",
+            "fullPreviewPx": [
+              783.0,
+              238.0
+            ],
+            "cropUV": [
+              0.6189723320158103,
+              0.15866666666666668
+            ],
+            "currentGridM": [
+              449310.2675281307,
+              4602806.437493255
+            ],
+            "parcelObjectID": 1736244,
+            "parcelVertexLonLat": [
+              -93.6080430519688,
+              41.575350387347406
+            ],
+            "targetGridM": [
+              449309.7958055608,
+              4602808.107875264
+            ],
+            "targetPickDistancePx": 1.3767627030841765,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 7th/Garfield NE",
+            "group": "S7",
+            "fullPreviewPx": [
+              107.0,
+              1343.0
+            ],
+            "cropUV": [
+              0.08458498023715415,
+              0.8953333333333333
+            ],
+            "currentGridM": [
+              449038.851423299,
+              4602577.664447261
+            ],
+            "parcelObjectID": 1726617,
+            "parcelVertexLonLat": [
+              -93.61099420812,
+              41.57324909404111
+            ],
+            "targetGridM": [
+              449062.11725569644,
+              4602576.556321397
+            ],
+            "targetPickDistancePx": 0.6554566583227471,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 7th/Jackson NW",
+            "group": "S7",
+            "fullPreviewPx": [
+              727.0,
+              1343.0
+            ],
+            "cropUV": [
+              0.574703557312253,
+              0.8953333333333333
+            ],
+            "currentGridM": [
+              449194.0037190631,
+              4602526.741794357
+            ],
+            "parcelObjectID": 1734856,
+            "parcelVertexLonLat": [
+              -93.60907780697158,
+              41.57288204394819
+            ],
+            "targetGridM": [
+              449221.5986748384,
+              4602534.677088293
+            ],
+            "targetPickDistancePx": 1.1524828565993417,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 7th/Jackson NE",
+            "group": "S7",
+            "fullPreviewPx": [
+              783.0,
+              1342.0
+            ],
+            "cropUV": [
+              0.6189723320158103,
+              0.8946666666666667
+            ],
+            "currentGridM": [
+              449208.1101179989,
+              4602522.399762714
+            ],
+            "parcelObjectID": 1726646,
+            "parcelVertexLonLat": [
+              -93.6089007643004,
+              41.57284805346669
+            ],
+            "targetGridM": [
+              449236.33205616195,
+              4602530.799313257
+            ],
+            "targetPickDistancePx": 3.9485475088553303,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.576455,
+              -93.6101339
+            ],
+            [
+              41.5755394,
+              -93.6063282
+            ],
+            [
+              41.5729703,
+              -93.6117661
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 14.255713656029785,
+            "max": 17.996164674283552,
+            "individual": [
+              {
+                "name": "S 5th/Garfield NE",
+                "signedEastNorthGridM": [
+                  -5.827689190860838,
+                  4.404221628792584
+                ],
+                "errorGridM": 7.304733360007102
+              },
+              {
+                "name": "S 5th/Jackson NW",
+                "signedEastNorthGridM": [
+                  -7.928146481455769,
+                  -1.7746429536491632
+                ],
+                "errorGridM": 8.124337772665298
+              },
+              {
+                "name": "S 6th/Garfield NE",
+                "signedEastNorthGridM": [
+                  -15.479592319519725,
+                  3.6702478481456637
+                ],
+                "errorGridM": 15.908755377003944
+              },
+              {
+                "name": "S 6th/Jackson NW",
+                "signedEastNorthGridM": [
+                  -17.59727672423469,
+                  -3.7679961351677775
+                ],
+                "errorGridM": 17.996164674283552
+              },
+              {
+                "name": "S 6th/Jackson NE",
+                "signedEastNorthGridM": [
+                  -17.37922313902527,
+                  -4.21604411303997
+                ],
+                "errorGridM": 17.88330016745037
+              }
+            ]
+          },
+          "check": {
+            "rmse": 19.339410806631978,
+            "max": 29.44537727735514,
+            "individual": [
+              {
+                "name": "S 4th/Garfield NE",
+                "signedEastNorthGridM": [
+                  2.0147533889394253,
+                  1.6727935206145048
+                ],
+                "errorGridM": 2.618677028740423
+              },
+              {
+                "name": "S 4th/Jackson NW",
+                "signedEastNorthGridM": [
+                  0.4428202533745207,
+                  0.05465818475931883
+                ],
+                "errorGridM": 0.4461807861840966
+              },
+              {
+                "name": "S 4th/Jackson NE",
+                "signedEastNorthGridM": [
+                  0.4717225698987022,
+                  -1.6703820088878274
+                ],
+                "errorGridM": 1.7357126025261123
+              },
+              {
+                "name": "S 7th/Garfield NE",
+                "signedEastNorthGridM": [
+                  -23.265832397446502,
+                  1.108125863596797
+                ],
+                "errorGridM": 23.292206852843364
+              },
+              {
+                "name": "S 7th/Jackson NW",
+                "signedEastNorthGridM": [
+                  -27.59495577524649,
+                  -7.935293936170638
+                ],
+                "errorGridM": 28.71324562098886
+              },
+              {
+                "name": "S 7th/Jackson NE",
+                "signedEastNorthGridM": [
+                  -28.22193816304207,
+                  -8.399550543166697
+                ],
+                "errorGridM": 29.44537727735514
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.57645885121812,
+              -93.60997988634519
+            ],
+            [
+              41.57554324610765,
+              -93.6061741882328
+            ],
+            [
+              41.57297415335004,
+              -93.61161209474409
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              12.842385571019259,
+              0.3368427449837327
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              12.842385571019259,
+              0.3368427449837327
+            ]
+          },
+          "fit": {
+            "rmse": 6.1794046440056905,
+            "max": 8.466620146204031,
+            "individual": [
+              {
+                "name": "S 5th/Garfield NE",
+                "signedEastNorthGridM": [
+                  7.014696385303978,
+                  4.741064365953207
+                ],
+                "errorGridM": 8.466620146204031
+              },
+              {
+                "name": "S 5th/Jackson NW",
+                "signedEastNorthGridM": [
+                  4.914239083067514,
+                  -1.4378002267330885
+                ],
+                "errorGridM": 5.120255389874802
+              },
+              {
+                "name": "S 6th/Garfield NE",
+                "signedEastNorthGridM": [
+                  -2.637206742714625,
+                  4.007090582512319
+                ],
+                "errorGridM": 4.7970443337828765
+              },
+              {
+                "name": "S 6th/Jackson NW",
+                "signedEastNorthGridM": [
+                  -4.754891166463494,
+                  -3.431153416633606
+                ],
+                "errorGridM": 5.863599898815491
+              },
+              {
+                "name": "S 6th/Jackson NE",
+                "signedEastNorthGridM": [
+                  -4.5368375791586,
+                  -3.8792013972997665
+                ],
+                "errorGridM": 5.969179064199543
+              }
+            ]
+          },
+          "check": {
+            "rmse": 14.53797239881082,
+            "max": 17.36484656672168,
+            "individual": [
+              {
+                "name": "S 4th/Garfield NE",
+                "signedEastNorthGridM": [
+                  14.85713896137895,
+                  2.009636261500418
+                ],
+                "errorGridM": 14.992438628230625
+              },
+              {
+                "name": "S 4th/Jackson NW",
+                "signedEastNorthGridM": [
+                  13.285205821157433,
+                  0.3915009228512645
+                ],
+                "errorGridM": 13.290973127770169
+              },
+              {
+                "name": "S 4th/Jackson NE",
+                "signedEastNorthGridM": [
+                  13.31410813855473,
+                  -1.3335392707958817
+                ],
+                "errorGridM": 13.380725036853725
+              },
+              {
+                "name": "S 7th/Garfield NE",
+                "signedEastNorthGridM": [
+                  -10.423446826229338,
+                  1.4449686016887426
+                ],
+                "errorGridM": 10.523125866352487
+              },
+              {
+                "name": "S 7th/Jackson NW",
+                "signedEastNorthGridM": [
+                  -14.75257022754522,
+                  -7.5984512232244015
+                ],
+                "errorGridM": 16.59442042707048
+              },
+              {
+                "name": "S 7th/Jackson NE",
+                "signedEastNorthGridM": [
+                  -15.37955261557363,
+                  -8.062707834877074
+                ],
+                "errorGridM": 17.36484656672168
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.57642545179439,
+              -93.61016357418194
+            ],
+            [
+              41.57568661463528,
+              -93.60629032796554
+            ],
+            [
+              41.572872221731,
+              -93.61150845990338
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 3.511767462249557,
+            "rotation_row_vector": [
+              [
+                0.9981222391629153,
+                0.061253536129827715
+              ],
+              [
+                -0.061253536129827715,
+                0.9981222391629153
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              282786.73360749,
+              -18871.24759849813
+            ],
+            "source_pivot": [
+              449187.4004317816,
+              4602679.984308512
+            ],
+            "target_pivot": [
+              449200.24281735264,
+              4602680.3211512575
+            ]
+          },
+          "fit": {
+            "rmse": 2.562570152349918,
+            "max": 3.897525663725529,
+            "individual": [
+              {
+                "name": "S 5th/Garfield NE",
+                "signedEastNorthGridM": [
+                  1.8553492006612942,
+                  0.6108235502615571
+                ],
+                "errorGridM": 1.9533115639724852
+              },
+              {
+                "name": "S 5th/Jackson NW",
+                "signedEastNorthGridM": [
+                  2.318209375545848,
+                  3.133147234097123
+                ],
+                "errorGridM": 3.897525663725529
+              },
+              {
+                "name": "S 6th/Garfield NE",
+                "signedEastNorthGridM": [
+                  -1.8766339540015906,
+                  -2.6096228482201695
+                ],
+                "errorGridM": 3.2143251869193934
+              },
+              {
+                "name": "S 6th/Jackson NW",
+                "signedEastNorthGridM": [
+                  -1.37592368532205,
+                  -0.8044217498973012
+                ],
+                "errorGridM": 1.5938194187353998
+              },
+              {
+                "name": "S 6th/Jackson NE",
+                "signedEastNorthGridM": [
+                  -0.9206378812668845,
+                  -0.3285965733230114
+                ],
+                "errorGridM": 0.9775222843614376
+              }
+            ]
+          },
+          "check": {
+            "rmse": 7.89824813757421,
+            "max": 8.752812925246507,
+            "individual": [
+              {
+                "name": "S 4th/Garfield NE",
+                "signedEastNorthGridM": [
+                  4.10346273885807,
+                  0.22589437011629343
+                ],
+                "errorGridM": 4.109675743370372
+              },
+              {
+                "name": "S 4th/Jackson NW",
+                "signedEastNorthGridM": [
+                  4.987433135800529,
+                  6.766799452714622
+                ],
+                "errorGridM": 8.406192010496786
+              },
+              {
+                "name": "S 4th/Jackson NE",
+                "signedEastNorthGridM": [
+                  5.337764617521316,
+                  5.955149062909186
+                ],
+                "errorGridM": 7.997220234152029
+              },
+              {
+                "name": "S 7th/Garfield NE",
+                "signedEastNorthGridM": [
+                  -3.8770323031931184,
+                  -7.461958486586809
+                ],
+                "errorGridM": 8.409054877662996
+              },
+              {
+                "name": "S 7th/Jackson NW",
+                "signedEastNorthGridM": [
+                  -5.377964021055959,
+                  -6.905739431269467
+                ],
+                "errorGridM": 8.752812925246507
+              },
+              {
+                "name": "S 7th/Jackson NE",
+                "signedEastNorthGridM": [
+                  -5.765449759725016,
+                  -6.497735188342631
+                ],
+                "errorGridM": 8.68682758604885
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.576403463053225,
+              -93.6101555257715
+            ],
+            [
+              41.5756719018078,
+              -93.60632042155991
+            ],
+            [
+              41.572885222892275,
+              -93.61148716870186
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 3.511767462249557,
+            "rotation_row_vector": [
+              [
+                0.9981222391629153,
+                0.061253536129827715
+              ],
+              [
+                -0.061253536129827715,
+                0.9981222391629153
+              ]
+            ],
+            "scale_ratio": 0.9901526950282173,
+            "translation": [
+              284425.45818410406,
+              26638.580141801387
+            ],
+            "source_pivot": [
+              449187.4004317816,
+              4602679.984308512
+            ],
+            "target_pivot": [
+              449200.24281735264,
+              4602680.3211512575
+            ]
+          },
+          "fit": {
+            "rmse": 2.396305144351423,
+            "max": 3.131427974074906,
+            "individual": [
+              {
+                "name": "S 5th/Garfield NE",
+                "signedEastNorthGridM": [
+                  2.544119398924522,
+                  -0.19749490451067686
+                ],
+                "errorGridM": 2.551773452579941
+              },
+              {
+                "name": "S 5th/Jackson NW",
+                "signedEastNorthGridM": [
+                  1.596840982849244,
+                  2.693685214035213
+                ],
+                "errorGridM": 3.131427974074906
+              },
+              {
+                "name": "S 6th/Garfield NE",
+                "signedEastNorthGridM": [
+                  -0.8176538507104851,
+                  -2.4548881547525525
+                ],
+                "errorGridM": 2.5874763133072496
+              },
+              {
+                "name": "S 6th/Jackson NW",
+                "signedEastNorthGridM": [
+                  -1.8144471550476737,
+                  -0.2746558515354991
+                ],
+                "errorGridM": 1.835116975901887
+              },
+              {
+                "name": "S 6th/Jackson NE",
+                "signedEastNorthGridM": [
+                  -1.5087147404556163,
+                  0.2347225146368146
+                ],
+                "errorGridM": 1.526864377390961
+              }
+            ]
+          },
+          "check": {
+            "rmse": 6.761432363555173,
+            "max": 7.835073960538434,
+            "individual": [
+              {
+                "name": "S 4th/Garfield NE",
+                "signedEastNorthGridM": [
+                  4.4429007659782656,
+                  -1.4924939228221774
+                ],
+                "errorGridM": 4.686886527961968
+              },
+              {
+                "name": "S 4th/Jackson NW",
+                "signedEastNorthGridM": [
+                  4.004337643971667,
+                  5.402686177752912
+                ],
+                "errorGridM": 6.724859693868038
+              },
+              {
+                "name": "S 4th/Jackson NE",
+                "signedEastNorthGridM": [
+                  4.2063850545091555,
+                  4.638163873925805
+                ],
+                "errorGridM": 6.261488588841188
+              },
+              {
+                "name": "S 7th/Garfield NE",
+                "signedEastNorthGridM": [
+                  -2.478704421315342,
+                  -6.366671288385987
+                ],
+                "errorGridM": 6.832165023080657
+              },
+              {
+                "name": "S 7th/Jackson NW",
+                "signedEastNorthGridM": [
+                  -5.535382549569476,
+                  -5.403480380773544
+                ],
+                "errorGridM": 7.735506460179765
+              },
+              {
+                "name": "S 7th/Jackson NE",
+                "signedEastNorthGridM": [
+                  -6.0641433216515,
+                  -4.961305245757103
+                ],
+                "errorGridM": 7.835073960538434
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "227": {
+      "scanSHA256": "09b813d38e2c43c342d566c2b084e0f299c621152e9e2c229e1dc574192fc237",
+      "region": "full",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "S 7th/Jefferson SE",
+            "group": "S7",
+            "fullPreviewPx": [
+              58.0,
+              104.0
+            ],
+            "cropUV": [
+              0.0458498023715415,
+              0.06933333333333333
+            ],
+            "currentGridM": [
+              448484.8216703746,
+              4602743.633425606
+            ],
+            "parcelObjectID": 1811277,
+            "parcelVertexLonLat": [
+              -93.61793597181739,
+              41.574716923432696
+            ],
+            "targetGridM": [
+              448484.55402970733,
+              4602743.63544303
+            ],
+            "targetPickDistancePx": 1.0806044047408865,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 7th/Madison SE",
+            "group": "S7",
+            "fullPreviewPx": [
+              454.0,
+              102.0
+            ],
+            "cropUV": [
+              0.35889328063241105,
+              0.068
+            ],
+            "currentGridM": [
+              448584.1972263678,
+              4602710.2701528
+            ],
+            "parcelObjectID": 1726688,
+            "parcelVertexLonLat": [
+              -93.61673536984688,
+              41.5744182225944
+            ],
+            "targetGridM": [
+              448584.4081549947,
+              4602709.757589512
+            ],
+            "targetPickDistancePx": 2.025457145272188,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 7th/Monroe SE",
+            "group": "S7",
+            "fullPreviewPx": [
+              852.0,
+              99.0
+            ],
+            "cropUV": [
+              0.6735177865612648,
+              0.066
+            ],
+            "currentGridM": [
+              448684.16114111274,
+              4602677.00089062
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.6155303014528,
+              41.5741249154135
+            ],
+            "targetGridM": [
+              448684.63982771774,
+              4602676.477288112
+            ],
+            "targetPickDistancePx": 4.009479657394051,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 7th/Clay SW",
+            "group": "S7",
+            "fullPreviewPx": [
+              1175.0,
+              98.0
+            ],
+            "cropUV": [
+              0.9288537549407114,
+              0.06533333333333333
+            ],
+            "currentGridM": [
+              448765.1643088651,
+              4602649.623217328
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.61455476968179,
+              41.573887467419304
+            ],
+            "targetGridM": [
+              448765.78042890533,
+              4602649.5361389555
+            ],
+            "targetPickDistancePx": 2.38580041390059,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "S 8th/Jefferson NE",
+            "group": "S8",
+            "fullPreviewPx": [
+              58.0,
+              410.0
+            ],
+            "cropUV": [
+              0.0458498023715415,
+              0.2733333333333333
+            ],
+            "currentGridM": [
+              448458.37276739755,
+              4602662.87026254
+            ],
+            "parcelObjectID": 1728746,
+            "parcelVertexLonLat": [
+              -93.61825687159639,
+              41.57403358745249
+            ],
+            "targetGridM": [
+              448457.25820659456,
+              4602667.96205893
+            ],
+            "targetPickDistancePx": 2.201948466008584,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 8th/Madison NE",
+            "group": "S8",
+            "fullPreviewPx": [
+              451.0,
+              409.0
+            ],
+            "cropUV": [
+              0.3565217391304348,
+              0.27266666666666667
+            ],
+            "currentGridM": [
+              448556.91134924593,
+              4602629.499085551
+            ],
+            "parcelObjectID": 1780102,
+            "parcelVertexLonLat": [
+              -93.61705625435458,
+              41.5737349452811
+            ],
+            "targetGridM": [
+              448557.11458731216,
+              4602634.090343288
+            ],
+            "targetPickDistancePx": 2.0083365446706214,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 8th/Monroe SW",
+            "group": "S8",
+            "fullPreviewPx": [
+              778.0,
+              480.0
+            ],
+            "cropUV": [
+              0.6150197628458498,
+              0.32
+            ],
+            "currentGridM": [
+              448632.69373669464,
+              4602582.7739516795
+            ],
+            "parcelObjectID": 1726648,
+            "parcelVertexLonLat": [
+              -93.6161609726812,
+              41.5733266349495
+            ],
+            "targetGridM": [
+              448631.42947838246,
+              4602588.226131521
+            ],
+            "targetPickDistancePx": 2.354756391915647,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 8th/Clay NW",
+            "group": "S8",
+            "fullPreviewPx": [
+              1174.0,
+              408.0
+            ],
+            "cropUV": [
+              0.9280632411067193,
+              0.272
+            ],
+            "currentGridM": [
+              448738.12201589975,
+              4602567.887841614
+            ],
+            "parcelObjectID": 1734859,
+            "parcelVertexLonLat": [
+              -93.61487567574909,
+              41.5732041986043
+            ],
+            "targetGridM": [
+              448738.48677460634,
+              4602573.869183604
+            ],
+            "targetPickDistancePx": 2.838935974191194,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5750085,
+              -93.618002
+            ],
+            [
+              41.5740538,
+              -93.6141917
+            ],
+            [
+              41.5714343,
+              -93.6195231
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 0.5633237537331216,
+            "max": 0.7094367147232746,
+            "individual": [
+              {
+                "name": "S 7th/Jefferson SE",
+                "signedEastNorthGridM": [
+                  0.26764066726900637,
+                  -0.0020174235105514526
+                ],
+                "errorGridM": 0.2676482706348388
+              },
+              {
+                "name": "S 7th/Madison SE",
+                "signedEastNorthGridM": [
+                  -0.21092862694058567,
+                  0.5125632882118225
+                ],
+                "errorGridM": 0.5542670927319757
+              },
+              {
+                "name": "S 7th/Monroe SE",
+                "signedEastNorthGridM": [
+                  -0.47868660499807447,
+                  0.5236025080084801
+                ],
+                "errorGridM": 0.7094367147232746
+              },
+              {
+                "name": "S 7th/Clay SW",
+                "signedEastNorthGridM": [
+                  -0.6161200402420945,
+                  0.08707837294787169
+                ],
+                "errorGridM": 0.6222431574739644
+              }
+            ]
+          },
+          "check": {
+            "rmse": 5.374097705565987,
+            "max": 5.99245366372697,
+            "individual": [
+              {
+                "name": "S 8th/Jefferson NE",
+                "signedEastNorthGridM": [
+                  1.1145608029910363,
+                  -5.091796389780939
+                ],
+                "errorGridM": 5.212354195423621
+              },
+              {
+                "name": "S 8th/Madison NE",
+                "signedEastNorthGridM": [
+                  -0.20323806622764096,
+                  -4.591257737018168
+                ],
+                "errorGridM": 4.595753835802473
+              },
+              {
+                "name": "S 8th/Monroe SW",
+                "signedEastNorthGridM": [
+                  1.2642583121778443,
+                  -5.452179841697216
+                ],
+                "errorGridM": 5.5968396534223
+              },
+              {
+                "name": "S 8th/Clay NW",
+                "signedEastNorthGridM": [
+                  -0.36475870659342036,
+                  -5.981341989710927
+                ],
+                "errorGridM": 5.99245366372697
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.57500599206216,
+              -93.61799886306653
+            ],
+            [
+              41.57405129195646,
+              -93.61418856325932
+            ],
+            [
+              41.57143179210133,
+              -93.61951996318282
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.2595236512279371,
+              -0.2803066864144057
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.2595236512279371,
+              -0.2803066864144057
+            ]
+          },
+          "fit": {
+            "rmse": 0.41401604696346617,
+            "max": 0.5980042852741784,
+            "individual": [
+              {
+                "name": "S 7th/Jefferson SE",
+                "signedEastNorthGridM": [
+                  0.5271643211599439,
+                  -0.2823241110891104
+                ],
+                "errorGridM": 0.5980042852741784
+              },
+              {
+                "name": "S 7th/Madison SE",
+                "signedEastNorthGridM": [
+                  0.04859502735780552,
+                  0.232256599701941
+                ],
+                "errorGridM": 0.23728591359162796
+              },
+              {
+                "name": "S 7th/Monroe SE",
+                "signedEastNorthGridM": [
+                  -0.21916295151459053,
+                  0.24329581949859858
+                ],
+                "errorGridM": 0.3274526761260036
+              },
+              {
+                "name": "S 7th/Clay SW",
+                "signedEastNorthGridM": [
+                  -0.35659638565266505,
+                  -0.19322831369936466
+                ],
+                "errorGridM": 0.4055837317689706
+              }
+            ]
+          },
+          "check": {
+            "rmse": 5.676388363671147,
+            "max": 6.262532918155063,
+            "individual": [
+              {
+                "name": "S 8th/Jefferson NE",
+                "signedEastNorthGridM": [
+                  1.3740844553685747,
+                  -5.3721030773594975
+                ],
+                "errorGridM": 5.545051808978969
+              },
+              {
+                "name": "S 8th/Madison NE",
+                "signedEastNorthGridM": [
+                  0.05628558649914339,
+                  -4.871564423665404
+                ],
+                "errorGridM": 4.8718895719392075
+              },
+              {
+                "name": "S 8th/Monroe SW",
+                "signedEastNorthGridM": [
+                  1.523781964322552,
+                  -5.73248653113842
+                ],
+                "errorGridM": 5.931552351996743
+              },
+              {
+                "name": "S 8th/Clay NW",
+                "signedEastNorthGridM": [
+                  -0.1052350535755977,
+                  -6.261648675426841
+                ],
+                "errorGridM": 6.262532918155063
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {
+        "rigid": "Fitting correspondences favor a reflection",
+        "similarity_diagnostic": "Fitting correspondences favor a reflection"
+      }
+    },
+    "228": {
+      "scanSHA256": "b4fe38bd43b63d172c3d6489946cc10204154a7b4363824e4e6df5100e712519",
+      "region": "full",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "S 8th/Harrison NE",
+            "group": "S8",
+            "fullPreviewPx": [
+              536.0,
+              424.0
+            ],
+            "cropUV": [
+              0.42371541501976284,
+              0.2826666666666667
+            ],
+            "currentGridM": [
+              448856.21264432714,
+              4602532.583698384
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.61344145970239,
+              41.57285967574289
+            ],
+            "targetGridM": [
+              448857.7845973483,
+              4602534.76926818
+            ],
+            "targetPickDistancePx": 3.1490465323232746,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 8th/Garfield NW",
+            "group": "S8",
+            "fullPreviewPx": [
+              1131.0,
+              421.0
+            ],
+            "cropUV": [
+              0.8940711462450592,
+              0.2806666666666667
+            ],
+            "currentGridM": [
+              449006.867220421,
+              4602483.926218961
+            ],
+            "parcelObjectID": 1726551,
+            "parcelVertexLonLat": [
+              -93.6116361846462,
+              41.5724202132671
+            ],
+            "targetGridM": [
+              449007.9442774184,
+              4602484.91181289
+            ],
+            "targetPickDistancePx": 2.734466574932764,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 8th/Harrison SE",
+            "group": "S8",
+            "fullPreviewPx": [
+              538.0,
+              479.0
+            ],
+            "cropUV": [
+              0.425296442687747,
+              0.31933333333333336
+            ],
+            "currentGridM": [
+              448851.65296034236,
+              4602518.530458098
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.61350194327049,
+              41.572730147795404
+            ],
+            "targetGridM": [
+              448852.6399178681,
+              4602520.42472958
+            ],
+            "targetPickDistancePx": 1.0572244784694127,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 8th/Garfield SW",
+            "group": "S8",
+            "fullPreviewPx": [
+              1132.0,
+              479.0
+            ],
+            "cropUV": [
+              0.8948616600790514,
+              0.31933333333333336
+            ],
+            "currentGridM": [
+              449001.77879648906,
+              4602469.198350136
+            ],
+            "parcelObjectID": 1726594,
+            "parcelVertexLonLat": [
+              -93.6116965828743,
+              41.5722906649489
+            ],
+            "targetGridM": [
+              449002.8069643663,
+              4602470.564858472
+            ],
+            "targetPickDistancePx": 1.8720480308392022,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "S 7th/Clay SE",
+            "group": "S7",
+            "fullPreviewPx": [
+              139.0,
+              119.0
+            ],
+            "cropUV": [
+              0.10988142292490119,
+              0.07933333333333334
+            ],
+            "currentGridM": [
+              448783.9665100392,
+              4602642.565594509
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.6143252420419,
+              41.57383159749239
+            ],
+            "targetGridM": [
+              448784.87165072316,
+              4602643.197205429
+            ],
+            "targetPickDistancePx": 0.47876226143407946,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 7th/Harrison SE",
+            "group": "S7",
+            "fullPreviewPx": [
+              536.0,
+              118.0
+            ],
+            "cropUV": [
+              0.42371541501976284,
+              0.07866666666666666
+            ],
+            "currentGridM": [
+              448884.39297372557,
+              4602609.846236719
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.6131241379131,
+              41.57353922983919
+            ],
+            "targetGridM": [
+              448884.7753832449,
+              4602610.026370155
+            ],
+            "targetPickDistancePx": 1.447702812838101,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "S 7th/Garfield SW",
+            "group": "S7",
+            "fullPreviewPx": [
+              1132.0,
+              118.0
+            ],
+            "cropUV": [
+              0.8948616600790514,
+              0.07866666666666666
+            ],
+            "currentGridM": [
+              449035.0225806257,
+              4602560.349313214
+            ],
+            "parcelObjectID": 1726607,
+            "parcelVertexLonLat": [
+              -93.61131933626909,
+              41.57309987749659
+            ],
+            "targetGridM": [
+              449034.8942777696,
+              4602560.18196618
+            ],
+            "targetPickDistancePx": 2.13606330987014,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5741989,
+              -93.6146295
+            ],
+            [
+              41.5732731,
+              -93.6107859
+            ],
+            [
+              41.5707788,
+              -93.6162541
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 2.053413172098853,
+            "max": 2.692164859917308,
+            "individual": [
+              {
+                "name": "S 8th/Harrison NE",
+                "signedEastNorthGridM": [
+                  -1.5719530211645178,
+                  -2.185569795779884
+                ],
+                "errorGridM": 2.692164859917308
+              },
+              {
+                "name": "S 8th/Garfield NW",
+                "signedEastNorthGridM": [
+                  -1.0770569974556565,
+                  -0.9855939289554954
+                ],
+                "errorGridM": 1.4599476595282872
+              },
+              {
+                "name": "S 8th/Harrison SE",
+                "signedEastNorthGridM": [
+                  -0.9869575257180259,
+                  -1.894271481782198
+                ],
+                "errorGridM": 2.1359657310604896
+              },
+              {
+                "name": "S 8th/Garfield SW",
+                "signedEastNorthGridM": [
+                  -1.028167877229862,
+                  -1.3665083358064294
+                ],
+                "errorGridM": 1.7101094162642978
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.6931483149958082,
+            "max": 1.1037264206851416,
+            "individual": [
+              {
+                "name": "S 7th/Clay SE",
+                "signedEastNorthGridM": [
+                  -0.9051406839862466,
+                  -0.6316109197214246
+                ],
+                "errorGridM": 1.1037264206851416
+              },
+              {
+                "name": "S 7th/Harrison SE",
+                "signedEastNorthGridM": [
+                  -0.3824095193413086,
+                  -0.18013343587517738
+                ],
+                "errorGridM": 0.4227115981411526
+              },
+              {
+                "name": "S 7th/Garfield SW",
+                "signedEastNorthGridM": [
+                  0.1283028561156243,
+                  0.16734703443944454
+                ],
+                "errorGridM": 0.21087117589443852
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.574213457599356,
+              -93.61461565141965
+            ],
+            [
+              41.57328765714325,
+              -93.61077205074629
+            ],
+            [
+              41.57079335779619,
+              -93.61624025250799
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              1.1660338553920155,
+              1.6079858855810016
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              1.1660338553920155,
+              1.6079858855810016
+            ]
+          },
+          "fit": {
+            "rmse": 0.5208186772511483,
+            "max": 0.7059557644213075,
+            "individual": [
+              {
+                "name": "S 8th/Harrison NE",
+                "signedEastNorthGridM": [
+                  -0.4059191633714363,
+                  -0.5775839108973742
+                ],
+                "errorGridM": 0.7059557644213075
+              },
+              {
+                "name": "S 8th/Garfield NW",
+                "signedEastNorthGridM": [
+                  0.08897686254931614,
+                  0.6223919531330466
+                ],
+                "errorGridM": 0.6287198306033367
+              },
+              {
+                "name": "S 8th/Harrison SE",
+                "signedEastNorthGridM": [
+                  0.17907633114373311,
+                  -0.28628559969365597
+                ],
+                "errorGridM": 0.3376799919566692
+              },
+              {
+                "name": "S 8th/Garfield SW",
+                "signedEastNorthGridM": [
+                  0.13786598294973373,
+                  0.2414775462821126
+                ],
+                "errorGridM": 0.27806192586027684
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.6833812732746967,
+            "max": 2.197069524656807,
+            "individual": [
+              {
+                "name": "S 7th/Clay SE",
+                "signedEastNorthGridM": [
+                  0.26089317235164344,
+                  0.9763749651610851
+                ],
+                "errorGridM": 1.0106301598374228
+              },
+              {
+                "name": "S 7th/Harrison SE",
+                "signedEastNorthGridM": [
+                  0.7836243368801661,
+                  1.4278524490073323
+                ],
+                "errorGridM": 1.6287509685299089
+              },
+              {
+                "name": "S 7th/Garfield SW",
+                "signedEastNorthGridM": [
+                  1.2943367123953067,
+                  1.7753329183906317
+                ],
+                "errorGridM": 2.197069524656807
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.57422230240214,
+              -93.61460302292116
+            ],
+            [
+              41.57327985528838,
+              -93.6107666035828
+            ],
+            [
+              41.570809302272345,
+              -93.61625388910291
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.3307594909413653,
+            "rotation_row_vector": [
+              [
+                0.9999833371930356,
+                -0.005772810085193442
+              ],
+              [
+                0.005772810085193442,
+                0.9999833371930356
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -26560.718081187864,
+              2669.881169706583
+            ],
+            "source_pivot": [
+              448929.1279053949,
+              4602501.059681395
+            ],
+            "target_pivot": [
+              448930.2939392503,
+              4602502.667667281
+            ]
+          },
+          "fit": {
+            "rmse": 0.24661974245567167,
+            "max": 0.32387196395416434,
+            "individual": [
+              {
+                "name": "S 8th/Harrison NE",
+                "signedEastNorthGridM": [
+                  -0.222728748281952,
+                  -0.1571953622624278
+                ],
+                "errorGridM": 0.27261415448956616
+              },
+              {
+                "name": "S 8th/Garfield NW",
+                "signedEastNorthGridM": [
+                  -0.011236768099479377,
+                  0.1738759046420455
+                ],
+                "errorGridM": 0.17423861561781068
+              },
+              {
+                "name": "S 8th/Harrison SE",
+                "signedEastNorthGridM": [
+                  0.28121569484937936,
+                  0.16065734345465899
+                ],
+                "errorGridM": 0.32387196395416434
+              },
+              {
+                "name": "S 8th/Garfield SW",
+                "signedEastNorthGridM": [
+                  -0.04728557477938011,
+                  -0.17742221523076296
+                ],
+                "errorGridM": 0.18361527180386583
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.1061112311505914,
+            "max": 2.198090126207507,
+            "individual": [
+              {
+                "name": "S 7th/Clay SE",
+                "signedEastNorthGridM": [
+                  1.0801982511184178,
+                  1.8120050765573978
+                ],
+                "errorGridM": 2.1095475010506566
+              },
+              {
+                "name": "S 7th/Harrison SE",
+                "signedEastNorthGridM": [
+                  1.4123663392965682,
+                  1.6842866521328688
+                ],
+                "errorGridM": 2.198090126207507
+              },
+              {
+                "name": "S 7th/Garfield SW",
+                "signedEastNorthGridM": [
+                  1.6348354966030456,
+                  1.163028628565371
+                ],
+                "errorGridM": 2.00632068518868
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.57422291111812,
+              -93.61460377463385
+            ],
+            [
+              41.57328011570846,
+              -93.61076593745419
+            ],
+            [
+              41.57080864964047,
+              -93.61625525086531
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.3307594909413653,
+            "rotation_row_vector": [
+              [
+                0.9999833371930356,
+                -0.005772810085193442
+              ],
+              [
+                0.005772810085193442,
+                0.9999833371930356
+              ]
+            ],
+            "scale_ratio": 1.000369567239093,
+            "translation": [
+              -26736.44398171385,
+              969.9336665105075
+            ],
+            "source_pivot": [
+              448929.1279053949,
+              4602501.059681395
+            ],
+            "target_pivot": [
+              448930.2939392503,
+              4602502.667667281
+            ]
+          },
+          "fit": {
+            "rmse": 0.24486580900430502,
+            "max": 0.30298532371039893,
+            "individual": [
+              {
+                "name": "S 8th/Harrison NE",
+                "signedEastNorthGridM": [
+                  -0.24960735661443323,
+                  -0.14539019763469696
+                ],
+                "errorGridM": 0.28886353533165293
+              },
+              {
+                "name": "S 8th/Garfield NW",
+                "signedEastNorthGridM": [
+                  0.017457855050452054,
+                  0.16737752687186003
+                ],
+                "errorGridM": 0.16828551097674102
+              },
+              {
+                "name": "S 8th/Harrison SE",
+                "signedEastNorthGridM": [
+                  0.2526221484877169,
+                  0.16727867908775806
+                ],
+                "errorGridM": 0.30298532371039893
+              },
+              {
+                "name": "S 8th/Garfield SW",
+                "signedEastNorthGridM": [
+                  -0.020502623345237225,
+                  -0.1893526827916503
+                ],
+                "errorGridM": 0.19045943411769342
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.1338962589317974,
+            "max": 2.2188270674422497,
+            "individual": [
+              {
+                "name": "S 7th/Clay SE",
+                "signedEastNorthGridM": [
+                  1.026854222000111,
+                  1.864609814248979
+                ],
+                "errorGridM": 2.1286613992443852
+              },
+              {
+                "name": "S 7th/Harrison SE",
+                "signedEastNorthGridM": [
+                  1.39606609538896,
+                  1.7245848812162876
+                ],
+                "errorGridM": 2.2188270674422497
+              },
+              {
+                "name": "S 7th/Garfield SW",
+                "signedEastNorthGridM": [
+                  1.6740969558013603,
+                  1.1847135545685887
+                ],
+                "errorGridM": 2.050889276338906
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "229p1": {
+      "scanSHA256": "67512c5120dd24107c9d0c77c978c732564f9cb18976176ec7246ee66536df5a",
+      "region": "pct:0,0,90.5,47.8",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Hillside/Bloomfield SE",
+            "group": "Hillside",
+            "fullPreviewPx": [
+              112.0,
+              320.0
+            ],
+            "cropUV": [
+              0.097831546306204,
+              0.4463040446304045
+            ],
+            "currentGridM": [
+              448558.8701533606,
+              4602290.65861648
+            ],
+            "parcelObjectID": 1811145,
+            "parcelVertexLonLat": [
+              -93.6169869960428,
+              41.57062877933
+            ],
+            "targetGridM": [
+              448560.42431365896,
+              4602289.198375901
+            ],
+            "targetPickDistancePx": 0.998100144828775,
+            "alternatePickDistancesPx": [
+              12.475619344153573,
+              10.234122776846439,
+              8.61194631117504,
+              8.044190626728131,
+              8.75173929067556,
+              10.464328700324444,
+              12.750247293853661,
+              12.750247293853661,
+              10.464328700324444,
+              8.75173929067556,
+              8.044190626728131,
+              8.61194631117504,
+              10.234122776846439,
+              12.475619344153573
+            ]
+          },
+          {
+            "name": "Hillside/Indianola SW",
+            "group": "Hillside",
+            "fullPreviewPx": [
+              1074.0,
+              327.0
+            ],
+            "cropUV": [
+              0.9381346494005633,
+              0.4560669456066946
+            ],
+            "currentGridM": [
+              448812.5031249519,
+              4602287.885501075
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.6140177190757,
+              41.57061636361651
+            ],
+            "targetGridM": [
+              448807.9708788391,
+              4602286.05528328
+            ],
+            "targetPickDistancePx": 0.7484754079838561,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Hartford/Bloomfield NE",
+            "group": "Hartford",
+            "fullPreviewPx": [
+              108.0,
+              631.0
+            ],
+            "cropUV": [
+              0.09433756250955387,
+              0.8800557880055789
+            ],
+            "currentGridM": [
+              448558.51820106234,
+              4602208.81237138
+            ],
+            "parcelObjectID": 1811223,
+            "parcelVertexLonLat": [
+              -93.6169900350434,
+              41.5699042518565
+            ],
+            "targetGridM": [
+              448559.59616718534,
+              4602208.762202476
+            ],
+            "targetPickDistancePx": 0.19603665267711534,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Hillside/Adams NW",
+            "group": "Adams",
+            "fullPreviewPx": [
+              693.0,
+              250.0
+            ],
+            "cropUV": [
+              0.6053326927696372,
+              0.3486750348675035
+            ],
+            "currentGridM": [
+              448711.88370316185,
+              4602308.518090526
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.61516848071759,
+              41.57080185106201
+            ],
+            "targetGridM": [
+              448712.17557854444,
+              4602307.3312455425
+            ],
+            "targetPickDistancePx": 2.506616706485074,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Hartford/Indianola NW",
+            "group": "Hartford",
+            "fullPreviewPx": [
+              1107.0,
+              641.0
+            ],
+            "cropUV": [
+              0.9669600157229271,
+              0.894002789400279
+            ],
+            "currentGridM": [
+              448821.91547842644,
+              4602205.214081573
+            ],
+            "parcelObjectID": 1790176,
+            "parcelVertexLonLat": [
+              -93.61388035409239,
+              41.56989129834639
+            ],
+            "targetGridM": [
+              448818.8510534449,
+              4602205.476166437
+            ],
+            "targetPickDistancePx": 1.1150925114634258,
+            "alternatePickDistancesPx": [
+              5.102719574852984,
+              8.61104447653193,
+              8.61104447653193,
+              5.102719574852984
+            ]
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5713994,
+              -93.6173758
+            ],
+            [
+              41.5714088,
+              -93.6137558
+            ],
+            [
+              41.5696999,
+              -93.6173402
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 3.141294672901614,
+            "max": 4.887837149758946,
+            "individual": [
+              {
+                "name": "Hillside/Bloomfield SE",
+                "signedEastNorthGridM": [
+                  -1.5541602983721532,
+                  1.4602405792102218
+                ],
+                "errorGridM": 2.132537639107086
+              },
+              {
+                "name": "Hillside/Indianola SW",
+                "signedEastNorthGridM": [
+                  4.532246112823486,
+                  1.8302177945151925
+                ],
+                "errorGridM": 4.887837149758946
+              },
+              {
+                "name": "Hartford/Bloomfield NE",
+                "signedEastNorthGridM": [
+                  -1.077966123004444,
+                  0.050168903544545174
+                ],
+                "errorGridM": 1.0791329302862063
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.3402116567115394,
+            "max": 3.075611962431605,
+            "individual": [
+              {
+                "name": "Hillside/Adams NW",
+                "signedEastNorthGridM": [
+                  -0.29187538259429857,
+                  1.186844983138144
+                ],
+                "errorGridM": 1.2222079417859915
+              },
+              {
+                "name": "Hartford/Indianola NW",
+                "signedEastNorthGridM": [
+                  3.0644249815377407,
+                  -0.26208486407995224
+                ],
+                "errorGridM": 3.075611962431605
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.57138932973603,
+              -93.6173833011026
+            ],
+            [
+              41.57139872996838,
+              -93.61376330166877
+            ],
+            [
+              41.569689829736674,
+              -93.61734770091475
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -0.6333732304822963,
+              -1.1135424257566533
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              -0.6333732304822963,
+              -1.1135424257566533
+            ]
+          },
+          "fit": {
+            "rmse": 2.868203939941701,
+            "max": 3.9641939078774273,
+            "individual": [
+              {
+                "name": "Hillside/Bloomfield SE",
+                "signedEastNorthGridM": [
+                  -2.1875335294171236,
+                  0.3466981519013643
+                ],
+                "errorGridM": 2.214836912925184
+              },
+              {
+                "name": "Hillside/Indianola SW",
+                "signedEastNorthGridM": [
+                  3.898872882593423,
+                  0.7166753690689802
+                ],
+                "errorGridM": 3.9641939078774273
+              },
+              {
+                "name": "Hartford/Bloomfield NE",
+                "signedEastNorthGridM": [
+                  -1.7113393538747914,
+                  -1.0633735228329897
+                ],
+                "errorGridM": 2.0148065994488977
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.0813242551495317,
+            "max": 2.7932710305010726,
+            "individual": [
+              {
+                "name": "Hillside/Adams NW",
+                "signedEastNorthGridM": [
+                  -0.9252486126497388,
+                  0.0733025586232543
+                ],
+                "errorGridM": 0.9281477578009776
+              },
+              {
+                "name": "Hartford/Indianola NW",
+                "signedEastNorthGridM": [
+                  2.431051750842016,
+                  -1.3756272876635194
+                ],
+                "errorGridM": 2.7932710305010726
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.57139052008357,
+              -93.61738176594736
+            ],
+            [
+              41.57139680745918,
+              -93.61376175457278
+            ],
+            [
+              41.56969099058597,
+              -93.61734875718908
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.06560755186671154,
+            "rotation_row_vector": [
+              [
+                0.9999993444099449,
+                -0.001145067544015371
+              ],
+              [
+                0.001145067544015371,
+                0.9999993444099449
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -5270.24061015906,
+              515.6305334866047
+            ],
+            "source_pivot": [
+              448643.29715979163,
+              4602262.452162978
+            ],
+            "target_pivot": [
+              448642.6637865611,
+              4602261.338620553
+            ]
+          },
+          "fit": {
+            "rmse": 2.8646824826555335,
+            "max": 3.962538241831313,
+            "individual": [
+              {
+                "name": "Hillside/Bloomfield SE",
+                "signedEastNorthGridM": [
+                  -2.155179809895344,
+                  0.44335390999913216
+                ],
+                "errorGridM": 2.2003096833155213
+              },
+              {
+                "name": "Hillside/Indianola SW",
+                "signedEastNorthGridM": [
+                  3.927885204611812,
+                  0.5229026079177856
+                ],
+                "errorGridM": 3.962538241831313
+              },
+              {
+                "name": "Hartford/Bloomfield NE",
+                "signedEastNorthGridM": [
+                  -1.7727052597911097,
+                  -0.9662614660337567
+                ],
+                "errorGridM": 2.018946546799288
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.103954994130746,
+            "max": 2.844624569657109,
+            "individual": [
+              {
+                "name": "Hillside/Adams NW",
+                "signedEastNorthGridM": [
+                  -0.872546024096664,
+                  -0.005265756510198116
+                ],
+                "errorGridM": 0.8725619131950012
+              },
+              {
+                "name": "Hartford/Indianola NW",
+                "signedEastNorthGridM": [
+                  2.36539337283466,
+                  -1.5801275689154863
+                ],
+                "errorGridM": 2.844624569657109
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.57136761932427,
+              -93.61735031383827
+            ],
+            [
+              41.571373764057626,
+              -93.61381259808931
+            ],
+            [
+              41.56970672552028,
+              -93.61731805627285
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.06560755186671154,
+            "rotation_row_vector": [
+              [
+                0.9999993444099449,
+                -0.001145067544015371
+              ],
+              [
+                0.001145067544015371,
+                0.9999993444099449
+              ]
+            ],
+            "scale_ratio": 0.977266820681967,
+            "translation": [
+              5048.642840260756,
+              105127.9408914186
+            ],
+            "source_pivot": [
+              448643.29715979163,
+              4602262.452162978
+            ],
+            "target_pivot": [
+              448642.6637865611,
+              4602261.338620553
+            ]
+          },
+          "fit": {
+            "rmse": 0.25324314217641414,
+            "max": 0.309870573502775,
+            "individual": [
+              {
+                "name": "Hillside/Bloomfield SE",
+                "signedEastNorthGridM": [
+                  -0.2366283693118021,
+                  -0.20006695669144392
+                ],
+                "errorGridM": 0.309870573502775
+              },
+              {
+                "name": "Hillside/Indianola SW",
+                "signedEastNorthGridM": [
+                  0.08056129148462787,
+                  -0.05087973736226559
+                ],
+                "errorGridM": 0.09528310112356912
+              },
+              {
+                "name": "Hartford/Bloomfield NE",
+                "signedEastNorthGridM": [
+                  0.15597056248225272,
+                  0.2509398516267538
+                ],
+                "errorGridM": 0.2954617157864746
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.2324390779461973,
+            "max": 2.6501483347343706,
+            "individual": [
+              {
+                "name": "Hillside/Adams NW",
+                "signedEastNorthGridM": [
+                  -2.432971237343736,
+                  -1.050684136338532
+                ],
+                "errorGridM": 2.6501483347343706
+              },
+              {
+                "name": "Hartford/Indianola NW",
+                "signedEastNorthGridM": [
+                  -1.6938280690810643,
+                  -0.27427859883755445
+                ],
+                "errorGridM": 1.7158911030095059
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "229p2": {
+      "scanSHA256": "67512c5120dd24107c9d0c77c978c732564f9cb18976176ec7246ee66536df5a",
+      "region": "pct:5.5,47.8,94.5,33.5",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Below Hillside alley south edge and rear lot join",
+            "group": "East-alley",
+            "fullPreviewPx": [
+              404.0,
+              983.0
+            ],
+            "cropUV": [
+              0.279754062362758,
+              0.5293532338308458
+            ],
+            "currentGridM": [
+              448904.73410262977,
+              4602244.743257848
+            ],
+            "parcelObjectID": 1756970,
+            "parcelVertexLonLat": [
+              -93.6128311685529,
+              41.5702495875531
+            ],
+            "targetGridM": [
+              448906.60769810487,
+              4602244.632526542
+            ],
+            "targetPickDistancePx": 0.3779740501686662,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Below Hillside alley west join at interior lot",
+            "group": "East-alley",
+            "fullPreviewPx": [
+              690.0,
+              984.0
+            ],
+            "cropUV": [
+              0.518999518999519,
+              0.5313432835820897
+            ],
+            "currentGridM": [
+              448981.08178089315,
+              4602243.943680568
+            ],
+            "parcelObjectID": 1752673,
+            "parcelVertexLonLat": [
+              -93.61193339135968,
+              41.5702461741194
+            ],
+            "targetGridM": [
+              448981.4554716564,
+              4602243.7227066625
+            ],
+            "targetPickDistancePx": 1.6357424988098677,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Below Hillside alley east join at interior lot",
+            "group": "East-alley",
+            "fullPreviewPx": [
+              1066.0,
+              984.0
+            ],
+            "cropUV": [
+              0.833532007445051,
+              0.5313432835820897
+            ],
+            "currentGridM": [
+              449081.455024117,
+              4602243.233027692
+            ],
+            "parcelObjectID": 1790093,
+            "parcelVertexLonLat": [
+              -93.6107366494499,
+              41.57024161077689
+            ],
+            "targetGridM": [
+              449081.227962758,
+              4602242.509654737
+            ],
+            "targetPickDistancePx": 1.9987741785089823,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Hillside/Indianola SE",
+            "group": "Hillside",
+            "fullPreviewPx": [
+              121.0,
+              826.0
+            ],
+            "cropUV": [
+              0.04301817345295607,
+              0.21691542288557208
+            ],
+            "currentGridM": [
+              448829.19650844083,
+              4602285.799928416
+            ],
+            "parcelObjectID": 1811093,
+            "parcelVertexLonLat": [
+              -93.61371709247598,
+              41.57061522379559
+            ],
+            "targetGridM": [
+              448833.0340071917,
+              4602285.750546818
+            ],
+            "targetPickDistancePx": 1.9539256919419892,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Hartford/Indianola NE",
+            "group": "Hartford",
+            "fullPreviewPx": [
+              153.0,
+              1138.0
+            ],
+            "cropUV": [
+              0.0697868958738524,
+              0.837810945273632
+            ],
+            "currentGridM": [
+              448837.7205035852,
+              4602205.215037321
+            ],
+            "parcelObjectID": 1790176,
+            "parcelVertexLonLat": [
+              -93.613611446107,
+              41.5698902781415
+            ],
+            "targetGridM": [
+              448841.2700629576,
+              4602205.203542709
+            ],
+            "targetPickDistancePx": 0.9921773263291802,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Hartford at lot division east of Indianola",
+            "group": "Hartford",
+            "fullPreviewPx": [
+              404.0,
+              1139.0
+            ],
+            "cropUV": [
+              0.279754062362758,
+              0.8398009950248756
+            ],
+            "currentGridM": [
+              448904.7252988795,
+              4602204.481060585
+            ],
+            "parcelObjectID": 1790176,
+            "parcelVertexLonLat": [
+              -93.61283301279418,
+              41.5698873237138
+            ],
+            "targetGridM": [
+              448906.16848700214,
+              4602204.414619684
+            ],
+            "targetPickDistancePx": 5.410607971181169,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5708688,
+              -93.6139301
+            ],
+            [
+              41.5708688,
+              -93.6101025
+            ],
+            [
+              41.5697007,
+              -93.6139194
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 1.1952574300514192,
+            "max": 1.8768647863805743,
+            "individual": [
+              {
+                "name": "Below Hillside alley south edge and rear lot join",
+                "signedEastNorthGridM": [
+                  -1.8735954751027748,
+                  0.11073130555450916
+                ],
+                "errorGridM": 1.8768647863805743
+              },
+              {
+                "name": "Below Hillside alley west join at interior lot",
+                "signedEastNorthGridM": [
+                  -0.37369076325558126,
+                  0.2209739051759243
+                ],
+                "errorGridM": 0.43413621515745177
+              },
+              {
+                "name": "Below Hillside alley east join at interior lot",
+                "signedEastNorthGridM": [
+                  0.2270613590371795,
+                  0.7233729548752308
+                ],
+                "errorGridM": 0.7581723370136461
+              }
+            ]
+          },
+          "check": {
+            "rmse": 3.1313226928535443,
+            "max": 3.837816463207876,
+            "individual": [
+              {
+                "name": "Hillside/Indianola SE",
+                "signedEastNorthGridM": [
+                  -3.83749875088688,
+                  0.04938159789890051
+                ],
+                "errorGridM": 3.837816463207876
+              },
+              {
+                "name": "Hartford/Indianola NE",
+                "signedEastNorthGridM": [
+                  -3.5495593724190257,
+                  0.011494611389935017
+                ],
+                "errorGridM": 3.549577983988907
+              },
+              {
+                "name": "Hartford at lot division east of Indianola",
+                "signedEastNorthGridM": [
+                  -1.4431881226482801,
+                  0.06644090078771114
+                ],
+                "errorGridM": 1.4447167025581693
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.57086567549049,
+              -93.61392199329391
+            ],
+            [
+              41.57086567521937,
+              -93.6100943934751
+            ],
+            [
+              41.569697575488114,
+              -93.61391129344113
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.6734082931070589,
+              -0.35169272186855477
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.6734082931070589,
+              -0.35169272186855477
+            ]
+          },
+          "fit": {
+            "rmse": 0.9227533936710007,
+            "max": 1.2241371138044235,
+            "individual": [
+              {
+                "name": "Below Hillside alley south edge and rear lot join",
+                "signedEastNorthGridM": [
+                  -1.2001871804823168,
+                  -0.2409614184871316
+                ],
+                "errorGridM": 1.2241371138044235
+              },
+              {
+                "name": "Below Hillside alley west join at interior lot",
+                "signedEastNorthGridM": [
+                  0.2997175318887457,
+                  -0.13071881886571646
+                ],
+                "errorGridM": 0.326983193034641
+              },
+              {
+                "name": "Below Hillside alley east join at interior lot",
+                "signedEastNorthGridM": [
+                  0.9004696552292444,
+                  0.3716802317649126
+                ],
+                "errorGridM": 0.9741620987666751
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.5275000694854546,
+            "max": 3.17849971449197,
+            "individual": [
+              {
+                "name": "Hillside/Indianola SE",
+                "signedEastNorthGridM": [
+                  -3.1640904564992525,
+                  -0.3023111280053854
+                ],
+                "errorGridM": 3.17849971449197
+              },
+              {
+                "name": "Hartford/Indianola NE",
+                "signedEastNorthGridM": [
+                  -2.876151078613475,
+                  -0.34019811172038317
+                ],
+                "errorGridM": 2.89620092228208
+              },
+              {
+                "name": "Hartford at lot division east of Indianola",
+                "signedEastNorthGridM": [
+                  -0.7697798284934834,
+                  -0.28525182232260704
+                ],
+                "errorGridM": 0.8209321448778972
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {
+        "rigid": "Fitting correspondences favor a reflection",
+        "similarity_diagnostic": "Fitting correspondences favor a reflection"
+      }
+    },
+    "229p3": {
+      "scanSHA256": "67512c5120dd24107c9d0c77c978c732564f9cb18976176ec7246ee66536df5a",
+      "region": "pct:0,81.3,100,18.7",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Hartford west end 618\u2013620 recurring lot division",
+            "group": "Hartford-west",
+            "fullPreviewPx": [
+              116.0,
+              1303.0
+            ],
+            "cropUV": [
+              0.091699604743083,
+              0.2976827094474158
+            ],
+            "currentGridM": [
+              448935.1192793988,
+              4602189.269660613
+            ],
+            "parcelObjectID": 1790176,
+            "parcelVertexLonLat": [
+              -93.6123999340974,
+              41.5697045427716
+            ],
+            "targetGridM": [
+              448942.1318760557,
+              4602183.8658679705
+            ],
+            "targetPickDistancePx": 1.9405539662837823,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Hartford eastern frontage lot division",
+            "group": "Hartford-east",
+            "fullPreviewPx": [
+              891.0,
+              1306.0
+            ],
+            "cropUV": [
+              0.7043478260869566,
+              0.3083778966131912
+            ],
+            "currentGridM": [
+              449139.9354238483,
+              4602186.155492375
+            ],
+            "parcelObjectID": 1790176,
+            "parcelVertexLonLat": [
+              -93.61012760246709,
+              41.5696958770525
+            ],
+            "targetGridM": [
+              449131.5779766824,
+              4602181.562615515
+            ],
+            "targetPickDistancePx": 10.551098599373434,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [
+        {
+          "pick": {
+            "label": "229p3",
+            "role": "fit",
+            "group": "Hartford-west",
+            "feature": "Hartford western frontage lot division",
+            "x": "319",
+            "y": "1304",
+            "target_x": "290",
+            "target_y": "1323"
+          },
+          "distancePx": 26.483341745267516,
+          "alternativePx": []
+        },
+        {
+          "pick": {
+            "label": "229p3",
+            "role": "check",
+            "group": "Hartford-east",
+            "feature": "Hartford eastern frontage lot division near right boundary",
+            "x": "1067",
+            "y": "1307",
+            "target_x": "1070",
+            "target_y": "1324"
+          },
+          "distancePx": 20.36582248540721,
+          "alternativePx": []
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5699461,
+              -93.6128529
+            ],
+            [
+              41.5699329,
+              -93.6088429
+            ],
+            [
+              41.5693007,
+              -93.6128506
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 8.85310605325296,
+            "max": 8.85310605325296,
+            "individual": [
+              {
+                "name": "Hartford west end 618\u2013620 recurring lot division",
+                "signedEastNorthGridM": [
+                  -7.012596656859387,
+                  5.403792642056942
+                ],
+                "errorGridM": 8.85310605325296
+              }
+            ]
+          },
+          "check": {
+            "rmse": 9.536322193646965,
+            "max": 9.536322193646965,
+            "individual": [
+              {
+                "name": "Hartford eastern frontage lot division",
+                "signedEastNorthGridM": [
+                  8.357447165879421,
+                  4.5928768599405885
+                ],
+                "errorGridM": 9.536322193646965
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {
+        "rigid": "Expected at least 3 matched fitting pairs",
+        "similarity_diagnostic": "Expected at least 3 matched fitting pairs",
+        "fit": "Periodic lot correspondence in a narrow inset lacks independent anchors."
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "51aa2eca9b91bcbb580b6f66711d1fd4004741ca",
+  "reviewBlob": "84373394dc18945a834070f22c3101e37034fe4a",
   "approvedCount": 57,
   "entries": [
     {
@@ -3932,7 +3932,7 @@
       "key": "g02629190102:02629_02_1901-0229:p1",
       "sheet": 229,
       "part": "p1",
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5713994,
@@ -3961,14 +3961,14 @@
           -93.6173402
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Five usable points place the Hillside panel. Original held RMSE of 2.34 m changes only to 2.08 m translated. School envelope is inside the crop and the Indianola join remains incomplete."
     },
     {
       "key": "g02629190102:02629_02_1901-0229:p2",
       "sheet": 229,
       "part": "p2",
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5708688,
@@ -3997,14 +3997,14 @@
           -93.6139194
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Three held points give 3.13 m at the original. The translation gain uses common cadastral and periodic alley evidence. The original frame includes the tested strip and the separate p3 panel is unresolved."
     },
     {
       "key": "g02629190102:02629_02_1901-0229:p3",
       "sheet": 229,
       "part": "p3",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5699461,
@@ -4033,8 +4033,8 @@
           -93.6128506
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Only one ambiguous-lineage held frontage was identifiable at 9.54 m. Two ties were excluded, and Hartford lot repetition and the historic waterfront leave no reliable correction."
     },
     {
       "key": "g02629190101:02629_01_1901-0047:",
@@ -4904,7 +4904,7 @@
       "key": "g02629190102:02629_02_1901-0205:",
       "sheet": 205,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6228037,
@@ -4933,8 +4933,8 @@
           -93.6073026
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Original held RMSE is 0.62 m across four Hull and Morton corners. Translation and rigid worsen them. Former Grand View college interior and outward ties remain unverified."
     },
     {
       "key": "g02629190102:02629_02_1901-0221:a",
@@ -5372,7 +5372,7 @@
       "key": "g02629190102:02629_02_1901-0225:",
       "sheet": 225,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5771535,
@@ -5401,14 +5401,14 @@
           -93.614751
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Five original held corners give 0.50 m RMSE and both fitted models worsen them. S 7th ties to 228 agree within 0.25 m. 226 has a separately measured Garfield discrepancy."
     },
     {
       "key": "g02629190102:02629_02_1901-0226:",
       "sheet": 226,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.576455,
@@ -5437,14 +5437,14 @@
           -93.6117661
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "At current anchors held RMSE is 19.34 m. A 3.51 degree rigid trial gives 7.90 m and substantially improves middle and south Garfield ties. The original mask clips two churches. A local corrected-geometry mask replay restores them, with far-east geographic and publication safeguards still open."
     },
     {
       "key": "g02629190102:02629_02_1901-0228:",
       "sheet": 228,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5741989,
@@ -5473,8 +5473,8 @@
           -93.6162541
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "S 7th checks give 0.69 m at original anchors with good ties to 225. The existing mask entirely excludes two sampled edge dwellings, and the projected east replacement is sheet frame."
     },
     {
       "key": "g02629190101:02629_01_1901-0008:",
@@ -5552,7 +5552,7 @@
       "key": "g02629190102:02629_02_1901-0224:",
       "sheet": 224,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5778736,
@@ -5581,8 +5581,8 @@
           -93.6183251
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Five S 4th and 7th checks give 1.31 m at the original. S 7th outline ties to 227 agree within 0.9 m. Clay and the old rail blocks limit continuity claims."
     },
     {
       "key": "g02629190101:02629_01_1901-0091:",
@@ -5696,7 +5696,7 @@
       "key": "g02629190102:02629_02_1901-0223:",
       "sheet": 223,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.580376,
@@ -5725,8 +5725,8 @@
           -93.6170168
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Five S 2nd and 4th checks give 1.48 m at the original. Minor gains do not establish northern coverage near the changed river and rail area."
     },
     {
       "key": "g02629190102:02629_02_1901-0240:",
@@ -6236,7 +6236,7 @@
       "key": "g02629190102:02629_02_1901-0227:",
       "sheet": 227,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5750085,
@@ -6265,8 +6265,8 @@
           -93.6195231
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Original held S 8th RMSE is 5.37 m and the translation worsens it. Good S 7th ties do not locate the altered Indianola and Bloomfield blocks."
     },
     {
       "key": "g02629190102:02629_02_1901-0230:a",
@@ -9378,6 +9378,12 @@
     "g02629190102:02629_02_1901-0211:",
     "g02629190102:02629_02_1901-0212:",
     "g02629190102:02629_02_1901-0159:",
-    "g02629190102:02629_02_1901-0178:"
+    "g02629190102:02629_02_1901-0178:",
+    "g02629190102:02629_02_1901-0205:",
+    "g02629190102:02629_02_1901-0223:",
+    "g02629190102:02629_02_1901-0224:",
+    "g02629190102:02629_02_1901-0225:",
+    "g02629190102:02629_02_1901-0229:p1",
+    "g02629190102:02629_02_1901-0229:p2"
   ]
 }
