@@ -1,0 +1,804 @@
+{
+  "schema": "oih-unchanged-review-and-deferrals-v1",
+  "geography": "docs/runs/20261227T080928Z-highland-park/highland-observations.json",
+  "entries": [
+    {
+      "key": "g02629190102:02629_02_1901-0191:",
+      "sheet": 191,
+      "part": null,
+      "status": "deferred",
+      "confidence": "moderate",
+      "reason": "Full Map Sheet 182 shows outline or opposite frontage at the two missing Small Street dwelling locations. No alternate footprint covers the sampled E 9th loss. The verified bounded mask trial remains unpublished.",
+      "anchorBefore": [
+        [
+          41.5988655,
+          -93.6096843
+        ],
+        [
+          41.5987941,
+          -93.6056525
+        ],
+        [
+          41.5953282,
+          -93.6096191
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5988655,
+          -93.6096843
+        ],
+        [
+          41.5987941,
+          -93.6056525
+        ],
+        [
+          41.5953282,
+          -93.6096191
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0191:",
+        "sheet": 191,
+        "part": null,
+        "status": "deferred",
+        "originalAnchors": [
+          [
+            41.5988655,
+            -93.6096843
+          ],
+          [
+            41.5987941,
+            -93.6056525
+          ],
+          [
+            41.5953282,
+            -93.6096191
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5988655,
+            -93.6096843
+          ],
+          [
+            41.5987941,
+            -93.6056525
+          ],
+          [
+            41.5953282,
+            -93.6096191
+          ]
+        ],
+        "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+        "note": "The repaired Revised mask restores sampled Small Street and E 9th buildings at unchanged anchors. The prior Walker check was 2.86 m; east-margin joins to 192 still differ by 7–9 m. Mask trial remains local pending explicit mask review."
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0192:",
+      "sheet": 192,
+      "part": null,
+      "status": "deferred",
+      "confidence": "moderate-high",
+      "reason": "Sheets 199 and 200 show outline where sampled building coverage is missing. Neither viewer has another footprint at the sampled rear shed. The verified bounded mask trial remains unpublished.",
+      "anchorBefore": [
+        [
+          41.5994599,
+          -93.6082103
+        ],
+        [
+          41.6002347,
+          -93.604315
+        ],
+        [
+          41.595985,
+          -93.6070065
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5994599,
+          -93.6082103
+        ],
+        [
+          41.6002347,
+          -93.604315
+        ],
+        [
+          41.595985,
+          -93.6070065
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0192:",
+        "sheet": 192,
+        "part": null,
+        "status": "deferred",
+        "originalAnchors": [
+          [
+            41.5994599,
+            -93.6082103
+          ],
+          [
+            41.6002347,
+            -93.604315
+          ],
+          [
+            41.595985,
+            -93.6070065
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5994599,
+            -93.6082103
+          ],
+          [
+            41.6002347,
+            -93.604315
+          ],
+          [
+            41.595985,
+            -93.6070065
+          ]
+        ],
+        "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+        "note": "The repaired Revised mask restores the sampled Filmore dwellings and rear shed. Prior held RMSE was 0.82 m at the original; the outline ties to 193 differ by 3–4 m. Mask trial remains local pending explicit mask review."
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0194:",
+      "sheet": 194,
+      "part": null,
+      "status": "deferred",
+      "confidence": "moderate-high",
+      "reason": "Four prior held checks give 1.40 m at the original. No alternate footprint covers the three sampled losses. A local mask extension restored all three in 18 bounded SCV/PBX states, but the unapproved 186 edge and duplicate ink at approved 193 remain open.",
+      "anchorBefore": [
+        [
+          41.6007915,
+          -93.6013299
+        ],
+        [
+          41.6015553,
+          -93.597436
+        ],
+        [
+          41.5973922,
+          -93.6001234
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6007915,
+          -93.6013299
+        ],
+        [
+          41.6015553,
+          -93.597436
+        ],
+        [
+          41.5973922,
+          -93.6001234
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0194:",
+        "sheet": 194,
+        "part": null,
+        "status": "deferred",
+        "originalAnchors": [
+          [
+            41.6007915,
+            -93.6013299
+          ],
+          [
+            41.6015553,
+            -93.597436
+          ],
+          [
+            41.5973922,
+            -93.6001234
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6007915,
+            -93.6013299
+          ],
+          [
+            41.6015553,
+            -93.597436
+          ],
+          [
+            41.5973922,
+            -93.6001234
+          ]
+        ],
+        "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+        "note": "Four Buchanan and Walker checks give 1.40 m held RMSE. Both fitted alternatives worsen it. The east mask removes sampled dwellings and an outbuilding, and the western fringe repeats part of 193."
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0206:",
+      "sheet": 206,
+      "part": null,
+      "status": "retained_original",
+      "confidence": "moderate-high",
+      "reason": "Original holds 0.89 m RMSE across three Euclid checks. Bowman ties to 208b differ by 0.4 and 6.4 m, and campus redevelopment limits the interior checks.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.6305494,
+          -93.6201515
+        ],
+        [
+          41.6305494,
+          -93.6161398
+        ],
+        [
+          41.6269888,
+          -93.6201251
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6305494,
+          -93.6201515
+        ],
+        [
+          41.6305494,
+          -93.6161398
+        ],
+        [
+          41.6269888,
+          -93.6201251
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0206:",
+        "sheet": 206,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6305494,
+            -93.6201515
+          ],
+          [
+            41.6305494,
+            -93.6161398
+          ],
+          [
+            41.6269888,
+            -93.6201251
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6305494,
+            -93.6201515
+          ],
+          [
+            41.6305494,
+            -93.6161398
+          ],
+          [
+            41.6269888,
+            -93.6201251
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0207:",
+      "sheet": 207,
+      "part": null,
+      "status": "retained_original",
+      "confidence": "moderate-high",
+      "reason": "Four original Euclid and Ovid checks give 0.70 m RMSE. Sampled Vassar and Ovid joins agree within 1.64 m, and the original far-east trim excludes paper and outline margin.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.6293288,
+          -93.6260468
+        ],
+        [
+          41.6293398,
+          -93.6220086
+        ],
+        [
+          41.6257963,
+          -93.6260596
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6293288,
+          -93.6260468
+        ],
+        [
+          41.6293398,
+          -93.6220086
+        ],
+        [
+          41.6257963,
+          -93.6260596
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0207:",
+        "sheet": 207,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6293288,
+            -93.6260468
+          ],
+          [
+            41.6293398,
+            -93.6220086
+          ],
+          [
+            41.6257963,
+            -93.6260596
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6293288,
+            -93.6260468
+          ],
+          [
+            41.6293398,
+            -93.6220086
+          ],
+          [
+            41.6257963,
+            -93.6260596
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0209:",
+      "sheet": 209,
+      "part": null,
+      "status": "retained_original",
+      "confidence": "moderate-high",
+      "reason": "Original held RMSE is 1.32 m. The 0.08 m translation gain increases worst held error and worsens both Boston ties in the paired comparison.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.6261926,
+          -93.6262145
+        ],
+        [
+          41.6261815,
+          -93.6221829
+        ],
+        [
+          41.6226687,
+          -93.6262557
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6261926,
+          -93.6262145
+        ],
+        [
+          41.6261815,
+          -93.6221829
+        ],
+        [
+          41.6226687,
+          -93.6262557
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0209:",
+        "sheet": 209,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6261926,
+            -93.6262145
+          ],
+          [
+            41.6261815,
+            -93.6221829
+          ],
+          [
+            41.6226687,
+            -93.6262557
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6261926,
+            -93.6262145
+          ],
+          [
+            41.6261815,
+            -93.6221829
+          ],
+          [
+            41.6226687,
+            -93.6262557
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0210:",
+      "sheet": 210,
+      "part": null,
+      "status": "retained_original",
+      "confidence": "moderate",
+      "reason": "Original held RMSE is 2.52 m, with 3.41 m worst. Both fit trials increase held RMSE. Boston margin ties to 212 differ by 2.8–3.7 m.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.6262333,
+          -93.6225787
+        ],
+        [
+          41.6262466,
+          -93.6184932
+        ],
+        [
+          41.6226808,
+          -93.6225865
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6262333,
+          -93.6225787
+        ],
+        [
+          41.6262466,
+          -93.6184932
+        ],
+        [
+          41.6226808,
+          -93.6225865
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0210:",
+        "sheet": 210,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6262333,
+            -93.6225787
+          ],
+          [
+            41.6262466,
+            -93.6184932
+          ],
+          [
+            41.6226808,
+            -93.6225865
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6262333,
+            -93.6225787
+          ],
+          [
+            41.6262466,
+            -93.6184932
+          ],
+          [
+            41.6226808,
+            -93.6225865
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0211:",
+      "sheet": 211,
+      "part": null,
+      "status": "retained_original",
+      "confidence": "moderate-high",
+      "reason": "Five original held checks give 0.60 m RMSE. The translation gain is only 0.11 m, and Corning/Vassar ties already agree within 0.8 m.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.6233565,
+          -93.6261056
+        ],
+        [
+          41.6233502,
+          -93.6220327
+        ],
+        [
+          41.6198218,
+          -93.6261119
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6233565,
+          -93.6261056
+        ],
+        [
+          41.6233502,
+          -93.6220327
+        ],
+        [
+          41.6198218,
+          -93.6261119
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0211:",
+        "sheet": 211,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6233565,
+            -93.6261056
+          ],
+          [
+            41.6233502,
+            -93.6220327
+          ],
+          [
+            41.6198218,
+            -93.6261119
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6233565,
+            -93.6261056
+          ],
+          [
+            41.6233502,
+            -93.6220327
+          ],
+          [
+            41.6198218,
+            -93.6261119
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0212:",
+      "sheet": 212,
+      "part": null,
+      "status": "retained_original",
+      "confidence": "moderate-high",
+      "reason": "Five original checks give 1.57 m RMSE with 3.16 m worst. The rigid trial improves only 0.28 m and worsens the paired Boston joins to 210.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.6233839,
+          -93.6225718
+        ],
+        [
+          41.6233543,
+          -93.6185154
+        ],
+        [
+          41.6198499,
+          -93.6225674
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6233839,
+          -93.6225718
+        ],
+        [
+          41.6233543,
+          -93.6185154
+        ],
+        [
+          41.6198499,
+          -93.6225674
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0212:",
+        "sheet": 212,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6233839,
+            -93.6225718
+          ],
+          [
+            41.6233543,
+            -93.6185154
+          ],
+          [
+            41.6198499,
+            -93.6225674
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6233839,
+            -93.6225718
+          ],
+          [
+            41.6233543,
+            -93.6185154
+          ],
+          [
+            41.6198499,
+            -93.6225674
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0208:a",
+      "sheet": 208,
+      "part": "a",
+      "status": "deferred",
+      "confidence": "moderate",
+      "reason": "Four withheld checks give 1.16 m RMSE. The original Ovid ties to 210 agree within 2.2 m. Two dwelling envelopes cross the discontinuous split with 208b.",
+      "anchorBefore": [
+        [
+          41.6293333,
+          -93.6225284
+        ],
+        [
+          41.6293484,
+          -93.6195301
+        ],
+        [
+          41.6258281,
+          -93.6225647
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6293333,
+          -93.6225284
+        ],
+        [
+          41.6293484,
+          -93.6195301
+        ],
+        [
+          41.6258281,
+          -93.6225647
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0208:a",
+        "sheet": 208,
+        "part": "a",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6293333,
+            -93.6225284
+          ],
+          [
+            41.6293484,
+            -93.6195301
+          ],
+          [
+            41.6258281,
+            -93.6225647
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6293333,
+            -93.6225284
+          ],
+          [
+            41.6293484,
+            -93.6195301
+          ],
+          [
+            41.6258281,
+            -93.6225647
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0208:b",
+      "sheet": 208,
+      "part": "b",
+      "status": "deferred",
+      "confidence": "moderate",
+      "reason": "Three checks give 0.59 m RMSE on a narrow block. The cut separates from 208a by 1.28–2.83 m, and neither crop includes the school inset building.",
+      "anchorBefore": [
+        [
+          41.6279235,
+          -93.6195345
+        ],
+        [
+          41.6279252,
+          -93.6185029
+        ],
+        [
+          41.6258164,
+          -93.6195581
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6279235,
+          -93.6195345
+        ],
+        [
+          41.6279252,
+          -93.6185029
+        ],
+        [
+          41.6258164,
+          -93.6195581
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0208:b",
+        "sheet": 208,
+        "part": "b",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6279235,
+            -93.6195345
+          ],
+          [
+            41.6279252,
+            -93.6185029
+          ],
+          [
+            41.6258164,
+            -93.6195581
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6279235,
+            -93.6195345
+          ],
+          [
+            41.6279252,
+            -93.6185029
+          ],
+          [
+            41.6258164,
+            -93.6195581
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    }
+  ]
+}
