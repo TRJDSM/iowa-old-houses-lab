@@ -11,6 +11,14 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, East residential approval commit `f91feb60968e54f47e0284cfda900d1a03cb77cf`. Select 1901 Revised. Publish identical review membership on both sites.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
+## Indiana, E 17th–18th, and Shaw controls · December 27, 2026
+
+Starting research `2d15c2dea299de6a5bb942819a399537194dae39`. The Highland Park Pages responses matched lab `5e1a496e8b65ded1395e40fca2e23b9e69ef3f1d` and main `c2bebdcf781b1b6b8a119bdc81edaa6c18c150f0` byte for byte. The prepared new checkpoint updates both Revised maps with Sheets 159 and 178 at their originals, both moderate-high. Research now has 57 approved, 13 preliminary pending, 124 deferred, five rejected and 61 unexamined. Neither publication changes Full Map or any lock, anchor, crop or mask. Node viewer integrity, production scope and syntax, and historical 77-hash checks passed.
+
+[Evidence and rollback](runs/20261227T082126Z-outstanding-controls/README.md) link all seven dispositions. Sheet 178’s measured original contradicts the whole-lot shift hypothesis. Sheet 68 still needs an independent check south of University. The 160a translation sharply improves E 17th and 188 ties yet worsens several plausible interior lot lines. Existing preliminary membership remains; defer split changes pending reliable interior lot identification and east-side continuity. Sheet 213a has measured geographic support and a demonstrated dwelling crop loss with no replacement in approved 168. The report links an exact local 213a crop and anchor trial preserving scan registration. The local ledger and cropped source evidence sit under `scratch/20261227T075604Z-collection-closeout/followup`; cache queries and archived scan hashes are retained. Verify current Git and Pages checkpoints in the ledger.
+
+Next batch: west-bank residential sheets 223–229, with 230/231a if their named subdivisions survive. Verify archive thumbnails and cadastral continuity first, and isolate the south-end multi-insets from any regional placement fitting.
+
 ## Highland Park and east clipping checks · December 27, 2026
 
 Started from verified research `143e7cf69c5fa8e5045a8232e91d380d97b4bb4c`. The earlier 198b/203/204 checkpoint was verified at lab `e06ecee8421c94f9b04839dfddb66d219233b01f` and main `305ea60bfa2ab12846fc9fd31742c9b245241d65`. Both Pages responses matched those exact files before this update.

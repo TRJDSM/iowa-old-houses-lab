@@ -1590,7 +1590,7 @@
       "key": "g02629190102:02629_02_1901-0159:",
       "sheet": 159,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1600,6 +1600,26 @@
             "data/controls/source-159-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Four held checks give 1.74 m at baseline. Small model gains worsen all five E 16th joins to approved 158. The separately supported 160a conflict is documented.",
+          "source": [
+            "docs/runs/20261227T082126Z-outstanding-controls/README.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.7431381624425537,
+              "translation": 1.4768004005982927,
+              "rigid": 1.4919762673873822,
+              "similarity_diagnostic": 2.081644111366704
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -1673,6 +1693,26 @@
             "docs/review-20261221-owner-feedback.md"
           ],
           "basis": "owner feedback final confidence decision"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-low",
+          "reason": "E 17th joins differ by 11.8–14.8 m at baseline; preliminary status is preserved. Translation reduces them to 0.23–2.19 m but worsens four plausible interior parcel divisions to 11.2–12.8 m. The existing split needs historical adjudication.",
+          "source": [
+            "docs/runs/20261227T082126Z-outstanding-controls/README.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 10.545601116963754,
+              "translation": 9.13475444294506,
+              "rigid": 8.773233070075765,
+              "similarity_diagnostic": 9.399347994920449
+            },
+            "heldPointCount": 8
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "retained_original",
@@ -2324,7 +2364,7 @@
       "key": "g02629190102:02629_02_1901-0178:",
       "sheet": 178,
       "part": null,
-      "confidence": "low",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2335,6 +2375,28 @@
             "docs/review-20261220-screened-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Eight held points give 1.78 m at the original and 13.65–16.14 m under one-lot shifts. Four Shaw ties to approved 174 and 175 agree within 2.12 m. Exact historic interior lot identities and full west composite remain open.",
+          "source": [
+            "docs/runs/20261227T082126Z-outstanding-controls/README.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.7848700168222105,
+              "translation": 1.2716209918743095,
+              "rigid": 1.2562015899122456,
+              "similarity_diagnostic": 1.67494837180568,
+              "one_lot_east": 13.653213096255287,
+              "one_lot_west": 16.141205370527533
+            },
+            "heldPointCount": 8
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "retained_original",
@@ -3316,7 +3378,7 @@
       "key": "g02629190102:02629_02_1901-0213:a",
       "sheet": 213,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -3324,6 +3386,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Three Walnut checks give 0.50 m at baseline. A west dwelling envelope is only 56.7% retained and not replaced by approved 168 where sampled. Local crop trial restores the envelope and needs renderer and outward checks.",
+          "source": [
+            "docs/runs/20261227T082126Z-outstanding-controls/README.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.49613000211540575,
+              "translation": 0.7387441025929146,
+              "rigid": 0.646842886278923,
+              "similarity_diagnostic": 0.871025718925431
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5375,7 +5457,7 @@
       "key": "g02629190102:02629_02_1901-0160:b",
       "sheet": 160,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -5385,6 +5467,24 @@
             "data/controls/east-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-low",
+          "reason": "Original held RMSE is 4.09 m against 6.45 m translated. Shared source cut differs from 160a by 13.48–22.49 m. Copying 160a anchors would displace the held east-side corners by 13.96–20.55 m.",
+          "source": [
+            "docs/runs/20261227T082126Z-outstanding-controls/README.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 4.086871284147903,
+              "translation": 6.453437115502595
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -6049,6 +6149,26 @@
             "docs/review-20261221-owner-feedback.md"
           ],
           "basis": "owner feedback final confidence decision"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-low",
+          "reason": "Original 1.85 m held RMSE and worst University diagnostic 3.85 m. Creighton agrees more closely, while the 67 joins differ by about 5 m and southern historical lot divisions remain unresolved.",
+          "source": [
+            "docs/runs/20261227T082126Z-outstanding-controls/README.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.8542974366379679,
+              "translation": 2.5409985834473128,
+              "rigid": 2.5593089043269277,
+              "similarity_diagnostic": 3.398890156851248
+            },
+            "heldPointCount": 6
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "retained_original",
@@ -6060,7 +6180,7 @@
       "key": "g02629190101:02629_01_1901-0072:",
       "sheet": 72,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -6070,6 +6190,26 @@
             "data/controls/north-screen-02.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-low",
+          "reason": "Three Forest diagnostics differ by 16.4 m at baseline. Indiana-only fits worsen them. Historic frontage identity and highway or parcel changes need independent corroboration.",
+          "source": [
+            "docs/runs/20261227T082126Z-outstanding-controls/README.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 16.4104334182106,
+              "translation": 16.632336655410626,
+              "rigid": 16.631341626149464,
+              "similarity_diagnostic": 19.138019689685958
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "rejected",
