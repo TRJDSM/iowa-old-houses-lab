@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "13071c491582c59fcbb8320da00cc60c4d8da6db",
+  "reviewBlob": "59d6d9a7914a1014c36b3c59efae88dc952edc77",
   "approvedCount": 57,
   "entries": [
     {
@@ -2305,8 +2305,8 @@
           -93.6070065
         ]
       ],
-      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "note": "Four withheld Buchanan and Walker checks have 0.82 m original RMSE and worsen under both fitted moves. Filmore dwellings are cut by the static mask."
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "The repaired Revised mask restores the sampled Filmore dwellings and rear shed. Prior held RMSE was 0.82 m at the original; the outline ties to 193 differ by 3–4 m. Mask trial remains local pending explicit mask review."
     },
     {
       "key": "g02629190102:02629_02_1901-0191:",
@@ -2341,8 +2341,8 @@
           -93.6096191
         ]
       ],
-      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "note": "The visible Walker check is 2.86 m at the original and worsens in both fitted moves. Static masking cuts sampled E 9th and Small Street dwellings."
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "The repaired Revised mask restores sampled Small Street and E 9th buildings at unchanged anchors. The prior Walker check was 2.86 m; east-margin joins to 192 still differ by 7–9 m. Mask trial remains local pending explicit mask review."
     },
     {
       "key": "g02629190102:02629_02_1901-0201:",
@@ -2672,7 +2672,7 @@
       "key": "g02629190102:02629_02_1901-0203:",
       "sheet": 203,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6084367,
@@ -2701,8 +2701,8 @@
           -93.6086419
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "Polk held RMSE is 2.74 m and both fitted alternatives worsen it. Two Polk joins to 201 agree within 0.96 m. Pennsylvania and the 197 ties remain unresolved."
     },
     {
       "key": "g02629190102:02629_02_1901-0215:",
@@ -4400,7 +4400,7 @@
       "key": "g02629190102:02629_02_1901-0204:",
       "sheet": 204,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6084226,
@@ -4429,8 +4429,8 @@
           -93.6049601
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "Four Polk checks give 0.66 m original RMSE. The Polk returns agree with approved 202 within 1.11 m. Replatted railroad boundaries and the eastern inset remain locally uncertain."
     },
     {
       "key": "g02629190102:02629_02_1901-0213:a",
@@ -4580,7 +4580,7 @@
       "key": "g02629190102:02629_02_1901-0197:a",
       "sheet": 197,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6087519,
@@ -4609,14 +4609,14 @@
           -93.6105653
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "Washington held checks give 1.12 m original RMSE. A tentative cross-Pennsylvania comparison to 203 differs by 75 m; a historical stagger or misidentification remains possible."
     },
     {
       "key": "g02629190102:02629_02_1901-0197:b",
       "sheet": 197,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6059366,
@@ -4645,8 +4645,8 @@
           -93.6098717
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "The River View and southern checks give 0.53 m original RMSE, but the tentative Pennsylvania rail comparison to 203 differs by 78 m and common track identity is unresolved."
     },
     {
       "key": "g02629190101:02629_01_1901-0090:",
@@ -6992,7 +6992,7 @@
       "key": "g02629190102:02629_02_1901-0194:",
       "sheet": 194,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6007915,
@@ -7021,8 +7021,8 @@
           -93.6001234
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "Four Buchanan and Walker checks give 1.40 m held RMSE. Both fitted alternatives worsen it. The east mask removes sampled dwellings and an outbuilding, and the western fringe repeats part of 193."
     },
     {
       "key": "g02629190102:02629_02_1901-0217:",
@@ -9008,7 +9008,7 @@
       "key": "g02629190102:02629_02_1901-0195:a",
       "sheet": 195,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6006528,
@@ -9037,8 +9037,8 @@
           -93.6149076
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "Riverbank redevelopment and merged parcels leave no verified distributed historic point fits. The 25 local rings supply geographic context."
     },
     {
       "key": "g02629190102:02629_02_1901-0195:b",
@@ -9080,7 +9080,7 @@
       "key": "g02629190102:02629_02_1901-0198:a",
       "sheet": 198,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6038158,
@@ -9109,14 +9109,14 @@
           -93.6120446
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "Translation lowers held RMSE from 5.14 to 4.52 m. The Parnell discrepancy and altered river and railroad side remain unresolved."
     },
     {
       "key": "g02629190102:02629_02_1901-0198:b",
       "sheet": 198,
       "part": "b",
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6084844,
@@ -9145,8 +9145,8 @@
           -93.6014638
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "The two Washington/E 14th fit points agree within 2.03 m; two local checks give 3.75 m at the original. One parcel is shared across roles. The static mask contains the school envelope."
     },
     {
       "key": "g02629190102:02629_02_1901-0219:a",
@@ -9367,6 +9367,9 @@
   ],
   "unchangedReview": [
     "g02629190102:02629_02_1901-0160:a",
-    "g02629190101:02629_01_1901-0068:"
+    "g02629190101:02629_01_1901-0068:",
+    "g02629190102:02629_02_1901-0203:",
+    "g02629190102:02629_02_1901-0204:",
+    "g02629190102:02629_02_1901-0198:b"
   ]
 }

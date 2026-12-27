@@ -1,6 +1,6 @@
 # Current handoff — Des Moines 1901 lab
 
-Updated 2026-12-21. This is the single living entry point for ChatGPT, Codex, Claude and any successor. Read [AGENTS.md](../AGENTS.md) first. This file is context, not authorization to start a run, change billing, install software or publish. Follow Tyler's current instructions. Do not auto-resume. The authoritative current research checkpoint is the verified remote head of `research/second-run-preparation`, not a SHA in an old report.
+Updated 2026-12-26. This is the single living entry point for ChatGPT, Codex, Claude and any successor. Read [AGENTS.md](../AGENTS.md) first. This file is context, not authorization to start a run, change billing, install software or publish. Follow Tyler's current instructions. Do not auto-resume. The authoritative current research checkpoint is the verified remote head of `research/second-run-preparation`, not a SHA in an old report.
 
 ## Goal and state
 
@@ -10,6 +10,16 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): East residential approval commit `db930d65d98112b63ccfe5da615c25ab1c8b7b78`. Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, East residential approval commit `f91feb60968e54f47e0284cfda900d1a03cb77cf`. Select 1901 Revised. Publish identical review membership on both sites.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## East clipping interruption recovery · December 26, 2026
+
+Starting live research `712ed8dc3e08e49f59b151c0555808668da42d95`, with an identical committed tree at local `4d292b0` and a dirty interrupted batch. The original worktrees and stashes remain intact. The recovered research tracker contains 57 approved, five pending preliminary originals (68, 160a, 198b, 203 and 204), one retained unqueued (178), 122 deferred, five rejected and 70 unexamined. The lab and production update was prepared from verified prior main heads `db930d6` and `f91feb6`, with 62 Revised entries and identical anchors, crops, masks and pending membership. Publication verification is tracked separately.
+
+[Recovery report and decisions](runs/20261227T075604Z-east-clipping-recovery/README.md) link observed residuals, join measurements, clipping evidence, mask trial and exact rollback. 198b and 203 are moderate and 204 is moderate-high. 191 and 192 remain deferred at their original anchors and masks pending an explicit mask decision. Sheet 194 remains deferred with measured east-edge ink loss. No approvals were granted.
+
+The original interrupted state passed all 117 Python tests, and the recovered research state passed Node viewer and renderer checks. Both lab and research passed the 77-hash historical verifier. Production syntax and byte comparison verified the change was limited to Revised membership and status. The offline batch screened all 260 keys at the starting research revision with no execution errors. Its outputs are under `~/oih-results/20261227T075604Z-collection-screen`. Local snapshots and the ledger are under `scratch/20261227T075604Z-collection-closeout`. Exact usage readings were unavailable.
+
+Resume by confirming both main heads and deployed HTML. Use the collection queue to prioritize residential continuations with approved witnesses near 204 and the E 29th grid, and screen 160b against 160a before any coverage extension. Use the interrupted archive picks for 194 without refitting its unchanged anchors. Check the missing E 15th features against adjoining sheets before proposing a separate local mask trial.
 
 ## East residential owner approvals · December 21, 2026
 

@@ -1393,6 +1393,18 @@
             "heldPointCount": 4
           },
           "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "The repaired Revised mask restores the sampled Filmore dwellings and rear shed. Prior held RMSE was 0.82 m at the original; the outline ties to 193 differ by 3–4 m.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/browser-observations.json"
+          ],
+          "basis": "Prior geographic checks plus a new bounded static-mask and SCV/PBX replay.",
+          "limitations": "Scoped Safari replay used verified archive derivatives. The geographic joins and live source equivalence remain limited."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1432,6 +1444,18 @@
             "heldPointCount": 1
           },
           "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "The repaired Revised mask restores sampled Small Street and E 9th buildings at unchanged anchors. The prior Walker check was 2.86 m; east-margin joins to 192 still differ by 7–9 m.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/browser-observations.json"
+          ],
+          "basis": "Prior geographic checks plus a new bounded static-mask and SCV/PBX replay.",
+          "limitations": "Scoped Safari replay used verified archive derivatives. The geographic joins and live source equivalence remain limited."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1734,7 +1758,7 @@
       "key": "g02629190102:02629_02_1901-0203:",
       "sheet": 203,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -1742,6 +1766,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Polk held RMSE is 2.74 m and both fitted alternatives worsen it. Two Polk joins to 201 agree within 0.96 m. Pennsylvania and the 197 ties remain unresolved.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 2.7359897230665937,
+              "translation": 3.462505545592915,
+              "rigid": 4.036527978113514
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3092,7 +3136,7 @@
       "key": "g02629190102:02629_02_1901-0204:",
       "sheet": 204,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -3100,6 +3144,25 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Four Polk checks give 0.66 m original RMSE. The Polk returns agree with approved 202 within 1.11 m. Replatted railroad boundaries and the eastern inset remain locally uncertain.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.6620873311416727,
+              "translation": 0.9709424785354848
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3187,7 +3250,7 @@
       "key": "g02629190102:02629_02_1901-0197:a",
       "sheet": 197,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -3195,6 +3258,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Washington held checks give 1.12 m original RMSE. A tentative cross-Pennsylvania comparison to 203 differs by 75 m; a historical stagger or misidentification remains possible.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.1209996057792286,
+              "translation": 1.0262169541495725,
+              "rigid": 1.011786188070528
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3206,7 +3289,7 @@
       "key": "g02629190102:02629_02_1901-0197:b",
       "sheet": 197,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -3214,6 +3297,25 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "The River View and southern checks give 0.53 m original RMSE, but the tentative Pennsylvania rail comparison to 203 differs by 78 m and common track identity is unresolved.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.5257363390216497,
+              "translation": 1.0224621577869513
+            },
+            "heldPointCount": 2
+          },
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4798,7 +4900,7 @@
       "key": "g02629190102:02629_02_1901-0194:",
       "sheet": 194,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4806,6 +4908,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Four Buchanan and Walker checks give 1.40 m held RMSE. Both fitted alternatives worsen it. The east mask removes sampled dwellings and an outbuilding, and the western fringe repeats part of 193.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.4042961929405398,
+              "translation": 1.6429023405954113,
+              "rigid": 1.7760732532193844
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6092,7 +6214,7 @@
       "key": "g02629190102:02629_02_1901-0195:a",
       "sheet": 195,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -6100,6 +6222,18 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "Riverbank redevelopment and merged parcels leave no verified distributed historic point fits. The 25 local rings supply geographic context.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6130,7 +6264,7 @@
       "key": "g02629190102:02629_02_1901-0198:a",
       "sheet": 198,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -6138,6 +6272,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "Translation lowers held RMSE from 5.14 to 4.52 m. The Parnell discrepancy and altered river and railroad side remain unresolved.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 5.137499434671788,
+              "translation": 4.5165999222876,
+              "rigid": 7.291333824610472
+            },
+            "heldPointCount": 2
+          },
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6149,7 +6303,7 @@
       "key": "g02629190102:02629_02_1901-0198:b",
       "sheet": 198,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -6157,6 +6311,25 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "The two Washington/E 14th fit points agree within 2.03 m; two local checks give 3.75 m at the original. One parcel is shared across roles. The static mask contains the school envelope.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 3.7494639498410707,
+              "translation": 4.088813276410403
+            },
+            "heldPointCount": 2
+          },
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
         }
       ],
       "initialTrackerStatus": "unexamined",
