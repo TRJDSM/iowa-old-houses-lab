@@ -1,0 +1,46 @@
+label	role	group	feature	x	y	target_x	target_y
+237a	fit	Locust	Locust/7th SE	126	201	127	199
+237a	fit	Locust	Locust/6th SW	478	201	476	199
+237a	fit	Walnut	Walnut/7th NE	128	789	129	790
+237a	fit	Walnut	Walnut/6th NW	478	787	478	788
+237a	check	Elm	Elm/7th NE	132	1385	131	1388
+237a	check	Elm	Elm/6th NW	479	1385	479	1388
+237a	check	Elm	Elm/6th NE	553	1386	554	1389
+237b	fit	Walnut	Walnut/5th SW	906	864	908	862
+237b	fit	Walnut	Walnut/5th SE	998	864	997	862
+237b	fit	Walnut	Walnut/4th SW	1167	863	1167	863
+237b	fit	Walnut-alley	Elm block east alley frontage at 5th north interior	739	982	740	982
+237b	check	Elm	Elm/5th NW	906	1385	908	1386
+237b	check	Elm	Elm/5th NE	998	1385	998	1383
+237b	check	Elm	Elm/4th NW	1167	1384	1167	1383
+238a	fit	High	High/4th SW	1138	219	1129	177
+238a	fit	High	Bennett tract east corner	1084	220	1075	180
+238a	check	Bennett-lots	Bennett tract east end south frontage	1136	350	1132	352
+238a	check	Bennett-lots	Bennett tract southwest block return	514	350	513	350
+238c	fit	Elm-approach	4th west at Franklin fringe northern lot division	529	1349	529	1348
+238c	fit	Elm-approach	4th east at eastern lot division	601	1289	601	1291
+238c	fit	Elm-approach	3rd west north interior lot division	958	1287	958	1287
+238c	check	Elm	Elm/4th NW	529	1405	530	1407
+238c	check	Elm	Elm/4th NE	603	1404	603	1404
+238c	check	Elm	Elm/3rd NW	958	1403	958	1403
+238c	check	Elm	Elm/3rd NE	1048	1402	1048	1401
+239	fit	Maple	Maple/7th NE	339	724	339	725
+239	fit	Maple	Maple/6th NW	695	723	695	724
+239	fit	Maple	Maple/6th SE	770	799	771	800
+239	fit	Maple	Maple/5th SW	1126	800	1127	800
+239	check	Elm	Elm/7th SE	338	202	339	201
+239	check	Elm	Elm/6th SW	694	202	694	201
+239	check	Elm	Elm/6th SE	769	203	770	201
+239	check	Railroad	Railroad/7th NE	339	1353	340	1354
+239	check	Railroad	Railroad/6th NW	696	1359	696	1358
+239	check	Railroad	Railroad/5th NW	1126	1368	1127	1368
+240	fit	Maple	Maple/5th NE	138	627	143	627
+240	fit	Maple	Maple/4th NW	490	627	493	627
+240	fit	Maple	Maple/4th SE	569	702	569	703
+240	fit	Maple	Maple/3rd SW	918	705	920	705
+240	check	Elm	Elm/5th SE	139	104	147	103
+240	check	Elm	Elm/4th SW	494	103	495	105
+240	check	Elm	Elm/4th SE	569	106	570	106
+240	check	Railroad	Railroad/5th NE	138	1171	143	1170
+240	check	Railroad	Railroad/4th NW	492	1170	492	1171
+240	check	Railroad	Railroad/3rd NW	917	1282	917	1282

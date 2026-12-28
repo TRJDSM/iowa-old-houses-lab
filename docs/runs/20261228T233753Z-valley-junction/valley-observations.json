@@ -1,0 +1,3908 @@
+{
+  "frozenManifestSHA256": "af70637acb5f4e2f34bd55ad010d373e31014e3ba1f403f404663bd1c1d245c5",
+  "grid": "NAD83 / UTM zone 15N, EPSG:26915",
+  "units": "grid metres",
+  "measurements": {
+    "237a": {
+      "scanSHA256": "6919736afea9ccfc67db99fabd4b304efa3dfa6b1038291fb54f14b1e55b4edc",
+      "region": "pct:0,0,49,100",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Locust/7th SE",
+            "group": "Locust",
+            "fullPreviewPx": [
+              126.0,
+              201.0
+            ],
+            "cropUV": [
+              0.20327498588368154,
+              0.134
+            ],
+            "currentGridM": [
+              440683.28719838895,
+              4602878.824284157
+            ],
+            "parcelObjectID": 1772041,
+            "parcelVertexLonLat": [
+              -93.7115103865562,
+              41.5753993167396
+            ],
+            "targetGridM": [
+              440684.11804660416,
+              4602879.45727003
+            ],
+            "targetPickDistancePx": 2.1244078618268065,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Locust/6th SW",
+            "group": "Locust",
+            "fullPreviewPx": [
+              478.0,
+              201.0
+            ],
+            "cropUV": [
+              0.7711543115269823,
+              0.134
+            ],
+            "currentGridM": [
+              440777.59424709645,
+              4602877.637851901
+            ],
+            "parcelObjectID": 1772041,
+            "parcelVertexLonLat": [
+              -93.71039330634748,
+              41.5753936859301
+            ],
+            "targetGridM": [
+              440777.24015897344,
+              4602878.065249864
+            ],
+            "targetPickDistancePx": 0.7572262743064815,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Walnut/7th NE",
+            "group": "Walnut",
+            "fullPreviewPx": [
+              128.0,
+              789.0
+            ],
+            "cropUV": [
+              0.20650157296120028,
+              0.526
+            ],
+            "currentGridM": [
+              440681.89614758117,
+              4602725.906516727
+            ],
+            "parcelObjectID": 1772041,
+            "parcelVertexLonLat": [
+              -93.7115110450213,
+              41.5740252838656
+            ],
+            "targetGridM": [
+              440682.8059939005,
+              4602726.910331908
+            ],
+            "targetPickDistancePx": 5.436678711777005,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Walnut/6th NW",
+            "group": "Walnut",
+            "fullPreviewPx": [
+              478.0,
+              787.0
+            ],
+            "cropUV": [
+              0.7711543115269823,
+              0.5246666666666666
+            ],
+            "currentGridM": [
+              440775.6759006244,
+              4602725.246927322
+            ],
+            "parcelObjectID": 1716608,
+            "parcelVertexLonLat": [
+              -93.7103950508758,
+              41.574017617361
+            ],
+            "targetGridM": [
+              440775.8376774087,
+              4602725.293054465
+            ],
+            "targetPickDistancePx": 1.3290931946813902,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Elm/7th NE",
+            "group": "Elm",
+            "fullPreviewPx": [
+              132.0,
+              1385.0
+            ],
+            "cropUV": [
+              0.2129547471162378,
+              0.9233333333333333
+            ],
+            "currentGridM": [
+              440681.01474079053,
+              4602570.898291725
+            ],
+            "parcelObjectID": 1716488,
+            "parcelVertexLonLat": [
+              -93.7115117286392,
+              41.5726108964778
+            ],
+            "targetGridM": [
+              440681.45495566033,
+              4602569.883224157
+            ],
+            "targetPickDistancePx": 2.831150584572393,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Elm/6th NW",
+            "group": "Elm",
+            "fullPreviewPx": [
+              479.0,
+              1385.0
+            ],
+            "cropUV": [
+              0.7727676050657417,
+              0.9233333333333333
+            ],
+            "currentGridM": [
+              440773.9861785745,
+              4602569.728698841
+            ],
+            "parcelObjectID": 1714205,
+            "parcelVertexLonLat": [
+              -93.71039683493,
+              41.5726031236224
+            ],
+            "targetGridM": [
+              440774.3968284853,
+              4602568.254898409
+            ],
+            "targetPickDistancePx": 3.0933300325464925,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Elm/6th NE",
+            "group": "Elm",
+            "fullPreviewPx": [
+              553.0,
+              1386.0
+            ],
+            "cropUV": [
+              0.8921513269339356,
+              0.924
+            ],
+            "currentGridM": [
+              440793.8096685648,
+              4602569.21936986
+            ],
+            "parcelObjectID": 1716688,
+            "parcelVertexLonLat": [
+              -93.7101556318863,
+              41.57260144015329
+            ],
+            "targetGridM": [
+              440794.5044525781,
+              4602567.902569818
+            ],
+            "targetPickDistancePx": 2.6181500689919543,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5758657,
+              -93.7119225
+            ],
+            [
+              41.5758592,
+              -93.7099304
+            ],
+            [
+              41.572352,
+              -93.7119429
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 0.9031600041838566,
+            "max": 1.3547934313704253,
+            "individual": [
+              {
+                "name": "Locust/7th SE",
+                "signedEastNorthGridM": [
+                  -0.8308482152060606,
+                  -0.6329858731478453
+                ],
+                "errorGridM": 1.0444998192033526
+              },
+              {
+                "name": "Locust/6th SW",
+                "signedEastNorthGridM": [
+                  0.3540881230146624,
+                  -0.4273979626595974
+                ],
+                "errorGridM": 0.5550201954394284
+              },
+              {
+                "name": "Walnut/7th NE",
+                "signedEastNorthGridM": [
+                  -0.9098463193513453,
+                  -1.0038151806220412
+                ],
+                "errorGridM": 1.3547934313704253
+              },
+              {
+                "name": "Walnut/6th NW",
+                "signedEastNorthGridM": [
+                  -0.16177678428357467,
+                  -0.0461271433159709
+                ],
+                "errorGridM": 0.16822437779235913
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.3882314333424441,
+            "max": 1.529941522548929,
+            "individual": [
+              {
+                "name": "Elm/7th NE",
+                "signedEastNorthGridM": [
+                  -0.4402148697990924,
+                  1.0150675680488348
+                ],
+                "errorGridM": 1.1064137107324763
+              },
+              {
+                "name": "Elm/6th NW",
+                "signedEastNorthGridM": [
+                  -0.4106499108020216,
+                  1.4738004319369793
+                ],
+                "errorGridM": 1.529941522548929
+              },
+              {
+                "name": "Elm/6th NE",
+                "signedEastNorthGridM": [
+                  -0.6947840132634155,
+                  1.3168000420555472
+                ],
+                "errorGridM": 1.48885431652795
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.57587048048529,
+              -93.7119179091715
+            ],
+            [
+              41.575863980406915,
+              -93.70992580902391
+            ],
+            [
+              41.57235678048705,
+              -93.71193830941819
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.38709579895657953,
+              0.5275815399363637
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.38709579895657953,
+              0.5275815399363637
+            ]
+          },
+          "fit": {
+            "rmse": 0.6225050647950118,
+            "max": 0.7479240326697956,
+            "individual": [
+              {
+                "name": "Locust/7th SE",
+                "signedEastNorthGridM": [
+                  -0.4437524155364372,
+                  -0.10540433321148157
+                ],
+                "errorGridM": 0.4560989802161148
+              },
+              {
+                "name": "Locust/6th SW",
+                "signedEastNorthGridM": [
+                  0.741183924197685,
+                  0.1001835772767663
+                ],
+                "errorGridM": 0.7479240326697956
+              },
+              {
+                "name": "Walnut/7th NE",
+                "signedEastNorthGridM": [
+                  -0.5227505195653066,
+                  -0.4762336416170001
+                ],
+                "errorGridM": 0.7071538638186087
+              },
+              {
+                "name": "Walnut/6th NW",
+                "signedEastNorthGridM": [
+                  0.22531901905313134,
+                  0.4814543975517154
+                ],
+                "errorGridM": 0.5315703126294306
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.815221562022419,
+            "max": 2.0015205712156363,
+            "individual": [
+              {
+                "name": "Elm/7th NE",
+                "signedEastNorthGridM": [
+                  -0.05311906826682389,
+                  1.5426491079851985
+                ],
+                "errorGridM": 1.543563379256279
+              },
+              {
+                "name": "Elm/6th NW",
+                "signedEastNorthGridM": [
+                  -0.023554106475785375,
+                  2.0013819728046656
+                ],
+                "errorGridM": 2.0015205712156363
+              },
+              {
+                "name": "Elm/6th NE",
+                "signedEastNorthGridM": [
+                  -0.3076882105669938,
+                  1.844381581991911
+                ],
+                "errorGridM": 1.8698704380017623
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.57587070964596,
+              -93.71191742006256
+            ],
+            [
+              41.57586373660615,
+              -93.70992532275166
+            ],
+            [
+              41.57235701466699,
+              -93.71193929973249
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.01811540982509444,
+            "rotation_row_vector": [
+              [
+                0.9999999500171446,
+                -0.00031617354152827583
+              ],
+              [
+                0.00031617354152827583,
+                0.9999999500171446
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -1454.8750541840564,
+              140.10468543879688
+            ],
+            "source_pivot": [
+              440729.61337342276,
+              4602801.903895027
+            ],
+            "target_pivot": [
+              440730.00046922173,
+              4602802.431476567
+            ]
+          },
+          "fit": {
+            "rmse": 0.6218609301314129,
+            "max": 0.7698348575984227,
+            "individual": [
+              {
+                "name": "Locust/7th SE",
+                "signedEastNorthGridM": [
+                  -0.41942961513996124,
+                  -0.09076114557683468
+                ],
+                "errorGridM": 0.4291372596301507
+              },
+              {
+                "name": "Locust/6th SW",
+                "signedEastNorthGridM": [
+                  0.7651268790941685,
+                  0.08500921633094549
+                ],
+                "errorGridM": 0.7698348575984227
+              },
+              {
+                "name": "Walnut/7th NE",
+                "signedEastNorthGridM": [
+                  -0.5467757564038038,
+                  -0.4611432319507003
+                ],
+                "errorGridM": 0.7152739392462787
+              },
+              {
+                "name": "Walnut/6th NW",
+                "signedEastNorthGridM": [
+                  0.20108053367584944,
+                  0.4668933292850852
+                ],
+                "errorGridM": 0.5083529895203484
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.8142993097390578,
+            "max": 1.9897260940723933,
+            "individual": [
+              {
+                "name": "Elm/7th NE",
+                "signedEastNorthGridM": [
+                  -0.12615436705527827,
+                  1.558025699108839
+                ],
+                "errorGridM": 1.563124756188931
+              },
+              {
+                "name": "Elm/6th NW",
+                "signedEastNorthGridM": [
+                  -0.09696386620635167,
+                  1.9873620551079512
+                ],
+                "errorGridM": 1.9897260940723933
+              },
+              {
+                "name": "Elm/6th NE",
+                "signedEastNorthGridM": [
+                  -0.3812599522061646,
+                  1.8240937124937773
+                ],
+                "errorGridM": 1.8635120131395928
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.57586745019056,
+              -93.71191471259341
+            ],
+            [
+              41.57586049671567,
+              -93.7099282046013
+            ],
+            [
+              41.57236361357143,
+              -93.71193653102291
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.01811540982509444,
+            "rotation_row_vector": [
+              [
+                0.9999999500171446,
+                -0.00031617354152827583
+              ],
+              [
+                0.00031617354152827583,
+                0.9999999500171446
+              ]
+            ],
+            "scale_ratio": 0.9971943041236471,
+            "translation": [
+              -214.23877234238898,
+              13053.775395961478
+            ],
+            "source_pivot": [
+              440729.61337342276,
+              4602801.903895027
+            ],
+            "target_pivot": [
+              440730.00046922173,
+              4602802.431476567
+            ]
+          },
+          "fit": {
+            "rmse": 0.5687147821547462,
+            "max": 0.6857836463249368,
+            "individual": [
+              {
+                "name": "Locust/7th SE",
+                "signedEastNorthGridM": [
+                  -0.28952140361070633,
+                  -0.3066199813038111
+                ],
+                "errorGridM": 0.421708970835887
+              },
+              {
+                "name": "Locust/6th SW",
+                "signedEastNorthGridM": [
+                  0.6304373441962525,
+                  -0.1274371026083827
+                ],
+                "errorGridM": 0.6431885105305004
+              },
+              {
+                "name": "Walnut/7th NE",
+                "signedEastNorthGridM": [
+                  -0.41283110628137365,
+                  -0.2479664608836174
+                ],
+                "errorGridM": 0.48157749951243506
+              },
+              {
+                "name": "Walnut/6th NW",
+                "signedEastNorthGridM": [
+                  0.07190086517948657,
+                  0.6820040140300989
+                ],
+                "errorGridM": 0.6857836463249368
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.4718251698727056,
+            "max": 2.648074297088248,
+            "individual": [
+              {
+                "name": "Elm/7th NE",
+                "signedEastNorthGridM": [
+                  0.010398571263067424,
+                  2.2061128793284297
+                ],
+                "errorGridM": 2.206137386162314
+              },
+              {
+                "name": "Elm/6th NW",
+                "signedEastNorthGridM": [
+                  -0.22127247066237032,
+                  2.638813365250826
+                ],
+                "errorGridM": 2.648074297088248
+              },
+              {
+                "name": "Elm/6th NE",
+                "signedEastNorthGridM": [
+                  -0.5611895804177038,
+                  2.4769912427291274
+                ],
+                "errorGridM": 2.5397675802573323
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "237b": {
+      "scanSHA256": "6919736afea9ccfc67db99fabd4b304efa3dfa6b1038291fb54f14b1e55b4edc",
+      "region": "pct:49,50,51,50",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Walnut/5th SW",
+            "group": "Walnut",
+            "fullPreviewPx": [
+              906.0,
+              864.0
+            ],
+            "cropUV": [
+              0.4435402619545842,
+              0.1519999999999999
+            ],
+            "currentGridM": [
+              440888.68179654825,
+              4602703.047264541
+            ],
+            "parcelObjectID": 1772041,
+            "parcelVertexLonLat": [
+              -93.70903821840268,
+              41.573827137224
+            ],
+            "targetGridM": [
+              440888.7810191456,
+              4602703.215795568
+            ],
+            "targetPickDistancePx": 2.1194282961784645,
+            "alternatePickDistancesPx": [
+              11.301567154571671,
+              10.738052148222858,
+              10.738052148222858,
+              10.738052148222858,
+              10.738052148222858,
+              11.301567154571671,
+              10.738052148222858
+            ]
+          },
+          {
+            "name": "Walnut/5th SE",
+            "group": "Walnut",
+            "fullPreviewPx": [
+              998.0,
+              864.0
+            ],
+            "cropUV": [
+              0.5861427574982562,
+              0.1519999999999999
+            ],
+            "currentGridM": [
+              440912.9839694951,
+              4602702.500983407
+            ],
+            "parcelObjectID": 1716717,
+            "parcelVertexLonLat": [
+              -93.70874584193048,
+              41.5738252333606
+            ],
+            "targetGridM": [
+              440913.15432650386,
+              4602702.804291322
+            ],
+            "targetPickDistancePx": 1.8311849197354195,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Walnut/Block 18 alley SW",
+            "group": "Walnut",
+            "fullPreviewPx": [
+              1167.0,
+              863.0
+            ],
+            "cropUV": [
+              0.8480973417034798,
+              0.15066666666666673
+            ],
+            "currentGridM": [
+              440957.6293150043,
+              4602701.761004392
+            ],
+            "parcelObjectID": 1716717,
+            "parcelVertexLonLat": [
+              -93.70821449382989,
+              41.5738219713228
+            ],
+            "targetGridM": [
+              440957.44914990943,
+              4602702.078633538
+            ],
+            "targetPickDistancePx": 1.3796020194658003,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Elm block east alley frontage at 5th north interior",
+            "group": "Walnut-alley",
+            "fullPreviewPx": [
+              739.0,
+              982.0
+            ],
+            "cropUV": [
+              0.18468573200030994,
+              0.30933333333333324
+            ],
+            "currentGridM": [
+              440844.17761949,
+              4602672.969418136
+            ],
+            "parcelObjectID": 1772041,
+            "parcelVertexLonLat": [
+              -93.70956735844439,
+              41.57355668053909
+            ],
+            "targetGridM": [
+              440844.4205375892,
+              4602673.551667069
+            ],
+            "targetPickDistancePx": 2.234071473509811,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Elm/5th NW",
+            "group": "Elm",
+            "fullPreviewPx": [
+              906.0,
+              1385.0
+            ],
+            "cropUV": [
+              0.4435402619545842,
+              0.8466666666666667
+            ],
+            "currentGridM": [
+              440886.95867036283,
+              4602565.865732474
+            ],
+            "parcelObjectID": 1714204,
+            "parcelVertexLonLat": [
+              -93.7090407471602,
+              41.57259364915161
+            ],
+            "targetGridM": [
+              440887.44558373885,
+              4602566.273695722
+            ],
+            "targetPickDistancePx": 2.596522094990697,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Elm/5th NE",
+            "group": "Elm",
+            "fullPreviewPx": [
+              998.0,
+              1385.0
+            ],
+            "cropUV": [
+              0.5861427574982562,
+              0.8466666666666667
+            ],
+            "currentGridM": [
+              440911.26130658394,
+              4602565.319443816
+            ],
+            "parcelObjectID": 1722358,
+            "parcelVertexLonLat": [
+              -93.7087483724847,
+              41.5725916592302
+            ],
+            "targetGridM": [
+              440911.81912671134,
+              4602565.8526387885
+            ],
+            "targetPickDistancePx": 2.0869903774617775,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Elm/Block 18 alley NW",
+            "group": "Elm",
+            "fullPreviewPx": [
+              1167.0,
+              1384.0
+            ],
+            "cropUV": [
+              0.8480973417034798,
+              0.8453333333333333
+            ],
+            "currentGridM": [
+              440955.9075031416,
+              4602564.579455957
+            ],
+            "parcelObjectID": 1722358,
+            "parcelVertexLonLat": [
+              -93.7082166929057,
+              41.57258814040951
+            ],
+            "targetGridM": [
+              440956.14219472324,
+              4602565.098246561
+            ],
+            "targetPickDistancePx": 1.3135238384416543,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5741057,
+              -93.7099446
+            ],
+            [
+              41.5740838,
+              -93.7079002
+            ],
+            [
+              41.5723269,
+              -93.7099549
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 0.4155224998259014,
+            "max": 0.6308906581246536,
+            "individual": [
+              {
+                "name": "Walnut/5th SW",
+                "signedEastNorthGridM": [
+                  -0.09922259737504646,
+                  -0.16853102762252092
+                ],
+                "errorGridM": 0.1955705271797197
+              },
+              {
+                "name": "Walnut/5th SE",
+                "signedEastNorthGridM": [
+                  -0.17035700875567272,
+                  -0.30330791510641575
+                ],
+                "errorGridM": 0.347875267586503
+              },
+              {
+                "name": "Walnut/Block 18 alley SW",
+                "signedEastNorthGridM": [
+                  0.18016509484732524,
+                  -0.3176291463896632
+                ],
+                "errorGridM": 0.3651680928525544
+              },
+              {
+                "name": "Elm block east alley frontage at 5th north interior",
+                "signedEastNorthGridM": [
+                  -0.24291809916030616,
+                  -0.5822489326819777
+                ],
+                "errorGridM": 0.6308906581246536
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.6641291667077968,
+            "max": 0.771660659175074,
+            "individual": [
+              {
+                "name": "Elm/5th NW",
+                "signedEastNorthGridM": [
+                  -0.48691337602213025,
+                  -0.4079632479697466
+                ],
+                "errorGridM": 0.6352311763785633
+              },
+              {
+                "name": "Elm/5th NE",
+                "signedEastNorthGridM": [
+                  -0.5578201274038292,
+                  -0.5331949722021818
+                ],
+                "errorGridM": 0.771660659175074
+              },
+              {
+                "name": "Elm/Block 18 alley NW",
+                "signedEastNorthGridM": [
+                  -0.23469158163061365,
+                  -0.5187906045466661
+                ],
+                "errorGridM": 0.5694065593705206
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.57410879479517,
+              -93.70994363730982
+            ],
+            [
+              41.57408689477883,
+              -93.7078992372123
+            ],
+            [
+              41.57232999479602,
+              -93.70995393733556
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.08308315261092503,
+              0.3429292554501444
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.08308315261092503,
+              0.3429292554501444
+            ]
+          },
+          "fit": {
+            "rmse": 0.21944398663640058,
+            "max": 0.28778658495419324,
+            "individual": [
+              {
+                "name": "Walnut/5th SW",
+                "signedEastNorthGridM": [
+                  -0.016139443265274167,
+                  0.1743982257321477
+                ],
+                "errorGridM": 0.17514343483965977
+              },
+              {
+                "name": "Walnut/5th SE",
+                "signedEastNorthGridM": [
+                  -0.08727385476231575,
+                  0.03962133917957544
+                ],
+                "errorGridM": 0.09584662875373731
+              },
+              {
+                "name": "Walnut/Block 18 alley SW",
+                "signedEastNorthGridM": [
+                  0.26324824820039794,
+                  0.025300106965005398
+                ],
+                "errorGridM": 0.2644612175594354
+              },
+              {
+                "name": "Elm block east alley frontage at 5th north interior",
+                "signedEastNorthGridM": [
+                  -0.15983494475949556,
+                  -0.23931967932730913
+                ],
+                "errorGridM": 0.28778658495419324
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.4011636562130873,
+            "max": 0.5114452443908051,
+            "individual": [
+              {
+                "name": "Elm/5th NW",
+                "signedEastNorthGridM": [
+                  -0.4038302234839648,
+                  -0.06503399088978767
+                ],
+                "errorGridM": 0.40903333527985464
+              },
+              {
+                "name": "Elm/5th NE",
+                "signedEastNorthGridM": [
+                  -0.4747369748656638,
+                  -0.19026571605354548
+                ],
+                "errorGridM": 0.5114452443908051
+              },
+              {
+                "name": "Elm/Block 18 alley NW",
+                "signedEastNorthGridM": [
+                  -0.15160842862678692,
+                  -0.17586134932935238
+                ],
+                "errorGridM": 0.23219028795068938
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.57410974460129,
+              -93.70994307442943
+            ],
+            [
+              41.57408599858353,
+              -93.70789871087828
+            ],
+            [
+              41.572330955189145,
+              -93.70995622282815
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.06889643631612825,
+            "rotation_row_vector": [
+              [
+                0.9999992770334496,
+                -0.0012024693668252371
+              ],
+              [
+                0.0012024693668252371,
+                0.9999992770334496
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -5534.197986380546,
+              533.8403116194531
+            ],
+            "source_pivot": [
+              440900.8681751344,
+              4602695.069667619
+            ],
+            "target_pivot": [
+              440900.951258287,
+              4602695.412596874
+            ]
+          },
+          "fit": {
+            "rmse": 0.21330205563619314,
+            "max": 0.27463411639213037,
+            "individual": [
+              {
+                "name": "Walnut/5th SW",
+                "signedEastNorthGridM": [
+                  -0.006538001645822078,
+                  0.18904584366828203
+                ],
+                "errorGridM": 0.18915886570228027
+              },
+              {
+                "name": "Walnut/5th SE",
+                "signedEastNorthGridM": [
+                  -0.07834686117712408,
+                  0.025046611204743385
+                ],
+                "errorGridM": 0.08225304486247989
+              },
+              {
+                "name": "Walnut/Block 18 alley SW",
+                "signedEastNorthGridM": [
+                  0.2712534327292815,
+                  -0.04295897018164396
+                ],
+                "errorGridM": 0.27463411639213037
+              },
+              {
+                "name": "Elm block east alley frontage at 5th north interior",
+                "signedEastNorthGridM": [
+                  -0.18636850343318656,
+                  -0.17113535851240158
+                ],
+                "errorGridM": 0.25302278554528224
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.5500614970341705,
+            "max": 0.662526172138931,
+            "individual": [
+              {
+                "name": "Elm/5th NW",
+                "signedEastNorthGridM": [
+                  -0.5591841514687985,
+                  -0.04821691010147333
+                ],
+                "errorGridM": 0.5612591074304396
+              },
+              {
+                "name": "Elm/5th NE",
+                "signedEastNorthGridM": [
+                  -0.630765370442532,
+                  -0.2026720903813839
+                ],
+                "errorGridM": 0.662526172138931
+              },
+              {
+                "name": "Elm/Block 18 alley NW",
+                "signedEastNorthGridM": [
+                  -0.30855865811463445,
+                  -0.24195411056280136
+                ],
+                "errorGridM": 0.3921099808927849
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.57410830094245,
+              -93.7099387612867
+            ],
+            [
+              41.57408465231651,
+              -93.70790278273722
+            ],
+            [
+              41.572336807235935,
+              -93.70995185587546
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.06889643631612825,
+            "rotation_row_vector": [
+              [
+                0.9999992770334496,
+                -0.0012024693668252371
+              ],
+              [
+                0.0012024693668252371,
+                0.9999992770334496
+              ]
+            ],
+            "scale_ratio": 0.9958984996409475,
+            "translation": [
+              -3703.1440614598687,
+              19409.6076527657
+            ],
+            "source_pivot": [
+              440900.8681751344,
+              4602695.069667619
+            ],
+            "target_pivot": [
+              440900.951258287,
+              4602695.412596874
+            ]
+          },
+          "fit": {
+            "rmse": 0.12020029228510092,
+            "max": 0.16218213384236854,
+            "individual": [
+              {
+                "name": "Walnut/5th SW",
+                "signedEastNorthGridM": [
+                  0.04340381239308044,
+                  0.15626629069447517
+                ],
+                "errorGridM": 0.16218213384236854
+              },
+              {
+                "name": "Walnut/5th SE",
+                "signedEastNorthGridM": [
+                  -0.12807806726777926,
+                  -0.005372540093958378
+                ],
+                "errorGridM": 0.12819069974889355
+              },
+              {
+                "name": "Walnut/Block 18 alley SW",
+                "signedEastNorthGridM": [
+                  0.03841234260471538,
+                  -0.07012382429093122
+                ],
+                "errorGridM": 0.0799553550274616
+              },
+              {
+                "name": "Elm block east alley frontage at 5th north interior",
+                "signedEastNorthGridM": [
+                  0.046255583118181676,
+                  -0.0807719212025404
+                ],
+                "errorGridM": 0.09307890321846518
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.6869406501022937,
+            "max": 0.7491410978215919,
+            "individual": [
+              {
+                "name": "Elm/5th NW",
+                "signedEastNorthGridM": [
+                  -0.5015042555751279,
+                  0.48164484091103077
+                ],
+                "errorGridM": 0.6953332087108851
+              },
+              {
+                "name": "Elm/5th NE",
+                "signedEastNorthGridM": [
+                  -0.6727622870239429,
+                  0.3295501321554184
+                ],
+                "errorGridM": 0.7491410978215919
+              },
+              {
+                "name": "Elm/Block 18 alley NW",
+                "signedEastNorthGridM": [
+                  -0.5336724253138527,
+                  0.2935224985703826
+                ],
+                "errorGridM": 0.6090662646275609
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "238a": {
+      "scanSHA256": "6c9ee1339cf19bce13d392389d26c066d4b894edec70702214814cbaf6995087",
+      "region": "pct:0,0,100,27.5",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "High/4th SW",
+            "group": "High",
+            "fullPreviewPx": [
+              1138.0,
+              219.0
+            ],
+            "cropUV": [
+              0.899604743083004,
+              0.5309090909090909
+            ],
+            "currentGridM": [
+              441004.0987867938,
+              4602162.010127841
+            ],
+            "parcelObjectID": 1763760,
+            "parcelVertexLonLat": [
+              -93.70762565175438,
+              41.5690652980363
+            ],
+            "targetGridM": [
+              441002.2121181526,
+              4602173.582774259
+            ],
+            "targetPickDistancePx": 4.064457306371524,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Bennett tract east corner",
+            "group": "High",
+            "fullPreviewPx": [
+              1084.0,
+              220.0
+            ],
+            "cropUV": [
+              0.8569169960474309,
+              0.5333333333333333
+            ],
+            "currentGridM": [
+              440989.445370325,
+              4602161.877295052
+            ],
+            "parcelObjectID": 1763759,
+            "parcelVertexLonLat": [
+              -93.7078076486343,
+              41.5690597009507
+            ],
+            "targetGridM": [
+              440987.0330695188,
+              4602173.08574662
+            ],
+            "targetPickDistancePx": 4.242325006315703,
+            "alternatePickDistancesPx": [
+              10.572358356315963,
+              10.572358356315963
+            ]
+          }
+        ],
+        "check": [
+          {
+            "name": "Bennett tract east end south frontage",
+            "group": "Bennett-lots",
+            "fullPreviewPx": [
+              1136.0,
+              350.0
+            ],
+            "cropUV": [
+              0.8980237154150198,
+              0.8484848484848484
+            ],
+            "currentGridM": [
+              441003.28463126987,
+              4602128.882781501
+            ],
+            "parcelObjectID": 1763760,
+            "parcelVertexLonLat": [
+              -93.7076235191539,
+              41.56865913170989
+            ],
+            "targetGridM": [
+              441002.0203787783,
+              4602128.488113182
+            ],
+            "targetPickDistancePx": 0.7602704713849725,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Bennett tract southwest block return",
+            "group": "Bennett-lots",
+            "fullPreviewPx": [
+              514.0,
+              350.0
+            ],
+            "cropUV": [
+              0.40632411067193674,
+              0.8484848484848484
+            ],
+            "currentGridM": [
+              440834.52208067436,
+              4602130.267755278
+            ],
+            "parcelObjectID": 1763654,
+            "parcelVertexLonLat": [
+              -93.70963630683738,
+              41.5686551462481
+            ],
+            "targetGridM": [
+              440834.19990106707,
+              4602129.422872092
+            ],
+            "targetPickDistancePx": 3.3547263410252266,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5694601,
+              -93.7113052
+            ],
+            [
+              41.5694601,
+              -93.7071886
+            ],
+            [
+              41.5685204,
+              -93.7113052
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 11.595995977633587,
+            "max": 11.72542808137279,
+            "individual": [
+              {
+                "name": "High/4th SW",
+                "signedEastNorthGridM": [
+                  1.8866686412366107,
+                  -11.572646418586373
+                ],
+                "errorGridM": 11.72542808137279
+              },
+              {
+                "name": "Bennett tract east corner",
+                "signedEastNorthGridM": [
+                  2.4123008062015288,
+                  -11.20845156814903
+                ],
+                "errorGridM": 11.465102779091996
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.1339587169086167,
+            "max": 1.3244234385995655,
+            "individual": [
+              {
+                "name": "Bennett tract east end south frontage",
+                "signedEastNorthGridM": [
+                  1.264252491586376,
+                  0.3946683192625642
+                ],
+                "errorGridM": 1.3244234385995655
+              },
+              {
+                "name": "Bennett tract southwest block return",
+                "signedEastNorthGridM": [
+                  0.3221796072903089,
+                  0.8448831867426634
+                ],
+                "errorGridM": 0.9042274595444312
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.569562531196034,
+              -93.71133210481048
+            ],
+            [
+              41.569562532210426,
+              -93.70721549832079
+            ],
+            [
+              41.56862283121579,
+              -93.71133210439982
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -2.1494847237190697,
+              11.390548993367702
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              -2.1494847237190697,
+              11.390548993367702
+            ]
+          },
+          "fit": {
+            "rmse": 0.3197370263244865,
+            "max": 0.31973703316841784,
+            "individual": [
+              {
+                "name": "High/4th SW",
+                "signedEastNorthGridM": [
+                  -0.2628160754684359,
+                  -0.18209742475301027
+                ],
+                "errorGridM": 0.319737019480555
+              },
+              {
+                "name": "Bennett tract east corner",
+                "signedEastNorthGridM": [
+                  0.26281609147554263,
+                  0.18209742568433285
+                ],
+                "errorGridM": 0.31973703316841784
+              }
+            ]
+          },
+          "check": {
+            "rmse": 12.097930149160238,
+            "max": 12.371129475583464,
+            "individual": [
+              {
+                "name": "Bennett tract east end south frontage",
+                "signedEastNorthGridM": [
+                  -0.8852322190068662,
+                  11.785217316821218
+                ],
+                "errorGridM": 11.818417122706006
+              },
+              {
+                "name": "Bennett tract southwest block return",
+                "signedEastNorthGridM": [
+                  -1.8273051113937981,
+                  12.235432175919414
+                ],
+                "errorGridM": 12.371129475583464
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {
+        "rigid": "Expected at least 3 matched fitting pairs",
+        "similarity_diagnostic": "Expected at least 3 matched fitting pairs"
+      }
+    },
+    "238c": {
+      "scanSHA256": "6c9ee1339cf19bce13d392389d26c066d4b894edec70702214814cbaf6995087",
+      "region": "pct:34.545,81,65.455,17.5",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "4th west at Franklin fringe northern lot division",
+            "group": "Elm-approach",
+            "fullPreviewPx": [
+              529.0,
+              1349.0
+            ],
+            "cropUV": [
+              0.11111728390775055,
+              0.5104761904761901
+            ],
+            "currentGridM": [
+              441005.1383163231,
+              4602579.290328288
+            ],
+            "parcelObjectID": 1714320,
+            "parcelVertexLonLat": [
+              -93.7076263452538,
+              41.5727213527779
+            ],
+            "targetGridM": [
+              441005.48085344344,
+              4602579.484153458
+            ],
+            "targetPickDistancePx": 1.2887783900747374,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "4th east at eastern lot division",
+            "group": "Elm-approach",
+            "fullPreviewPx": [
+              601.0,
+              1289.0
+            ],
+            "cropUV": [
+              0.19807320178634016,
+              0.2819047619047613
+            ],
+            "currentGridM": [
+              441024.6815696954,
+              4602594.479762158
+            ],
+            "parcelObjectID": 1722368,
+            "parcelVertexLonLat": [
+              -93.7073849302077,
+              41.572856904246294
+            ],
+            "targetGridM": [
+              441025.7309488975,
+              4602594.368367208
+            ],
+            "targetPickDistancePx": 4.29638620602816,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "3rd west north interior lot division",
+            "group": "Elm-approach",
+            "fullPreviewPx": [
+              958.0,
+              1287.0
+            ],
+            "cropUV": [
+              0.629229627934347,
+              0.2742857142857139
+            ],
+            "currentGridM": [
+              441119.5990805661,
+              4602592.569164712
+            ],
+            "parcelObjectID": 1716687,
+            "parcelVertexLonLat": [
+              -93.7062632488282,
+              41.57284958236001
+            ],
+            "targetGridM": [
+              441119.23879737256,
+              4602592.789922243
+            ],
+            "targetPickDistancePx": 1.5958610601956391,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Elm/4th NW",
+            "group": "Elm",
+            "fullPreviewPx": [
+              529.0,
+              1405.0
+            ],
+            "cropUV": [
+              0.11111728390775055,
+              0.7238095238095235
+            ],
+            "currentGridM": [
+              441004.76223978034,
+              4602564.655323013
+            ],
+            "parcelObjectID": 1714320,
+            "parcelVertexLonLat": [
+              -93.70762655276458,
+              41.5725842291149
+            ],
+            "targetGridM": [
+              441005.33878335496,
+              4602564.260607498
+            ],
+            "targetPickDistancePx": 1.323849112396956,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Elm/4th NE",
+            "group": "Elm",
+            "fullPreviewPx": [
+              603.0,
+              1404.0
+            ],
+            "cropUV": [
+              0.2004886439496344,
+              0.7200000000000001
+            ],
+            "currentGridM": [
+              441024.4410283373,
+              4602564.412128548
+            ],
+            "parcelObjectID": 1722368,
+            "parcelVertexLonLat": [
+              -93.70738534972098,
+              41.572582630322806
+            ],
+            "targetGridM": [
+              441025.44649485877,
+              4602563.918325201
+            ],
+            "targetPickDistancePx": 4.225189950043136,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Elm/3rd NW",
+            "group": "Elm",
+            "fullPreviewPx": [
+              958.0,
+              1403.0
+            ],
+            "cropUV": [
+              0.629229627934347,
+              0.716190476190476
+            ],
+            "currentGridM": [
+              441118.8205464089,
+              4602562.2538159555
+            ],
+            "parcelObjectID": 1716687,
+            "parcelVertexLonLat": [
+              -93.70626352191609,
+              41.57257518743751
+            ],
+            "targetGridM": [
+              441118.9668366493,
+              4602562.326347352
+            ],
+            "targetPickDistancePx": 0.6163281324961674,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Elm/3rd NE",
+            "group": "Elm",
+            "fullPreviewPx": [
+              1048.0,
+              1402.0
+            ],
+            "cropUV": [
+              0.737924525282584,
+              0.712380952380952
+            ],
+            "currentGridM": [
+              441142.75276286324,
+              4602561.901919411
+            ],
+            "parcelObjectID": 1722367,
+            "parcelVertexLonLat": [
+              -93.7059711562237,
+              41.5725732459028
+            ],
+            "targetGridM": [
+              441143.3396869,
+              4602561.911452693
+            ],
+            "targetPickDistancePx": 2.3842967121087018,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5730389,
+              -93.7079165
+            ],
+            [
+              41.5730043,
+              -93.7052759
+            ],
+            [
+              41.5724209,
+              -93.7079309
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 0.6945126077151615,
+            "max": 1.0552751037847536,
+            "individual": [
+              {
+                "name": "4th west at Franklin fringe northern lot division",
+                "signedEastNorthGridM": [
+                  -0.34253712033387274,
+                  -0.1938251694664359
+                ],
+                "errorGridM": 0.39357321444086435
+              },
+              {
+                "name": "4th east at eastern lot division",
+                "signedEastNorthGridM": [
+                  -1.0493792020715773,
+                  0.11139495018869638
+                ],
+                "errorGridM": 1.0552751037847536
+              },
+              {
+                "name": "3rd west north interior lot division",
+                "signedEastNorthGridM": [
+                  0.36028319352772087,
+                  -0.2207575310021639
+                ],
+                "errorGridM": 0.42253741495009
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.7270212942795665,
+            "max": 1.1201806424815213,
+            "individual": [
+              {
+                "name": "Elm/4th NW",
+                "signedEastNorthGridM": [
+                  -0.5765435746288858,
+                  0.3947155149653554
+                ],
+                "errorGridM": 0.6987151287901382
+              },
+              {
+                "name": "Elm/4th NE",
+                "signedEastNorthGridM": [
+                  -1.0054665214847773,
+                  0.4938033474609256
+                ],
+                "errorGridM": 1.1201806424815213
+              },
+              {
+                "name": "Elm/3rd NW",
+                "signedEastNorthGridM": [
+                  -0.14629024040186778,
+                  -0.07253139652311802
+                ],
+                "errorGridM": 0.1632839181255461
+              },
+              {
+                "name": "Elm/3rd NE",
+                "signedEastNorthGridM": [
+                  -0.5869240367901511,
+                  -0.009533282369375229
+                ],
+                "errorGridM": 0.5870014552237336
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.57303983562972,
+              -93.70791238548318
+            ],
+            [
+              41.57300523553551,
+              -93.70527178544599
+            ],
+            [
+              41.572421835630024,
+              -93.7079267855225
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.34387770962590974,
+              0.10106258342663446
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.34387770962590974,
+              0.10106258342663446
+            ]
+          },
+          "fit": {
+            "rmse": 0.5948800185025475,
+            "max": 0.7367974997666722,
+            "individual": [
+              {
+                "name": "4th west at Franklin fringe northern lot division",
+                "signedEastNorthGridM": [
+                  0.0013405909994617105,
+                  -0.09276258572936058
+                ],
+                "errorGridM": 0.09277227223381353
+              },
+              {
+                "name": "4th east at eastern lot division",
+                "signedEastNorthGridM": [
+                  -0.7055014893994667,
+                  0.2124575348570943
+                ],
+                "errorGridM": 0.7367974997666722
+              },
+              {
+                "name": "3rd west north interior lot division",
+                "signedEastNorthGridM": [
+                  0.7041609038133174,
+                  -0.11969494819641113
+                ],
+                "errorGridM": 0.7142614780897326
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.5474482898144589,
+            "max": 0.8896995160522909,
+            "individual": [
+              {
+                "name": "Elm/4th NW",
+                "signedEastNorthGridM": [
+                  -0.2326658631209284,
+                  0.495778095908463
+                ],
+                "errorGridM": 0.5476580358621863
+              },
+              {
+                "name": "Elm/4th NE",
+                "signedEastNorthGridM": [
+                  -0.6615888102678582,
+                  0.5948659302666783
+                ],
+                "errorGridM": 0.8896995160522909
+              },
+              {
+                "name": "Elm/3rd NW",
+                "signedEastNorthGridM": [
+                  0.19758747034939006,
+                  0.02853118721395731
+                ],
+                "errorGridM": 0.19963676285421225
+              },
+              {
+                "name": "Elm/3rd NE",
+                "signedEastNorthGridM": [
+                  -0.2430463269702159,
+                  0.09152930043637753
+                ],
+                "errorGridM": 0.2597097031150083
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.57303916883607,
+              -93.70791271704299
+            ],
+            [
+              41.57300671327272,
+              -93.70527206870243
+            ],
+            [
+              41.572421157502994,
+              -93.70792622703613
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.06196493471503435,
+            "rotation_row_vector": [
+              [
+                0.9999994151874417,
+                0.0010814919207372822
+              ],
+              [
+                -0.0010814919207372822,
+                0.9999994151874417
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              4978.2643889527535,
+              -474.19908787868917
+            ],
+            "source_pivot": [
+              441049.80632219487,
+              4602588.77975172
+            ],
+            "target_pivot": [
+              441050.1501999045,
+              4602588.880814303
+            ]
+          },
+          "fit": {
+            "rmse": 0.5923956240761787,
+            "max": 0.7353749505406052,
+            "individual": [
+              {
+                "name": "4th west at Franklin fringe northern lot division",
+                "signedEastNorthGridM": [
+                  0.011629722837824374,
+                  -0.14106500521302223
+                ],
+                "errorGridM": 0.1415435839204116
+              },
+              {
+                "name": "4th east at eastern lot division",
+                "signedEastNorthGridM": [
+                  -0.7116508020553738,
+                  0.18528209254145622
+                ],
+                "errorGridM": 0.7353749505406052
+              },
+              {
+                "name": "3rd west north interior lot division",
+                "signedEastNorthGridM": [
+                  0.7000226593809202,
+                  -0.044216496869921684
+                ],
+                "errorGridM": 0.7014177230739067
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.5273926234614662,
+            "max": 0.8517639995930478,
+            "individual": [
+              {
+                "name": "Elm/4th NW",
+                "signedEastNorthGridM": [
+                  -0.20654885278781876,
+                  0.4470775667577982
+                ],
+                "errorGridM": 0.49248429344095584
+              },
+              {
+                "name": "Elm/4th NE",
+                "signedEastNorthGridM": [
+                  -0.6352200657711364,
+                  0.5674481289461255
+                ],
+                "errorGridM": 0.8517639995930478
+              },
+              {
+                "name": "Elm/3rd NW",
+                "signedEastNorthGridM": [
+                  0.22623550350544974,
+                  0.10318601317703724
+                ],
+                "errorGridM": 0.24865610059223575
+              },
+              {
+                "name": "Elm/3rd NE",
+                "signedEastNorthGridM": [
+                  -0.21403185615781695,
+                  0.19206700660288334
+                ],
+                "errorGridM": 0.2875749823537376
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.573037107867464,
+              -93.70790535469179
+            ],
+            [
+              41.573004943377036,
+              -93.70528838045325
+            ],
+            [
+              41.57242463714986,
+              -93.70791874363489
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.06196493471503435,
+            "rotation_row_vector": [
+              [
+                0.9999994151874417,
+                0.0010814919207372822
+              ],
+              [
+                -0.0010814919207372822,
+                0.9999994151874417
+              ]
+            ],
+            "scale_ratio": 0.9910347678124315,
+            "translation": [
+              8887.750095718773,
+              40793.3301974684
+            ],
+            "source_pivot": [
+              441049.80632219487,
+              4602588.77975172
+            ],
+            "target_pivot": [
+              441050.1501999045,
+              4602588.880814303
+            ]
+          },
+          "fit": {
+            "rmse": 0.38261286991663546,
+            "max": 0.5045836217784989,
+            "individual": [
+              {
+                "name": "4th west at Franklin fringe northern lot division",
+                "signedEastNorthGridM": [
+                  0.4119955334463157,
+                  -0.05555481370538473
+                ],
+                "errorGridM": 0.4157242558542311
+              },
+              {
+                "name": "4th east at eastern lot division",
+                "signedEastNorthGridM": [
+                  -0.4863473469740711,
+                  0.13442800845950842
+                ],
+                "errorGridM": 0.5045836217784989
+              },
+              {
+                "name": "3rd west north interior lot division",
+                "signedEastNorthGridM": [
+                  0.07434845430543646,
+                  -0.07885964587330818
+                ],
+                "errorGridM": 0.10838143939287366
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.839386499562271,
+            "max": 1.1332180832032697,
+            "individual": [
+              {
+                "name": "Elm/4th NW",
+                "signedEastNorthGridM": [
+                  0.1970462339813821,
+                  0.6637977035716176
+                ],
+                "errorGridM": 0.6924266095357678
+              },
+              {
+                "name": "Elm/4th NE",
+                "signedEastNorthGridM": [
+                  -0.40805328165879473,
+                  0.7861596290022135
+                ],
+                "errorGridM": 0.8857507792519347
+              },
+              {
+                "name": "Elm/3rd NW",
+                "signedEastNorthGridM": [
+                  -0.39275808056117967,
+                  0.34033453557640314
+                ],
+                "errorGridM": 0.5196984759955605
+              },
+              {
+                "name": "Elm/3rd NE",
+                "signedEastNorthGridM": [
+                  -1.0475880389567465,
+                  0.43213715963065624
+                ],
+                "errorGridM": 1.1332180832032697
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "239": {
+      "scanSHA256": "eff511102c91d21632aebb69430b9c8a70dbdd996e5a2b23b5efa3974d21e40e",
+      "region": "full",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Maple/7th NE",
+            "group": "Maple",
+            "fullPreviewPx": [
+              339.0,
+              724.0
+            ],
+            "cropUV": [
+              0.26798418972332017,
+              0.4826666666666667
+            ],
+            "currentGridM": [
+              440679.7215913837,
+              4602412.963675825
+            ],
+            "parcelObjectID": 1708406,
+            "parcelVertexLonLat": [
+              -93.71151241405379,
+              41.571197238217806
+            ],
+            "targetGridM": [
+              440680.10446853103,
+              4602412.937104723
+            ],
+            "targetPickDistancePx": 1.7316140673748257,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Maple/6th NW",
+            "group": "Maple",
+            "fullPreviewPx": [
+              695.0,
+              723.0
+            ],
+            "cropUV": [
+              0.549407114624506,
+              0.482
+            ],
+            "currentGridM": [
+              440772.85259369574,
+              4602411.603358213
+            ],
+            "parcelObjectID": 1716404,
+            "parcelVertexLonLat": [
+              -93.7103986198824,
+              41.571189894637506
+            ],
+            "targetGridM": [
+              440772.95708974573,
+              4602411.35719608
+            ],
+            "targetPickDistancePx": 0.41398270322649455,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Maple/6th SE",
+            "group": "Maple",
+            "fullPreviewPx": [
+              770.0,
+              799.0
+            ],
+            "cropUV": [
+              0.6086956521739131,
+              0.5326666666666666
+            ],
+            "currentGridM": [
+              440792.28917141794,
+              4602391.297713329
+            ],
+            "parcelObjectID": 1713845,
+            "parcelVertexLonLat": [
+              -93.71015765489228,
+              41.57100716778529
+            ],
+            "targetGridM": [
+              440792.87998822937,
+              4602390.905310267
+            ],
+            "targetPickDistancePx": 1.3506340969132444,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Maple/5th SW",
+            "group": "Maple",
+            "fullPreviewPx": [
+              1126.0,
+              800.0
+            ],
+            "cropUV": [
+              0.8901185770750988,
+              0.5333333333333333
+            ],
+            "currentGridM": [
+              440885.4156335036,
+              4602389.413487548
+            ],
+            "parcelObjectID": 1713965,
+            "parcelVertexLonLat": [
+              -93.70904400804469,
+              41.57099981611871
+            ],
+            "targetGridM": [
+              440885.72060110024,
+              4602389.32606259
+            ],
+            "targetPickDistancePx": 0.35516222488063376,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Elm/7th SE",
+            "group": "Elm",
+            "fullPreviewPx": [
+              338.0,
+              202.0
+            ],
+            "cropUV": [
+              0.2671936758893281,
+              0.13466666666666666
+            ],
+            "currentGridM": [
+              440680.72052138683,
+              4602550.087035264
+            ],
+            "parcelObjectID": 1772041,
+            "parcelVertexLonLat": [
+              -93.7115118184707,
+              41.572429757655996
+            ],
+            "targetGridM": [
+              440681.28174212587,
+              4602549.7729634065
+            ],
+            "targetPickDistancePx": 2.448362903995132,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Elm/6th SW",
+            "group": "Elm",
+            "fullPreviewPx": [
+              694.0,
+              202.0
+            ],
+            "cropUV": [
+              0.5486166007905139,
+              0.13466666666666666
+            ],
+            "currentGridM": [
+              440773.8473379227,
+              4602548.464045918
+            ],
+            "parcelObjectID": 1772041,
+            "parcelVertexLonLat": [
+              -93.7103970631021,
+              41.57242198477889
+            ],
+            "targetGridM": [
+              440774.2123411419,
+              4602548.144730661
+            ],
+            "targetPickDistancePx": 2.603672412553342,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Elm/6th SE",
+            "group": "Elm",
+            "fullPreviewPx": [
+              769.0,
+              203.0
+            ],
+            "cropUV": [
+              0.607905138339921,
+              0.13533333333333333
+            ],
+            "currentGridM": [
+              440793.4643433066,
+              4602547.859600444
+            ],
+            "parcelObjectID": 1772041,
+            "parcelVertexLonLat": [
+              -93.71015586005839,
+              41.572420301305
+            ],
+            "targetGridM": [
+              440794.320021425,
+              4602547.79240162
+            ],
+            "targetPickDistancePx": 3.162557269295925,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Railroad/7th NE",
+            "group": "Railroad",
+            "fullPreviewPx": [
+              339.0,
+              1353.0
+            ],
+            "cropUV": [
+              0.26798418972332017,
+              0.902
+            ],
+            "currentGridM": [
+              440678.2026878256,
+              4602247.73470592
+            ],
+            "parcelObjectID": 1705627,
+            "parcelVertexLonLat": [
+              -93.7115131255195,
+              41.569725207691
+            ],
+            "targetGridM": [
+              440678.69844115217,
+              4602249.51046172
+            ],
+            "targetPickDistancePx": 7.836085667867671,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Railroad/6th NW",
+            "group": "Railroad",
+            "fullPreviewPx": [
+              696.0,
+              1359.0
+            ],
+            "cropUV": [
+              0.5501976284584981,
+              0.906
+            ],
+            "currentGridM": [
+              440771.58055167453,
+              4602244.531002802
+            ],
+            "parcelObjectID": 1705487,
+            "parcelVertexLonLat": [
+              -93.71040051532769,
+              41.5696915347835
+            ],
+            "targetGridM": [
+              440771.4304080793,
+              4602245.008246831
+            ],
+            "targetPickDistancePx": 0.9996374426785886,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Railroad/5th NW",
+            "group": "Railroad",
+            "fullPreviewPx": [
+              1126.0,
+              1368.0
+            ],
+            "cropUV": [
+              0.8901185770750988,
+              0.912
+            ],
+            "currentGridM": [
+              440884.0483003948,
+              4602240.208033607
+            ],
+            "parcelObjectID": 1705489,
+            "parcelVertexLonLat": [
+              -93.7090467676692,
+              41.56965054700239
+            ],
+            "targetGridM": [
+              440884.26040677045,
+              4602239.529997201
+            ],
+            "targetPickDistancePx": 2.57201635910276,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5729178,
+              -93.7125786
+            ],
+            [
+              41.5728904,
+              -93.7086091
+            ],
+            [
+              41.5693687,
+              -93.7125831
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 0.4534614592534716,
+            "max": 0.7092564191249359,
+            "individual": [
+              {
+                "name": "Maple/7th NE",
+                "signedEastNorthGridM": [
+                  -0.3828771473490633,
+                  0.026571101509034634
+                ],
+                "errorGridM": 0.38379803725079126
+              },
+              {
+                "name": "Maple/6th NW",
+                "signedEastNorthGridM": [
+                  -0.10449604998575523,
+                  0.24616213329136372
+                ],
+                "errorGridM": 0.26742329802988474
+              },
+              {
+                "name": "Maple/6th SE",
+                "signedEastNorthGridM": [
+                  -0.5908168114256114,
+                  0.3924030624330044
+                ],
+                "errorGridM": 0.7092564191249359
+              },
+              {
+                "name": "Maple/5th SW",
+                "signedEastNorthGridM": [
+                  -0.30496759666129947,
+                  0.08742495812475681
+                ],
+                "errorGridM": 0.3172512542394191
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.9608683245086871,
+            "max": 1.843659409929214,
+            "individual": [
+              {
+                "name": "Elm/7th SE",
+                "signedEastNorthGridM": [
+                  -0.5612207390367985,
+                  0.3140718573704362
+                ],
+                "errorGridM": 0.643125065222252
+              },
+              {
+                "name": "Elm/6th SW",
+                "signedEastNorthGridM": [
+                  -0.3650032191653736,
+                  0.3193152565509081
+                ],
+                "errorGridM": 0.48496348632372105
+              },
+              {
+                "name": "Elm/6th SE",
+                "signedEastNorthGridM": [
+                  -0.8556781184161082,
+                  0.06719882413744926
+                ],
+                "errorGridM": 0.8583127194103481
+              },
+              {
+                "name": "Railroad/7th NE",
+                "signedEastNorthGridM": [
+                  -0.49575332656968385,
+                  -1.7757557993754745
+                ],
+                "errorGridM": 1.843659409929214
+              },
+              {
+                "name": "Railroad/6th NW",
+                "signedEastNorthGridM": [
+                  0.15014359523775056,
+                  -0.47724402882158756
+                ],
+                "errorGridM": 0.5003048692914929
+              },
+              {
+                "name": "Railroad/5th NW",
+                "signedEastNorthGridM": [
+                  -0.21210637566400692,
+                  0.6780364066362381
+                ],
+                "errorGridM": 0.7104382332909053
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.57291613119123,
+              -93.71257443400434
+            ],
+            [
+              41.57288873104657,
+              -93.7086049341063
+            ],
+            [
+              41.56936703118859,
+              -93.71257893423355
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.34578940135543235,
+              -0.18814031383953989
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.34578940135543235,
+              -0.18814031383953989
+            ]
+          },
+          "fit": {
+            "rmse": 0.22507822449096304,
+            "max": 0.3190010986288209,
+            "individual": [
+              {
+                "name": "Maple/7th NE",
+                "signedEastNorthGridM": [
+                  -0.037087744392920285,
+                  -0.16156921349465847
+                ],
+                "errorGridM": 0.1657712626887939
+              },
+              {
+                "name": "Maple/6th NW",
+                "signedEastNorthGridM": [
+                  0.24129335157340392,
+                  0.05802181642502546
+                ],
+                "errorGridM": 0.24817133737558345
+              },
+              {
+                "name": "Maple/6th SE",
+                "signedEastNorthGridM": [
+                  -0.24502741009928286,
+                  0.20426274556666613
+                ],
+                "errorGridM": 0.3190010986288209
+              },
+              {
+                "name": "Maple/5th SW",
+                "signedEastNorthGridM": [
+                  0.04082180460682139,
+                  -0.10071535967290401
+                ],
+                "errorGridM": 0.10867383956316223
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.9291924012606028,
+            "max": 1.9696134450769962,
+            "individual": [
+              {
+                "name": "Elm/7th SE",
+                "signedEastNorthGridM": [
+                  -0.2154313360224478,
+                  0.1259315414354205
+                ],
+                "errorGridM": 0.24953840119051385
+              },
+              {
+                "name": "Elm/6th SW",
+                "signedEastNorthGridM": [
+                  -0.019213818421121687,
+                  0.13117493968456984
+                ],
+                "errorGridM": 0.13257464169127656
+              },
+              {
+                "name": "Elm/6th SE",
+                "signedEastNorthGridM": [
+                  -0.5098887165077031,
+                  -0.12094149179756641
+                ],
+                "errorGridM": 0.5240356358684909
+              },
+              {
+                "name": "Railroad/7th NE",
+                "signedEastNorthGridM": [
+                  -0.14996392437024042,
+                  -1.963896113447845
+                ],
+                "errorGridM": 1.9696134450769962
+              },
+              {
+                "name": "Railroad/6th NW",
+                "signedEastNorthGridM": [
+                  0.495932997437194,
+                  -0.6653843428939581
+                ],
+                "errorGridM": 0.8298709910073158
+              },
+              {
+                "name": "Railroad/5th NW",
+                "signedEastNorthGridM": [
+                  0.13368302397429943,
+                  0.48989608976989985
+                ],
+                "errorGridM": 0.5078083591973953
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.57291642042593,
+              -93.71257402795467
+            ],
+            [
+              41.57288852024325,
+              -93.7086045342308
+            ],
+            [
+              41.56936732104031,
+              -93.71257932097477
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.009611174985375956,
+            "rotation_row_vector": [
+              [
+                0.999999985930531,
+                -0.0001677466476934262
+              ],
+              [
+                0.0001677466476934262,
+                0.999999985930531
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -771.6854017177247,
+              73.81641146540642
+            ],
+            "source_pivot": [
+              440782.56974750024,
+              4602401.3195587285
+            ],
+            "target_pivot": [
+              440782.91553690156,
+              4602401.131418414
+            ]
+          },
+          "fit": {
+            "rmse": 0.22473685947972574,
+            "max": 0.3192563729408715,
+            "individual": [
+              {
+                "name": "Maple/7th NE",
+                "signedEastNorthGridM": [
+                  -0.03513283428037539,
+                  -0.14431732706725597
+                ],
+                "errorGridM": 0.14853217475149838
+              },
+              {
+                "name": "Maple/6th NW",
+                "signedEastNorthGridM": [
+                  0.24301869462942705,
+                  0.0596508989110589
+                ],
+                "errorGridM": 0.2502325232264745
+              },
+              {
+                "name": "Maple/6th SE",
+                "signedEastNorthGridM": [
+                  -0.2467085344833322,
+                  0.20263151451945305
+                ],
+                "errorGridM": 0.3192563729408715
+              },
+              {
+                "name": "Maple/5th SW",
+                "signedEastNorthGridM": [
+                  0.03882347192848101,
+                  -0.11796867288649082
+                ],
+                "errorGridM": 0.12419287320607986
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.9165224285471686,
+            "max": 1.954303893392359,
+            "individual": [
+              {
+                "name": "Elm/7th SE",
+                "signedEastNorthGridM": [
+                  -0.1904746958753094,
+                  0.14301421027630568
+                ],
+                "errorGridM": 0.23818831648455596
+              },
+              {
+                "name": "Elm/6th SW",
+                "signedEastNorthGridM": [
+                  0.005469196068588644,
+                  0.13263580854982138
+                ],
+                "errorGridM": 0.13274852095334824
+              },
+              {
+                "name": "Elm/6th SE",
+                "signedEastNorthGridM": [
+                  -0.4853073605336249,
+                  -0.12277132738381624
+                ],
+                "errorGridM": 0.5005956781831999
+              },
+              {
+                "name": "Railroad/7th NE",
+                "signedEastNorthGridM": [
+                  -0.17572589596966282,
+                  -1.9463874530047178
+                ],
+                "errorGridM": 1.954303893392359
+              },
+              {
+                "name": "Railroad/6th NW",
+                "signedEastNorthGridM": [
+                  0.4696322239469737,
+                  -0.6635402329266071
+                ],
+                "errorGridM": 0.8129207012259415
+              },
+              {
+                "name": "Railroad/5th NW",
+                "signedEastNorthGridM": [
+                  0.10665568069089204,
+                  0.47287322487682104
+                ],
+                "errorGridM": 0.48475202013920693
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.572916324347474,
+              -93.71257390660986
+            ],
+            [
+              41.572888425638766,
+              -93.70860462268904
+            ],
+            [
+              41.56936741254015,
+              -93.71257919935687
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.009611174985375956,
+            "rotation_row_vector": [
+              [
+                0.999999985930531,
+                -0.0001677466476934262
+              ],
+              [
+                0.0001677466476934262,
+                0.999999985930531
+              ]
+            ],
+            "scale_ratio": 0.9999471476159126,
+            "translation": [
+              -748.3481883533532,
+              317.06038241367787
+            ],
+            "source_pivot": [
+              440782.56974750024,
+              4602401.3195587285
+            ],
+            "target_pivot": [
+              440782.91553690156,
+              4602401.131418414
+            ]
+          },
+          "fit": {
+            "rmse": 0.2247029572242327,
+            "max": 0.3199897301058352,
+            "individual": [
+              {
+                "name": "Maple/7th NE",
+                "signedEastNorthGridM": [
+                  -0.02969728974858299,
+                  -0.14493372198194265
+                ],
+                "errorGridM": 0.14794496539575228
+              },
+              {
+                "name": "Maple/6th NW",
+                "signedEastNorthGridM": [
+                  0.24353192694252357,
+                  0.05910724867135286
+                ],
+                "errorGridM": 0.2506022072644928
+              },
+              {
+                "name": "Maple/6th SE",
+                "signedEastNorthGridM": [
+                  -0.24722244963049889,
+                  0.20316123589873314
+                ],
+                "errorGridM": 0.3199897301058352
+              },
+              {
+                "name": "Maple/5th SW",
+                "signedEastNorthGridM": [
+                  0.03338747378438711,
+                  -0.11733859591186047
+                ],
+                "errorGridM": 0.12199618640051833
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.9128333354183017,
+            "max": 1.9457300867510743,
+            "individual": [
+              {
+                "name": "Elm/7th SE",
+                "signedEastNorthGridM": [
+                  -0.1850930746877566,
+                  0.13515060395002365
+                ],
+                "errorGridM": 0.2291836208052914
+              },
+              {
+                "name": "Elm/6th SW",
+                "signedEastNorthGridM": [
+                  0.0059288215707056224,
+                  0.12485882733017206
+                ],
+                "errorGridM": 0.12499951074897447
+              },
+              {
+                "name": "Elm/6th SE",
+                "signedEastNorthGridM": [
+                  -0.48588454292621464,
+                  -0.13051619287580252
+                ],
+                "errorGridM": 0.5031086022494649
+              },
+              {
+                "name": "Railroad/7th NE",
+                "signedEastNorthGridM": [
+                  -0.17020871595013887,
+                  -1.9382710242643952
+                ],
+                "errorGridM": 1.9457300867510743
+              },
+              {
+                "name": "Railroad/6th NW",
+                "signedEastNorthGridM": [
+                  0.47021394391776994,
+                  -0.6552536282688379
+                ],
+                "errorGridM": 0.806510055990736
+              },
+              {
+                "name": "Railroad/5th NW",
+                "signedEastNorthGridM": [
+                  0.10129294998478144,
+                  0.481389251537621
+                ],
+                "errorGridM": 0.49193076058788027
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "240": {
+      "scanSHA256": "ce711f20b277f6faea111ff2b95b6a00e2e15038bf1d140289fe91ba7a9d0327",
+      "region": "full",
+      "previewSize": [
+        1262,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Maple/5th NE",
+            "group": "Maple",
+            "fullPreviewPx": [
+              138.0,
+              627.0
+            ],
+            "cropUV": [
+              0.10935023771790808,
+              0.418
+            ],
+            "currentGridM": [
+              440908.2131541456,
+              4602408.613176454
+            ],
+            "parcelObjectID": 1713858,
+            "parcelVertexLonLat": [
+              -93.7087512731448,
+              41.571178895059
+            ],
+            "targetGridM": [
+              440910.2897888859,
+              4602409.007308611
+            ],
+            "targetPickDistancePx": 3.1708185237250506,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Maple/4th NW",
+            "group": "Maple",
+            "fullPreviewPx": [
+              490.0,
+              627.0
+            ],
+            "cropUV": [
+              0.38827258320126784,
+              0.418
+            ],
+            "currentGridM": [
+              441002.6312203166,
+              4602407.368000312
+            ],
+            "parcelObjectID": 1713825,
+            "parcelVertexLonLat": [
+              -93.70762871321288,
+              41.57117051113009
+            ],
+            "targetGridM": [
+              441003.8723289801,
+              4602407.308879332
+            ],
+            "targetPickDistancePx": 1.6359022535559011,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Maple/4th SE",
+            "group": "Maple",
+            "fullPreviewPx": [
+              569.0,
+              702.0
+            ],
+            "cropUV": [
+              0.4508716323296355,
+              0.468
+            ],
+            "currentGridM": [
+              441023.72373123805,
+              4602387.403575316
+            ],
+            "parcelObjectID": 1713784,
+            "parcelVertexLonLat": [
+              -93.7073877994267,
+              41.57098756781959
+            ],
+            "targetGridM": [
+              441023.79141707637,
+              4602386.833643074
+            ],
+            "targetPickDistancePx": 1.1971097878966832,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Maple/3rd SW",
+            "group": "Maple",
+            "fullPreviewPx": [
+              918.0,
+              705.0
+            ],
+            "cropUV": [
+              0.7274167987321711,
+              0.47
+            ],
+            "currentGridM": [
+              441117.3334594746,
+              4602385.383103467
+            ],
+            "parcelObjectID": 1713843,
+            "parcelVertexLonLat": [
+              -93.7062651406802,
+              41.570979173113
+            ],
+            "targetGridM": [
+              441117.3824733711,
+              4602385.135428636
+            ],
+            "targetPickDistancePx": 2.0424474897801472,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Elm/5th SE",
+            "group": "Elm",
+            "fullPreviewPx": [
+              139.0,
+              104.0
+            ],
+            "cropUV": [
+              0.11014263074484945,
+              0.06933333333333333
+            ],
+            "currentGridM": [
+              440909.16634983016,
+              4602545.879182435
+            ],
+            "parcelObjectID": 1772041,
+            "parcelVertexLonLat": [
+              -93.70874874348888,
+              41.5724105257309
+            ],
+            "targetGridM": [
+              440911.62312029506,
+              4602545.743162662
+            ],
+            "targetPickDistancePx": 1.8148214489309695,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Elm/4th SW",
+            "group": "Elm",
+            "fullPreviewPx": [
+              494.0,
+              103.0
+            ],
+            "cropUV": [
+              0.39144215530903326,
+              0.06866666666666667
+            ],
+            "currentGridM": [
+              441004.388605624,
+              4602544.885865082
+            ],
+            "parcelObjectID": 1772041,
+            "parcelVertexLonLat": [
+              -93.70762683214069,
+              41.57240309626669
+            ],
+            "targetGridM": [
+              441005.150677947,
+              4602544.15114126
+            ],
+            "targetPickDistancePx": 2.004599342236418,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Elm/4th SE",
+            "group": "Elm",
+            "fullPreviewPx": [
+              569.0,
+              106.0
+            ],
+            "cropUV": [
+              0.4508716323296355,
+              0.07066666666666667
+            ],
+            "currentGridM": [
+              441024.5017916679,
+              4602543.83333097
+            ],
+            "parcelObjectID": 1772041,
+            "parcelVertexLonLat": [
+              -93.70738562640209,
+              41.57240149478199
+            ],
+            "targetGridM": [
+              441025.2586678775,
+              4602543.8085582545
+            ],
+            "targetPickDistancePx": 1.8229100796446125,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Railroad/5th NE",
+            "group": "Railroad",
+            "fullPreviewPx": [
+              138.0,
+              1171.0
+            ],
+            "cropUV": [
+              0.10935023771790808,
+              0.7806666666666666
+            ],
+            "currentGridM": [
+              440907.5007073326,
+              4602265.829095648
+            ],
+            "parcelObjectID": 1705635,
+            "parcelVertexLonLat": [
+              -93.70875391059839,
+              41.569894311916194
+            ],
+            "targetGridM": [
+              440908.8992333935,
+              4602266.392692083
+            ],
+            "targetPickDistancePx": 1.2342030378234177,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Railroad/4th NW",
+            "group": "Railroad",
+            "fullPreviewPx": [
+              492.0,
+              1170.0
+            ],
+            "cropUV": [
+              0.3898573692551506,
+              0.78
+            ],
+            "currentGridM": [
+              441002.45842966955,
+              4602264.839322501
+            ],
+            "parcelObjectID": 1766370,
+            "parcelVertexLonLat": [
+              -93.70763031760399,
+              41.5698841280122
+            ],
+            "targetGridM": [
+              441002.5681206082,
+              4602264.493722465
+            ],
+            "targetPickDistancePx": 0.5189186201963292,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Railroad/3rd NW",
+            "group": "Railroad",
+            "fullPreviewPx": [
+              917.0,
+              1282.0
+            ],
+            "cropUV": [
+              0.7266244057052298,
+              0.8546666666666667
+            ],
+            "currentGridM": [
+              441116.3139616402,
+              4602233.940504189
+            ],
+            "parcelObjectID": 1705620,
+            "parcelVertexLonLat": [
+              -93.7062665133059,
+              41.5696208903739
+            ],
+            "targetGridM": [
+              441116.03455553646,
+              4602234.337715172
+            ],
+            "targetPickDistancePx": 1.829717140725467,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5726591,
+              -93.7092265
+            ],
+            [
+              41.5726439,
+              -93.7051661
+            ],
+            [
+              41.569113,
+              -93.7092113
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 1.2653801132053373,
+            "max": 2.1137057510111,
+            "individual": [
+              {
+                "name": "Maple/5th NE",
+                "signedEastNorthGridM": [
+                  -2.0766347403405234,
+                  -0.39413215685635805
+                ],
+                "errorGridM": 2.1137057510111
+              },
+              {
+                "name": "Maple/4th NW",
+                "signedEastNorthGridM": [
+                  -1.241108663554769,
+                  0.059120980091392994
+                ],
+                "errorGridM": 1.2425159979000961
+              },
+              {
+                "name": "Maple/4th SE",
+                "signedEastNorthGridM": [
+                  -0.0676858383230865,
+                  0.5699322419241071
+                ],
+                "errorGridM": 0.573937394751499
+              },
+              {
+                "name": "Maple/3rd SW",
+                "signedEastNorthGridM": [
+                  -0.04901389649603516,
+                  0.2476748302578926
+                ],
+                "errorGridM": 0.2524780853717803
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.3158712581297587,
+            "max": 2.4605329698631184,
+            "individual": [
+              {
+                "name": "Elm/5th SE",
+                "signedEastNorthGridM": [
+                  -2.456770464894362,
+                  0.13601977284997702
+                ],
+                "errorGridM": 2.4605329698631184
+              },
+              {
+                "name": "Elm/4th SW",
+                "signedEastNorthGridM": [
+                  -0.7620723230065778,
+                  0.7347238222137094
+                ],
+                "errorGridM": 1.0585713582092444
+              },
+              {
+                "name": "Elm/4th SE",
+                "signedEastNorthGridM": [
+                  -0.7568762096343562,
+                  0.024772715754806995
+                ],
+                "errorGridM": 0.7572815091868665
+              },
+              {
+                "name": "Railroad/5th NE",
+                "signedEastNorthGridM": [
+                  -1.398526060860604,
+                  -0.5635964348912239
+                ],
+                "errorGridM": 1.507818319403361
+              },
+              {
+                "name": "Railroad/4th NW",
+                "signedEastNorthGridM": [
+                  -0.1096909386687912,
+                  0.34560003597289324
+                ],
+                "errorGridM": 0.3625899707527852
+              },
+              {
+                "name": "Railroad/3rd NW",
+                "signedEastNorthGridM": [
+                  0.27940610371297225,
+                  -0.39721098355948925
+                ],
+                "errorGridM": 0.48563807125508707
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.57265807687955,
+              -93.70921619003397
+            ],
+            [
+              41.57264287651493,
+              -93.70515579009539
+            ],
+            [
+              41.569111976873124,
+              -93.70920099059883
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.8586107846786035,
+              -0.12064897385425866
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.8586107846786035,
+              -0.12064897385425866
+            ]
+          },
+          "fit": {
+            "rmse": 0.921638853432436,
+            "max": 1.3223395826763462,
+            "individual": [
+              {
+                "name": "Maple/5th NE",
+                "signedEastNorthGridM": [
+                  -1.218023956520483,
+                  -0.5147811314091086
+                ],
+                "errorGridM": 1.3223395826763462
+              },
+              {
+                "name": "Maple/4th NW",
+                "signedEastNorthGridM": [
+                  -0.382497877930291,
+                  -0.06152799539268017
+                ],
+                "errorGridM": 0.3874149207738616
+              },
+              {
+                "name": "Maple/4th SE",
+                "signedEastNorthGridM": [
+                  0.7909249454387464,
+                  0.4492832673713565
+                ],
+                "errorGridM": 0.909625045640876
+              },
+              {
+                "name": "Maple/3rd SW",
+                "signedEastNorthGridM": [
+                  0.8095968876150437,
+                  0.12702585477381945
+                ],
+                "errorGridM": 0.8195014876234119
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.991190023494991,
+            "max": 1.5982335962587013,
+            "individual": [
+              {
+                "name": "Elm/5th SE",
+                "signedEastNorthGridM": [
+                  -1.5981596812489443,
+                  0.015370798297226429
+                ],
+                "errorGridM": 1.5982335962587013
+              },
+              {
+                "name": "Elm/4th SW",
+                "signedEastNorthGridM": [
+                  0.09653846133733168,
+                  0.6140748467296362
+                ],
+                "errorGridM": 0.6216169173240105
+              },
+              {
+                "name": "Elm/4th SE",
+                "signedEastNorthGridM": [
+                  0.10173457447672263,
+                  -0.09587625879794359
+                ],
+                "errorGridM": 0.13979334978835753
+              },
+              {
+                "name": "Railroad/5th NE",
+                "signedEastNorthGridM": [
+                  -0.5399152760510333,
+                  -0.6842454094439745
+                ],
+                "errorGridM": 0.8716078737932648
+              },
+              {
+                "name": "Railroad/4th NW",
+                "signedEastNorthGridM": [
+                  0.7489198457915336,
+                  0.2249510595574975
+                ],
+                "errorGridM": 0.7819743695393444
+              },
+              {
+                "name": "Railroad/3rd NW",
+                "signedEastNorthGridM": [
+                  1.1380168873583898,
+                  -0.5178599609062076
+                ],
+                "errorGridM": 1.2503045129178159
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.5726642435972,
+              -93.70920603014949
+            ],
+            [
+              41.57263433937753,
+              -93.70514577510869
+            ],
+            [
+              41.569118129784364,
+              -93.70921360220098
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.27629818326035793,
+            "rotation_row_vector": [
+              [
+                0.9999883726711244,
+                -0.004822294324950983
+              ],
+              [
+                0.004822294324950983,
+                0.9999883726711244
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -22188.127446289815,
+              2180.0873052524403
+            ],
+            "source_pivot": [
+              441012.9753912937,
+              4602397.191963887
+            ],
+            "target_pivot": [
+              441013.8340020784,
+              4602397.071314913
+            ]
+          },
+          "fit": {
+            "rmse": 0.8482379875953531,
+            "max": 1.1617611333445632,
+            "individual": [
+              {
+                "name": "Maple/5th NE",
+                "signedEastNorthGridM": [
+                  -1.161720441072248,
+                  -0.009723566472530365
+                ],
+                "errorGridM": 1.1617611333445632
+              },
+              {
+                "name": "Maple/4th NW",
+                "signedEastNorthGridM": [
+                  -0.3333022471051663,
+                  -0.011777907609939575
+                ],
+                "errorGridM": 0.33351028025088164
+              },
+              {
+                "name": "Maple/4th SE",
+                "signedEastNorthGridM": [
+                  0.743600876419805,
+                  0.3975468808785081
+                ],
+                "errorGridM": 0.8431997307331952
+              },
+              {
+                "name": "Maple/3rd SW",
+                "signedEastNorthGridM": [
+                  0.7514428978320211,
+                  -0.37611232604831457
+                ],
+                "errorGridM": 0.8403135786762338
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.9523976610357741,
+            "max": 1.1850124759449618,
+            "individual": [
+              {
+                "name": "Elm/5th SE",
+                "signedEastNorthGridM": [
+                  -0.8799395185196772,
+                  0.5142390988767147
+                ],
+                "errorGridM": 1.0191836964287533
+              },
+              {
+                "name": "Elm/4th SW",
+                "signedEastNorthGridM": [
+                  0.8088559516472742,
+                  0.6537633277475834
+                ],
+                "errorGridM": 1.0400261723739512
+              },
+              {
+                "name": "Elm/4th SE",
+                "signedEastNorthGridM": [
+                  0.8087422992102802,
+                  -0.15316767990589142
+                ],
+                "errorGridM": 0.8231187306213387
+              },
+              {
+                "name": "Railroad/5th NE",
+                "signedEastNorthGridM": [
+                  -1.1721541329170577,
+                  -0.17409553937613964
+                ],
+                "errorGridM": 1.1850124759449618
+              },
+              {
+                "name": "Railroad/4th NW",
+                "signedEastNorthGridM": [
+                  0.11079840251477435,
+                  0.2771790502592921
+                ],
+                "errorGridM": 0.29850378875731065
+              },
+              {
+                "name": "Railroad/3rd NW",
+                "signedEastNorthGridM": [
+                  0.3495672499993816,
+                  -1.0143456980586052
+                ],
+                "errorGridM": 1.072890701535869
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.572649353712485,
+              -93.70919008212708
+            ],
+            [
+              41.57261973048871,
+              -93.70516796646562
+            ],
+            [
+              41.56913654896868,
+              -93.7091975839182
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.27629818326035793,
+            "rotation_row_vector": [
+              [
+                0.9999883726711244,
+                -0.004822294324950983
+              ],
+              [
+                0.004822294324950983,
+                0.9999883726711244
+              ]
+            ],
+            "scale_ratio": 0.990606879679256,
+            "translation": [
+              -17837.215689600678,
+              45390.47893758491
+            ],
+            "source_pivot": [
+              441012.9753912937,
+              4602397.191963887
+            ],
+            "target_pivot": [
+              441013.8340020784,
+              4602397.071314913
+            ]
+          },
+          "fit": {
+            "rmse": 0.47110674039727773,
+            "max": 0.8084446428197236,
+            "individual": [
+              {
+                "name": "Maple/5th NE",
+                "signedEastNorthGridM": [
+                  -0.17821277823532,
+                  -0.12176536116749048
+                ],
+                "errorGridM": 0.2158392862909826
+              },
+              {
+                "name": "Maple/4th NW",
+                "signedEastNorthGridM": [
+                  -0.23662798240548,
+                  -0.10783629398792982
+                ],
+                "errorGridM": 0.26004128202718
+              },
+              {
+                "name": "Maple/4th SE",
+                "signedEastNorthGridM": [
+                  0.6430488889454864,
+                  0.4899702714756131
+                ],
+                "errorGridM": 0.8084446428197236
+              },
+              {
+                "name": "Maple/3rd SW",
+                "signedEastNorthGridM": [
+                  -0.2283174159238115,
+                  -0.260473788715899
+                ],
+                "errorGridM": 0.3463747060946303
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.2306219511048986,
+            "max": 1.6800034384189673,
+            "individual": [
+              {
+                "name": "Elm/5th SE",
+                "signedEastNorthGridM": [
+                  0.08840377541491762,
+                  -0.8870829092338681
+                ],
+                "errorGridM": 0.8914770414107334
+              },
+              {
+                "name": "Elm/4th SW",
+                "signedEastNorthGridM": [
+                  0.8828174483496696,
+                  -0.7339047277346253
+                ],
+                "errorGridM": 1.1480343185209474
+              },
+              {
+                "name": "Elm/4th SE",
+                "signedEastNorthGridM": [
+                  0.6938272492261603,
+                  -1.5300376797094941
+                ],
+                "errorGridM": 1.6800034384189673
+              },
+              {
+                "name": "Railroad/5th NE",
+                "signedEastNorthGridM": [
+                  -0.17549363803118467,
+                  1.055010113865137
+                ],
+                "errorGridM": 1.0695065952798748
+              },
+              {
+                "name": "Railroad/4th NW",
+                "signedEastNorthGridM": [
+                  0.21552733972202986,
+                  1.519893785007298
+                ],
+                "errorGridM": 1.535099069073871
+              },
+              {
+                "name": "Railroad/3rd NW",
+                "signedEastNorthGridM": [
+                  -0.61380512395408,
+                  0.5237617921084166
+                ],
+                "errorGridM": 0.8068972332737941
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    }
+  }
+}

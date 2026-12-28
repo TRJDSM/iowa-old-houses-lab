@@ -1,14 +1,14 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "84373394dc18945a834070f22c3101e37034fe4a",
+  "reviewBlob": "9c2ab2a908642262aabd770ea3907fb8a676658d",
   "approvedCount": 57,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
       "sheet": 237,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5758845,
@@ -37,8 +37,8 @@
           -93.7099446
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "This nominal crop is principally the Valley Junction sheet index diagram. Its separate geographic registration has no qualifying parcel-scale controls."
     },
     {
       "key": "g02629190102:02629_02_1901-0235:b",
@@ -5732,7 +5732,7 @@
       "key": "g02629190102:02629_02_1901-0240:",
       "sheet": 240,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5726591,
@@ -5761,14 +5761,14 @@
           -93.7092113
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Six local checks give 1.32 m at the original. Fits improve that by under 0.4 m and worsen important Maple and Elm returns. The rail boundary remains limited."
     },
     {
       "key": "g02629190102:02629_02_1901-0239:",
       "sheet": 239,
       "part": null,
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5729178,
@@ -5797,14 +5797,14 @@
           -93.7125831
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Six local checks give 0.96 m with 1.84 m worst. Fits raise the worst error. Two Maple joins to 240 agree within 0.91 m; the depot footprint is not independently fixed."
     },
     {
       "key": "g02629190102:02629_02_1901-0237:a",
       "sheet": 237,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5758657,
@@ -5833,14 +5833,14 @@
           -93.7119429
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Three held Elm checks give 1.39 m at the original and both fitted alternatives worsen them. Three ties to 239 are within 1.57 m. Its shared split with 237b cuts the Christian Church foundation."
     },
     {
       "key": "g02629190102:02629_02_1901-0237:b",
       "sheet": 237,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5741057,
@@ -5869,14 +5869,14 @@
           -93.7099549
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Three original Elm checks give 0.66 m. Two outward ties to 240 agree within 0.53 m. The same-source Christian Church seam to 237a requires a paired coverage decision."
     },
     {
       "key": "g02629190102:02629_02_1901-0238:c",
       "sheet": 238,
       "part": "c",
-      "status": "unexamined",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5730389,
@@ -5905,14 +5905,14 @@
           -93.7079309
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Four Elm checks give 0.73 m and three outward ties to 240 agree within 0.94 m. The Sacred Heart and Longfellow School sample envelopes lie in this crop. The checked strip is narrow."
     },
     {
       "key": "g02629190102:02629_02_1901-0238:a",
       "sheet": 238,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5694601,
@@ -5941,14 +5941,14 @@
           -93.7113052
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Two Bennett tract checks give 1.13 m at the original and 12.10 m after a translation fitted to High Street. Need independent history for the changed rail-edge frontage."
     },
     {
       "key": "g02629190102:02629_02_1901-0238:b",
       "sheet": 238,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5691838,
@@ -5977,14 +5977,14 @@
           -93.7174128
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Original cut to 238b2 coincides in the sampled source reprojection. Des Moines turntable differs by 14.45 m from a database with uncertain lineage. Rail plan and complete companion crop remain required."
     },
     {
       "key": "g02629190102:02629_02_1901-0238:b2",
       "sheet": 238,
       "part": "b2",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5678341,
@@ -6013,14 +6013,14 @@
           -93.7174128
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "West Iowa turntable differs by 5.64 m from an exploratory coordinate. The original crop misses the southern end of the West Iowa roundhouse."
     },
     {
       "key": "g02629190102:02629_02_1901-0238:d",
       "sheet": 238,
       "part": "d",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5694191,
@@ -6049,8 +6049,8 @@
           -93.7024523
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Archival label identifies a separate Windsor and Brown elevator rail inset. Its exact track position could not be established independently."
     },
     {
       "key": "g02629190102:02629_02_1901-0236:w",
@@ -9384,6 +9384,9 @@
     "g02629190102:02629_02_1901-0224:",
     "g02629190102:02629_02_1901-0225:",
     "g02629190102:02629_02_1901-0229:p1",
-    "g02629190102:02629_02_1901-0229:p2"
+    "g02629190102:02629_02_1901-0229:p2",
+    "g02629190102:02629_02_1901-0239:",
+    "g02629190102:02629_02_1901-0240:",
+    "g02629190102:02629_02_1901-0238:c"
   ]
 }
