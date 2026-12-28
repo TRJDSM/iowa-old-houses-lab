@@ -1,0 +1,564 @@
+{
+  "232g": {
+    "sourceSHA256": "755f8f9820a244cb2b8d09ff6852afa91810d171e7a880f7822edf2a2d35eb31",
+    "region": "full",
+    "originalAnchors": [
+      [
+        41.5586671,
+        -93.6284362
+      ],
+      [
+        41.5586671,
+        -93.6244592
+      ],
+      [
+        41.5551318,
+        -93.6284362
+      ]
+    ],
+    "records": [
+      {
+        "name": "Park/Valley Junction Road north-side school parcel frontage",
+        "sourcePx": [
+          925,
+          1336
+        ],
+        "cadastralPreviewEndpointsPx": [
+          [
+            900,
+            1314
+          ],
+          [
+            1165,
+            1315
+          ]
+        ],
+        "sourceGridM": [
+          447836.1772076298,
+          4600616.7425542995
+        ],
+        "normalGridM": -5.732132987951191,
+        "normalVector": [
+          0.011004399821619533,
+          0.9999394497591171
+        ]
+      },
+      {
+        "name": "Park north-side school parcel frontage",
+        "sourcePx": [
+          1115,
+          1336
+        ],
+        "cadastralPreviewEndpointsPx": [
+          [
+            900,
+            1314
+          ],
+          [
+            1165,
+            1315
+          ]
+        ],
+        "sourceGridM": [
+          447885.99028174335,
+          4600616.381961336
+        ],
+        "normalGridM": -5.544541133244724,
+        "normalVector": [
+          0.011004399821619533,
+          0.9999394497591171
+        ]
+      },
+      {
+        "name": "Winterset Road east-side school parcel frontage",
+        "sourcePx": [
+          908,
+          1260
+        ],
+        "cadastralPreviewEndpointsPx": [
+          [
+            905,
+            1170
+          ],
+          [
+            913,
+            1307
+          ]
+        ],
+        "sourceGridM": [
+          447831.86428789457,
+          4600636.661528699
+        ],
+        "normalGridM": -0.5903326675132852,
+        "normalVector": [
+          0.9986896818415669,
+          0.05117537868145104
+        ]
+      },
+      {
+        "name": "Park Road southern frontage",
+        "sourcePx": [
+          1020,
+          1394
+        ],
+        "cadastralPreviewEndpointsPx": [
+          [
+            905,
+            1385
+          ],
+          [
+            1206,
+            1386
+          ]
+        ],
+        "sourceGridM": [
+          447860.9738817967,
+          4600601.385490663
+        ],
+        "normalGridM": -2.255186992583444,
+        "normalVector": [
+          0.010553117044430047,
+          0.9999443143098752
+        ]
+      }
+    ],
+    "assumption": "Approximate screen trace of the equivalent-looking modern parcel edge. Historic frontage identity and travel width are uncertain."
+  },
+  "234a": {
+    "sourceSHA256": "87eb584cebb67d6b22123a94dd259fa7e214ef1b30ac192ee02a7aa5dab6db48",
+    "region": "full",
+    "originalAnchors": [
+      [
+        41.5938586,
+        -93.5040398
+      ],
+      [
+        41.5938586,
+        -93.5000604
+      ],
+      [
+        41.5903234,
+        -93.5040398
+      ]
+    ],
+    "records": [
+      {
+        "name": "Rising Sun Road near the Youngstown settlement north frontage",
+        "sourcePx": [
+          180,
+          328
+        ],
+        "cadastralPreviewEndpointsPx": [
+          [
+            150,
+            343
+          ],
+          [
+            284,
+            340
+          ]
+        ],
+        "sourceGridM": [
+          458038.86499319406,
+          4604720.977394103
+        ],
+        "normalGridM": 3.748149178757561,
+        "normalVector": [
+          -0.016506444898458338,
+          0.9998637593576507
+        ]
+      },
+      {
+        "name": "Rising Sun Road west section south frontage",
+        "sourcePx": [
+          195,
+          414
+        ],
+        "cadastralPreviewEndpointsPx": [
+          [
+            120,
+            403
+          ],
+          [
+            299,
+            400
+          ]
+        ],
+        "sourceGridM": [
+          458042.6664356988,
+          4604698.452399274
+        ],
+        "normalGridM": -3.20670926244132,
+        "normalVector": [
+          -0.01089193611403136,
+          0.9999406811044783
+        ]
+      }
+    ],
+    "assumption": "Approximate screen trace of the equivalent-looking modern parcel edge. Historic frontage identity and travel width are uncertain."
+  },
+  "234b": {
+    "sourceSHA256": "87eb584cebb67d6b22123a94dd259fa7e214ef1b30ac192ee02a7aa5dab6db48",
+    "region": "full",
+    "originalAnchors": [
+      [
+        41.5826548,
+        -93.5040741
+      ],
+      [
+        41.5826548,
+        -93.5000955
+      ],
+      [
+        41.5791195,
+        -93.5040741
+      ]
+    ],
+    "records": [
+      {
+        "name": "Carbondale Road west frontage above creek margin",
+        "sourcePx": [
+          186,
+          543
+        ],
+        "cadastralPreviewEndpointsPx": [
+          [
+            184,
+            497
+          ],
+          [
+            185,
+            748
+          ]
+        ],
+        "sourceGridM": [
+          458029.98602572375,
+          4603420.864520532
+        ],
+        "normalGridM": 0.4763045428873676,
+        "normalVector": [
+          0.9999983064777224,
+          -0.0018403917211259853
+        ]
+      },
+      {
+        "name": "Carbondale Road east frontage at pool building",
+        "sourcePx": [
+          226,
+          633
+        ],
+        "cadastralPreviewEndpointsPx": [
+          [
+            211,
+            500
+          ],
+          [
+            213,
+            742
+          ]
+        ],
+        "sourceGridM": [
+          458040.33568554366,
+          4603397.25389823
+        ],
+        "normalGridM": 3.644387521354614,
+        "normalVector": [
+          0.9999970005932886,
+          0.0024492456852071207
+        ]
+      }
+    ],
+    "assumption": "Approximate screen trace of the equivalent-looking modern parcel edge. Historic frontage identity and travel width are uncertain."
+  },
+  "234c": {
+    "sourceSHA256": "87eb584cebb67d6b22123a94dd259fa7e214ef1b30ac192ee02a7aa5dab6db48",
+    "region": "full",
+    "originalAnchors": [
+      [
+        41.5925771,
+        -93.5160491
+      ],
+      [
+        41.5927852,
+        -93.5120796
+      ],
+      [
+        41.5890505,
+        -93.5157202
+      ]
+    ],
+    "records": [
+      {
+        "name": "Rising Sun Road northwest frontage below district school",
+        "sourcePx": [
+          225,
+          1000
+        ],
+        "cadastralPreviewEndpointsPx": [
+          [
+            173,
+            1024
+          ],
+          [
+            291,
+            965
+          ]
+        ],
+        "sourceGridM": [
+          457066.0229608814,
+          4604413.347139483
+        ],
+        "normalGridM": -0.4683152175421803,
+        "normalVector": [
+          -0.502639596059172,
+          0.864496059258498
+        ]
+      },
+      {
+        "name": "Rising Sun Road lower roadside alignment",
+        "sourcePx": [
+          397,
+          970
+        ],
+        "cadastralPreviewEndpointsPx": [
+          [
+            333,
+            983
+          ],
+          [
+            488,
+            909
+          ]
+        ],
+        "sourceGridM": [
+          457110.5247993407,
+          4604424.0541699985
+        ],
+        "normalGridM": -4.147116576397976,
+        "normalVector": [
+          -0.48682225483375363,
+          0.8735010544919678
+        ]
+      }
+    ],
+    "assumption": "Approximate screen trace of the equivalent-looking modern parcel edge. Historic frontage identity and travel width are uncertain."
+  },
+  "235d": {
+    "sourceSHA256": "c2f56f2245224c91905ed05033319cffbe9fa69174262147b2ce70f96ec609d6",
+    "region": "full",
+    "originalAnchors": [
+      [
+        41.6076353,
+        -93.5870826
+      ],
+      [
+        41.6076353,
+        -93.5831025
+      ],
+      [
+        41.6041001,
+        -93.5870826
+      ]
+    ],
+    "records": [
+      {
+        "name": "East 18th factory-side frontage near printed address 1415",
+        "sourcePx": [
+          91,
+          968
+        ],
+        "cadastralPreviewEndpointsPx": [
+          [
+            96,
+            850
+          ],
+          [
+            96,
+            1100
+          ]
+        ],
+        "sourceGridM": [
+          451103.7108368666,
+          4606126.894163422
+        ],
+        "normalGridM": -1.3109136623249595,
+        "normalVector": [
+          0.999976878158541,
+          -0.006800231488606898
+        ]
+      }
+    ],
+    "assumption": "Approximate screen trace of the equivalent-looking modern parcel edge. Historic frontage identity and travel width are uncertain."
+  },
+  "236w": {
+    "sourceSHA256": "cbc6dcf127d7bee249513a12e09100c81c5e7dabcc6a7ea99f56b130e27b179f",
+    "region": "pct:47.5,0,52.5,47.5",
+    "originalAnchors": [
+      [
+        41.6086681,
+        -93.581838
+      ],
+      [
+        41.6086681,
+        -93.5799135
+      ],
+      [
+        41.607144,
+        -93.581838
+      ]
+    ],
+    "records": [
+      {
+        "name": "Lane Street north frontage",
+        "sourcePx": [
+          1074,
+          283
+        ],
+        "cadastralPreviewEndpointsPx": [
+          [
+            1013,
+            279
+          ],
+          [
+            1176,
+            280
+          ]
+        ],
+        "sourceGridM": [
+          451633.14159903873,
+          4606424.06329037
+        ],
+        "normalGridM": -0.8610945541961805,
+        "normalVector": [
+          0.012760409836241778,
+          0.9999185826560135
+        ]
+      },
+      {
+        "name": "East Washington north industrial frontage",
+        "sourcePx": [
+          1074,
+          509
+        ],
+        "cadastralPreviewEndpointsPx": [
+          [
+            1020,
+            536
+          ],
+          [
+            1179,
+            537
+          ]
+        ],
+        "sourceGridM": [
+          451632.78051955893,
+          4606370.391461935
+        ],
+        "normalGridM": 6.492803420538442,
+        "normalVector": [
+          0.012911950548776063,
+          0.9999166372918424
+        ]
+      },
+      {
+        "name": "Delaware frontage between Lane and East Washington",
+        "sourcePx": [
+          1203,
+          423
+        ],
+        "cadastralPreviewEndpointsPx": [
+          [
+            1177,
+            345
+          ],
+          [
+            1178,
+            529
+          ]
+        ],
+        "sourceGridM": [
+          451664.0660493194,
+          4606390.605819307
+        ],
+        "normalGridM": 6.175604754771602,
+        "normalVector": [
+          0.9999992820092471,
+          -0.0011983242425042267
+        ]
+      }
+    ],
+    "assumption": "Approximate screen trace of the equivalent-looking modern parcel edge. Historic frontage identity and travel width are uncertain."
+  },
+  "195b": {
+    "sourceSHA256": "0c8b70f4ea702e635c2bd03abc871258c899dbbf31a83366ff5d0fdfd49ca34e",
+    "originalAnchors": [
+      [
+        41.6155124,
+        -93.6255256
+      ],
+      [
+        41.6155124,
+        -93.6215022
+      ],
+      [
+        41.6119641,
+        -93.6255256
+      ]
+    ],
+    "region": "full",
+    "approachSourcePreviewPx": [
+      [
+        120,
+        391
+      ],
+      [
+        120,
+        603
+      ]
+    ],
+    "approachLocLonLat": [
+      [
+        -93.62514633212884,
+        41.6145874952754
+      ],
+      [
+        -93.62514633212884,
+        41.61408600686176
+      ]
+    ],
+    "scope": "Printed bridge centerline. No comparable 1886 abutment control found in the 83 modern parcel geometries. A later crossing is a positional hypothesis only."
+  },
+  "218": {
+    "sourceSHA256": "cb131fd759d8632d07b546da9970c670625e0def9fd860eabf4c17b701defd31",
+    "originalAnchors": [
+      [
+        41.5987108,
+        -93.5515014
+      ],
+      [
+        41.5987108,
+        -93.5435375
+      ],
+      [
+        41.591636,
+        -93.5515014
+      ]
+    ],
+    "region": "full",
+    "printedScaleFeet": 200,
+    "printedBarPreviewPx": [
+      [
+        895,
+        1441
+      ],
+      [
+        1069,
+        1438
+      ]
+    ],
+    "barGridM": 91.31403530512937,
+    "nominalBarM": 60.96,
+    "dimensionRatio": 1.4979336500185263,
+    "scope": "Archive-internal scale-bar diagnostic. Indicates inconsistent current scale or uncertain bar extent, and is not ground-referenced calibration."
+  }
+}

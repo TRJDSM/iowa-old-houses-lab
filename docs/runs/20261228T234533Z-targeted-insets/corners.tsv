@@ -1,0 +1,18 @@
+label	role	group	feature	x	y	target_x	target_y
+230a	fit	Hartford	Hartford/Main SW	214	90	214	78
+230a	fit	Hartford	Hartford/Main SE	289	88	289	82
+230a	fit	Hartford-west	Hartford block west lot return	51	92	50	91
+230a	check	Main-middle	Main west frontage at open row south of public hall	215	637	216	638
+230a	check	Main-middle	Main west frontage at end of first section	217	790	217	790
+230a	check	Main-end	Main west frontage below brewery rear line	217	1287	217	1288
+230a	check	Main-end	Main east frontage at lower block division	290	1281	291	1283
+230b	fit	Pleasant	Pleasant/Main NE	503	234	505	234
+230b	fit	Pleasant	Pleasant/Main SE	506	273	506	265
+230b	fit	Pleasant	Pleasant/Center SW	819	269	820	269
+230b	fit	Pleasant	Pleasant/Center SE	877	271	877	271
+230b	fit	Pleasant	Pleasant/Jefferson SW	1194	273	1193	272
+230b	check	Franklin	Franklin/Main NE	508	958	509	961
+230b	check	Franklin	Franklin/Center NW	823	960	823	964
+230b	check	Franklin	Franklin/Center NE	879	963	879	965
+230b	check	Franklin	Franklin/Jefferson NW	1194	965	1194	967
+230b	check	Franklin	Franklin/Main SE	508	1012	509	1018

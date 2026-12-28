@@ -1,0 +1,28 @@
+# Two Main Street frames and targeted inset checks
+
+Checked eleven placements using archived scans, five bounded Iowa Parcels 2017 slices and dated historical source leads. The two Main Street frames on 230 have independent printed orientations and were evaluated separately. Diagnostic line offsets for the other sites are approximate, signed perpendicular distances to modern cadastral lines in NAD83 / UTM zone 15N. Their magnitude may reflect frontage change or incorrect feature identity. No model was fitted from the one-dimensional probes.
+
+| Placement | Disposition and geographic confidence | Measured evidence and remaining work |
+| --- | --- | --- |
+| 195b | Deferred, **moderate-low** | Archive source identifies the sixth avenue approach and two riverbank clubs. The recorded 1901 bridge axis lacks verified old abutment control in the 83 modern parcels. The crossing was rebuilt in the early 1900s. Use an independently located pre-replacement approach or bank survey before translating. |
+| 218 | Deferred, **low** | The nominal 200 ft printed fairground bar projects to 91.31 m, against 60.96 m expected. Its inferred factor of about 1.50 calls for a distributed historical check. The surviving 1886 Pioneer Hall, changed Exhibition Hall and outer campground do not yet form a verified control set. |
+| 230a | Preliminary unchanged, **moderate** | Four Main Street comparisons give 1.41 m held at the original and 2.59 m translated. The two usable fit checks are on one intersection. Repeated frontage lines, the former brewery block and its transition to 230b remain limited. |
+| 230b | Preliminary unchanged, **moderate-high** | Five Franklin checks give 2.01 m at the original, 1.85 m translated and 2.96 m rigid. The translation's gain is below picking precision. The closed south edge and apron outside the current paper overlap remain incompletely checked. |
+| 231a | Deferred, **moderate-low** | Rail and road reconfiguration leaves limited absolute support on S Jefferson. The original 231 source depicts a separately framed roundhouse. The railway envelope has zero overlap with the only active 231 source mask. Neither neighboring replacement coverage nor a separately registered yard position has been verified. |
+| 232g | Deferred, **moderate-low** | The documented Park Avenue School intersection anchors its district identity. The old school-side Park frontage differs by roughly 5.5–5.7 m from the modern cadastral proxy, while the side frontage is roughly 0.6 m off. One junction cannot resolve the discrepancy or identify the opposite-frame building. |
+| 234a | Deferred, **moderate-low** | Two approximate northeast Youngstown/Rising Sun road edge probes differ by 3.2–3.8 m with opposite signs. Need a historical plat or school/lot identity before fitting. |
+| 234b | Deferred, **moderate-low** | Two Carbondale Road normals give roughly 0.5 and 3.6 m. The mapped stream, road and factory foreground lack independent distributed control. |
+| 234c | Deferred, **moderate-low** | Two Rising Sun Road normals give roughly 0.5 and 4.2 m. Confirm the Youngstown District School location independently before georeferencing its yard. |
+| 235d | Deferred, **moderate-low** | The printed E 18th address frontage is within 1.3 m of a modern edge proxy. A dated photo or track survey is needed to constrain along-road position and identify the factory parcel. |
+| 236w | Deferred, **moderate-low** | Lane's north frontage differs by about 0.9 m, but East Washington and Delaware are about 6.5 and 6.2 m from their modern proxies. The 1902 directory identifies the company and streets. Historic rail and right-of-way evidence must decide which boundaries moved. |
+
+[Point observations, models and rollback anchors](targeted-observations.json) · [Frozen Main Street roles and source digests](frozen-controls.json) · [Approximate frontage, bridge and fairground diagnostics](targeted-normal-diagnostics.json) · [231 separate yard window](231-yard-coverage.json).
+
+The documentary witnesses locate the broad sites and identify likely changes. The current historic crossing, modern parcels and 1901 insets have different reference lineages and dates. No new anchor, mask or crop was published. Rollback of each newly retained original removes its exact pending key from both viewers and restores the prior tracker entry saved in [the decisions](decisions.json).
+
+- Sixth Avenue crossing history and replacement. [National Register nomination and bridge history](https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500185_text#page=66)
+- Fairgrounds development and survivor identity. [Iowa State Fair National Register listing](https://npgallery.nps.gov/AssetDetail/NRIS/87000014) · [Pioneer Hall history](https://www.blueribbonfoundation.org/renovations/pioneer-hall)
+- 231 rail shop and identified roundhouse era. [National Railway Historical Society database](https://nrhs.com/programs/extant-and-bygone-roundhouses/bygone-roundhouse-online-database/)
+- Park Avenue School at SW 9th and Park. [Des Moines Public Schools history](https://www.dmschools.org/wp-content/uploads/2011/10/dmpshistory.pdf#page=85)
+- Youngstown and Carbondale locality and resource leads. [Polk County town history](https://publications.iowa.gov/50421/1/from_cabin_to_capital_city_1990_OCR_.pdf#page=44)
+- Wood Bros. Steel Self Feeder and E 18th factory directory material. [1902 city directory industrial listings](https://ldsgenealogy.com/IA/books/Des-Moines-and-Polk-County-Iowa-City-Directory-1902-part-131.htm) · [Adjacent directory page](https://ldsgenealogy.com/IA/books/Des-Moines-and-Polk-County-Iowa-City-Directory-1902-part-132.htm)
