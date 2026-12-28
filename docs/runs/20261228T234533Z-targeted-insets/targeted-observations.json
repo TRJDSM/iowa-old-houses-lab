@@ -1,0 +1,1237 @@
+{
+  "frozenManifestSHA256": "f37a80db88621ee1b47165659d3e0253e82750119379a6427ef7fa577c8b846f",
+  "grid": "NAD83 / UTM zone 15N, EPSG:26915",
+  "units": "grid metres",
+  "measurements": {
+    "230a": {
+      "scanSHA256": "f15906689f030dc0cba4bc22868243f41e7de02ab72d8c79b6b3746feb8620d2",
+      "region": "full",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Hartford/Main SW",
+            "group": "Hartford",
+            "fullPreviewPx": [
+              214.0,
+              90.0
+            ],
+            "cropUV": [
+              0.1691699604743083,
+              0.06
+            ],
+            "currentGridM": [
+              449523.51358152024,
+              4602182.5286231795
+            ],
+            "parcelObjectID": 1763810,
+            "parcelVertexLonLat": [
+              -93.6054250144812,
+              41.569748622727595
+            ],
+            "targetGridM": [
+              449523.6916374228,
+              4602184.65878724
+            ],
+            "targetPickDistancePx": 3.956896001145438,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Hartford/Main SE",
+            "group": "Hartford",
+            "fullPreviewPx": [
+              289.0,
+              88.0
+            ],
+            "cropUV": [
+              0.22845849802371543,
+              0.058666666666666666
+            ],
+            "currentGridM": [
+              449543.3361143936,
+              4602182.893588158
+            ],
+            "parcelObjectID": 1763810,
+            "parcelVertexLonLat": [
+              -93.60519198341169,
+              41.5697366026962
+            ],
+            "targetGridM": [
+              449543.11095171975,
+              4602183.18810889
+            ],
+            "targetPickDistancePx": 4.964447895911556,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Main west frontage at open row south of public hall",
+            "group": "Main-middle",
+            "fullPreviewPx": [
+              215.0,
+              637.0
+            ],
+            "cropUV": [
+              0.16996047430830039,
+              0.4246666666666667
+            ],
+            "currentGridM": [
+              449522.60315551155,
+              4602038.408488195
+            ],
+            "parcelObjectID": 1763810,
+            "parcelVertexLonLat": [
+              -93.6054224569776,
+              41.56842117031209
+            ],
+            "targetGridM": [
+              449522.8715504388,
+              4602037.281864429
+            ],
+            "targetPickDistancePx": 3.2678367761758382,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Main west frontage at end of first section",
+            "group": "Main-middle",
+            "fullPreviewPx": [
+              217.0,
+              790.0
+            ],
+            "cropUV": [
+              0.1715415019762846,
+              0.5266666666666666
+            ],
+            "currentGridM": [
+              449522.8030915062,
+              4601998.092777977
+            ],
+            "parcelObjectID": 1763810,
+            "parcelVertexLonLat": [
+              -93.6054217580883,
+              41.56805889756409
+            ],
+            "targetGridM": [
+              449522.6478253191,
+              4601997.0614880705
+            ],
+            "targetPickDistancePx": 3.9579655440026946,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Main west frontage below brewery rear line",
+            "group": "Main-end",
+            "fullPreviewPx": [
+              217.0,
+              1287.0
+            ],
+            "cropUV": [
+              0.1715415019762846,
+              0.858
+            ],
+            "currentGridM": [
+              449521.7358047668,
+              4601867.145081774
+            ],
+            "parcelObjectID": 1744108,
+            "parcelVertexLonLat": [
+              -93.6054194727742,
+              41.5668710917707
+            ],
+            "targetGridM": [
+              449521.9137878725,
+              4601865.188503945
+            ],
+            "targetPickDistancePx": 6.461732067405557,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Main east frontage at lower block division",
+            "group": "Main-end",
+            "fullPreviewPx": [
+              290.0,
+              1281.0
+            ],
+            "cropUV": [
+              0.22924901185770752,
+              0.854
+            ],
+            "currentGridM": [
+              449541.0392833737,
+              4601868.56830432
+            ],
+            "parcelObjectID": 1763810,
+            "parcelVertexLonLat": [
+              -93.60518651446819,
+              41.56689143095429
+            ],
+            "targetGridM": [
+              449541.35307631886,
+              4601867.31043083
+            ],
+            "targetPickDistancePx": 2.7732902751509068,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [
+        {
+          "pick": {
+            "label": "230a",
+            "role": "fit",
+            "group": "Hartford-west",
+            "feature": "Hartford block west lot return",
+            "x": "51",
+            "y": "92",
+            "target_x": "50",
+            "target_y": "91"
+          },
+          "distancePx": 50.14106459931915,
+          "alternativePx": []
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5699436,
+              -93.6061049
+            ],
+            [
+              41.5699401,
+              -93.6020956
+            ],
+            [
+              41.5663838,
+              -93.6061103
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 1.5340703245596203,
+            "max": 2.1375927652626365,
+            "individual": [
+              {
+                "name": "Hartford/Main SW",
+                "signedEastNorthGridM": [
+                  -0.17805590253556147,
+                  -2.130164060741663
+                ],
+                "errorGridM": 2.1375927652626365
+              },
+              {
+                "name": "Hartford/Main SE",
+                "signedEastNorthGridM": [
+                  0.22516267385799438,
+                  -0.2945207320153713
+                ],
+                "errorGridM": 0.37072994387525765
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.4115213355660556,
+            "max": 1.9646564043527626,
+            "individual": [
+              {
+                "name": "Main west frontage at open row south of public hall",
+                "signedEastNorthGridM": [
+                  -0.26839492726139724,
+                  1.1266237664967775
+                ],
+                "errorGridM": 1.1581523855758518
+              },
+              {
+                "name": "Main west frontage at end of first section",
+                "signedEastNorthGridM": [
+                  0.15526618709554896,
+                  1.0312899062409997
+                ],
+                "errorGridM": 1.0429124889317225
+              },
+              {
+                "name": "Main west frontage below brewery rear line",
+                "signedEastNorthGridM": [
+                  -0.177983105648309,
+                  1.9565778290852904
+                ],
+                "errorGridM": 1.9646564043527626
+              },
+              {
+                "name": "Main east frontage at lower block division",
+                "signedEastNorthGridM": [
+                  -0.31379294517682865,
+                  1.2578734895214438
+                ],
+                "errorGridM": 1.296422665677981
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.56995451788401,
+              -93.60610528455659
+            ],
+            [
+              41.56995101790191,
+              -93.60209598388163
+            ],
+            [
+              41.56639471789084,
+              -93.60611068452921
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -0.023553385661216453,
+              1.2123423963785172
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              -0.023553385661216453,
+              1.2123423963785172
+            ]
+          },
+          "fit": {
+            "rmse": 0.9397036302893049,
+            "max": 0.9397036310428382,
+            "individual": [
+              {
+                "name": "Hartford/Main SW",
+                "signedEastNorthGridM": [
+                  -0.20160928776022047,
+                  -0.9178216652944684
+                ],
+                "errorGridM": 0.9397036310428382
+              },
+              {
+                "name": "Hartford/Main SE",
+                "signedEastNorthGridM": [
+                  0.201609289215412,
+                  0.9178216634318233
+                ],
+                "errorGridM": 0.9397036295357717
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.5935338856586494,
+            "max": 3.1753223966608535,
+            "individual": [
+              {
+                "name": "Main west frontage at open row south of public hall",
+                "signedEastNorthGridM": [
+                  -0.2919483109144494,
+                  2.338966161943972
+                ],
+                "errorGridM": 2.357116145412592
+              },
+              {
+                "name": "Main west frontage at end of first section",
+                "signedEastNorthGridM": [
+                  0.131712801347021,
+                  2.243632299825549
+                ],
+                "errorGridM": 2.2474950853915483
+              },
+              {
+                "name": "Main west frontage below brewery rear line",
+                "signedEastNorthGridM": [
+                  -0.20153649023268372,
+                  3.1689202208071947
+                ],
+                "errorGridM": 3.1753223966608535
+              },
+              {
+                "name": "Main east frontage at lower block division",
+                "signedEastNorthGridM": [
+                  -0.33734632935374975,
+                  2.470215884037316
+                ],
+                "errorGridM": 2.4931444121187014
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {
+        "rigid": "Expected at least 3 matched fitting pairs",
+        "similarity_diagnostic": "Expected at least 3 matched fitting pairs"
+      }
+    },
+    "230b": {
+      "scanSHA256": "f15906689f030dc0cba4bc22868243f41e7de02ab72d8c79b6b3746feb8620d2",
+      "region": "full",
+      "previewSize": [
+        1265,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Pleasant/Main NE",
+            "group": "Pleasant",
+            "fullPreviewPx": [
+              503.0,
+              234.0
+            ],
+            "cropUV": [
+              0.3976284584980237,
+              0.156
+            ],
+            "currentGridM": [
+              449539.60392882343,
+              4601794.207224318
+            ],
+            "parcelObjectID": 1763810,
+            "parcelVertexLonLat": [
+              -93.60518525143688,
+              41.5662338326403
+            ],
+            "targetGridM": [
+              449540.94672306516,
+              4601794.3023375105
+            ],
+            "targetPickDistancePx": 3.0772752228355555,
+            "alternatePickDistancesPx": [
+              12.605477034102451,
+              12.605477034102451,
+              12.605477034102451
+            ]
+          },
+          {
+            "name": "Pleasant/Main SE",
+            "group": "Pleasant",
+            "fullPreviewPx": [
+              506.0,
+              273.0
+            ],
+            "cropUV": [
+              0.4,
+              0.182
+            ],
+            "currentGridM": [
+              449540.40673761955,
+              4601783.881829308
+            ],
+            "parcelObjectID": 1763810,
+            "parcelVertexLonLat": [
+              -93.60519160611919,
+              41.5661523500266
+            ],
+            "targetGridM": [
+              449540.3534809607,
+              4601785.259753687
+            ],
+            "targetPickDistancePx": 2.802531151461455,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Pleasant/Center SW",
+            "group": "Pleasant",
+            "fullPreviewPx": [
+              819.0,
+              269.0
+            ],
+            "cropUV": [
+              0.6474308300395257,
+              0.17933333333333334
+            ],
+            "currentGridM": [
+              449623.5282256695,
+              4601784.987921908
+            ],
+            "parcelObjectID": 1763810,
+            "parcelVertexLonLat": [
+              -93.6041929669842,
+              41.5661480270106
+            ],
+            "targetGridM": [
+              449623.61500074825,
+              4601784.196737503
+            ],
+            "targetPickDistancePx": 3.0637272797229254,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Pleasant/Center SE",
+            "group": "Pleasant",
+            "fullPreviewPx": [
+              877.0,
+              271.0
+            ],
+            "cropUV": [
+              0.6932806324110672,
+              0.18066666666666667
+            ],
+            "currentGridM": [
+              449638.9313645876,
+              4601784.467211839
+            ],
+            "parcelObjectID": 1763810,
+            "parcelVertexLonLat": [
+              -93.60401022450259,
+              41.5661472366084
+            ],
+            "targetGridM": [
+              449638.85115336394,
+              4601784.002393525
+            ],
+            "targetPickDistancePx": 1.7813871417447789,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Pleasant/Jefferson SW",
+            "group": "Pleasant",
+            "fullPreviewPx": [
+              1194.0,
+              273.0
+            ],
+            "cropUV": [
+              0.9438735177865613,
+              0.182
+            ],
+            "currentGridM": [
+              449723.116056296,
+              4601783.986471916
+            ],
+            "parcelObjectID": 1763810,
+            "parcelVertexLonLat": [
+              -93.60301185306548,
+              41.56614290351041
+            ],
+            "targetGridM": [
+              449722.0903560572,
+              4601782.939553155
+            ],
+            "targetPickDistancePx": 5.720823868116295,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Franklin/Main NE",
+            "group": "Franklin",
+            "fullPreviewPx": [
+              508.0,
+              958.0
+            ],
+            "cropUV": [
+              0.4015810276679842,
+              0.6386666666666667
+            ],
+            "currentGridM": [
+              449541.0452788562,
+              4601602.515598526
+            ],
+            "parcelObjectID": 1743384,
+            "parcelVertexLonLat": [
+              -93.6051592218533,
+              41.56449318387839
+            ],
+            "targetGridM": [
+              449541.7627572929,
+              4601601.03824993
+            ],
+            "targetPickDistancePx": 3.08982470786992,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Franklin/Center NW",
+            "group": "Franklin",
+            "fullPreviewPx": [
+              823.0,
+              960.0
+            ],
+            "cropUV": [
+              0.6505928853754941,
+              0.64
+            ],
+            "currentGridM": [
+              449624.7009645167,
+              4601602.033431887
+            ],
+            "parcelObjectID": 1743312,
+            "parcelVertexLonLat": [
+              -93.6041661082555,
+              41.5644888775546
+            ],
+            "targetGridM": [
+              449624.5656987128,
+              4601599.980345743
+            ],
+            "targetPickDistancePx": 3.7888995446535905,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Franklin/Center NE",
+            "group": "Franklin",
+            "fullPreviewPx": [
+              879.0,
+              963.0
+            ],
+            "cropUV": [
+              0.6948616600790514,
+              0.642
+            ],
+            "currentGridM": [
+              449639.57351034967,
+              4601601.247640451
+            ],
+            "parcelObjectID": 1743277,
+            "parcelVertexLonLat": [
+              -93.6039833702655,
+              41.564488084443596
+            ],
+            "targetGridM": [
+              449639.80186459114,
+              4601599.785709167
+            ],
+            "targetPickDistancePx": 3.6246200981476124,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Franklin/Jefferson NW",
+            "group": "Franklin",
+            "fullPreviewPx": [
+              1194.0,
+              965.0
+            ],
+            "cropUV": [
+              0.9438735177865613,
+              0.6433333333333333
+            ],
+            "currentGridM": [
+              449723.2291990961,
+              4601600.766618694
+            ],
+            "parcelObjectID": 1743407,
+            "parcelVertexLonLat": [
+              -93.6029910633548,
+              41.5644837700539
+            ],
+            "targetGridM": [
+              449722.53754863585,
+              4601598.72850681
+            ],
+            "targetPickDistancePx": 6.265205103967357,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Franklin/Main SE",
+            "group": "Franklin",
+            "fullPreviewPx": [
+              508.0,
+              1012.0
+            ],
+            "cropUV": [
+              0.4015810276679842,
+              0.6746666666666666
+            ],
+            "currentGridM": [
+              449541.05374950496,
+              4601588.217898409
+            ],
+            "parcelObjectID": 1763810,
+            "parcelVertexLonLat": [
+              -93.605156545772,
+              41.56435594529129
+            ],
+            "targetGridM": [
+              449541.8791177691,
+              4601585.800298995
+            ],
+            "targetPickDistancePx": 3.772744161558027,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.5667818,
+              -93.606809
+            ],
+            [
+              41.5668047,
+              -93.6027801
+            ],
+            [
+              41.5632047,
+              -93.6067728
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 1.1591158022191161,
+            "max": 1.465639748337765,
+            "individual": [
+              {
+                "name": "Pleasant/Main NE",
+                "signedEastNorthGridM": [
+                  -1.3427942417329177,
+                  -0.09511319268494844
+                ],
+                "errorGridM": 1.346158569802906
+              },
+              {
+                "name": "Pleasant/Main SE",
+                "signedEastNorthGridM": [
+                  0.05325665883719921,
+                  -1.3779243789613247
+                ],
+                "errorGridM": 1.3789531775395618
+              },
+              {
+                "name": "Pleasant/Center SW",
+                "signedEastNorthGridM": [
+                  -0.08677507872926071,
+                  0.7911844048649073
+                ],
+                "errorGridM": 0.7959288138960084
+              },
+              {
+                "name": "Pleasant/Center SE",
+                "signedEastNorthGridM": [
+                  0.08021122368518263,
+                  0.4648183137178421
+                ],
+                "errorGridM": 0.47168835598578507
+              },
+              {
+                "name": "Pleasant/Jefferson SW",
+                "signedEastNorthGridM": [
+                  1.0257002387661487,
+                  1.046918760985136
+                ],
+                "errorGridM": 1.465639748337765
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.013875993220856,
+            "max": 2.554607542415194,
+            "individual": [
+              {
+                "name": "Franklin/Main NE",
+                "signedEastNorthGridM": [
+                  -0.717478436708916,
+                  1.4773485958576202
+                ],
+                "errorGridM": 1.6423562892456534
+              },
+              {
+                "name": "Franklin/Center NW",
+                "signedEastNorthGridM": [
+                  0.13526580395409837,
+                  2.0530861439183354
+                ],
+                "errorGridM": 2.0575372541144445
+              },
+              {
+                "name": "Franklin/Center NE",
+                "signedEastNorthGridM": [
+                  -0.2283542414661497,
+                  1.4619312845170498
+                ],
+                "errorGridM": 1.4796583187497212
+              },
+              {
+                "name": "Franklin/Jefferson NW",
+                "signedEastNorthGridM": [
+                  0.6916504602413625,
+                  2.038111884146929
+                ],
+                "errorGridM": 2.152273312442691
+              },
+              {
+                "name": "Franklin/Main SE",
+                "signedEastNorthGridM": [
+                  -0.8253682641079649,
+                  2.4175994135439396
+                ],
+                "errorGridM": 2.554607542415194
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.56678030849606,
+              -93.60680833742512
+            ],
+            [
+              41.566803208472216,
+              -93.60277943751728
+            ],
+            [
+              41.56320320849466,
+              -93.60677213746348
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.05408023983472959,
+              -0.16597678158432244
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.05408023983472959,
+              -0.16597678158432244
+            ]
+          },
+          "fit": {
+            "rmse": 1.1458954919692323,
+            "max": 1.5476278649854922,
+            "individual": [
+              {
+                "name": "Pleasant/Main NE",
+                "signedEastNorthGridM": [
+                  -1.288714001653716,
+                  -0.26108997594565153
+                ],
+                "errorGridM": 1.3148960999248704
+              },
+              {
+                "name": "Pleasant/Main SE",
+                "signedEastNorthGridM": [
+                  0.10733689845073968,
+                  -1.5439011622220278
+                ],
+                "errorGridM": 1.5476278649854922
+              },
+              {
+                "name": "Pleasant/Center SW",
+                "signedEastNorthGridM": [
+                  -0.032694837951567024,
+                  0.6252076225355268
+                ],
+                "errorGridM": 0.6260619168302803
+              },
+              {
+                "name": "Pleasant/Center SE",
+                "signedEastNorthGridM": [
+                  0.13429146452108398,
+                  0.2988415313884616
+                ],
+                "errorGridM": 0.3276285371053908
+              },
+              {
+                "name": "Pleasant/Jefferson SW",
+                "signedEastNorthGridM": [
+                  1.0797804786125198,
+                  0.8809419767931104
+                ],
+                "errorGridM": 1.3935510928806432
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.8543133587281917,
+            "max": 2.380060857926199,
+            "individual": [
+              {
+                "name": "Franklin/Main NE",
+                "signedEastNorthGridM": [
+                  -0.6633981959312223,
+                  1.3113718144595623
+                ],
+                "errorGridM": 1.4696234899197023
+              },
+              {
+                "name": "Franklin/Center NW",
+                "signedEastNorthGridM": [
+                  0.18934604519745335,
+                  1.8871093597263098
+                ],
+                "errorGridM": 1.8965847358867356
+              },
+              {
+                "name": "Franklin/Center NE",
+                "signedEastNorthGridM": [
+                  -0.17427400057204068,
+                  1.2959545031189919
+                ],
+                "errorGridM": 1.3076197847347586
+              },
+              {
+                "name": "Franklin/Jefferson NW",
+                "signedEastNorthGridM": [
+                  0.7457307006698102,
+                  1.8721350999549031
+                ],
+                "errorGridM": 2.0151933183703843
+              },
+              {
+                "name": "Franklin/Main SE",
+                "signedEastNorthGridM": [
+                  -0.7712880227481946,
+                  2.251622631214559
+                ],
+                "errorGridM": 2.380060857926199
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.566800674484355,
+              -93.60679924860325
+            ],
+            [
+              41.56679056043514,
+              -93.60277025557163
+            ],
+            [
+              41.56322349078852,
+              -93.60681501626131
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.6251411432478484,
+            "rotation_row_vector": [
+              [
+                0.9999404781259662,
+                -0.01091055476198035
+              ],
+              [
+                0.01091055476198035,
+                0.9999404781259662
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -50181.225600413396,
+              5179.269505660981
+            ],
+            "source_pivot": [
+              449613.11726259923,
+              4601786.306131857
+            ],
+            "target_pivot": [
+              449613.1713428391,
+              4601786.140155076
+            ]
+          },
+          "fit": {
+            "rmse": 0.8689309883192502,
+            "max": 1.3144095787764414,
+            "individual": [
+              {
+                "name": "Pleasant/Main NE",
+                "signedEastNorthGridM": [
+                  -1.1981376658077352,
+                  0.54049854259938
+                ],
+                "errorGridM": 1.3144095787764414
+              },
+              {
+                "name": "Pleasant/Main SE",
+                "signedEastNorthGridM": [
+                  0.08521169616142288,
+                  -0.7504593059420586
+                ],
+                "errorGridM": 0.7552815389228992
+              },
+              {
+                "name": "Pleasant/Center SW",
+                "signedEastNorthGridM": [
+                  -0.04769869666779414,
+                  0.5116734048351645
+                ],
+                "errorGridM": 0.5138918552374775
+              },
+              {
+                "name": "Pleasant/Center SE",
+                "signedEastNorthGridM": [
+                  0.11269098712364212,
+                  0.017279681749641895
+                ],
+                "errorGridM": 0.11400809611720468
+              },
+              {
+                "name": "Pleasant/Jefferson SW",
+                "signedEastNorthGridM": [
+                  1.0479377952869982,
+                  -0.31910227332264185
+                ],
+                "errorGridM": 1.0954450618952338
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.9613606545972604,
+            "max": 4.227854322458658,
+            "individual": [
+              {
+                "name": "Franklin/Main NE",
+                "signedEastNorthGridM": [
+                  -2.6643577307695523,
+                  2.108605236746371
+                ],
+                "errorGridM": 3.3977960742142392
+              },
+              {
+                "name": "Franklin/Center NW",
+                "signedEastNorthGridM": [
+                  -1.8218524443800561,
+                  1.7716094572097063
+                ],
+                "errorGridM": 2.541209632826158
+              },
+              {
+                "name": "Franklin/Center NE",
+                "signedEastNorthGridM": [
+                  -2.1949299062835053,
+                  1.0182276833802462
+                ],
+                "errorGridM": 2.4196084205299875
+              },
+              {
+                "name": "Franklin/Jefferson NW",
+                "signedEastNorthGridM": [
+                  -1.2851391781587154,
+                  0.6816746182739735
+                ],
+                "errorGridM": 1.4547381181633434
+              },
+              {
+                "name": "Franklin/Main SE",
+                "signedEastNorthGridM": [
+                  -2.9282452586339787,
+                  3.049611758440733
+                ],
+                "errorGridM": 4.227854322458658
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.566795143351015,
+              -93.6067776652632
+            ],
+            [
+              41.56678511714908,
+              -93.6027837241218
+            ],
+            [
+              41.563249080545326,
+              -93.6067932969251
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.6251411432478484,
+            "rotation_row_vector": [
+              [
+                0.9999404781259662,
+                -0.01091055476198035
+              ],
+              [
+                0.01091055476198035,
+                0.9999404781259662
+              ]
+            ],
+            "scale_ratio": 0.9913001702858845,
+            "translation": [
+              -45833.09945493803,
+              45168.96654304396
+            ],
+            "source_pivot": [
+              449613.11726259923,
+              4601786.306131857
+            ],
+            "target_pivot": [
+              449613.1713428391,
+              4601786.140155076
+            ]
+          },
+          "fit": {
+            "rmse": 0.630175633821337,
+            "max": 1.0283777409349695,
+            "individual": [
+              {
+                "name": "Pleasant/Main NE",
+                "signedEastNorthGridM": [
+                  -0.5593820718349889,
+                  0.4647905919700861
+                ],
+                "errorGridM": 0.7272816487952296
+              },
+              {
+                "name": "Pleasant/Main SE",
+                "signedEastNorthGridM": [
+                  0.7179617446963675,
+                  -0.7362687764689326
+                ],
+                "errorGridM": 1.0283777409349695
+              },
+              {
+                "name": "Pleasant/Center SW",
+                "signedEastNorthGridM": [
+                  -0.1381603188929148,
+                  0.5241310531273484
+                ],
+                "errorGridM": 0.5420347171251813
+              },
+              {
+                "name": "Pleasant/Center SE",
+                "signedEastNorthGridM": [
+                  -0.1117193988757208,
+                  0.035728100687265396
+                ],
+                "errorGridM": 0.11729331295462576
+              },
+              {
+                "name": "Pleasant/Jefferson SW",
+                "signedEastNorthGridM": [
+                  0.09121654467890039,
+                  -0.28849169611930847
+                ],
+                "errorGridM": 0.3025688628278747
+              }
+            ]
+          },
+          "check": {
+            "rmse": 4.091777860592353,
+            "max": 5.284404761051087,
+            "individual": [
+              {
+                "name": "Franklin/Main NE",
+                "signedEastNorthGridM": [
+                  -2.019976749259513,
+                  3.700610584579408
+                ],
+                "errorGridM": 4.216020014925235
+              },
+              {
+                "name": "Franklin/Center NW",
+                "signedEastNorthGridM": [
+                  -1.9051981656230055,
+                  3.3757494734600186
+                ],
+                "errorGridM": 3.8762694124452777
+              },
+              {
+                "name": "Franklin/Center NE",
+                "signedEastNorthGridM": [
+                  -2.4075867199571803,
+                  2.630614338442683
+                ],
+                "errorGridM": 3.566034998669308
+              },
+              {
+                "name": "Franklin/Jefferson NW",
+                "signedEastNorthGridM": [
+                  -2.225523180735763,
+                  2.3061761120334268
+                ],
+                "errorGridM": 3.204902757917288
+              },
+              {
+                "name": "Franklin/Main SE",
+                "signedEastNorthGridM": [
+                  -2.282583123189397,
+                  4.765999156981707
+                ],
+                "errorGridM": 5.284404761051087
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    }
+  }
+}

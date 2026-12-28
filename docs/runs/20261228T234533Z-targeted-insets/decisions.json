@@ -1,0 +1,800 @@
+{
+  "schema": "oih-unchanged-review-and-deferrals-v1",
+  "geography": "docs/runs/20261228T234533Z-targeted-insets/targeted-observations.json",
+  "entries": [
+    {
+      "key": "g02629190102:02629_02_1901-0218:",
+      "sheet": 218,
+      "part": null,
+      "status": "deferred",
+      "confidence": "low",
+      "reason": "The printed 200 ft bar maps to 91.31 m under current anchors versus 60.96 m nominal. This is an archive diagnostic. A distributed historic fairground plan and survivor identities are needed before scale fitting.",
+      "anchorBefore": [
+        [
+          41.5987108,
+          -93.5515014
+        ],
+        [
+          41.5987108,
+          -93.5435375
+        ],
+        [
+          41.591636,
+          -93.5515014
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5987108,
+          -93.5515014
+        ],
+        [
+          41.5987108,
+          -93.5435375
+        ],
+        [
+          41.591636,
+          -93.5515014
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0218:",
+        "sheet": 218,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5987108,
+            -93.5515014
+          ],
+          [
+            41.5987108,
+            -93.5435375
+          ],
+          [
+            41.591636,
+            -93.5515014
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5987108,
+            -93.5515014
+          ],
+          [
+            41.5987108,
+            -93.5435375
+          ],
+          [
+            41.591636,
+            -93.5515014
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0195:b",
+      "sheet": 195,
+      "part": "b",
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "Sixth Avenue and the two riverbank clubs are identified. The digital archive approach was measured but no 1901 abutment was verified in the bounded parcels or replacement bridge record.",
+      "anchorBefore": [
+        [
+          41.6155124,
+          -93.6255256
+        ],
+        [
+          41.6155124,
+          -93.6215022
+        ],
+        [
+          41.6119641,
+          -93.6255256
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6155124,
+          -93.6255256
+        ],
+        [
+          41.6155124,
+          -93.6215022
+        ],
+        [
+          41.6119641,
+          -93.6255256
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0195:b",
+        "sheet": 195,
+        "part": "b",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6155124,
+            -93.6255256
+          ],
+          [
+            41.6155124,
+            -93.6215022
+          ],
+          [
+            41.6119641,
+            -93.6255256
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6155124,
+            -93.6255256
+          ],
+          [
+            41.6155124,
+            -93.6215022
+          ],
+          [
+            41.6119641,
+            -93.6255256
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0230:a",
+      "sheet": 230,
+      "part": "a",
+      "status": "retained_original",
+      "confidence": "moderate",
+      "reason": "Four held Main Street comparisons give 1.41 m at the original against 2.59 m translated. Historic brewery lot identity and the separate frame transition remain limited.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.5699436,
+          -93.6061049
+        ],
+        [
+          41.5699401,
+          -93.6020956
+        ],
+        [
+          41.5663838,
+          -93.6061103
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5699436,
+          -93.6061049
+        ],
+        [
+          41.5699401,
+          -93.6020956
+        ],
+        [
+          41.5663838,
+          -93.6061103
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0230:a",
+        "sheet": 230,
+        "part": "a",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5699436,
+            -93.6061049
+          ],
+          [
+            41.5699401,
+            -93.6020956
+          ],
+          [
+            41.5663838,
+            -93.6061103
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5699436,
+            -93.6061049
+          ],
+          [
+            41.5699401,
+            -93.6020956
+          ],
+          [
+            41.5663838,
+            -93.6061103
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0230:b",
+      "sheet": 230,
+      "part": "b",
+      "status": "retained_original",
+      "confidence": "moderate-high",
+      "reason": "Five held Franklin checks give 2.01 m at the original. Translation gains only 0.16 m while rigid substantially worsens it. Full composite transition remains open.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.5667818,
+          -93.606809
+        ],
+        [
+          41.5668047,
+          -93.6027801
+        ],
+        [
+          41.5632047,
+          -93.6067728
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5667818,
+          -93.606809
+        ],
+        [
+          41.5668047,
+          -93.6027801
+        ],
+        [
+          41.5632047,
+          -93.6067728
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0230:b",
+        "sheet": 230,
+        "part": "b",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5667818,
+            -93.606809
+          ],
+          [
+            41.5668047,
+            -93.6027801
+          ],
+          [
+            41.5632047,
+            -93.6067728
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5667818,
+            -93.606809
+          ],
+          [
+            41.5668047,
+            -93.6027801
+          ],
+          [
+            41.5632047,
+            -93.6067728
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0231:a",
+      "sheet": 231,
+      "part": "a",
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "S Jefferson and the historic rail frontage do not furnish distributed surviving controls. The separately drawn roundhouse has zero coverage in the only active source mask.",
+      "anchorBefore": [
+        [
+          41.5773815,
+          -93.6180457
+        ],
+        [
+          41.5766436,
+          -93.6141733
+        ],
+        [
+          41.5739433,
+          -93.6192147
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5773815,
+          -93.6180457
+        ],
+        [
+          41.5766436,
+          -93.6141733
+        ],
+        [
+          41.5739433,
+          -93.6192147
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0231:a",
+        "sheet": 231,
+        "part": "a",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5773815,
+            -93.6180457
+          ],
+          [
+            41.5766436,
+            -93.6141733
+          ],
+          [
+            41.5739433,
+            -93.6192147
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5773815,
+            -93.6180457
+          ],
+          [
+            41.5766436,
+            -93.6141733
+          ],
+          [
+            41.5739433,
+            -93.6192147
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0232:g",
+      "sheet": 232,
+      "part": "g",
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "School location documented at SW 9th and Park. Two Park Avenue normals differ by 5.5–5.7 m while the side frontage differs by about 0.6 m. Need a dated second control group.",
+      "anchorBefore": [
+        [
+          41.5586671,
+          -93.6284362
+        ],
+        [
+          41.5586671,
+          -93.6244592
+        ],
+        [
+          41.5551318,
+          -93.6284362
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5586671,
+          -93.6284362
+        ],
+        [
+          41.5586671,
+          -93.6244592
+        ],
+        [
+          41.5551318,
+          -93.6284362
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0232:g",
+        "sheet": 232,
+        "part": "g",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5586671,
+            -93.6284362
+          ],
+          [
+            41.5586671,
+            -93.6244592
+          ],
+          [
+            41.5551318,
+            -93.6284362
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5586671,
+            -93.6284362
+          ],
+          [
+            41.5586671,
+            -93.6244592
+          ],
+          [
+            41.5551318,
+            -93.6284362
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0234:a",
+      "sheet": 234,
+      "part": "a",
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "Two Youngstown/Rising Sun frontage normals differ by 3.2–3.8 m. One avenue and the changed junction leave building position underdetermined.",
+      "anchorBefore": [
+        [
+          41.5938586,
+          -93.5040398
+        ],
+        [
+          41.5938586,
+          -93.5000604
+        ],
+        [
+          41.5903234,
+          -93.5040398
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5938586,
+          -93.5040398
+        ],
+        [
+          41.5938586,
+          -93.5000604
+        ],
+        [
+          41.5903234,
+          -93.5040398
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0234:a",
+        "sheet": 234,
+        "part": "a",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5938586,
+            -93.5040398
+          ],
+          [
+            41.5938586,
+            -93.5000604
+          ],
+          [
+            41.5903234,
+            -93.5040398
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5938586,
+            -93.5040398
+          ],
+          [
+            41.5938586,
+            -93.5000604
+          ],
+          [
+            41.5903234,
+            -93.5040398
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0234:b",
+      "sheet": 234,
+      "part": "b",
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "Carbondale Road normals are about 0.5 and 3.6 m. The stream and industrial lots lack independent points.",
+      "anchorBefore": [
+        [
+          41.5826548,
+          -93.5040741
+        ],
+        [
+          41.5826548,
+          -93.5000955
+        ],
+        [
+          41.5791195,
+          -93.5040741
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5826548,
+          -93.5040741
+        ],
+        [
+          41.5826548,
+          -93.5000955
+        ],
+        [
+          41.5791195,
+          -93.5040741
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0234:b",
+        "sheet": 234,
+        "part": "b",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5826548,
+            -93.5040741
+          ],
+          [
+            41.5826548,
+            -93.5000955
+          ],
+          [
+            41.5791195,
+            -93.5040741
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5826548,
+            -93.5040741
+          ],
+          [
+            41.5826548,
+            -93.5000955
+          ],
+          [
+            41.5791195,
+            -93.5040741
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0234:c",
+      "sheet": 234,
+      "part": "c",
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "Rising Sun Road normals are about 0.5 and 4.2 m. The former Youngstown school footprint is an unresolved landmark.",
+      "anchorBefore": [
+        [
+          41.5925771,
+          -93.5160491
+        ],
+        [
+          41.5927852,
+          -93.5120796
+        ],
+        [
+          41.5890505,
+          -93.5157202
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5925771,
+          -93.5160491
+        ],
+        [
+          41.5927852,
+          -93.5120796
+        ],
+        [
+          41.5890505,
+          -93.5157202
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0234:c",
+        "sheet": 234,
+        "part": "c",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5925771,
+            -93.5160491
+          ],
+          [
+            41.5927852,
+            -93.5120796
+          ],
+          [
+            41.5890505,
+            -93.5157202
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5925771,
+            -93.5160491
+          ],
+          [
+            41.5927852,
+            -93.5120796
+          ],
+          [
+            41.5890505,
+            -93.5157202
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0235:d",
+      "sheet": 235,
+      "part": "d",
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "One E 18th frontage check is within 1.3 m. Along-road and track position remain undetermined, without a verified factory parcel.",
+      "anchorBefore": [
+        [
+          41.6076353,
+          -93.5870826
+        ],
+        [
+          41.6076353,
+          -93.5831025
+        ],
+        [
+          41.6041001,
+          -93.5870826
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6076353,
+          -93.5870826
+        ],
+        [
+          41.6076353,
+          -93.5831025
+        ],
+        [
+          41.6041001,
+          -93.5870826
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0235:d",
+        "sheet": 235,
+        "part": "d",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6076353,
+            -93.5870826
+          ],
+          [
+            41.6076353,
+            -93.5831025
+          ],
+          [
+            41.6041001,
+            -93.5870826
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6076353,
+            -93.5870826
+          ],
+          [
+            41.6076353,
+            -93.5831025
+          ],
+          [
+            41.6041001,
+            -93.5870826
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0236:w",
+      "sheet": 236,
+      "part": "w",
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "Lane agrees within 0.9 m but E Washington and Delaware are about 6.5 and 6.2 m from the modern proxies. Independent historic frontage or track control is needed.",
+      "anchorBefore": [
+        [
+          41.6086681,
+          -93.581838
+        ],
+        [
+          41.6086681,
+          -93.5799135
+        ],
+        [
+          41.607144,
+          -93.581838
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.6086681,
+          -93.581838
+        ],
+        [
+          41.6086681,
+          -93.5799135
+        ],
+        [
+          41.607144,
+          -93.581838
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0236:w",
+        "sheet": 236,
+        "part": "w",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6086681,
+            -93.581838
+          ],
+          [
+            41.6086681,
+            -93.5799135
+          ],
+          [
+            41.607144,
+            -93.581838
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6086681,
+            -93.581838
+          ],
+          [
+            41.6086681,
+            -93.5799135
+          ],
+          [
+            41.607144,
+            -93.581838
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    }
+  ]
+}

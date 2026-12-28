@@ -4,12 +4,20 @@ Updated 2026-12-28. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 22 pending preliminary originals, 135 deferred, five rejected and 41 unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, 144 deferred, five rejected and 30 unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Main Street frames and targeted insets · December 28, 2026
+
+Started from research `47f9c9f74c1b2a404e4a4e28b2d488e0a0b2e36f`. Results for 238c, 239 and 240 were verified on the lab at `e5e032d713592a643df4b9aafbc15c74dcedb733` and the main map at `ecd38fd0bb65276adf24eefafb20b1562fb99a63`, including exact Pages response bytes. The next paired checkpoint adds 230a (moderate) and 230b (moderate-high) at their originals. It brings Revised to 81 entries. Node integrity and exact production-scope and syntax checks and the historical 77-hash verification passed.
+
+[Targeted inset report and decision records](runs/20261228T234533Z-targeted-insets/README.md) document eleven placements. The fairgrounds scale bar on 218 indicates a material calibration discrepancy that needs a dated layout and definite landmarks. Site names and bounded cadastral line comparisons resolve the diagnosis on most small insets, but all nine other tested placements need historic frontages or independently located landmarks. 231a also lacks the separately framed roundhouse. The report contains source digests and exact rollback. No trial geometry was published.
+
+Next: inspect 213b/c/d using the saved 213 source and the bounded Easton parcels. Use the archive panels and the available GIS catalogue for the 27 further unexamined sites. The cache allowlist does not include the Iowa DNR coal-mine service. Web query retrieval also failed, so the archive name inventory alone has no shaft-placement authority. Keep the technical limit in the ledger. Local inputs, OCR and reports remain under `scratch/20261227T075604Z-collection-closeout/insets`.
 
 ## Valley Junction after usage interruption · December 28, 2026
 

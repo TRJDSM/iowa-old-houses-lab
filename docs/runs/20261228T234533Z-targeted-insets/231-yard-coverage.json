@@ -1,0 +1,28 @@
+{
+  "key": "g02629190102:02629_02_1901-0231:a",
+  "originalAnchors": [
+    [
+      41.5773815,
+      -93.6180457
+    ],
+    [
+      41.5766436,
+      -93.6141733
+    ],
+    [
+      41.5739433,
+      -93.6192147
+    ]
+  ],
+  "archiveSHA256": "5873f4c32809c5e8df893bd1b9816ac9478f34f3f90de86250dbe0a81ad8d168",
+  "probeDescription": "C.G.W. roundhouse and turntable in a separately framed right-side panel",
+  "envelopeFullPreviewPx": [
+    882,
+    700,
+    1145,
+    1110
+  ],
+  "currentSourceFraction": 0.0,
+  "limitation": "No same-sheet placement covers the railway frame. Another source has not been verified. Do not extrapolate the separate residential panel anchors.",
+  "source": "https://nrhs.com/programs/extant-and-bygone-roundhouses/bygone-roundhouse-online-database/"
+}

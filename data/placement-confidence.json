@@ -76,7 +76,7 @@
       "key": "g02629190102:02629_02_1901-0235:d",
       "sheet": 235,
       "part": "d",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -84,6 +84,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "One E 18th frontage check is within 1.3 m. Along-road and track position remain undetermined, without a verified factory parcel.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -304,7 +315,7 @@
       "key": "g02629190102:02629_02_1901-0232:g",
       "sheet": 232,
       "part": "g",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -312,6 +323,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "School location documented at SW 9th and Park. Two Park Avenue normals differ by 5.5–5.7 m while the side frontage differs by about 0.6 m. Need a dated second control group.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -532,7 +554,7 @@
       "key": "g02629190102:02629_02_1901-0234:a",
       "sheet": 234,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -540,6 +562,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Two Youngstown/Rising Sun frontage normals differ by 3.2–3.8 m. One avenue and the changed junction leave building position underdetermined.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -551,7 +584,7 @@
       "key": "g02629190102:02629_02_1901-0234:b",
       "sheet": 234,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -559,6 +592,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Carbondale Road normals are about 0.5 and 3.6 m. The stream and industrial lots lack independent points.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -570,7 +614,7 @@
       "key": "g02629190102:02629_02_1901-0234:c",
       "sheet": 234,
       "part": "c",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -578,6 +622,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Rising Sun Road normals are about 0.5 and 4.2 m. The former Youngstown school footprint is an unresolved landmark.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -684,7 +739,7 @@
       "key": "g02629190102:02629_02_1901-0218:",
       "sheet": 218,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "low",
       "history": [
         {
           "date": "2026-12-21",
@@ -692,6 +747,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "low",
+          "reason": "The printed 200 ft bar maps to 91.31 m under current anchors versus 60.96 m nominal. This is an archive diagnostic. A distributed historic fairground plan and survivor identities are needed before scale fitting.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4923,7 +4989,7 @@
       "key": "g02629190102:02629_02_1901-0236:w",
       "sheet": 236,
       "part": "w",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -4931,6 +4997,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Lane agrees within 0.9 m but E Washington and Delaware are about 6.5 and 6.2 m from the modern proxies. Independent historic frontage or track control is needed.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5085,7 +5162,7 @@
       "key": "g02629190102:02629_02_1901-0230:a",
       "sheet": 230,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -5093,6 +5170,24 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate",
+          "reason": "Four held Main Street comparisons give 1.41 m at the original against 2.59 m translated. Historic brewery lot identity and the separate frame transition remain limited.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.4115213355660556,
+              "translation": 2.5935338856586494
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5104,7 +5199,7 @@
       "key": "g02629190102:02629_02_1901-0230:b",
       "sheet": 230,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -5112,6 +5207,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "Five held Franklin checks give 2.01 m at the original. Translation gains only 0.16 m while rigid substantially worsens it. Full composite transition remains open.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 2.013875993220856,
+              "translation": 1.8543133587281917,
+              "rigid": 2.9613606545972604,
+              "similarity_diagnostic": 4.091777860592353
+            },
+            "heldPointCount": 5
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5123,7 +5238,7 @@
       "key": "g02629190102:02629_02_1901-0231:a",
       "sheet": 231,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -5131,6 +5246,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "S Jefferson and the historic rail frontage do not furnish distributed surviving controls. The separately drawn roundhouse has zero coverage in the only active source mask.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6933,7 +7059,7 @@
       "key": "g02629190102:02629_02_1901-0195:b",
       "sheet": 195,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -6941,6 +7067,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Sixth Avenue and the two riverbank clubs are identified. The digital archive approach was measured but no 1901 abutment was verified in the bounded parcels or replacement bridge record.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
