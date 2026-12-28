@@ -1,15 +1,23 @@
 # Current handoff — Des Moines 1901 lab
 
-Updated 2026-12-27. This is the single living entry point for ChatGPT, Codex, Claude and any successor. Read [AGENTS.md](../AGENTS.md) first. This file is context, not authorization to start a run, change billing, install software or publish. Follow Tyler's current instructions. Do not auto-resume. The authoritative current research checkpoint is the verified remote head of `research/second-run-preparation`, not a SHA in an old report.
+Updated 2026-12-28. This is the single living entry point for ChatGPT, Codex, Claude and any successor. Read [AGENTS.md](../AGENTS.md) first. This file is context, not authorization to start a run, change billing, install software or publish. Follow Tyler's current instructions. Do not auto-resume. The authoritative current research checkpoint is the verified remote head of `research/second-run-preparation`, not a SHA in an old report.
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. 260 placement entries across 184 scans; tracker as of this handoff: 57 approved (including 47 and linked 65a/65c), 3 retained originals (2 pending preliminary review), 117 deferred, 5 rejected, 78 unexamined. Never self-approve or move a protected placement. The live tracker and approval lock are authoritative; counts here are a snapshot. Existing sound originals may remain. No geography changed during historical reference or index integration.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 22 pending preliminary originals, 135 deferred, five rejected and 41 unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
-- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html): East residential approval commit `db930d65d98112b63ccfe5da615c25ab1c8b7b78`. Select 1901 Revised Only.
-- [Main map](https://trjdsm.github.io/iowa-old-houses/): separate repo, East residential approval commit `f91feb60968e54f47e0284cfda900d1a03cb77cf`. Select 1901 Revised. Publish identical review membership on both sites.
+- [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
+- [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Valley Junction after usage interruption · December 28, 2026
+
+Resumed under Tyler’s current authorization from research `81304eee3b2a26735bc32b2ecef0970c4f48a539`. Both live viewer responses matched lab `cee2d1d67f8fc733a0cd7ad54ef68077ed83d901` and main `aa2afe0422d03bf04be841dd7c43120dc897e5b4` byte for byte. The local original worktree and its dirty interrupted files remain preserved. Exact remaining allowance readings were unavailable.
+
+[Valley Junction report and decisions](runs/20261228T233753Z-valley-junction/README.md) describe ten exact parts and 45 point comparisons. The prepared preliminary additions are 238c (moderate), 239 and 240 (moderate-high). After an initial zero-state timeout, 18 bounded Safari states showed actual PBX loss at the eastern Christian Church crop on 237b. Both 237 parts remain deferred. The shared-plane trial and its rollback are recorded separately. The source also omits the lower roundhouse end across the existing 238 crops. Viewer integrity, historical 77-hash verification and the production scope and syntax checks are recorded in the checkpoint.
+
+The durable ledger and targeted evidence remain in `scratch/20261227T075604Z-collection-closeout`. Next work starts with the recovered 230 and 231 street panels and the already retrieved windows for 232g, 234a–c, 235d, 236w and 195b. The remaining standalone archive insets 232–236 have local title OCR, which establishes source identity only. Proceed to a fit only where a dated correspondence or a surviving street/parcel can challenge the current alignment.
 
 ## South residential and Grand View checks · December 27, 2026
 

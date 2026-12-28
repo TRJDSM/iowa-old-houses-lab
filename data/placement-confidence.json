@@ -16,6 +16,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "This nominal crop is principally the Valley Junction sheet index diagram. Its separate geographic registration has no qualifying parcel-scale controls.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/clipping-neighbors.json"
+          ],
+          "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
+          "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4590,7 +4601,7 @@
       "key": "g02629190102:02629_02_1901-0240:",
       "sheet": 240,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4598,6 +4609,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "Six local checks give 1.32 m at the original. Fits improve that by under 0.4 m and worsen important Maple and Elm returns. The rail boundary remains limited.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.3158712581297587,
+              "translation": 0.991190023494991,
+              "rigid": 0.9523976610357741,
+              "similarity_diagnostic": 1.2306219511048986
+            },
+            "heldPointCount": 6
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4609,7 +4640,7 @@
       "key": "g02629190102:02629_02_1901-0239:",
       "sheet": 239,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4617,6 +4648,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "Six local checks give 0.96 m with 1.84 m worst. Fits raise the worst error. Two Maple joins to 240 agree within 0.91 m; the depot footprint is not independently fixed.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.9608683245086871,
+              "translation": 0.9291924012606028,
+              "rigid": 0.9165224285471686,
+              "similarity_diagnostic": 0.9128333354183017
+            },
+            "heldPointCount": 6
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4628,7 +4679,7 @@
       "key": "g02629190102:02629_02_1901-0237:a",
       "sheet": 237,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4636,6 +4687,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "Three held Elm checks give 1.39 m at the original and both fitted alternatives worsen them. Three ties to 239 are within 1.57 m. Its shared split with 237b cuts the Christian Church foundation.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.3882314333424441,
+              "translation": 1.815221562022419,
+              "rigid": 1.8142993097390578,
+              "similarity_diagnostic": 2.4718251698727056
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4647,7 +4718,7 @@
       "key": "g02629190102:02629_02_1901-0237:b",
       "sheet": 237,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4655,6 +4726,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "Three original Elm checks give 0.66 m. Two outward ties to 240 agree within 0.53 m. The same-source Christian Church seam to 237a requires a paired coverage decision.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.6641291667077968,
+              "translation": 0.4011636562130873,
+              "rigid": 0.5500614970341705,
+              "similarity_diagnostic": 0.6869406501022937
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4666,7 +4757,7 @@
       "key": "g02629190102:02629_02_1901-0238:c",
       "sheet": 238,
       "part": "c",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -4674,6 +4765,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate",
+          "reason": "Four Elm checks give 0.73 m and three outward ties to 240 agree within 0.94 m. The Sacred Heart and Longfellow School sample envelopes lie in this crop. The checked strip is narrow.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.7270212942795665,
+              "translation": 0.5474482898144589,
+              "rigid": 0.5273926234614662,
+              "similarity_diagnostic": 0.839386499562271
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4685,7 +4796,7 @@
       "key": "g02629190102:02629_02_1901-0238:a",
       "sheet": 238,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -4693,6 +4804,24 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Two Bennett tract checks give 1.13 m at the original and 12.10 m after a translation fitted to High Street. Need independent history for the changed rail-edge frontage.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.1339587169086167,
+              "translation": 12.097930149160238
+            },
+            "heldPointCount": 2
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4704,7 +4833,7 @@
       "key": "g02629190102:02629_02_1901-0238:b",
       "sheet": 238,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -4712,6 +4841,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Original cut to 238b2 coincides in the sampled source reprojection. Des Moines turntable differs by 14.45 m from a database with uncertain lineage. Rail plan and complete companion crop remain required.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/clipping-neighbors.json"
+          ],
+          "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
+          "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4723,7 +4863,7 @@
       "key": "g02629190102:02629_02_1901-0238:b2",
       "sheet": 238,
       "part": "b2",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -4731,6 +4871,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "West Iowa turntable differs by 5.64 m from an exploratory coordinate. The original crop misses the southern end of the West Iowa roundhouse.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/clipping-neighbors.json"
+          ],
+          "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
+          "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4750,6 +4901,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Archival label identifies a separate Windsor and Brown elevator rail inset. Its exact track position could not be established independently.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/clipping-neighbors.json"
+          ],
+          "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
+          "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
         }
       ],
       "initialTrackerStatus": "unexamined",

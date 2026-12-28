@@ -1,0 +1,1010 @@
+{
+  "scope": "Actual SCV/PBX browser replay, two original 237 crops, nominal archive-derived responses.",
+  "retryStates": 18,
+  "retryErrors": [],
+  "priorStates": 0,
+  "priorSeconds": 180.27,
+  "rendererSHA256": "92cd050b6f749f2fc4a51b517aa0d2a26779a64bc4fda9d4f3c04b707162fb15",
+  "responses": {
+    "237a/2400,/0/default.jpg": {
+      "sha256": "4902330dd00239c963468f3c71e36966eda02fc9e0b671a4cefa0ec1ac010b2e",
+      "bytes": 1900079,
+      "pixels": [
+        2400,
+        5809
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0237",
+      "source_sha256": "6919736afea9ccfc67db99fabd4b304efa3dfa6b1038291fb54f14b1e55b4edc"
+    },
+    "237b/2400,/0/default.jpg": {
+      "sha256": "e09c9c02b6dd44dbb3a2f095ad3a1d8f31c83bba1233c2bec3b68c546bee82fb",
+      "bytes": 931005,
+      "pixels": [
+        2400,
+        2791
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0237",
+      "source_sha256": "6919736afea9ccfc67db99fabd4b304efa3dfa6b1038291fb54f14b1e55b4edc"
+    },
+    "237a/200,/0/default.jpg": {
+      "sha256": "7b0876c4d4ce9e0ec3d256b9fa0105f430283e7e20fb0fc69115641fbda39a30",
+      "bytes": 29578,
+      "pixels": [
+        200,
+        484
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0237",
+      "source_sha256": "6919736afea9ccfc67db99fabd4b304efa3dfa6b1038291fb54f14b1e55b4edc"
+    },
+    "237b/200,/0/default.jpg": {
+      "sha256": "c9547dfc557660b23a45e186f329b01187bf778a780b382f2f1ef0838fee9997",
+      "bytes": 14914,
+      "pixels": [
+        200,
+        233
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0237",
+      "source_sha256": "6919736afea9ccfc67db99fabd4b304efa3dfa6b1038291fb54f14b1e55b4edc"
+    },
+    "237a/1900,/0/default.jpg": {
+      "sha256": "35cff2c636ec26cebfad253b7afdad1c4ea1eebbd1c5e5df6b865dc2564e7ebe",
+      "bytes": 1298711,
+      "pixels": [
+        1900,
+        4599
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0237",
+      "source_sha256": "6919736afea9ccfc67db99fabd4b304efa3dfa6b1038291fb54f14b1e55b4edc"
+    },
+    "237b/1900,/0/default.jpg": {
+      "sha256": "060d1eb505e94285177f17a818e3b35bded44460bc21d0cb74b1421833572b79",
+      "bytes": 642505,
+      "pixels": [
+        1900,
+        2210
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0237",
+      "source_sha256": "6919736afea9ccfc67db99fabd4b304efa3dfa6b1038291fb54f14b1e55b4edc"
+    },
+    "237a/500,/0/default.jpg": {
+      "sha256": "a7d462ad4215c7e7946ac01df96a8384b325c1220d866e91d58346140fa6e1e5",
+      "bytes": 130402,
+      "pixels": [
+        500,
+        1210
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0237",
+      "source_sha256": "6919736afea9ccfc67db99fabd4b304efa3dfa6b1038291fb54f14b1e55b4edc"
+    },
+    "237b/500,/0/default.jpg": {
+      "sha256": "372adec4e17aa3637bde71460c8b538e4abaca50cd4b3251e6238556f3eca7d4",
+      "bytes": 66353,
+      "pixels": [
+        500,
+        581
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0237",
+      "source_sha256": "6919736afea9ccfc67db99fabd4b304efa3dfa6b1038291fb54f14b1e55b4edc"
+    }
+  },
+  "features": [
+    {
+      "name": "Stone church foundation west of cut",
+      "spec": {
+        "key": "g02629190102:02629_02_1901-0237:a",
+        "owner": "237a",
+        "region": "pct:0,0,49,100",
+        "frame": "crop-uv",
+        "feature": "Stone church foundation west of cut",
+        "provenance": "Full archive original 237",
+        "uncertainty": "Nominal source box on each side of the shared crop",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                0.9986287004920545,
+                0.8846666666666667
+              ],
+              [
+                0.9986287004920545,
+                0.9213333333333333
+              ],
+              [
+                0.914737436476567,
+                0.9213333333333333
+              ],
+              [
+                0.914737436476567,
+                0.8846666666666667
+              ],
+              [
+                0.9986287004920545,
+                0.8846666666666667
+              ]
+            ]
+          ]
+        }
+      },
+      "states": [
+        {
+          "state": "state-0-0.json",
+          "zoom": 17,
+          "DPR": 1,
+          "ordinaryOwner": {
+            "tested": 256,
+            "covered": 256,
+            "opaque": 256,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 256,
+            "covered": 256,
+            "opaque": 256,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 256,
+            "covered": 256,
+            "opaque": 256,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-0-1.json",
+          "zoom": 20,
+          "DPR": 1,
+          "ordinaryOwner": {
+            "tested": 15940,
+            "covered": 15940,
+            "opaque": 15940,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 15940,
+            "covered": 15940,
+            "opaque": 15940,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 15940,
+            "covered": 15940,
+            "opaque": 15940,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-0-2.json",
+          "zoom": 17,
+          "DPR": 1,
+          "ordinaryOwner": {
+            "tested": 256,
+            "covered": 256,
+            "opaque": 256,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 256,
+            "covered": 256,
+            "opaque": 256,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 256,
+            "covered": 256,
+            "opaque": 256,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-1-0.json",
+          "zoom": 20,
+          "DPR": 1,
+          "ordinaryOwner": {
+            "tested": 15940,
+            "covered": 15940,
+            "opaque": 15940,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 15940,
+            "covered": 15940,
+            "opaque": 15940,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 15940,
+            "covered": 15940,
+            "opaque": 15940,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-1-1.json",
+          "zoom": 17,
+          "DPR": 1,
+          "ordinaryOwner": {
+            "tested": 256,
+            "covered": 256,
+            "opaque": 256,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 256,
+            "covered": 256,
+            "opaque": 256,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 256,
+            "covered": 256,
+            "opaque": 256,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-1-2.json",
+          "zoom": 20,
+          "DPR": 1,
+          "ordinaryOwner": {
+            "tested": 15940,
+            "covered": 15940,
+            "opaque": 15940,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 15940,
+            "covered": 15940,
+            "opaque": 15940,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 15940,
+            "covered": 15940,
+            "opaque": 15940,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-2-0.json",
+          "zoom": 17,
+          "DPR": 2,
+          "ordinaryOwner": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-2-1.json",
+          "zoom": 20,
+          "DPR": 2,
+          "ordinaryOwner": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-2-2.json",
+          "zoom": 17,
+          "DPR": 2,
+          "ordinaryOwner": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-3-0.json",
+          "zoom": 20,
+          "DPR": 2,
+          "ordinaryOwner": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-3-1.json",
+          "zoom": 17,
+          "DPR": 2,
+          "ordinaryOwner": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-3-2.json",
+          "zoom": 20,
+          "DPR": 2,
+          "ordinaryOwner": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-4-0.json",
+          "zoom": 17,
+          "DPR": 3,
+          "ordinaryOwner": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-4-1.json",
+          "zoom": 20,
+          "DPR": 3,
+          "ordinaryOwner": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-4-2.json",
+          "zoom": 17,
+          "DPR": 3,
+          "ordinaryOwner": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-5-0.json",
+          "zoom": 20,
+          "DPR": 3,
+          "ordinaryOwner": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-5-1.json",
+          "zoom": 17,
+          "DPR": 3,
+          "ordinaryOwner": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 992,
+            "covered": 992,
+            "opaque": 992,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-5-2.json",
+          "zoom": 20,
+          "DPR": 3,
+          "ordinaryOwner": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 64007,
+            "covered": 64007,
+            "opaque": 64007,
+            "status": "proxy sampled"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Church building immediately east of cut",
+      "spec": {
+        "key": "g02629190102:02629_02_1901-0237:b",
+        "owner": "237b",
+        "region": "pct:49,50,51,50",
+        "frame": "crop-uv",
+        "feature": "Church building immediately east of cut",
+        "provenance": "Full archive original 237",
+        "uncertainty": "Nominal source box on each side of the shared crop",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                0.057583507711384964,
+                0.764
+              ],
+              [
+                0.057583507711384964,
+                0.8413333333333333
+              ],
+              [
+                0.00023250406882122478,
+                0.8413333333333333
+              ],
+              [
+                0.00023250406882122478,
+                0.764
+              ],
+              [
+                0.057583507711384964,
+                0.764
+              ]
+            ]
+          ]
+        }
+      },
+      "states": [
+        {
+          "state": "state-0-0.json",
+          "zoom": 17,
+          "DPR": 1,
+          "ordinaryOwner": {
+            "tested": 187,
+            "covered": 180,
+            "opaque": 165,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 187,
+            "covered": 187,
+            "opaque": 163,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 187,
+            "covered": 187,
+            "opaque": 170,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-0-1.json",
+          "zoom": 20,
+          "DPR": 1,
+          "ordinaryOwner": {
+            "tested": 11959,
+            "covered": 11230,
+            "opaque": 11093,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 11959,
+            "covered": 11632,
+            "opaque": 11359,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 11959,
+            "covered": 11959,
+            "opaque": 11959,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-0-2.json",
+          "zoom": 17,
+          "DPR": 1,
+          "ordinaryOwner": {
+            "tested": 187,
+            "covered": 180,
+            "opaque": 165,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 187,
+            "covered": 187,
+            "opaque": 163,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 187,
+            "covered": 187,
+            "opaque": 170,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-1-0.json",
+          "zoom": 20,
+          "DPR": 1,
+          "ordinaryOwner": {
+            "tested": 11959,
+            "covered": 9493,
+            "opaque": 9356,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 11959,
+            "covered": 9904,
+            "opaque": 9630,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 11959,
+            "covered": 11959,
+            "opaque": 11959,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-1-1.json",
+          "zoom": 17,
+          "DPR": 1,
+          "ordinaryOwner": {
+            "tested": 187,
+            "covered": 153,
+            "opaque": 136,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 187,
+            "covered": 170,
+            "opaque": 136,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 187,
+            "covered": 187,
+            "opaque": 170,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-1-2.json",
+          "zoom": 20,
+          "DPR": 1,
+          "ordinaryOwner": {
+            "tested": 11959,
+            "covered": 9493,
+            "opaque": 9356,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 11959,
+            "covered": 9904,
+            "opaque": 9630,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 11959,
+            "covered": 11959,
+            "opaque": 11959,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-2-0.json",
+          "zoom": 17,
+          "DPR": 2,
+          "ordinaryOwner": {
+            "tested": 735,
+            "covered": 544,
+            "opaque": 510,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 735,
+            "covered": 565,
+            "opaque": 510,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 735,
+            "covered": 735,
+            "opaque": 714,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-2-1.json",
+          "zoom": 20,
+          "DPR": 2,
+          "ordinaryOwner": {
+            "tested": 47957,
+            "covered": 34348,
+            "opaque": 34074,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 47957,
+            "covered": 35848,
+            "opaque": 35310,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 47957,
+            "covered": 47957,
+            "opaque": 47957,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-2-2.json",
+          "zoom": 17,
+          "DPR": 2,
+          "ordinaryOwner": {
+            "tested": 735,
+            "covered": 544,
+            "opaque": 510,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 735,
+            "covered": 565,
+            "opaque": 510,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 735,
+            "covered": 735,
+            "opaque": 714,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-3-0.json",
+          "zoom": 20,
+          "DPR": 2,
+          "ordinaryOwner": {
+            "tested": 47957,
+            "covered": 37841,
+            "opaque": 37568,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 47957,
+            "covered": 39343,
+            "opaque": 38805,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 47957,
+            "covered": 47957,
+            "opaque": 47957,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-3-1.json",
+          "zoom": 17,
+          "DPR": 2,
+          "ordinaryOwner": {
+            "tested": 735,
+            "covered": 578,
+            "opaque": 544,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 735,
+            "covered": 599,
+            "opaque": 544,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 735,
+            "covered": 735,
+            "opaque": 714,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-3-2.json",
+          "zoom": 20,
+          "DPR": 2,
+          "ordinaryOwner": {
+            "tested": 47957,
+            "covered": 37841,
+            "opaque": 37568,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 47957,
+            "covered": 39343,
+            "opaque": 38805,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 47957,
+            "covered": 47957,
+            "opaque": 47957,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-4-0.json",
+          "zoom": 17,
+          "DPR": 3,
+          "ordinaryOwner": {
+            "tested": 735,
+            "covered": 544,
+            "opaque": 510,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 735,
+            "covered": 565,
+            "opaque": 510,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 735,
+            "covered": 735,
+            "opaque": 714,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-4-1.json",
+          "zoom": 20,
+          "DPR": 3,
+          "ordinaryOwner": {
+            "tested": 47957,
+            "covered": 34348,
+            "opaque": 34074,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 47957,
+            "covered": 35848,
+            "opaque": 35309,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 47957,
+            "covered": 47957,
+            "opaque": 47957,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-4-2.json",
+          "zoom": 17,
+          "DPR": 3,
+          "ordinaryOwner": {
+            "tested": 735,
+            "covered": 544,
+            "opaque": 510,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 735,
+            "covered": 565,
+            "opaque": 510,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 735,
+            "covered": 735,
+            "opaque": 714,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-5-0.json",
+          "zoom": 20,
+          "DPR": 3,
+          "ordinaryOwner": {
+            "tested": 47957,
+            "covered": 37841,
+            "opaque": 37568,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 47957,
+            "covered": 39343,
+            "opaque": 38805,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 47957,
+            "covered": 47957,
+            "opaque": 47957,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-5-1.json",
+          "zoom": 17,
+          "DPR": 3,
+          "ordinaryOwner": {
+            "tested": 735,
+            "covered": 578,
+            "opaque": 544,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 735,
+            "covered": 599,
+            "opaque": 544,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 735,
+            "covered": 735,
+            "opaque": 714,
+            "status": "proxy sampled"
+          }
+        },
+        {
+          "state": "state-5-2.json",
+          "zoom": 20,
+          "DPR": 3,
+          "ordinaryOwner": {
+            "tested": 47957,
+            "covered": 37841,
+            "opaque": 37568,
+            "status": "proxy sampled"
+          },
+          "ordinaryComposite": {
+            "tested": 47957,
+            "covered": 39343,
+            "opaque": 38805,
+            "status": "proxy sampled"
+          },
+          "untrimmedOwner": {
+            "tested": 47957,
+            "covered": 47957,
+            "opaque": 47957,
+            "status": "proxy sampled"
+          }
+        }
+      ]
+    }
+  ]
+}

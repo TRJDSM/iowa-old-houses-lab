@@ -1,0 +1,729 @@
+{
+  "schema": "oih-unchanged-review-and-deferrals-v1",
+  "geography": "docs/runs/20261228T233753Z-valley-junction/valley-observations.json",
+  "entries": [
+    {
+      "key": "g02629190102:02629_02_1901-0239:",
+      "sheet": 239,
+      "part": null,
+      "status": "retained_original",
+      "confidence": "moderate-high",
+      "reason": "Six local checks give 0.96 m with 1.84 m worst. Fits raise the worst error. Two Maple joins to 240 agree within 0.91 m; the depot footprint is not independently fixed.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.5729178,
+          -93.7125786
+        ],
+        [
+          41.5728904,
+          -93.7086091
+        ],
+        [
+          41.5693687,
+          -93.7125831
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5729178,
+          -93.7125786
+        ],
+        [
+          41.5728904,
+          -93.7086091
+        ],
+        [
+          41.5693687,
+          -93.7125831
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0239:",
+        "sheet": 239,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5729178,
+            -93.7125786
+          ],
+          [
+            41.5728904,
+            -93.7086091
+          ],
+          [
+            41.5693687,
+            -93.7125831
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5729178,
+            -93.7125786
+          ],
+          [
+            41.5728904,
+            -93.7086091
+          ],
+          [
+            41.5693687,
+            -93.7125831
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0240:",
+      "sheet": 240,
+      "part": null,
+      "status": "retained_original",
+      "confidence": "moderate-high",
+      "reason": "Six local checks give 1.32 m at the original. Fits improve that by under 0.4 m and worsen important Maple and Elm returns. The rail boundary remains limited.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.5726591,
+          -93.7092265
+        ],
+        [
+          41.5726439,
+          -93.7051661
+        ],
+        [
+          41.569113,
+          -93.7092113
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5726591,
+          -93.7092265
+        ],
+        [
+          41.5726439,
+          -93.7051661
+        ],
+        [
+          41.569113,
+          -93.7092113
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0240:",
+        "sheet": 240,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5726591,
+            -93.7092265
+          ],
+          [
+            41.5726439,
+            -93.7051661
+          ],
+          [
+            41.569113,
+            -93.7092113
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5726591,
+            -93.7092265
+          ],
+          [
+            41.5726439,
+            -93.7051661
+          ],
+          [
+            41.569113,
+            -93.7092113
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0237:a",
+      "sheet": 237,
+      "part": "a",
+      "status": "deferred",
+      "confidence": "moderate-high",
+      "reason": "Three held Elm checks give 1.39 m at the original and both fitted alternatives worsen them. Three ties to 239 are within 1.57 m. Its shared split with 237b cuts the Christian Church foundation.",
+      "anchorBefore": [
+        [
+          41.5758657,
+          -93.7119225
+        ],
+        [
+          41.5758592,
+          -93.7099304
+        ],
+        [
+          41.572352,
+          -93.7119429
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5758657,
+          -93.7119225
+        ],
+        [
+          41.5758592,
+          -93.7099304
+        ],
+        [
+          41.572352,
+          -93.7119429
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0237:a",
+        "sheet": 237,
+        "part": "a",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5758657,
+            -93.7119225
+          ],
+          [
+            41.5758592,
+            -93.7099304
+          ],
+          [
+            41.572352,
+            -93.7119429
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5758657,
+            -93.7119225
+          ],
+          [
+            41.5758592,
+            -93.7099304
+          ],
+          [
+            41.572352,
+            -93.7119429
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0237:b",
+      "sheet": 237,
+      "part": "b",
+      "status": "deferred",
+      "confidence": "moderate-high",
+      "reason": "Three original Elm checks give 0.66 m. Two outward ties to 240 agree within 0.53 m. The same-source Christian Church seam to 237a requires a paired coverage decision.",
+      "anchorBefore": [
+        [
+          41.5741057,
+          -93.7099446
+        ],
+        [
+          41.5740838,
+          -93.7079002
+        ],
+        [
+          41.5723269,
+          -93.7099549
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5741057,
+          -93.7099446
+        ],
+        [
+          41.5740838,
+          -93.7079002
+        ],
+        [
+          41.5723269,
+          -93.7099549
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0237:b",
+        "sheet": 237,
+        "part": "b",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5741057,
+            -93.7099446
+          ],
+          [
+            41.5740838,
+            -93.7079002
+          ],
+          [
+            41.5723269,
+            -93.7099549
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5741057,
+            -93.7099446
+          ],
+          [
+            41.5740838,
+            -93.7079002
+          ],
+          [
+            41.5723269,
+            -93.7099549
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0237:c",
+      "sheet": 237,
+      "part": "c",
+      "status": "deferred",
+      "confidence": "unassessed",
+      "reason": "This nominal crop is principally the Valley Junction sheet index diagram. Its separate geographic registration has no qualifying parcel-scale controls.",
+      "anchorBefore": [
+        [
+          41.5758845,
+          -93.7099343
+        ],
+        [
+          41.5758626,
+          -93.7078899
+        ],
+        [
+          41.5741057,
+          -93.7099446
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5758845,
+          -93.7099343
+        ],
+        [
+          41.5758626,
+          -93.7078899
+        ],
+        [
+          41.5741057,
+          -93.7099446
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0237:c",
+        "sheet": 237,
+        "part": "c",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5758845,
+            -93.7099343
+          ],
+          [
+            41.5758626,
+            -93.7078899
+          ],
+          [
+            41.5741057,
+            -93.7099446
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5758845,
+            -93.7099343
+          ],
+          [
+            41.5758626,
+            -93.7078899
+          ],
+          [
+            41.5741057,
+            -93.7099446
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0238:a",
+      "sheet": 238,
+      "part": "a",
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "Two Bennett tract checks give 1.13 m at the original and 12.10 m after a translation fitted to High Street. Need independent history for the changed rail-edge frontage.",
+      "anchorBefore": [
+        [
+          41.5694601,
+          -93.7113052
+        ],
+        [
+          41.5694601,
+          -93.7071886
+        ],
+        [
+          41.5685204,
+          -93.7113052
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5694601,
+          -93.7113052
+        ],
+        [
+          41.5694601,
+          -93.7071886
+        ],
+        [
+          41.5685204,
+          -93.7113052
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0238:a",
+        "sheet": 238,
+        "part": "a",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5694601,
+            -93.7113052
+          ],
+          [
+            41.5694601,
+            -93.7071886
+          ],
+          [
+            41.5685204,
+            -93.7113052
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5694601,
+            -93.7113052
+          ],
+          [
+            41.5694601,
+            -93.7071886
+          ],
+          [
+            41.5685204,
+            -93.7113052
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0238:b",
+      "sheet": 238,
+      "part": "b",
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "Original cut to 238b2 coincides in the sampled source reprojection. Des Moines turntable differs by 14.45 m from a database with uncertain lineage. Rail plan and complete companion crop remain required.",
+      "anchorBefore": [
+        [
+          41.5691838,
+          -93.7174128
+        ],
+        [
+          41.5691838,
+          -93.7132962
+        ],
+        [
+          41.5678341,
+          -93.7174128
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5691838,
+          -93.7174128
+        ],
+        [
+          41.5691838,
+          -93.7132962
+        ],
+        [
+          41.5678341,
+          -93.7174128
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0238:b",
+        "sheet": 238,
+        "part": "b",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5691838,
+            -93.7174128
+          ],
+          [
+            41.5691838,
+            -93.7132962
+          ],
+          [
+            41.5678341,
+            -93.7174128
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5691838,
+            -93.7174128
+          ],
+          [
+            41.5691838,
+            -93.7132962
+          ],
+          [
+            41.5678341,
+            -93.7174128
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0238:b2",
+      "sheet": 238,
+      "part": "b2",
+      "status": "deferred",
+      "confidence": "moderate-low",
+      "reason": "West Iowa turntable differs by 5.64 m from an exploratory coordinate. The original crop misses the southern end of the West Iowa roundhouse.",
+      "anchorBefore": [
+        [
+          41.5678341,
+          -93.7174128
+        ],
+        [
+          41.5678341,
+          -93.715231
+        ],
+        [
+          41.5673558,
+          -93.7174128
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5678341,
+          -93.7174128
+        ],
+        [
+          41.5678341,
+          -93.715231
+        ],
+        [
+          41.5673558,
+          -93.7174128
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0238:b2",
+        "sheet": 238,
+        "part": "b2",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5678341,
+            -93.7174128
+          ],
+          [
+            41.5678341,
+            -93.715231
+          ],
+          [
+            41.5673558,
+            -93.7174128
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5678341,
+            -93.7174128
+          ],
+          [
+            41.5678341,
+            -93.715231
+          ],
+          [
+            41.5673558,
+            -93.7174128
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0238:c",
+      "sheet": 238,
+      "part": "c",
+      "status": "retained_original",
+      "confidence": "moderate",
+      "reason": "Four Elm checks give 0.73 m and three outward ties to 240 agree within 0.94 m. The Sacred Heart and Longfellow School sample envelopes lie in this crop. The checked strip is narrow.",
+      "review": "pending",
+      "anchorBefore": [
+        [
+          41.5730389,
+          -93.7079165
+        ],
+        [
+          41.5730043,
+          -93.7052759
+        ],
+        [
+          41.5724209,
+          -93.7079309
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5730389,
+          -93.7079165
+        ],
+        [
+          41.5730043,
+          -93.7052759
+        ],
+        [
+          41.5724209,
+          -93.7079309
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0238:c",
+        "sheet": 238,
+        "part": "c",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5730389,
+            -93.7079165
+          ],
+          [
+            41.5730043,
+            -93.7052759
+          ],
+          [
+            41.5724209,
+            -93.7079309
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5730389,
+            -93.7079165
+          ],
+          [
+            41.5730043,
+            -93.7052759
+          ],
+          [
+            41.5724209,
+            -93.7079309
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0238:d",
+      "sheet": 238,
+      "part": "d",
+      "status": "deferred",
+      "confidence": "unassessed",
+      "reason": "Archival label identifies a separate Windsor and Brown elevator rail inset. Its exact track position could not be established independently.",
+      "anchorBefore": [
+        [
+          41.5694191,
+          -93.7024523
+        ],
+        [
+          41.5694191,
+          -93.7005175
+        ],
+        [
+          41.569009,
+          -93.7024523
+        ]
+      ],
+      "anchorAfter": [
+        [
+          41.5694191,
+          -93.7024523
+        ],
+        [
+          41.5694191,
+          -93.7005175
+        ],
+        [
+          41.569009,
+          -93.7024523
+        ]
+      ],
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0238:d",
+        "sheet": 238,
+        "part": "d",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5694191,
+            -93.7024523
+          ],
+          [
+            41.5694191,
+            -93.7005175
+          ],
+          [
+            41.569009,
+            -93.7024523
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5694191,
+            -93.7024523
+          ],
+          [
+            41.5694191,
+            -93.7005175
+          ],
+          [
+            41.569009,
+            -93.7024523
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    }
+  ]
+}
