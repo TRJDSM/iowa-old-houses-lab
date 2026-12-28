@@ -1,0 +1,1230 @@
+{
+  "scope": "Two archive nominal crops with separately rendered owners and the joint translation, checked at zooms 17 and 20 in both directions with DPR 1,2,3.",
+  "completed": 18,
+  "errors": [],
+  "rendererSHA256": "92cd050b6f749f2fc4a51b517aa0d2a26779a64bc4fda9d4f3c04b707162fb15",
+  "responses": {
+    "213c/2400,/0/default.jpg": {
+      "sha256": "2703adf52c09be04610523ea23dafa8a8f6a144b2e2049c2004e6b951ffa3569",
+      "bytes": 581516,
+      "pixels": [
+        2400,
+        2456
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0213",
+      "source_sha256": "c5e7840421506fbbfb3a6b8be1fff2e28d11ff61f319cd30c6f60138a4bc8873"
+    },
+    "213d/2400,/0/default.jpg": {
+      "sha256": "9f4365e670300c6bf953657cea5376bd03c1e9c711c5b288b95a2f1c2a61649d",
+      "bytes": 896516,
+      "pixels": [
+        2400,
+        3855
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0213",
+      "source_sha256": "c5e7840421506fbbfb3a6b8be1fff2e28d11ff61f319cd30c6f60138a4bc8873"
+    },
+    "213c/150,/0/default.jpg": {
+      "sha256": "14f09ec27ed7375609a6329d048e7ff9ee35fe286a9f65c72b17e1602d7b65f0",
+      "bytes": 6419,
+      "pixels": [
+        150,
+        154
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0213",
+      "source_sha256": "c5e7840421506fbbfb3a6b8be1fff2e28d11ff61f319cd30c6f60138a4bc8873"
+    },
+    "213d/150,/0/default.jpg": {
+      "sha256": "f1e28b3c240966593958b485fe10602c8c38e730a4e37f6b7fc0ab19a7b71169",
+      "bytes": 8450,
+      "pixels": [
+        150,
+        241
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0213",
+      "source_sha256": "c5e7840421506fbbfb3a6b8be1fff2e28d11ff61f319cd30c6f60138a4bc8873"
+    },
+    "213c/900,/0/default.jpg": {
+      "sha256": "df3fb348bbc8a2736353c0ac97ea73c0a81dcdd7d4cc666b94fe0b4864a79ee5",
+      "bytes": 119846,
+      "pixels": [
+        900,
+        921
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0213",
+      "source_sha256": "c5e7840421506fbbfb3a6b8be1fff2e28d11ff61f319cd30c6f60138a4bc8873"
+    },
+    "213d/800,/0/default.jpg": {
+      "sha256": "0079f6012ea7687900970346883e389764204d313664c2284a6e86dd064b7658",
+      "bytes": 147156,
+      "pixels": [
+        800,
+        1285
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0213",
+      "source_sha256": "c5e7840421506fbbfb3a6b8be1fff2e28d11ff61f319cd30c6f60138a4bc8873"
+    },
+    "213c/200,/0/default.jpg": {
+      "sha256": "04fe28c6d570e1cc15c1e706a96da9f2cc097f190138e60137b0adf793e9b962",
+      "bytes": 9370,
+      "pixels": [
+        200,
+        205
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0213",
+      "source_sha256": "c5e7840421506fbbfb3a6b8be1fff2e28d11ff61f319cd30c6f60138a4bc8873"
+    },
+    "213d/200,/0/default.jpg": {
+      "sha256": "0e05eef4ad8dfd2f5ab127085a1558e004daec30f227eaa3a95d850c3bfc3240",
+      "bytes": 13175,
+      "pixels": [
+        200,
+        321
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0213",
+      "source_sha256": "c5e7840421506fbbfb3a6b8be1fff2e28d11ff61f319cd30c6f60138a4bc8873"
+    },
+    "213c/1800,/0/default.jpg": {
+      "sha256": "4ba1eb49f38adc262875db550df1bdf74cec64bc522326060f0669ee1b4e0c80",
+      "bytes": 377325,
+      "pixels": [
+        1800,
+        1842
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0213",
+      "source_sha256": "c5e7840421506fbbfb3a6b8be1fff2e28d11ff61f319cd30c6f60138a4bc8873"
+    },
+    "213d/1700,/0/default.jpg": {
+      "sha256": "732011f7bc7f5720cfcda332cb637dd09d49c3eef4a900482cd400d39f16ddeb",
+      "bytes": 534219,
+      "pixels": [
+        1700,
+        2731
+      ],
+      "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0213",
+      "source_sha256": "c5e7840421506fbbfb3a6b8be1fff2e28d11ff61f319cd30c6f60138a4bc8873"
+    }
+  },
+  "features": [
+    {
+      "name": "West mid-block shed",
+      "spec": {
+        "key": "g02629190102:02629_02_1901-0213:c",
+        "owner": "213c",
+        "region": "pct:52,80,23,20",
+        "frame": "crop-uv",
+        "feature": "West mid-block shed",
+        "provenance": "Full archive original 213",
+        "uncertainty": "Nominal source feature envelope in its existing crop",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                0.3123336291038153,
+                0.21999999999999964
+              ],
+              [
+                0.3123336291038153,
+                0.31999999999999973
+              ],
+              [
+                0.23384069346802275,
+                0.31999999999999973
+              ],
+              [
+                0.23384069346802275,
+                0.21999999999999964
+              ],
+              [
+                0.3123336291038153,
+                0.21999999999999964
+              ]
+            ]
+          ]
+        }
+      },
+      "states": [
+        {
+          "state": "state-0-0.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 54,
+          "coveredOwner": 54,
+          "coveredComposite": 54
+        },
+        {
+          "state": "state-0-1.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 3960,
+          "coveredOwner": 3960,
+          "coveredComposite": 3960
+        },
+        {
+          "state": "state-0-2.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 54,
+          "coveredOwner": 54,
+          "coveredComposite": 54
+        },
+        {
+          "state": "state-1-0.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 3960,
+          "coveredOwner": 3960,
+          "coveredComposite": 3960
+        },
+        {
+          "state": "state-1-1.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 54,
+          "coveredOwner": 54,
+          "coveredComposite": 54
+        },
+        {
+          "state": "state-1-2.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 3960,
+          "coveredOwner": 3960,
+          "coveredComposite": 3960
+        },
+        {
+          "state": "state-2-0.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 252,
+          "coveredOwner": 252,
+          "coveredComposite": 252
+        },
+        {
+          "state": "state-2-1.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 15840,
+          "coveredOwner": 15840,
+          "coveredComposite": 15840
+        },
+        {
+          "state": "state-2-2.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 252,
+          "coveredOwner": 252,
+          "coveredComposite": 252
+        },
+        {
+          "state": "state-3-0.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 15840,
+          "coveredOwner": 15840,
+          "coveredComposite": 15840
+        },
+        {
+          "state": "state-3-1.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 252,
+          "coveredOwner": 252,
+          "coveredComposite": 252
+        },
+        {
+          "state": "state-3-2.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 15840,
+          "coveredOwner": 15840,
+          "coveredComposite": 15840
+        },
+        {
+          "state": "state-4-0.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 252,
+          "coveredOwner": 252,
+          "coveredComposite": 252
+        },
+        {
+          "state": "state-4-1.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        },
+        {
+          "state": "state-4-2.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 252,
+          "coveredOwner": 252,
+          "coveredComposite": 252
+        },
+        {
+          "state": "state-5-0.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        },
+        {
+          "state": "state-5-1.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 252,
+          "coveredOwner": 252,
+          "coveredComposite": 252
+        },
+        {
+          "state": "state-5-2.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        }
+      ]
+    },
+    {
+      "name": "West dwelling and porch",
+      "spec": {
+        "key": "g02629190102:02629_02_1901-0213:c",
+        "owner": "213c",
+        "region": "pct:52,80,23,20",
+        "frame": "crop-uv",
+        "feature": "West dwelling and porch",
+        "provenance": "Full archive original 213",
+        "uncertainty": "Nominal source feature envelope in its existing crop",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                0.74233840693468,
+                0.21999999999999964
+              ],
+              [
+                0.74233840693468,
+                0.3533333333333333
+              ],
+              [
+                0.496621391031329,
+                0.3533333333333333
+              ],
+              [
+                0.496621391031329,
+                0.21999999999999964
+              ],
+              [
+                0.74233840693468,
+                0.21999999999999964
+              ]
+            ]
+          ]
+        }
+      },
+      "states": [
+        {
+          "state": "state-0-0.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 252,
+          "coveredOwner": 252,
+          "coveredComposite": 252
+        },
+        {
+          "state": "state-0-1.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 16608,
+          "coveredOwner": 16608,
+          "coveredComposite": 16608
+        },
+        {
+          "state": "state-0-2.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 252,
+          "coveredOwner": 252,
+          "coveredComposite": 252
+        },
+        {
+          "state": "state-1-0.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 16608,
+          "coveredOwner": 16608,
+          "coveredComposite": 16608
+        },
+        {
+          "state": "state-1-1.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 252,
+          "coveredOwner": 252,
+          "coveredComposite": 252
+        },
+        {
+          "state": "state-1-2.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 16608,
+          "coveredOwner": 16608,
+          "coveredComposite": 16608
+        },
+        {
+          "state": "state-2-0.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 1056,
+          "coveredOwner": 1056,
+          "coveredComposite": 1056
+        },
+        {
+          "state": "state-2-1.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 66624,
+          "coveredOwner": 66624,
+          "coveredComposite": 66624
+        },
+        {
+          "state": "state-2-2.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 1056,
+          "coveredOwner": 1056,
+          "coveredComposite": 1056
+        },
+        {
+          "state": "state-3-0.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 66624,
+          "coveredOwner": 66624,
+          "coveredComposite": 66624
+        },
+        {
+          "state": "state-3-1.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 1056,
+          "coveredOwner": 1056,
+          "coveredComposite": 1056
+        },
+        {
+          "state": "state-3-2.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 66624,
+          "coveredOwner": 66624,
+          "coveredComposite": 66624
+        },
+        {
+          "state": "state-4-0.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 1056,
+          "coveredOwner": 1056,
+          "coveredComposite": 1056
+        },
+        {
+          "state": "state-4-1.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 42816,
+          "coveredOwner": 42816,
+          "coveredComposite": 42816
+        },
+        {
+          "state": "state-4-2.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 1056,
+          "coveredOwner": 1056,
+          "coveredComposite": 1056
+        },
+        {
+          "state": "state-5-0.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 42816,
+          "coveredOwner": 42816,
+          "coveredComposite": 42816
+        },
+        {
+          "state": "state-5-1.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 1056,
+          "coveredOwner": 1056,
+          "coveredComposite": 1056
+        },
+        {
+          "state": "state-5-2.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 42816,
+          "coveredOwner": 42816,
+          "coveredComposite": 42816
+        }
+      ]
+    },
+    {
+      "name": "West lower dwelling",
+      "spec": {
+        "key": "g02629190102:02629_02_1901-0213:c",
+        "owner": "213c",
+        "region": "pct:52,80,23,20",
+        "frame": "crop-uv",
+        "feature": "West lower dwelling",
+        "provenance": "Full archive original 213",
+        "uncertainty": "Nominal source feature envelope in its existing crop",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                0.5853525356630944,
+                0.45666666666666633
+              ],
+              [
+                0.5853525356630944,
+                0.5733333333333329
+              ],
+              [
+                0.4283666643915093,
+                0.5733333333333329
+              ],
+              [
+                0.4283666643915093,
+                0.45666666666666633
+              ],
+              [
+                0.5853525356630944,
+                0.45666666666666633
+              ]
+            ]
+          ]
+        }
+      },
+      "states": [
+        {
+          "state": "state-0-0.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 154,
+          "coveredOwner": 154,
+          "coveredComposite": 154
+        },
+        {
+          "state": "state-0-1.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 9324,
+          "coveredOwner": 9324,
+          "coveredComposite": 9324
+        },
+        {
+          "state": "state-0-2.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 154,
+          "coveredOwner": 154,
+          "coveredComposite": 154
+        },
+        {
+          "state": "state-1-0.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 9324,
+          "coveredOwner": 9324,
+          "coveredComposite": 9324
+        },
+        {
+          "state": "state-1-1.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 154,
+          "coveredOwner": 154,
+          "coveredComposite": 154
+        },
+        {
+          "state": "state-1-2.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 9324,
+          "coveredOwner": 9324,
+          "coveredComposite": 9324
+        },
+        {
+          "state": "state-2-0.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 588,
+          "coveredOwner": 588,
+          "coveredComposite": 588
+        },
+        {
+          "state": "state-2-1.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 37349,
+          "coveredOwner": 37349,
+          "coveredComposite": 37349
+        },
+        {
+          "state": "state-2-2.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 588,
+          "coveredOwner": 588,
+          "coveredComposite": 588
+        },
+        {
+          "state": "state-3-0.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 37349,
+          "coveredOwner": 37349,
+          "coveredComposite": 37349
+        },
+        {
+          "state": "state-3-1.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 588,
+          "coveredOwner": 588,
+          "coveredComposite": 588
+        },
+        {
+          "state": "state-3-2.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 37349,
+          "coveredOwner": 37349,
+          "coveredComposite": 37349
+        },
+        {
+          "state": "state-4-0.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 588,
+          "coveredOwner": 588,
+          "coveredComposite": 588
+        },
+        {
+          "state": "state-4-1.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 169,
+          "coveredOwner": 169,
+          "coveredComposite": 169
+        },
+        {
+          "state": "state-4-2.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 588,
+          "coveredOwner": 588,
+          "coveredComposite": 588
+        },
+        {
+          "state": "state-5-0.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 169,
+          "coveredOwner": 169,
+          "coveredComposite": 169
+        },
+        {
+          "state": "state-5-1.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 588,
+          "coveredOwner": 588,
+          "coveredComposite": 588
+        },
+        {
+          "state": "state-5-2.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 169,
+          "coveredOwner": 169,
+          "coveredComposite": 169
+        }
+      ]
+    },
+    {
+      "name": "East northern dwelling",
+      "spec": {
+        "key": "g02629190102:02629_02_1901-0213:d",
+        "owner": "213d",
+        "region": "pct:75,70,22,30",
+        "frame": "crop-uv",
+        "feature": "East northern dwelling",
+        "provenance": "Full archive original 213",
+        "uncertainty": "Nominal source feature envelope in its existing crop",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                0.322891394319966,
+                0.1200000000000001
+              ],
+              [
+                0.322891394319966,
+                0.18000000000000016
+              ],
+              [
+                0.18374482660196953,
+                0.18000000000000016
+              ],
+              [
+                0.18374482660196953,
+                0.1200000000000001
+              ],
+              [
+                0.322891394319966,
+                0.1200000000000001
+              ]
+            ]
+          ]
+        }
+      },
+      "states": [
+        {
+          "state": "state-0-0.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 88,
+          "coveredOwner": 88,
+          "coveredComposite": 88
+        },
+        {
+          "state": "state-0-1.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        },
+        {
+          "state": "state-0-2.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 88,
+          "coveredOwner": 88,
+          "coveredComposite": 88
+        },
+        {
+          "state": "state-1-0.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        },
+        {
+          "state": "state-1-1.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 88,
+          "coveredOwner": 88,
+          "coveredComposite": 88
+        },
+        {
+          "state": "state-1-2.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        },
+        {
+          "state": "state-2-0.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 408,
+          "coveredOwner": 408,
+          "coveredComposite": 408
+        },
+        {
+          "state": "state-2-1.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        },
+        {
+          "state": "state-2-2.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 408,
+          "coveredOwner": 408,
+          "coveredComposite": 408
+        },
+        {
+          "state": "state-3-0.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        },
+        {
+          "state": "state-3-1.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 408,
+          "coveredOwner": 408,
+          "coveredComposite": 408
+        },
+        {
+          "state": "state-3-2.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        },
+        {
+          "state": "state-4-0.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 408,
+          "coveredOwner": 408,
+          "coveredComposite": 408
+        },
+        {
+          "state": "state-4-1.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        },
+        {
+          "state": "state-4-2.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 408,
+          "coveredOwner": 408,
+          "coveredComposite": 408
+        },
+        {
+          "state": "state-5-0.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        },
+        {
+          "state": "state-5-1.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 408,
+          "coveredOwner": 408,
+          "coveredComposite": 408
+        },
+        {
+          "state": "state-5-2.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        }
+      ]
+    },
+    {
+      "name": "East central dwelling",
+      "spec": {
+        "key": "g02629190102:02629_02_1901-0213:d",
+        "owner": "213d",
+        "region": "pct:75,70,22,30",
+        "frame": "crop-uv",
+        "feature": "East central dwelling",
+        "provenance": "Full archive original 213",
+        "uncertainty": "Nominal source feature envelope in its existing crop",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                0.3978164692450406,
+                0.24444444444444455
+              ],
+              [
+                0.3978164692450406,
+                0.32888888888888895
+              ],
+              [
+                0.1516340802055089,
+                0.32888888888888895
+              ],
+              [
+                0.1516340802055089,
+                0.24444444444444455
+              ],
+              [
+                0.3978164692450406,
+                0.24444444444444455
+              ]
+            ]
+          ]
+        }
+      },
+      "states": [
+        {
+          "state": "state-0-0.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 231,
+          "coveredOwner": 231,
+          "coveredComposite": 231
+        },
+        {
+          "state": "state-0-1.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 15106,
+          "coveredOwner": 15106,
+          "coveredComposite": 15106
+        },
+        {
+          "state": "state-0-2.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 231,
+          "coveredOwner": 231,
+          "coveredComposite": 231
+        },
+        {
+          "state": "state-1-0.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 15106,
+          "coveredOwner": 15106,
+          "coveredComposite": 15106
+        },
+        {
+          "state": "state-1-1.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 231,
+          "coveredOwner": 231,
+          "coveredComposite": 231
+        },
+        {
+          "state": "state-1-2.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 15106,
+          "coveredOwner": 15106,
+          "coveredComposite": 15106
+        },
+        {
+          "state": "state-2-0.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 966,
+          "coveredOwner": 966,
+          "coveredComposite": 966
+        },
+        {
+          "state": "state-2-1.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 60756,
+          "coveredOwner": 60756,
+          "coveredComposite": 60756
+        },
+        {
+          "state": "state-2-2.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 966,
+          "coveredOwner": 966,
+          "coveredComposite": 966
+        },
+        {
+          "state": "state-3-0.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 60756,
+          "coveredOwner": 60756,
+          "coveredComposite": 60756
+        },
+        {
+          "state": "state-3-1.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 966,
+          "coveredOwner": 966,
+          "coveredComposite": 966
+        },
+        {
+          "state": "state-3-2.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 60756,
+          "coveredOwner": 60756,
+          "coveredComposite": 60756
+        },
+        {
+          "state": "state-4-0.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 966,
+          "coveredOwner": 966,
+          "coveredComposite": 966
+        },
+        {
+          "state": "state-4-1.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        },
+        {
+          "state": "state-4-2.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 966,
+          "coveredOwner": 966,
+          "coveredComposite": 966
+        },
+        {
+          "state": "state-5-0.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        },
+        {
+          "state": "state-5-1.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 966,
+          "coveredOwner": 966,
+          "coveredComposite": 966
+        },
+        {
+          "state": "state-5-2.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        }
+      ]
+    },
+    {
+      "name": "East southern lot structure",
+      "spec": {
+        "key": "g02629190102:02629_02_1901-0213:d",
+        "owner": "213d",
+        "region": "pct:75,70,22,30",
+        "frame": "crop-uv",
+        "feature": "East southern lot structure",
+        "provenance": "Full archive original 213",
+        "uncertainty": "Nominal source feature envelope in its existing crop",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                0.7082203510774941,
+                0.2355555555555559
+              ],
+              [
+                0.7082203510774941,
+                0.35777777777777797
+              ],
+              [
+                0.6154559725988299,
+                0.35777777777777797
+              ],
+              [
+                0.6154559725988299,
+                0.2355555555555559
+              ],
+              [
+                0.7082203510774941,
+                0.2355555555555559
+              ]
+            ]
+          ]
+        }
+      },
+      "states": [
+        {
+          "state": "state-0-0.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 128,
+          "coveredOwner": 128,
+          "coveredComposite": 128
+        },
+        {
+          "state": "state-0-1.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 8184,
+          "coveredOwner": 8184,
+          "coveredComposite": 8184
+        },
+        {
+          "state": "state-0-2.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 128,
+          "coveredOwner": 128,
+          "coveredComposite": 128
+        },
+        {
+          "state": "state-1-0.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 8184,
+          "coveredOwner": 8184,
+          "coveredComposite": 8184
+        },
+        {
+          "state": "state-1-1.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 128,
+          "coveredOwner": 128,
+          "coveredComposite": 128
+        },
+        {
+          "state": "state-1-2.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 8184,
+          "coveredOwner": 8184,
+          "coveredComposite": 8184
+        },
+        {
+          "state": "state-2-0.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 495,
+          "coveredOwner": 495,
+          "coveredComposite": 495
+        },
+        {
+          "state": "state-2-1.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 33125,
+          "coveredOwner": 33125,
+          "coveredComposite": 33125
+        },
+        {
+          "state": "state-2-2.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 495,
+          "coveredOwner": 495,
+          "coveredComposite": 495
+        },
+        {
+          "state": "state-3-0.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 33125,
+          "coveredOwner": 33125,
+          "coveredComposite": 33125
+        },
+        {
+          "state": "state-3-1.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 495,
+          "coveredOwner": 495,
+          "coveredComposite": 495
+        },
+        {
+          "state": "state-3-2.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 33125,
+          "coveredOwner": 33125,
+          "coveredComposite": 33125
+        },
+        {
+          "state": "state-4-0.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 495,
+          "coveredOwner": 495,
+          "coveredComposite": 495
+        },
+        {
+          "state": "state-4-1.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        },
+        {
+          "state": "state-4-2.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 495,
+          "coveredOwner": 495,
+          "coveredComposite": 495
+        },
+        {
+          "state": "state-5-0.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        },
+        {
+          "state": "state-5-1.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 495,
+          "coveredOwner": 495,
+          "coveredComposite": 495
+        },
+        {
+          "state": "state-5-2.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "coveredOwner": 0,
+          "coveredComposite": 0
+        }
+      ]
+    }
+  ]
+}

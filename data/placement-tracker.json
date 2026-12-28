@@ -44,7 +44,7 @@
       "key": "g02629190102:02629_02_1901-0235:b",
       "sheet": 235,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6570059,
@@ -73,14 +73,14 @@
           -93.5990579
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Des Moines Coal Mining Company. Resolve which company shaft is shown near the Saylor area, then match the tipple and approach on a mine map."
     },
     {
       "key": "g02629190102:02629_02_1901-0235:c",
       "sheet": 235,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.643985,
@@ -109,8 +109,8 @@
           -93.6422594
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "O. K. Coal Mining Company. A published relative location differs materially from the current Oak Park pair. Establish numbered shaft identity and registration before movement."
     },
     {
       "key": "g02629190102:02629_02_1901-0235:d",
@@ -152,7 +152,7 @@
       "key": "g02629190102:02629_02_1901-0235:e",
       "sheet": 235,
       "part": "e",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6002242,
@@ -181,14 +181,14 @@
           -93.5243115
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Gibson Coal Mine. Match the mine number and time period. A later Gibson hole or modern rail line cannot identify the 1901 hoist alone."
     },
     {
       "key": "g02629190102:02629_02_1901-0235:f",
       "sheet": 235,
       "part": "f",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6523181,
@@ -217,14 +217,14 @@
           -93.5658848
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Klondyke Coal Company. Verify the Klondyke or Klondike alias and locate the original operating entrance and shed footprint."
     },
     {
       "key": "g02629190102:02629_02_1901-0236:a",
       "sheet": 236,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.664669,
@@ -253,14 +253,14 @@
           -93.6215415
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Saylor Coal Company. Match the particular Saylor shaft and rail line to historic plans; the source includes disconnected siding and site features."
     },
     {
       "key": "g02629190102:02629_02_1901-0236:b",
       "sheet": 236,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6338885,
@@ -289,14 +289,14 @@
           -93.6423841
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Flint Brick Company. Archive assigns the Flint Valley district and 236c northward relative relation. Locate factory kiln frontage and match a dedicated brickworks plan."
     },
     {
       "key": "g02629190102:02629_02_1901-0236:c",
       "sheet": 236,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6357999,
@@ -325,14 +325,14 @@
           -93.6427886
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Oak Park Coal Mining Co.. Archive places this north of Flint Brick. IGS ties it to Polk Junction and disputes the O. K. relative configuration. Confirm the exact shaft geometries."
     },
     {
       "key": "g02629190102:02629_02_1901-0236:d",
       "sheet": 236,
       "part": "d",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6234874,
@@ -361,14 +361,14 @@
           -93.6400465
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Miners’ Cooperative Coal and Mining Association, Lake Park Mine. Use the mine number or shaft record to locate the site; the historic label and nominal crop do not establish the footprint."
     },
     {
       "key": "g02629190102:02629_02_1901-0232:b",
       "sheet": 232,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5579218,
@@ -397,14 +397,14 @@
           -93.6267784
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Procter Coal and Mining Company. Identify the main shaft and detached air shaft in a mine plan and separate the neighboring brick caption from this panel."
     },
     {
       "key": "g02629190102:02629_02_1901-0232:c",
       "sheet": 232,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5617782,
@@ -433,14 +433,14 @@
           -93.6229921
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Des Moines Co-operative Brick Company. Confirm the plant location rather than the Locust/3rd office, then identify adjacent slough and drying buildings in a dated aerial or industrial plan."
     },
     {
       "key": "g02629190102:02629_02_1901-0232:d",
       "sheet": 232,
       "part": "d",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5684444,
@@ -469,14 +469,14 @@
           -93.6358127
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Merrill Brick. Find a cadastral or plant plan with the works building axis and adjacent rail course."
     },
     {
       "key": "g02629190102:02629_02_1901-0232:e",
       "sheet": 232,
       "part": "e",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5700956,
@@ -505,14 +505,14 @@
           -93.6350196
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Clifton Heights Coal Company. Locate the named shaft and dump in catalogued mine geodata, then check the slope and siding orientation."
     },
     {
       "key": "g02629190102:02629_02_1901-0232:f",
       "sheet": 232,
       "part": "f",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5569065,
@@ -541,8 +541,8 @@
           -93.658905
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Midway Coal Mining Company. Identify the mapped main or air shaft on a mine plan; the source's distance from the post office alone leaves multiple locations."
     },
     {
       "key": "g02629190102:02629_02_1901-0232:g",
@@ -620,7 +620,7 @@
       "key": "g02629190102:02629_02_1901-0233:b",
       "sheet": 233,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5958969,
@@ -649,8 +649,8 @@
           -93.528708
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Christy Coal Company. Use the geological survey's Youngstown district lead to find the numbered mine and its shaft location. District identification is too broad for a fit."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:c",
@@ -692,7 +692,7 @@
       "key": "g02629190102:02629_02_1901-0233:d",
       "sheet": 233,
       "part": "d",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6049908,
@@ -721,14 +721,14 @@
           -93.5551874
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Jones Coal Company. Confirm the specifically named shaft four miles east of the post office from the mine registry. Verify any 1957 atlas overlap before using it as a location."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:e",
       "sheet": 233,
       "part": "e",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5617257,
@@ -757,14 +757,14 @@
           -93.6595483
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Star Brick Yard. Locate the yard as opposed to its business office and identify kiln rows or adjoining right-of-way in a dated industrial plan."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:f",
       "sheet": 233,
       "part": "f",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5521747,
@@ -793,14 +793,14 @@
           -93.577256
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Fred Regill brick yard as drawn. Resolve historical Fredregill versus Fred Regill spellings, then locate the exact works footprint with a deed or township map."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:g",
       "sheet": 233,
       "part": "g",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5630923,
@@ -829,14 +829,14 @@
           -93.5908563
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Gutman rendering works. Identify rail-served plant lot and the rendering building in a dated parcel or railroad plan."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:h",
       "sheet": 233,
       "part": "h",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5395548,
@@ -865,14 +865,14 @@
           -93.563249
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Dale Brick Company. Find the brickworks parcel or clay pit perimeter before attempting to align buildings."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:i",
       "sheet": 233,
       "part": "i",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5527822,
@@ -901,8 +901,8 @@
           -93.5620507
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "N. H. Brereton brick yard. Identify where this yard operated and use the source scale to evaluate a dated plan of the kilns or yard boundaries."
     },
     {
       "key": "g02629190102:02629_02_1901-0234:a",
@@ -1016,7 +1016,7 @@
       "key": "g02629190102:02629_02_1901-0234:d",
       "sheet": 234,
       "part": "d",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6230934,
@@ -1045,14 +1045,14 @@
           -93.5795697
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Maple Grove Coal Mining Company. Find mine site and rail switch plan. A shaft and one siding are printed, without verified modern homologues."
     },
     {
       "key": "g02629190102:02629_02_1901-0234:e",
       "sheet": 234,
       "part": "e",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5821411,
@@ -1081,14 +1081,14 @@
           -93.5173948
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Carbondale coal mine by rail and a pond. Identify the particular Carbondale operation and stable railway curve. The shaft number remains unverified."
     },
     {
       "key": "g02629190102:02629_02_1901-0234:f",
       "sheet": 234,
       "part": "f",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5716155,
@@ -1117,14 +1117,14 @@
           -93.5199433
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Carbondale Coal Company Mine No. 2. Use the geology report's Township 78 Range 23 Section 9 lead, then establish the particular surface shaft and rail geometry."
     },
     {
       "key": "g02629190102:02629_02_1901-0234:g",
       "sheet": 234,
       "part": "g",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6059688,
@@ -1153,14 +1153,14 @@
           -93.5538723
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Hyde Park Sanitarium. Find a dated institutional parcel and locate the main building and carriage approach. Current anchor attribution has no independent confirmation."
     },
     {
       "key": "g02629190102:02629_02_1901-0234:h",
       "sheet": 234,
       "part": "h",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6200588,
@@ -1189,8 +1189,8 @@
           -93.5763664
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Great Western Coal Mine. Locate the named entrance and distinguish the carrier from the mine name using a dated site map."
     },
     {
       "key": "g02629190102:02629_02_1901-0218:",
@@ -1232,7 +1232,7 @@
       "key": "g02629190102:02629_02_1901-0235:",
       "sheet": 235,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6703776,
@@ -1261,8 +1261,8 @@
           -93.6029224
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Polk County Poor Farm. Use a county acquisition plat and the historic Poor Farm Road approach to locate the separately drawn buildings and corroborate the farm boundary."
     },
     {
       "key": "g02629190101:02629_01_1901-0054:a",
@@ -4472,7 +4472,7 @@
       "key": "g02629190102:02629_02_1901-0213:b",
       "sheet": 213,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5916328875,
@@ -4501,14 +4501,14 @@
           -93.59060821010638
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "The Brooks overlap and its shared source differ by 3.49–4.99 m. Nominal crops cover a dwelling only jointly. The local common-plane trial remains unverified against historic ground controls."
     },
     {
       "key": "g02629190102:02629_02_1901-0213:c",
       "sheet": 213,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6057168,
@@ -4537,14 +4537,14 @@
           -93.5773618
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Two Easton frontage errors decline from 6.28 and 4.06 m to 3.82 and 2.70 m under a joint translation. Keep local until historic right-of-way correspondence is verified."
     },
     {
       "key": "g02629190102:02629_02_1901-0213:d",
       "sheet": 213,
       "part": "d",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6060786,
@@ -4573,8 +4573,8 @@
           -93.5764159
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Two Easton frontage errors decline from 3.73 and 4.84 m to 1.26 and 2.64 m under the joint translation. The existing nominal shared cut already coincides. Independent historic frontage evidence is missing."
     },
     {
       "key": "g02629190102:02629_02_1901-0197:a",
@@ -6380,7 +6380,7 @@
       "key": "g02629190102:02629_02_1901-0232:a",
       "sheet": 232,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5702155,
@@ -6409,8 +6409,8 @@
           -93.6306457
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Capitol City Brick and Pipe Company. Match the 1902 South 12th/Chicago Great Western reference and independently locate the plant rail siding and river pump."
     },
     {
       "key": "g02629190101:02629_01_1901-0013:",

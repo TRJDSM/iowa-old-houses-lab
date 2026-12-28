@@ -1,0 +1,9 @@
+label	role	group	feature	x	y	target_x	target_y
+213c	fit	West-mid-lot	West block interior lot line west end	733	1266	745	1256
+213c	fit	West-mid-lot	West block interior lot line at Searle	918	1266	915	1257
+213c	check	Easton-west	Easton west property front west end	733	1421	745	1401
+213c	check	Easton-west	Easton/Searle NW	918	1338	915	1323
+213d	fit	East-mid-lot	East block interior lot line at Searle	976	1094	982	1087
+213d	fit	East-mid-lot	East block interior lot line east end	1150	1094	1153	1088
+213d	check	Easton-east	Easton/Searle NE	976	1304	983	1292
+213d	check	Easton-east	Easton east property front east end	1150	1232	1153	1214

@@ -4,12 +4,22 @@ Updated 2026-12-28. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, 144 deferred, five rejected and 30 unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, 174 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Collection census and closeout · December 28, 2026
+
+The previous verified research head is `2006809b7b19c844748412a4d63065619ac7e098`. Both live Revised viewers were compared byte for byte with lab `242efef73449e38ccf50d2c30e52101de143e963` and main `6ad52177a34b8356da4f3be59eee0f012291ab2a`. They contain the same 81 placements, including 57 approved and 24 pending (22 additions since the initial 712ed8d checkpoint). No protected record was edited. This final research-only checkpoint keeps both viewer bytes and review status unchanged.
+
+[Easton and exact remaining-inset report](runs/20261228T235511Z-final-insets/README.md) accounts for all 30 previously unexamined entries. Of 260 active records, 57 are approved, 24 preliminary pending, 174 deferred and five rejected. All 30 newly deferred entries have their own archive evidence, confidence, original geometry and next requirement. The 27 historical site names and scopes were checked from original JP2 panels, though most still lack sufficient geographic control. The Iowa DNR geographic query was unavailable through the lab cache and public browse route. Bounded Easton and Fairgrounds 1930s aerial requests timed out. No precise site geometry was inferred from this absence.
+
+A final preflight passed the archive, cache and Node viewer audit, all 116 Python tests, the renderer fixtures and 77 historical file hashes. Key-by-key reconciliation found only the 30 intended tracker and confidence updates and preserved all recorded confidence histories. The joint 213c/d translation lowers held RMSE from 4.83 to 2.76 m and preserves all six sampled owner envelopes over 18 in-view Safari states. Published geometry was preserved because historic frontage identity remains unresolved. 213b has a measured split mismatch and reversible local trial. Earlier reports contain exact 226 rigid and clipping proposals, the 160a displacement trial, and local 191/192/194 clipping proposals. The research evidence and original rollback are reproducible without merging the interrupted dirty original worktree. Local outcomes, raw imagery, source derivatives and usage interruption state are in `scratch/20261227T075604Z-collection-closeout`. Exact allowance readings were unavailable.
+
+When a later session is authorized, the most direct coverage work is to review the existing 226 and 191/192/194 mask trials and verify their outward joins. Use dated frontage or a primary plan to adjudicate 213c/d and the 160a/b street and parcel conflict. Obtain DNR entrance or valuation-plan records for the mine and railroad insets before fitting. The 57 approvals remain protected. Any subsequent review-site changes need the same pending membership on both sites.
 
 ## Main Street frames and targeted insets · December 28, 2026
 

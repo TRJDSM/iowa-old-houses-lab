@@ -1,0 +1,154 @@
+{
+  "source": "c5e7840421506fbbfb3a6b8be1fff2e28d11ff61f319cd30c6f60138a4bc8873",
+  "seamAB": [
+    {
+      "sourceUV": [
+        0.117,
+        0.474
+      ],
+      "signedGridM": [
+        1.330704096937552,
+        -4.806546947918832
+      ],
+      "gapGridM": 4.9873506951240385
+    },
+    {
+      "sourceUV": [
+        0.2,
+        0.474
+      ],
+      "signedGridM": [
+        1.6183883712510578,
+        -4.125837805680931
+      ],
+      "gapGridM": 4.431897846181328
+    },
+    {
+      "sourceUV": [
+        0.3,
+        0.474
+      ],
+      "signedGridM": [
+        1.9649889069260098,
+        -3.3057034136727452
+      ],
+      "gapGridM": 3.8456282274174547
+    },
+    {
+      "sourceUV": [
+        0.376,
+        0.474
+      ],
+      "signedGridM": [
+        2.228400177846197,
+        -2.6823991583660245
+      ],
+      "gapGridM": 3.487267210499895
+    }
+  ],
+  "seamCD": [
+    {
+      "sourceUV": [
+        0.75,
+        0.8
+      ],
+      "signedGridM": [
+        1.5046680346131325e-06,
+        0.00022523757070302963
+      ],
+      "gapGridM": 0.00022524259650895666
+    },
+    {
+      "sourceUV": [
+        0.75,
+        0.85
+      ],
+      "signedGridM": [
+        1.1284719221293926e-06,
+        0.00016892794519662857
+      ],
+      "gapGridM": 0.00016893171436185148
+    },
+    {
+      "sourceUV": [
+        0.75,
+        0.9
+      ],
+      "signedGridM": [
+        7.522758096456528e-07,
+        0.00011261831969022751
+      ],
+      "gapGridM": 0.0001126208322147553
+    },
+    {
+      "sourceUV": [
+        0.75,
+        0.95
+      ],
+      "signedGridM": [
+        3.761379048228264e-07,
+        5.630962550640106e-05
+      ],
+      "gapGridM": 5.631088175827633e-05
+    },
+    {
+      "sourceUV": [
+        0.75,
+        1
+      ],
+      "signedGridM": [
+        0.0,
+        0.0
+      ],
+      "gapGridM": 0.0
+    }
+  ],
+  "topOfBrooksDwelling": {
+    "previewBox": [
+      254,
+      693,
+      302,
+      745
+    ],
+    "sampledNominalFractionByCrop": {
+      "a": 0.7234615384615375,
+      "b": 0.6538461538461547,
+      "c": 0.0,
+      "d": 0.0
+    },
+    "combinedFraction": 1.0
+  },
+  "trialABAlignment": {
+    "originalAnchorsB": [
+      [
+        41.5916328875,
+        -93.59060761010637
+      ],
+      [
+        41.5916426,
+        -93.5895599
+      ],
+      [
+        41.591185187499995,
+        -93.59060821010638
+      ]
+    ],
+    "trialAnchorsB": [
+      [
+        41.59167609723813,
+        -93.59062397009114
+      ],
+      [
+        41.591666622817286,
+        -93.58958685548185
+      ],
+      [
+        41.59123492983168,
+        -93.59063581783691
+      ]
+    ],
+    "existingRegionB": "pct:11.7,47.4,25.9,12.6",
+    "strategy": "Test common archive registration from 213a for this overlapping scanned detail. Do not use for the separate Easton insets. Ground axes and redevelopment remain unverified."
+  },
+  "rollback": "Original anchors and crops preserved in tracker. Remove trial anchors from any local replay."
+}

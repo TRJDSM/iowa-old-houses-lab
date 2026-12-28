@@ -46,6 +46,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Des Moines Coal Mining Company. Resolve which company shaft is shown near the Saylor area, then match the tipple and approach on a mine map.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -57,7 +67,7 @@
       "key": "g02629190102:02629_02_1901-0235:c",
       "sheet": 235,
       "part": "c",
-      "confidence": "unassessed",
+      "confidence": "low",
       "history": [
         {
           "date": "2026-12-21",
@@ -65,6 +75,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "low",
+          "reason": "O. K. Coal Mining Company. A published relative location differs materially from the current Oak Park pair. Establish numbered shaft identity and registration before movement.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -114,6 +134,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Gibson Coal Mine. Match the mine number and time period. A later Gibson hole or modern rail line cannot identify the 1901 hoist alone.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -133,6 +163,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Klondyke Coal Company. Verify the Klondyke or Klondike alias and locate the original operating entrance and shed footprint.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -152,6 +192,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Saylor Coal Company. Match the particular Saylor shaft and rail line to historic plans; the source includes disconnected siding and site features.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -163,7 +213,7 @@
       "key": "g02629190102:02629_02_1901-0236:b",
       "sheet": 236,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -171,6 +221,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Flint Brick Company. Archive assigns the Flint Valley district and 236c northward relative relation. Locate factory kiln frontage and match a dedicated brickworks plan.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -182,7 +242,7 @@
       "key": "g02629190102:02629_02_1901-0236:c",
       "sheet": 236,
       "part": "c",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -190,6 +250,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Oak Park Coal Mining Co.. Archive places this north of Flint Brick. IGS ties it to Polk Junction and disputes the O. K. relative configuration. Confirm the exact shaft geometries.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -209,6 +279,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Miners’ Cooperative Coal and Mining Association, Lake Park Mine. Use the mine number or shaft record to locate the site; the historic label and nominal crop do not establish the footprint.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -228,6 +308,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Procter Coal and Mining Company. Identify the main shaft and detached air shaft in a mine plan and separate the neighboring brick caption from this panel.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -247,6 +337,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Des Moines Co-operative Brick Company. Confirm the plant location rather than the Locust/3rd office, then identify adjacent slough and drying buildings in a dated aerial or industrial plan.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -266,6 +366,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Merrill Brick. Find a cadastral or plant plan with the works building axis and adjacent rail course.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -285,6 +395,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Clifton Heights Coal Company. Locate the named shaft and dump in catalogued mine geodata, then check the slope and siding orientation.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -304,6 +424,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Midway Coal Mining Company. Identify the mapped main or air shaft on a mine plan; the source's distance from the post office alone leaves multiple locations.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -391,6 +521,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Christy Coal Company. Use the geological survey's Youngstown district lead to find the numbered mine and its shaft location. District identification is too broad for a fit.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -448,6 +588,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Jones Coal Company. Confirm the specifically named shaft four miles east of the post office from the mine registry. Verify any 1957 atlas overlap before using it as a location.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -467,6 +617,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Star Brick Yard. Locate the yard as opposed to its business office and identify kiln rows or adjoining right-of-way in a dated industrial plan.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -486,6 +646,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Fred Regill brick yard as drawn. Resolve historical Fredregill versus Fred Regill spellings, then locate the exact works footprint with a deed or township map.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -505,6 +675,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Gutman rendering works. Identify rail-served plant lot and the rendering building in a dated parcel or railroad plan.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -524,6 +704,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Dale Brick Company. Find the brickworks parcel or clay pit perimeter before attempting to align buildings.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -543,6 +733,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "N. H. Brereton brick yard. Identify where this yard operated and use the source scale to evaluate a dated plan of the kilns or yard boundaries.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -652,6 +852,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Maple Grove Coal Mining Company. Find mine site and rail switch plan. A shaft and one siding are printed, without verified modern homologues.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -671,6 +881,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Carbondale coal mine by rail and a pond. Identify the particular Carbondale operation and stable railway curve. The shaft number remains unverified.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -690,6 +910,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Carbondale Coal Company Mine No. 2. Use the geology report's Township 78 Range 23 Section 9 lead, then establish the particular surface shaft and rail geometry.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -709,6 +939,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Hyde Park Sanitarium. Find a dated institutional parcel and locate the main building and carriage approach. Current anchor attribution has no independent confirmation.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -728,6 +968,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Great Western Coal Mine. Locate the named entrance and distinguish the carrier from the mine name using a dated site map.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -777,6 +1027,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Polk County Poor Farm. Use a county acquisition plat and the historic Poor Farm Road approach to locate the separately drawn buildings and corroborate the farm boundary.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3549,7 +3809,7 @@
       "key": "g02629190102:02629_02_1901-0213:b",
       "sheet": 213,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -3557,6 +3817,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "The Brooks overlap and its shared source differ by 3.49–4.99 m. Nominal crops cover a dwelling only jointly. The local common-plane trial remains unverified against historic ground controls.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/213-split-check.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3568,7 +3838,7 @@
       "key": "g02629190102:02629_02_1901-0213:c",
       "sheet": 213,
       "part": "c",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -3576,6 +3846,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate",
+          "reason": "Two Easton frontage errors decline from 6.28 and 4.06 m to 3.82 and 2.70 m under a joint translation. Keep local until historic right-of-way correspondence is verified.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/easton-joint-models.json"
+          ],
+          "basis": "Archived original and frozen property comparisons with trial rendering. Cadastral lineage and possible road widening remain open."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3587,7 +3867,7 @@
       "key": "g02629190102:02629_02_1901-0213:d",
       "sheet": 213,
       "part": "d",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -3595,6 +3875,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate",
+          "reason": "Two Easton frontage errors decline from 3.73 and 4.84 m to 1.26 and 2.64 m under the joint translation. The existing nominal shared cut already coincides. Independent historic frontage evidence is missing.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/easton-joint-models.json"
+          ],
+          "basis": "Archived original and frozen property comparisons with trial rendering. Cadastral lineage and possible road widening remain open."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5276,6 +5566,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Capitol City Brick and Pipe Company. Match the 1902 South 12th/Chicago Great Western reference and independently locate the plant rail siding and river pump.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
