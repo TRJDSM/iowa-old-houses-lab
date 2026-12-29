@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "84ddcd034503299427043ebd106cd24b6284733e",
+  "reviewBlob": "a9bfe4ce0c80f562d7d54b46dba04d96956ad8ff",
   "approvedCount": 57,
   "entries": [
     {
@@ -5300,7 +5300,7 @@
       "key": "g02629190102:02629_02_1901-0176:",
       "sheet": 176,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.584285,
@@ -5317,20 +5317,20 @@
       ],
       "currentAnchors": [
         [
-          41.584285,
-          -93.6004802
+          41.58442185185634,
+          -93.60071950871448
         ],
         [
-          41.5849183,
-          -93.5967459
+          41.58519962670457,
+          -93.59683874903655
         ],
         [
-          41.5812325,
-          -93.5994768
+          41.580984499214125,
+          -93.59954423845655
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Uniform scale improves all 12 western join samples and lowers Shaw RMSE from 11.40 to 5.07 m. SE 13th and Shaw SW worsens from 4.83 to 7.01 m. Verify unequal scales and the SE 14th diagonal."
+      "report": "docs/runs/20261229T005225Z-sheet-176-correction/placement.json",
+      "note": "Affine placement improves the held Shaw cadastral grid, independently observed historic street axes, and all nine measured joins to approved Sheet 175. The former SE 14th corridor and rail-edge parcels remain less constrained."
     },
     {
       "key": "g02629190102:02629_02_1901-0183:",

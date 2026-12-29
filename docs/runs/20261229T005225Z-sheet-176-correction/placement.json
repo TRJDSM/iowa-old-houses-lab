@@ -1,0 +1,101 @@
+{
+  "key": "g02629190102:02629_02_1901-0176:",
+  "sheet": 176,
+  "part": null,
+  "status": "candidate_pending_review",
+  "confidence": "moderate-high",
+  "reason": "Affine placement improves the held Shaw cadastral grid, independently observed historic street axes, and all nine measured joins to approved Sheet 175. The former SE 14th corridor and rail-edge parcels remain less constrained.",
+  "inputResearch": "136d736093ed33f4e15006836deb2a55983212fa",
+  "previousTrackerEntry": {
+    "key": "g02629190102:02629_02_1901-0176:",
+    "sheet": 176,
+    "part": null,
+    "status": "deferred",
+    "originalAnchors": [
+      [
+        41.584285,
+        -93.6004802
+      ],
+      [
+        41.5849183,
+        -93.5967459
+      ],
+      [
+        41.5812325,
+        -93.5994768
+      ]
+    ],
+    "currentAnchors": [
+      [
+        41.584285,
+        -93.6004802
+      ],
+      [
+        41.5849183,
+        -93.5967459
+      ],
+      [
+        41.5812325,
+        -93.5994768
+      ]
+    ],
+    "report": "data/controls/east-screen-02.json",
+    "note": "Uniform scale improves all 12 western join samples and lowers Shaw RMSE from 11.40 to 5.07 m. SE 13th and Shaw SW worsens from 4.83 to 7.01 m. Verify unequal scales and the SE 14th diagonal."
+  },
+  "anchorBefore": [
+    [
+      41.584285,
+      -93.6004802
+    ],
+    [
+      41.5849183,
+      -93.5967459
+    ],
+    [
+      41.5812325,
+      -93.5994768
+    ]
+  ],
+  "anchorAfter": [
+    [
+      41.58442185185634,
+      -93.60071950871448
+    ],
+    [
+      41.58519962670457,
+      -93.59683874903655
+    ],
+    [
+      41.580984499214125,
+      -93.59954423845655
+    ]
+  ],
+  "basis": "Scott and Maury cadastral fit, withheld Shaw checks, two historical aerial epochs, printed scale and nine independent relative ink ties to locked 175.",
+  "evidence": [
+    "docs/runs/20261229T005225Z-sheet-176-correction/README.md",
+    "docs/runs/20261229T005225Z-sheet-176-correction/observations.json",
+    "docs/runs/20261220T065623Z-sheets-175-176-8a/README.md",
+    "docs/runs/20261229T005225Z-sheet-176-correction/safari-checks.json"
+  ],
+  "measurements": {
+    "heldShawRMSEGridMetres": [
+      11.395897381853036,
+      2.8042598705126953
+    ],
+    "heldShawCount": 8,
+    "join175RMSEGridMetres": [
+      15.396081563808155,
+      0.5899836303207316
+    ],
+    "join175Count": 9,
+    "aerial1930RMSEGridMetres": [
+      16.456775166201584,
+      4.028567775141065
+    ],
+    "aerial1950RMSEGridMetres": [
+      14.273749362280526,
+      6.052584983255769
+    ]
+  },
+  "limitations": "Eastern corridor, viaduct take, rail geometry, and cadastral lineage leave locally weaker support. Aerial values compare travel axes, share unresolved registration lineage, and have about 5 m point-picking uncertainty. Renderer verification uses verified archive-derived JPEGs."
+}
