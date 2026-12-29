@@ -4,12 +4,18 @@ Updated 2026-12-28. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, two corrected pending parts on Sheet 213, 172 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, three corrected pending placements on Sheets 176 and 213, 171 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Sheet 176 correction · December 28, 2026
+
+The paired Sheet 213 GitHub heads were verified before starting this checkpoint at research `8d8de6ff6a5b60e007708035d9d743fae47d1040`. The first Pages check still served the preceding version. Sheet 176 is **moderate-high** confidence. Withheld Shaw residuals fall from 11.40 to 2.80 m RMSE and nine ties to approved 175 from 15.40 to 0.59 m. Both archived aerial epochs favor the correction. The old SE 14th corridor and rail edge have limited ground control. Two complete repeat Safari windows preserved the sampled detached building and the western ink. [Exact anchors, fit, rollback and renderer measurements](runs/20261229T005225Z-sheet-176-correction/README.md).
+
+Paired publication targets are lab `82f73d7e4a35ed0962cc6cdf874c1d190a365594` and main `79e5547382d397cc06f6d3ee1344fa54c220e82a`. Revised now has 84 entries, with 57 owner approvals, 24 pending originals and three corrected parts or sheets on two distinct sheets. The lab and research Node and historical checks, main scope and syntax checks, and the bounded renderer comparison passed. The previous checkpoint ran all 116 Python tests. Local image and browser evidence remains in `scratch/20261229T005225Z-geographic-corrections`. Next, finish the northern and southern join replay for Sheet 172 and decide how the opposite-side hydrant symbols constrain its correction.
 
 ## Sheet 213 Easton correction · December 28, 2026
 

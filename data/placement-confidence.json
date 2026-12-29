@@ -4649,7 +4649,7 @@
       "key": "g02629190102:02629_02_1901-0176:",
       "sheet": 176,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4659,6 +4659,40 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "Affine placement improves the held Shaw cadastral grid, independently observed historic street axes, and all nine measured joins to approved Sheet 175. The former SE 14th corridor and rail-edge parcels remain less constrained.",
+          "source": [
+            "docs/runs/20261229T005225Z-sheet-176-correction/placement.json",
+            "docs/runs/20261229T005225Z-sheet-176-correction/README.md",
+            "docs/runs/20261229T005225Z-sheet-176-correction/observations.json",
+            "docs/runs/20261220T065623Z-sheets-175-176-8a/README.md",
+            "docs/runs/20261229T005225Z-sheet-176-correction/safari-checks.json"
+          ],
+          "basis": "Scott and Maury cadastral fit, withheld Shaw checks, two historical aerial epochs, printed scale and nine independent relative ink ties to locked 175.",
+          "measurements": {
+            "heldShawRMSEGridMetres": [
+              11.395897381853036,
+              2.8042598705126953
+            ],
+            "heldShawCount": 8,
+            "join175RMSEGridMetres": [
+              15.396081563808155,
+              0.5899836303207316
+            ],
+            "join175Count": 9,
+            "aerial1930RMSEGridMetres": [
+              16.456775166201584,
+              4.028567775141065
+            ],
+            "aerial1950RMSEGridMetres": [
+              14.273749362280526,
+              6.052584983255769
+            ]
+          },
+          "limitations": "Eastern corridor, viaduct take, rail geometry, and cadastral lineage leave locally weaker support. Aerial values compare travel axes, share unresolved registration lineage, and have about 5 m point-picking uncertainty. Renderer verification uses verified archive-derived JPEGs."
         }
       ],
       "initialTrackerStatus": "deferred",

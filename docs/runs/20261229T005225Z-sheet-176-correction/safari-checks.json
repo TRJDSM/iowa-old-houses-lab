@@ -1,0 +1,1261 @@
+{
+  "windows": [
+    {
+      "center": [
+        41.58275171588991,
+        -93.59616508236032
+      ],
+      "states": 18,
+      "rendererSHA256": "92cd050b6f749f2fc4a51b517aa0d2a26779a64bc4fda9d4f3c04b707162fb15",
+      "responseRecords": {
+        "174/2400,/0/default.jpg": {
+          "sha256": "acf25d7b013c598686a768c550a82cdff0b8be504e6d90a9828f623847205c26",
+          "bytes": 1190419,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0174:",
+          "source_sha256": "e054e96ed4f24492f19d3fb22e6526132b40302cbf9231a95b08cf8cea7cd169"
+        },
+        "175/2400,/0/default.jpg": {
+          "sha256": "8f225846a2f05288ea440e418178bf854c4188eef7a1bbb9aca3ee034ec38b86",
+          "bytes": 1017044,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0175:",
+          "source_sha256": "db9651e2d39124b2dca04369dc57cc6fe7e607cd78f3c8a859c8f33e9d2e55e9"
+        },
+        "176/2400,/0/default.jpg": {
+          "sha256": "33a6ab1e9611ae28e29c7c5eb7f49b30fc06733592bff1d8a2e6159b120e257e",
+          "bytes": 1015714,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0176:",
+          "source_sha256": "4892aaa746bca389304a6eac3fcde3a24de42c7d964d4c5d3b34eaef79152362"
+        },
+        "178/2400,/0/default.jpg": {
+          "sha256": "1ba602c2892416a898dad2fc0f28f1695e2dc93c3c172de6788aa6eb23737abf",
+          "bytes": 1029857,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0178:",
+          "source_sha256": "f4d9c07b5758e77d7d59ee2f4f8ad32a02571e5404f1e5166351bfb465fbcf08"
+        },
+        "174/500,/0/default.jpg": {
+          "sha256": "63b1277e614ba8aefb6e359c1edef20789d9a1754db48e0e794d0c4034079b49",
+          "bytes": 82712,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0174:",
+          "source_sha256": "e054e96ed4f24492f19d3fb22e6526132b40302cbf9231a95b08cf8cea7cd169"
+        },
+        "175/500,/0/default.jpg": {
+          "sha256": "cfb10aebc73f5e9ebe1c52c5a40cf94644d218387d6e5085f6a23fff8aa78fa5",
+          "bytes": 70162,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0175:",
+          "source_sha256": "db9651e2d39124b2dca04369dc57cc6fe7e607cd78f3c8a859c8f33e9d2e55e9"
+        },
+        "176/500,/0/default.jpg": {
+          "sha256": "30df4c0cc9678e2dc596060ea491dca61c7a9b303754a92667211da17785d239",
+          "bytes": 69984,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0176:",
+          "source_sha256": "4892aaa746bca389304a6eac3fcde3a24de42c7d964d4c5d3b34eaef79152362"
+        },
+        "178/500,/0/default.jpg": {
+          "sha256": "b3024d331fe3824d96be94f4a50badc411b8a4bf95fc9f02c47f06bb9b05637e",
+          "bytes": 73995,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0178:",
+          "source_sha256": "f4d9c07b5758e77d7d59ee2f4f8ad32a02571e5404f1e5166351bfb465fbcf08"
+        },
+        "174/900,/0/default.jpg": {
+          "sha256": "c9cc2f8d0aa1b0fcc3647da6324b49ff14fed6e0bd2424c50035145fd73a1aeb",
+          "bytes": 221502,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0174:",
+          "source_sha256": "e054e96ed4f24492f19d3fb22e6526132b40302cbf9231a95b08cf8cea7cd169"
+        },
+        "176/900,/0/default.jpg": {
+          "sha256": "b1afc3eb161a564a707ce24ef9565902dedf1a28edac9403df91a3559d4fca62",
+          "bytes": 183691,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0176:",
+          "source_sha256": "4892aaa746bca389304a6eac3fcde3a24de42c7d964d4c5d3b34eaef79152362"
+        },
+        "178/900,/0/default.jpg": {
+          "sha256": "bc0fa090e79561496298a660ca4696664e363938b7d16b68a52aba19649260a6",
+          "bytes": 195197,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0178:",
+          "source_sha256": "f4d9c07b5758e77d7d59ee2f4f8ad32a02571e5404f1e5166351bfb465fbcf08"
+        },
+        "175/900,/0/default.jpg": {
+          "sha256": "57228180c3caf8f94d321af0a7e17efb76cb84e6aea633b37ee24fff1681f60f",
+          "bytes": 186283,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0175:",
+          "source_sha256": "db9651e2d39124b2dca04369dc57cc6fe7e607cd78f3c8a859c8f33e9d2e55e9"
+        }
+      },
+      "features": [
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0175:",
+            "owner": "175",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "small outbuilding along SE 11th, block 6",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.8097982708933718,
+                    0.734959349593496
+                  ],
+                  [
+                    0.8097982708933718,
+                    0.7455284552845528
+                  ],
+                  [
+                    0.7963496637848223,
+                    0.7455284552845528
+                  ],
+                  [
+                    0.7963496637848223,
+                    0.734959349593496
+                  ],
+                  [
+                    0.8097982708933718,
+                    0.734959349593496
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 25,
+              "isolated": 25,
+              "combined": 25
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 25,
+              "isolated": 25,
+              "combined": 25
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 25,
+              "isolated": 25,
+              "combined": 25
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 96,
+              "isolated": 96,
+              "combined": 96
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 96,
+              "isolated": 96,
+              "combined": 96
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 96,
+              "isolated": 96,
+              "combined": 96
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0175:",
+            "owner": "175",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "small outbuilding south of Shaw, block 7",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.7800192122958693,
+                    0.9447154471544715
+                  ],
+                  [
+                    0.7800192122958693,
+                    0.9569105691056911
+                  ],
+                  [
+                    0.765609990393852,
+                    0.9569105691056911
+                  ],
+                  [
+                    0.765609990393852,
+                    0.9447154471544715
+                  ],
+                  [
+                    0.7800192122958693,
+                    0.9447154471544715
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 29,
+              "isolated": 29,
+              "combined": 29
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 29,
+              "isolated": 29,
+              "combined": 29
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 29,
+              "isolated": 29,
+              "combined": 29
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 116,
+              "isolated": 116,
+              "combined": 116
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 116,
+              "isolated": 116,
+              "combined": 116
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 116,
+              "isolated": 116,
+              "combined": 116
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0176:",
+            "owner": "176",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "small outbuilding near west ends of Allen lots",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.1335254562920269,
+                    0.02032520325203252
+                  ],
+                  [
+                    0.1335254562920269,
+                    0.034959349593495934
+                  ],
+                  [
+                    0.10758885686839577,
+                    0.034959349593495934
+                  ],
+                  [
+                    0.10758885686839577,
+                    0.02032520325203252
+                  ],
+                  [
+                    0.1335254562920269,
+                    0.02032520325203252
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 64,
+              "isolated": 64,
+              "combined": 64
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 64,
+              "isolated": 64,
+              "combined": 64
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 64,
+              "isolated": 64,
+              "combined": 64
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 251,
+              "isolated": 251,
+              "combined": 251
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 251,
+              "isolated": 251,
+              "combined": 251
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 251,
+              "isolated": 251,
+              "combined": 251
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0176:",
+            "owner": "176",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "Small detached structure and wall on the near side of the eastern scan frame",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.9740634005763689,
+                    0.7
+                  ],
+                  [
+                    0.9740634005763689,
+                    0.7154471544715447
+                  ],
+                  [
+                    0.9558117195004803,
+                    0.7154471544715447
+                  ],
+                  [
+                    0.9558117195004803,
+                    0.7
+                  ],
+                  [
+                    0.9740634005763689,
+                    0.7
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 46,
+              "isolated": 46,
+              "combined": 46
+            },
+            {
+              "state": "state-0-1.json",
+              "zoom": 20,
+              "tested": 2986,
+              "isolated": 2986,
+              "combined": 2986
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 46,
+              "isolated": 46,
+              "combined": 46
+            },
+            {
+              "state": "state-1-0.json",
+              "zoom": 20,
+              "tested": 2986,
+              "isolated": 2986,
+              "combined": 2986
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 46,
+              "isolated": 46,
+              "combined": 46
+            },
+            {
+              "state": "state-1-2.json",
+              "zoom": 20,
+              "tested": 2986,
+              "isolated": 2986,
+              "combined": 2986
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 185,
+              "isolated": 185,
+              "combined": 185
+            },
+            {
+              "state": "state-2-1.json",
+              "zoom": 20,
+              "tested": 11948,
+              "isolated": 11948,
+              "combined": 11948
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 185,
+              "isolated": 185,
+              "combined": 185
+            },
+            {
+              "state": "state-3-0.json",
+              "zoom": 20,
+              "tested": 11948,
+              "isolated": 11948,
+              "combined": 11948
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 185,
+              "isolated": 185,
+              "combined": 185
+            },
+            {
+              "state": "state-3-2.json",
+              "zoom": 20,
+              "tested": 11948,
+              "isolated": 11948,
+              "combined": 11948
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 185,
+              "isolated": 185,
+              "combined": 185
+            },
+            {
+              "state": "state-4-1.json",
+              "zoom": 20,
+              "tested": 11948,
+              "isolated": 11948,
+              "combined": 11948
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 185,
+              "isolated": 185,
+              "combined": 185
+            },
+            {
+              "state": "state-5-0.json",
+              "zoom": 20,
+              "tested": 11948,
+              "isolated": 11948,
+              "combined": 11948
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 185,
+              "isolated": 185,
+              "combined": 185
+            },
+            {
+              "state": "state-5-2.json",
+              "zoom": 20,
+              "tested": 11948,
+              "isolated": 11948,
+              "combined": 11948
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0176:",
+            "owner": "176",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "small structures near the north edge of Maury, block 11",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.7137367915465899,
+                    0.8268292682926829
+                  ],
+                  [
+                    0.7137367915465899,
+                    0.8414634146341463
+                  ],
+                  [
+                    0.6983669548511047,
+                    0.8414634146341463
+                  ],
+                  [
+                    0.6983669548511047,
+                    0.8268292682926829
+                  ],
+                  [
+                    0.7137367915465899,
+                    0.8268292682926829
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 38,
+              "isolated": 38,
+              "combined": 38
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 38,
+              "isolated": 38,
+              "combined": 38
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 38,
+              "isolated": 38,
+              "combined": 38
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 148,
+              "isolated": 148,
+              "combined": 148
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 148,
+              "isolated": 148,
+              "combined": 148
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 148,
+              "isolated": 148,
+              "combined": 148
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 148,
+              "isolated": 148,
+              "combined": 148
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 148,
+              "isolated": 148,
+              "combined": 148
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 148,
+              "isolated": 148,
+              "combined": 148
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "center": [
+        41.58292862874985,
+        -93.59982654646558
+      ],
+      "states": 18,
+      "rendererSHA256": "92cd050b6f749f2fc4a51b517aa0d2a26779a64bc4fda9d4f3c04b707162fb15",
+      "responseRecords": {
+        "174/2400,/0/default.jpg": {
+          "sha256": "acf25d7b013c598686a768c550a82cdff0b8be504e6d90a9828f623847205c26",
+          "bytes": 1190419,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0174:",
+          "source_sha256": "e054e96ed4f24492f19d3fb22e6526132b40302cbf9231a95b08cf8cea7cd169"
+        },
+        "175/2400,/0/default.jpg": {
+          "sha256": "8f225846a2f05288ea440e418178bf854c4188eef7a1bbb9aca3ee034ec38b86",
+          "bytes": 1017044,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0175:",
+          "source_sha256": "db9651e2d39124b2dca04369dc57cc6fe7e607cd78f3c8a859c8f33e9d2e55e9"
+        },
+        "176/2400,/0/default.jpg": {
+          "sha256": "33a6ab1e9611ae28e29c7c5eb7f49b30fc06733592bff1d8a2e6159b120e257e",
+          "bytes": 1015714,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0176:",
+          "source_sha256": "4892aaa746bca389304a6eac3fcde3a24de42c7d964d4c5d3b34eaef79152362"
+        },
+        "178/2400,/0/default.jpg": {
+          "sha256": "1ba602c2892416a898dad2fc0f28f1695e2dc93c3c172de6788aa6eb23737abf",
+          "bytes": 1029857,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0178:",
+          "source_sha256": "f4d9c07b5758e77d7d59ee2f4f8ad32a02571e5404f1e5166351bfb465fbcf08"
+        },
+        "174/500,/0/default.jpg": {
+          "sha256": "63b1277e614ba8aefb6e359c1edef20789d9a1754db48e0e794d0c4034079b49",
+          "bytes": 82712,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0174:",
+          "source_sha256": "e054e96ed4f24492f19d3fb22e6526132b40302cbf9231a95b08cf8cea7cd169"
+        },
+        "176/500,/0/default.jpg": {
+          "sha256": "30df4c0cc9678e2dc596060ea491dca61c7a9b303754a92667211da17785d239",
+          "bytes": 69984,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0176:",
+          "source_sha256": "4892aaa746bca389304a6eac3fcde3a24de42c7d964d4c5d3b34eaef79152362"
+        },
+        "175/500,/0/default.jpg": {
+          "sha256": "cfb10aebc73f5e9ebe1c52c5a40cf94644d218387d6e5085f6a23fff8aa78fa5",
+          "bytes": 70162,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0175:",
+          "source_sha256": "db9651e2d39124b2dca04369dc57cc6fe7e607cd78f3c8a859c8f33e9d2e55e9"
+        },
+        "178/500,/0/default.jpg": {
+          "sha256": "b3024d331fe3824d96be94f4a50badc411b8a4bf95fc9f02c47f06bb9b05637e",
+          "bytes": 73995,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0178:",
+          "source_sha256": "f4d9c07b5758e77d7d59ee2f4f8ad32a02571e5404f1e5166351bfb465fbcf08"
+        },
+        "174/900,/0/default.jpg": {
+          "sha256": "c9cc2f8d0aa1b0fcc3647da6324b49ff14fed6e0bd2424c50035145fd73a1aeb",
+          "bytes": 221502,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0174:",
+          "source_sha256": "e054e96ed4f24492f19d3fb22e6526132b40302cbf9231a95b08cf8cea7cd169"
+        },
+        "175/900,/0/default.jpg": {
+          "sha256": "57228180c3caf8f94d321af0a7e17efb76cb84e6aea633b37ee24fff1681f60f",
+          "bytes": 186283,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0175:",
+          "source_sha256": "db9651e2d39124b2dca04369dc57cc6fe7e607cd78f3c8a859c8f33e9d2e55e9"
+        },
+        "176/900,/0/default.jpg": {
+          "sha256": "b1afc3eb161a564a707ce24ef9565902dedf1a28edac9403df91a3559d4fca62",
+          "bytes": 183691,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0176:",
+          "source_sha256": "4892aaa746bca389304a6eac3fcde3a24de42c7d964d4c5d3b34eaef79152362"
+        },
+        "178/900,/0/default.jpg": {
+          "sha256": "bc0fa090e79561496298a660ca4696664e363938b7d16b68a52aba19649260a6",
+          "bytes": 195197,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0178:",
+          "source_sha256": "f4d9c07b5758e77d7d59ee2f4f8ad32a02571e5404f1e5166351bfb465fbcf08"
+        }
+      },
+      "features": [
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0175:",
+            "owner": "175",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "small outbuilding along SE 11th, block 6",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.8097982708933718,
+                    0.734959349593496
+                  ],
+                  [
+                    0.8097982708933718,
+                    0.7455284552845528
+                  ],
+                  [
+                    0.7963496637848223,
+                    0.7455284552845528
+                  ],
+                  [
+                    0.7963496637848223,
+                    0.734959349593496
+                  ],
+                  [
+                    0.8097982708933718,
+                    0.734959349593496
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 25,
+              "isolated": 25,
+              "combined": 25
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 25,
+              "isolated": 25,
+              "combined": 25
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 25,
+              "isolated": 25,
+              "combined": 25
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 96,
+              "isolated": 96,
+              "combined": 96
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 96,
+              "isolated": 96,
+              "combined": 96
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 96,
+              "isolated": 96,
+              "combined": 96
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 96,
+              "isolated": 96,
+              "combined": 96
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 96,
+              "isolated": 96,
+              "combined": 96
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 96,
+              "isolated": 96,
+              "combined": 96
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0175:",
+            "owner": "175",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "small outbuilding south of Shaw, block 7",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.7800192122958693,
+                    0.9447154471544715
+                  ],
+                  [
+                    0.7800192122958693,
+                    0.9569105691056911
+                  ],
+                  [
+                    0.765609990393852,
+                    0.9569105691056911
+                  ],
+                  [
+                    0.765609990393852,
+                    0.9447154471544715
+                  ],
+                  [
+                    0.7800192122958693,
+                    0.9447154471544715
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 29,
+              "isolated": 29,
+              "combined": 29
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 29,
+              "isolated": 29,
+              "combined": 29
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 29,
+              "isolated": 29,
+              "combined": 29
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 116,
+              "isolated": 116,
+              "combined": 116
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 116,
+              "isolated": 116,
+              "combined": 116
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 116,
+              "isolated": 116,
+              "combined": 116
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 116,
+              "isolated": 116,
+              "combined": 116
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 116,
+              "isolated": 116,
+              "combined": 116
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 116,
+              "isolated": 116,
+              "combined": 116
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0176:",
+            "owner": "176",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "small outbuilding near west ends of Allen lots",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.1335254562920269,
+                    0.02032520325203252
+                  ],
+                  [
+                    0.1335254562920269,
+                    0.034959349593495934
+                  ],
+                  [
+                    0.10758885686839577,
+                    0.034959349593495934
+                  ],
+                  [
+                    0.10758885686839577,
+                    0.02032520325203252
+                  ],
+                  [
+                    0.1335254562920269,
+                    0.02032520325203252
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 64,
+              "isolated": 64,
+              "combined": 64
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 64,
+              "isolated": 64,
+              "combined": 64
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 64,
+              "isolated": 64,
+              "combined": 64
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 251,
+              "isolated": 251,
+              "combined": 251
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 251,
+              "isolated": 251,
+              "combined": 251
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 251,
+              "isolated": 251,
+              "combined": 251
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 251,
+              "isolated": 251,
+              "combined": 251
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 251,
+              "isolated": 251,
+              "combined": 251
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 251,
+              "isolated": 251,
+              "combined": 251
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0176:",
+            "owner": "176",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "Small detached structure and wall on the near side of the eastern scan frame",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.9740634005763689,
+                    0.7
+                  ],
+                  [
+                    0.9740634005763689,
+                    0.7154471544715447
+                  ],
+                  [
+                    0.9558117195004803,
+                    0.7154471544715447
+                  ],
+                  [
+                    0.9558117195004803,
+                    0.7
+                  ],
+                  [
+                    0.9740634005763689,
+                    0.7
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 46,
+              "isolated": 46,
+              "combined": 46
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 46,
+              "isolated": 46,
+              "combined": 46
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 46,
+              "isolated": 46,
+              "combined": 46
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 185,
+              "isolated": 185,
+              "combined": 185
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 185,
+              "isolated": 185,
+              "combined": 185
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 185,
+              "isolated": 185,
+              "combined": 185
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0176:",
+            "owner": "176",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "small structures near the north edge of Maury, block 11",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.7137367915465899,
+                    0.8268292682926829
+                  ],
+                  [
+                    0.7137367915465899,
+                    0.8414634146341463
+                  ],
+                  [
+                    0.6983669548511047,
+                    0.8414634146341463
+                  ],
+                  [
+                    0.6983669548511047,
+                    0.8268292682926829
+                  ],
+                  [
+                    0.7137367915465899,
+                    0.8268292682926829
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 38,
+              "isolated": 38,
+              "combined": 38
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 38,
+              "isolated": 38,
+              "combined": 38
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 38,
+              "isolated": 38,
+              "combined": 38
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 148,
+              "isolated": 148,
+              "combined": 148
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 148,
+              "isolated": 148,
+              "combined": 148
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 148,
+              "isolated": 148,
+              "combined": 148
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": "The initial east proxy sampled frame and paper with an incorrect structure label. Repositioned the envelope from the original scan to cover the yellow eastern building and wall west of the PBX cut. The restarted two windows completed. No earlier result was discarded from scratch."
+}
