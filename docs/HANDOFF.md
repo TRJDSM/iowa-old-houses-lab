@@ -4,12 +4,18 @@ Updated 2026-12-28. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, 174 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, two corrected pending parts on Sheet 213, 172 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Sheet 213 Easton correction · December 28, 2026
+
+Resumed from verified research `136d736093ed33f4e15006836deb2a55983212fa` with the original dirty checkout preserved separately. Parts 213c and 213d are moderate confidence. The common translation keeps their source cut coincident and improves joint held frontage RMSE from 4.83 to 2.76 m. Two bounded historical aerials corroborate the eastward and northerly adjustment at street scale. The exact legal frontage remains unverified. [Individual anchors, rollback, reference checks and renderer evidence](runs/20261229T005225Z-sheet-213-correction/README.md).
+
+The paired publication targets are lab `64b39f814e02d51f13bfb1bbeb51c97bb7cf8482` and main `60ba4644a6eef5f9d11e56b6221e730e4702aa48`. They contain the same 83 Revised entries, including the 57 protected approvals, 24 pending originals and two corrected parts on one distinct sheet. Both HTML scope checks, lab and research Node integrity, the renderer fixtures, 116 Python tests, archive audit and the historical 77-hash verifier passed. The saved 18-state Safari replay checked the six sample envelopes at these exact anchors. Actual IIIF responses and deployment are checked separately. Local aerials and diagnostics are under `scratch/20261229T005225Z-geographic-corrections`. The next candidate is 176, with a saved affine fit and complete resumed renderer observations. Sheet 226 still needs explicit approval for the Revised-only church mask remedy.
 
 ## Collection census and closeout · December 28, 2026
 

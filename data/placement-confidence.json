@@ -3856,6 +3856,41 @@
             "docs/runs/20261228T235511Z-final-insets/easton-joint-models.json"
           ],
           "basis": "Archived original and frozen property comparisons with trial rendering. Cadastral lineage and possible road widening remain open."
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate",
+          "reason": "The joint translation improves withheld Easton frontage comparisons and moves the drawn road axis toward both the 1930s and 1950s roadway traces. It preserves the shared 213c/d cut; the legal frontage and whole-crop coverage remain uncertain.",
+          "source": [
+            "docs/runs/20261229T005225Z-sheet-213-correction/213c.json",
+            "docs/runs/20261229T005225Z-sheet-213-correction/historical-aerial-checks.json",
+            "docs/runs/20261228T235511Z-final-insets/easton-joint-models.json",
+            "docs/runs/20261228T235511Z-final-insets/213-split-check.json",
+            "docs/runs/20261228T235511Z-final-insets/213-render-summary.json"
+          ],
+          "basis": "Separate archived interior lot lines and withheld street-front corners, a joint same-source cut, plus diagnostic travel-axis checks against independently acquired historic orthophotos.",
+          "measurements": {
+            "heldFrontageRMSEGridMetres": [
+              5.290126326183854,
+              3.3081127071328345
+            ],
+            "heldPointCount": 2,
+            "jointHeldRMSEGridMetres": [
+              4.828796476440934,
+              2.759586674246063
+            ],
+            "orthophotoNormalRMSEGridMetres": {
+              "easton-1930-dnr": [
+                3.6973259624254418,
+                2.235029098342191
+              ],
+              "easton-1950": [
+                2.71951246609606,
+                1.2643097037475228
+              ]
+            }
+          },
+          "limitations": "The same 2017 cadastral lineage provides fit and held corners. The 1930s and 1950s photos corroborate the corridor but cannot identify exact legal frontages. Their date within the collection and common registration remain unresolved. The archived replay used nominal unrotated crop derivatives, not exact live IIIF responses."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3885,6 +3920,41 @@
             "docs/runs/20261228T235511Z-final-insets/easton-joint-models.json"
           ],
           "basis": "Archived original and frozen property comparisons with trial rendering. Cadastral lineage and possible road widening remain open."
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate",
+          "reason": "The joint translation improves withheld Easton frontage comparisons and moves the drawn road axis toward both the 1930s and 1950s roadway traces. It preserves the shared 213c/d cut; the legal frontage and whole-crop coverage remain uncertain.",
+          "source": [
+            "docs/runs/20261229T005225Z-sheet-213-correction/213d.json",
+            "docs/runs/20261229T005225Z-sheet-213-correction/historical-aerial-checks.json",
+            "docs/runs/20261228T235511Z-final-insets/easton-joint-models.json",
+            "docs/runs/20261228T235511Z-final-insets/213-split-check.json",
+            "docs/runs/20261228T235511Z-final-insets/213-render-summary.json"
+          ],
+          "basis": "Separate archived interior lot lines and withheld street-front corners, a joint same-source cut, plus diagnostic travel-axis checks against independently acquired historic orthophotos.",
+          "measurements": {
+            "heldFrontageRMSEGridMetres": [
+              4.318462026554511,
+              2.0705138353218415
+            ],
+            "heldPointCount": 2,
+            "jointHeldRMSEGridMetres": [
+              4.828796476440934,
+              2.759586674246063
+            ],
+            "orthophotoNormalRMSEGridMetres": {
+              "easton-1930-dnr": [
+                3.596535582266862,
+                2.130657756678781
+              ],
+              "easton-1950": [
+                2.5996258412841873,
+                1.1352961194047033
+              ]
+            }
+          },
+          "limitations": "The same 2017 cadastral lineage provides fit and held corners. The 1930s and 1950s photos corroborate the corridor but cannot identify exact legal frontages. Their date within the collection and common registration remain unresolved. The archived replay used nominal unrotated crop derivatives, not exact live IIIF responses."
         }
       ],
       "initialTrackerStatus": "unexamined",
