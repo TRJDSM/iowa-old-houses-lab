@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "524073bd8f1cd0989139db59b2cd27d6b8d9531f",
+  "reviewBlob": "84ddcd034503299427043ebd106cd24b6284733e",
   "approvedCount": 57,
   "entries": [
     {
@@ -4508,7 +4508,7 @@
       "key": "g02629190102:02629_02_1901-0213:c",
       "sheet": 213,
       "part": "c",
-      "status": "unexamined",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6057168,
@@ -4525,26 +4525,26 @@
       ],
       "currentAnchors": [
         [
-          41.6057168,
-          -93.5773618
+          41.60573610170334,
+          -93.57734721878444
         ],
         [
-          41.6057168,
-          -93.5764159
+          41.60573610158519,
+          -93.57640131850114
         ],
         [
-          41.6049932,
-          -93.5773618
+          41.60501250170473,
+          -93.57734721894491
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261229T005225Z-sheet-213-correction/213c.json",
+      "note": "The joint translation improves withheld Easton frontage comparisons and moves the drawn road axis toward both the 1930s and 1950s roadway traces. It preserves the shared 213c/d cut; the legal frontage and whole-crop coverage remain uncertain."
     },
     {
       "key": "g02629190102:02629_02_1901-0213:d",
       "sheet": 213,
       "part": "d",
-      "status": "unexamined",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6060786,
@@ -4561,20 +4561,20 @@
       ],
       "currentAnchors": [
         [
-          41.6060786,
-          -93.5764159
+          41.60609790158446,
+          -93.57640131842089
         ],
         [
-          41.6060786,
-          -93.5755112
+          41.606097901471436,
+          -93.57549661814993
         ],
         [
-          41.6049932,
-          -93.5764159
+          41.60501250158655,
+          -93.57640131866161
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261229T005225Z-sheet-213-correction/213d.json",
+      "note": "The joint translation improves withheld Easton frontage comparisons and moves the drawn road axis toward both the 1930s and 1950s roadway traces. It preserves the shared 213c/d cut; the legal frontage and whole-crop coverage remain uncertain."
     },
     {
       "key": "g02629190102:02629_02_1901-0197:a",
