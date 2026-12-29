@@ -1,0 +1,772 @@
+{
+  "selected": "affine-north4-west1",
+  "method": "Reused the five archived southern Walnut and northern Court cadastral fit points. Added the two same-side approved 156 Walnut endpoints at weight four each to constrain local placement. Added the two unchanged unapproved 164 Court outline endpoints at weight one each to limit the west-edge extrapolation. Scale and shear were estimated in NAD83 / UTM 15N with the unchanged six Court and Vine holdout points excluded. Three affine corners were converted to WGS84 for the existing viewer and then rescored.",
+  "archivedBaseline": {
+    "anchors": [
+      [
+        41.5903418,
+        -93.6030671
+      ],
+      [
+        41.5911068,
+        -93.5992264
+      ],
+      [
+        41.5869209,
+        -93.6017483
+      ]
+    ],
+    "parcelGroupRMSEM": {
+      "fit": 8.176010405430093,
+      "holdout": 10.034979424579229
+    },
+    "seamsM": {
+      "Walnut E 13th NW block limit": 1.8079714628161445,
+      "Walnut E 13th NE block limit": 0.9008397685469557,
+      "Walnut E 13th SW block limit": 8.074838750315962,
+      "Walnut E 13th SE block limit": 7.466345444938625,
+      "Court E 13th NW block limit": 10.322687268723564,
+      "Court E 13th NE block limit": 10.014406264759998,
+      "Court E 13th SW block limit": 10.515372595764402,
+      "Court E 13th SE block limit": 10.532567436243703,
+      "Vine E 13th NW block limit": 12.913908671719408,
+      "Vine E 13th NE block limit": 12.914951297219206,
+      "Vine SE 13th SW block limit": 12.636135438146692,
+      "Vine SE 13th SE block limit": 12.640108132702503,
+      "Walnut E 12th NW block limit": 7.869750985272881,
+      "Walnut E 12th NE block limit": 8.733934917167549,
+      "Court E 11th NW block limit": 6.360771685219475,
+      "Court E 11th SW block limit": 7.728671889323222
+    },
+    "aerialM": {
+      "Walnut E 13th 1930": 5.799737314471725,
+      "Walnut E 13th 1950": 5.384615637529703,
+      "Court E 13th 1930": 9.417753364258616,
+      "Court E 13th 1950": 5.880987889228977
+    }
+  },
+  "alternatives": {
+    "rigid-north1-west0": {
+      "anchors": [
+        [
+          41.59032436140413,
+          -93.60312333298333
+        ],
+        [
+          41.591063704300666,
+          -93.59927372949126
+        ],
+        [
+          41.586894796899685,
+          -93.60184508371852
+        ]
+      ],
+      "holdoutRMSEM": 2.5966124914351467,
+      "northRMSEM": 4.770216476972199,
+      "westRMSEM": 3.272196302565854,
+      "eastRMSEM": 4.590375050087579,
+      "seams": {
+        "Walnut E 13th NW block limit": 4.232269245323634,
+        "Walnut E 13th NE block limit": 5.253363447301341,
+        "Walnut E 13th SW block limit": 3.7733386197610668,
+        "Walnut E 13th SE block limit": 3.9248117095139308,
+        "Court E 13th NW block limit": 4.444471579915032,
+        "Court E 13th NE block limit": 4.57136340075689,
+        "Court E 13th SW block limit": 4.46211589057456,
+        "Court E 13th SE block limit": 4.870831881157077,
+        "Vine E 13th NW block limit": 5.040984020480806,
+        "Vine E 13th NE block limit": 5.089045916273067,
+        "Vine SE 13th SW block limit": 4.739609562043214,
+        "Vine SE 13th SE block limit": 4.809360826663059,
+        "Walnut E 12th NW block limit": 3.039055849688371,
+        "Walnut E 12th NE block limit": 4.367636619835062,
+        "Court E 11th NW block limit": 3.112856045924313,
+        "Court E 11th SW block limit": 3.4241297467245224
+      }
+    },
+    "similarity-north1-west0": {
+      "anchors": [
+        [
+          41.59032504111075,
+          -93.60318815760232
+        ],
+        [
+          41.591081769921715,
+          -93.59924803246233
+        ],
+        [
+          41.58681483283233,
+          -93.6018798491419
+        ]
+      ],
+      "holdoutRMSEM": 4.749898357280565,
+      "northRMSEM": 3.208774878803584,
+      "westRMSEM": 6.976382393357822,
+      "eastRMSEM": 7.032171958215218,
+      "seams": {
+        "Walnut E 13th NW block limit": 2.88566683616022,
+        "Walnut E 13th NE block limit": 3.5021992171158653,
+        "Walnut E 13th SW block limit": 4.157329509320756,
+        "Walnut E 13th SE block limit": 4.512338348844856,
+        "Court E 13th NW block limit": 6.336886765956146,
+        "Court E 13th NE block limit": 7.015738705990261,
+        "Court E 13th SW block limit": 6.88075506778074,
+        "Court E 13th SE block limit": 7.815641753660635,
+        "Vine E 13th NW block limit": 8.915193563917883,
+        "Vine E 13th NE block limit": 9.261820621905233,
+        "Vine SE 13th SW block limit": 9.499650827699218,
+        "Vine SE 13th SE block limit": 9.83350423530263,
+        "Walnut E 12th NW block limit": 0.9533355246500713,
+        "Walnut E 12th NE block limit": 2.748703481484775,
+        "Court E 11th NW block limit": 6.940336666152901,
+        "Court E 11th SW block limit": 7.0122428335846765
+      }
+    },
+    "affine-north1-west0": {
+      "anchors": [
+        [
+          41.59026108890232,
+          -93.60316068317235
+        ],
+        [
+          41.59110896230033,
+          -93.5992317350274
+        ],
+        [
+          41.586772501385994,
+          -93.60198407911973
+        ]
+      ],
+      "holdoutRMSEM": 4.348021580707909,
+      "northRMSEM": 1.5181034273286051,
+      "westRMSEM": 12.613165430441322,
+      "eastRMSEM": 3.4911280225370285,
+      "seams": {
+        "Walnut E 13th NW block limit": 1.4170520357028673,
+        "Walnut E 13th NE block limit": 1.6128358751726959,
+        "Walnut E 13th SW block limit": 4.636099277920134,
+        "Walnut E 13th SE block limit": 4.705698607429871,
+        "Court E 13th NW block limit": 3.444952477043982,
+        "Court E 13th NE block limit": 3.786116066989524,
+        "Court E 13th SW block limit": 3.086183540433522,
+        "Court E 13th SE block limit": 3.60901623602925,
+        "Vine E 13th NW block limit": 2.259505893268231,
+        "Vine E 13th NE block limit": 2.097896358836744,
+        "Vine SE 13th SW block limit": 3.249782811125958,
+        "Vine SE 13th SE block limit": 2.9623377762895444,
+        "Walnut E 12th NW block limit": 3.6008553506348275,
+        "Walnut E 12th NE block limit": 4.833752989362193,
+        "Court E 11th NW block limit": 12.50188404953957,
+        "Court E 11th SW block limit": 12.72347356515618
+      }
+    },
+    "rigid-north1-west1": {
+      "anchors": [
+        [
+          41.59034624472898,
+          -93.60312225390228
+        ],
+        [
+          41.591059528876976,
+          -93.59926393606821
+        ],
+        [
+          41.58690817655984,
+          -93.60188519821396
+        ]
+      ],
+      "holdoutRMSEM": 1.8404525020926112,
+      "northRMSEM": 4.411401024433155,
+      "westRMSEM": 1.3450734786459009,
+      "eastRMSEM": 4.066073451128005,
+      "seams": {
+        "Walnut E 13th NW block limit": 3.8047185398354046,
+        "Walnut E 13th NE block limit": 4.944192029985539,
+        "Walnut E 13th SW block limit": 4.0577512883462745,
+        "Walnut E 13th SE block limit": 4.321000550061517,
+        "Court E 13th NW block limit": 3.914533868246563,
+        "Court E 13th NE block limit": 4.248774135297482,
+        "Court E 13th SW block limit": 3.7206820454118263,
+        "Court E 13th SE block limit": 4.348871267168045,
+        "Vine E 13th NW block limit": 3.0222399706671297,
+        "Vine E 13th NE block limit": 3.1333351191800602,
+        "Vine SE 13th SW block limit": 2.630272366347454,
+        "Vine SE 13th SE block limit": 2.80860553661474,
+        "Walnut E 12th NW block limit": 3.2953033882401632,
+        "Walnut E 12th NE block limit": 4.482482267716665,
+        "Court E 11th NW block limit": 1.3933157314450813,
+        "Court E 11th SW block limit": 1.2950353657027394
+      }
+    },
+    "similarity-north1-west1": {
+      "anchors": [
+        [
+          41.59034775995226,
+          -93.6031329471463
+        ],
+        [
+          41.591064314899256,
+          -93.59925693698298
+        ],
+        [
+          41.58689392674193,
+          -93.60189021869688
+        ]
+      ],
+      "holdoutRMSEM": 1.6676555954013457,
+      "northRMSEM": 3.895460122629099,
+      "westRMSEM": 1.9706547805550323,
+      "eastRMSEM": 4.627468199268287,
+      "seams": {
+        "Walnut E 13th NW block limit": 3.3229655236107845,
+        "Walnut E 13th NE block limit": 4.3939867162841,
+        "Walnut E 13th SW block limit": 4.223661852959723,
+        "Walnut E 13th SE block limit": 4.457841151254549,
+        "Court E 13th NW block limit": 4.387105640274371,
+        "Court E 13th NE block limit": 4.804851720485626,
+        "Court E 13th SW block limit": 4.279880516858278,
+        "Court E 13th SE block limit": 5.000317444682203,
+        "Vine E 13th NW block limit": 3.78509970676482,
+        "Vine E 13th NE block limit": 4.002629758206733,
+        "Vine SE 13th SW block limit": 3.635239593791869,
+        "Vine SE 13th SE block limit": 3.8975391016563226,
+        "Walnut E 12th NW block limit": 3.1212278596215994,
+        "Walnut E 12th NE block limit": 4.333236649365657,
+        "Court E 11th NW block limit": 2.0711461180416673,
+        "Court E 11th SW block limit": 1.8647558247582277
+      }
+    },
+    "affine-north1-west1": {
+      "anchors": [
+        [
+          41.5903376061198,
+          -93.60311702561756
+        ],
+        [
+          41.59106726464754,
+          -93.59925497228808
+        ],
+        [
+          41.586898769011846,
+          -93.60191474420256
+        ]
+      ],
+      "holdoutRMSEM": 1.7792202590227837,
+      "northRMSEM": 3.6588823187019877,
+      "westRMSEM": 2.2925115185969918,
+      "eastRMSEM": 3.431705874978089,
+      "seams": {
+        "Walnut E 13th NW block limit": 3.1068926642869004,
+        "Walnut E 13th NE block limit": 4.137880812302393,
+        "Walnut E 13th SW block limit": 4.288395217870985,
+        "Walnut E 13th SE block limit": 4.346802731214126,
+        "Court E 13th NW block limit": 3.4411299611821775,
+        "Court E 13th NE block limit": 3.6733710938359385,
+        "Court E 13th SW block limit": 3.0090537630006815,
+        "Court E 13th SE block limit": 3.5660882908353337,
+        "Vine E 13th NW block limit": 1.486712603460436,
+        "Vine E 13th NE block limit": 1.5590534488212353,
+        "Vine SE 13th SW block limit": 0.8536087517514177,
+        "Vine SE 13th SE block limit": 1.049376228637975,
+        "Walnut E 12th NW block limit": 3.7492586831812327,
+        "Walnut E 12th NE block limit": 4.978579405123553,
+        "Court E 11th NW block limit": 2.402608438462991,
+        "Court E 11th SW block limit": 2.1768534211623436
+      }
+    },
+    "rigid-north2-west0": {
+      "anchors": [
+        [
+          41.59033431567295,
+          -93.60311548249467
+        ],
+        [
+          41.591070154760274,
+          -93.5992646875149
+        ],
+        [
+          41.586903590442816,
+          -93.60184277138134
+        ]
+      ],
+      "holdoutRMSEM": 3.3375271093357632,
+      "northRMSEM": 3.7175034565854665,
+      "westRMSEM": 2.5967806756031675,
+      "eastRMSEM": 4.969387020320237,
+      "seams": {
+        "Walnut E 13th NW block limit": 3.1633841024001104,
+        "Walnut E 13th NE block limit": 4.199126685411151,
+        "Walnut E 13th SW block limit": 4.126595852756003,
+        "Walnut E 13th SE block limit": 4.060512320239138,
+        "Court E 13th NW block limit": 4.910830996873249,
+        "Court E 13th NE block limit": 4.915698801751568,
+        "Court E 13th SW block limit": 4.863445800511904,
+        "Court E 13th SE block limit": 5.181290243462454,
+        "Vine E 13th NW block limit": 5.518896902906499,
+        "Vine E 13th NE block limit": 5.54555755781382,
+        "Vine SE 13th SW block limit": 5.1137450293592455,
+        "Vine SE 13th SE block limit": 5.16129417383907,
+        "Walnut E 12th NW block limit": 3.6600446671628304,
+        "Walnut E 12th NE block limit": 4.826283885057631,
+        "Court E 11th NW block limit": 2.273710184328936,
+        "Court E 11th SW block limit": 2.8838831030489014
+      }
+    },
+    "similarity-north2-west0": {
+      "anchors": [
+        [
+          41.59033179588257,
+          -93.60320269532066
+        ],
+        [
+          41.59109014880273,
+          -93.59923408581705
+        ],
+        [
+          41.586796109029336,
+          -93.60189104331701
+        ]
+      ],
+      "holdoutRMSEM": 5.788077983519897,
+      "northRMSEM": 2.132275079114395,
+      "westRMSEM": 7.693258335321861,
+      "eastRMSEM": 7.904294898171724,
+      "seams": {
+        "Walnut E 13th NW block limit": 1.8641940135704795,
+        "Walnut E 13th NE block limit": 2.3702267203355434,
+        "Walnut E 13th SW block limit": 4.719384046012992,
+        "Walnut E 13th SE block limit": 5.132951159043958,
+        "Court E 13th NW block limit": 7.081425747505087,
+        "Court E 13th NE block limit": 7.902795998356578,
+        "Court E 13th SW block limit": 7.727649195195903,
+        "Court E 13th SE block limit": 8.808755533897711,
+        "Vine E 13th NW block limit": 10.365880378189374,
+        "Vine E 13th NE block limit": 10.77434885684653,
+        "Vine SE 13th SW block limit": 11.131290588455855,
+        "Vine SE 13th SE block limit": 11.519606647105757,
+        "Walnut E 12th NW block limit": 1.0562734229026018,
+        "Walnut E 12th NE block limit": 2.6573198885269167,
+        "Court E 11th NW block limit": 7.631421268832301,
+        "Court E 11th SW block limit": 7.754602313827098
+      }
+    },
+    "affine-north2-west0": {
+      "anchors": [
+        [
+          41.59025824512004,
+          -93.60316450993652
+        ],
+        [
+          41.591115017523556,
+          -93.5992242608614
+        ],
+        [
+          41.586760635080495,
+          -93.60199866536483
+        ]
+      ],
+      "holdoutRMSEM": 4.910935096890047,
+      "northRMSEM": 0.9022741125702657,
+      "westRMSEM": 13.427830032941346,
+      "eastRMSEM": 3.558260311498509,
+      "seams": {
+        "Walnut E 13th NW block limit": 0.8451724290032104,
+        "Walnut E 13th NE block limit": 0.9559710841242711,
+        "Walnut E 13th SW block limit": 4.993147073839196,
+        "Walnut E 13th SE block limit": 5.140664902254068,
+        "Court E 13th NW block limit": 3.510850485817617,
+        "Court E 13th NE block limit": 3.9138068654893137,
+        "Court E 13th SW block limit": 3.0972919429267547,
+        "Court E 13th SE block limit": 3.6616516879279755,
+        "Vine E 13th NW block limit": 2.5272628726664714,
+        "Vine E 13th NE block limit": 2.283674719391999,
+        "Vine SE 13th SW block limit": 3.6744018752285132,
+        "Vine SE 13th SE block limit": 3.3213435192021374,
+        "Walnut E 12th NW block limit": 3.5851508682707385,
+        "Walnut E 12th NE block limit": 4.866519688425851,
+        "Court E 11th NW block limit": 13.274804306255154,
+        "Court E 11th SW block limit": 13.579131394082346
+      }
+    },
+    "rigid-north2-west1": {
+      "anchors": [
+        [
+          41.590351069307104,
+          -93.60311709730038
+        ],
+        [
+          41.59106610539812,
+          -93.59925935454895
+        ],
+        [
+          41.58691356351852,
+          -93.60187727174622
+        ]
+      ],
+      "holdoutRMSEM": 2.5304735408953825,
+      "northRMSEM": 3.619011747594796,
+      "westRMSEM": 0.8797956458408234,
+      "eastRMSEM": 4.286098726723795,
+      "seams": {
+        "Walnut E 13th NW block limit": 3.0090723216894633,
+        "Walnut E 13th NE block limit": 4.140045388797164,
+        "Walnut E 13th SW block limit": 4.20888316862389,
+        "Walnut E 13th SE block limit": 4.255046974936667,
+        "Court E 13th NW block limit": 4.246180893033135,
+        "Court E 13th NE block limit": 4.3932933765271,
+        "Court E 13th SW block limit": 4.008835966632849,
+        "Court E 13th SE block limit": 4.481152140346013,
+        "Vine E 13th NW block limit": 3.647277513663831,
+        "Vine E 13th NE block limit": 3.695598882732275,
+        "Vine SE 13th SW block limit": 3.1054040386865,
+        "Vine SE 13th SE block limit": 3.205816110195856,
+        "Walnut E 12th NW block limit": 3.8376988420505507,
+        "Walnut E 12th NE block limit": 4.856318482030998,
+        "Court E 11th NW block limit": 0.6830398553214733,
+        "Court E 11th SW block limit": 1.0399698615456912
+      }
+    },
+    "similarity-north2-west1": {
+      "anchors": [
+        [
+          41.59035293068149,
+          -93.60314208808397
+        ],
+        [
+          41.5910751519801,
+          -93.59924558066997
+        ],
+        [
+          41.58688088342982,
+          -93.60188980348859
+        ]
+      ],
+      "holdoutRMSEM": 2.1989348879326105,
+      "northRMSEM": 2.694119734128278,
+      "westRMSEM": 2.263353511058657,
+      "eastRMSEM": 5.422007934136221,
+      "seams": {
+        "Walnut E 13th NW block limit": 2.158934454580043,
+        "Walnut E 13th NE block limit": 3.1393573075497505,
+        "Walnut E 13th SW block limit": 4.648324731409045,
+        "Walnut E 13th SE block limit": 4.742415712891896,
+        "Court E 13th NW block limit": 5.149203220216736,
+        "Court E 13th NE block limit": 5.567128387477249,
+        "Court E 13th SW block limit": 5.091985643679374,
+        "Court E 13th SE block limit": 5.844411866917169,
+        "Vine E 13th NW block limit": 5.069416537901836,
+        "Vine E 13th NE block limit": 5.344887508168554,
+        "Vine SE 13th SW block limit": 5.023857178308318,
+        "Vine SE 13th SE block limit": 5.3270339681510865,
+        "Walnut E 12th NW block limit": 3.405298120395325,
+        "Walnut E 12th NE block limit": 4.494019270334175,
+        "Court E 11th NW block limit": 2.3502291496585888,
+        "Court E 11th SW block limit": 2.1730074036086875
+      }
+    },
+    "affine-north2-west1": {
+      "anchors": [
+        [
+          41.59034099392332,
+          -93.60311444566409
+        ],
+        [
+          41.59107910043879,
+          -93.59924562083111
+        ],
+        [
+          41.58688370946083,
+          -93.60192656817264
+        ]
+      ],
+      "holdoutRMSEM": 1.773177001813941,
+      "northRMSEM": 2.4286339955813645,
+      "westRMSEM": 2.706296760885233,
+      "eastRMSEM": 3.520894200101163,
+      "seams": {
+        "Walnut E 13th NW block limit": 1.89809203224748,
+        "Walnut E 13th NE block limit": 2.862476690927917,
+        "Walnut E 13th SW block limit": 4.657031154651088,
+        "Walnut E 13th SE block limit": 4.507670770999973,
+        "Court E 13th NW block limit": 3.6052341555480876,
+        "Court E 13th NE block limit": 3.7664400956404083,
+        "Court E 13th SW block limit": 3.073850615375482,
+        "Court E 13th SE block limit": 3.5992279668286558,
+        "Vine E 13th NW block limit": 1.1976274231825255,
+        "Vine E 13th NE block limit": 1.3548916012445467,
+        "Vine SE 13th SW block limit": 1.0594865776749092,
+        "Vine SE 13th SE block limit": 1.2767719235489117,
+        "Walnut E 12th NW block limit": 4.283821753598108,
+        "Walnut E 12th NE block limit": 5.404630203860683,
+        "Court E 11th NW block limit": 2.737123192193554,
+        "Court E 11th SW block limit": 2.6751151277490806
+      }
+    },
+    "rigid-north4-west0": {
+      "anchors": [
+        [
+          41.59034417058102,
+          -93.60310730572695
+        ],
+        [
+          41.591077613314724,
+          -93.59925569914172
+        ],
+        [
+          41.58691265460672,
+          -93.60183838234444
+        ]
+      ],
+      "holdoutRMSEM": 4.2728947023938195,
+      "northRMSEM": 2.5986251344261633,
+      "westRMSEM": 2.370848968694685,
+      "eastRMSEM": 5.539756683717219,
+      "seams": {
+        "Walnut E 13th NW block limit": 2.0224704205295283,
+        "Walnut E 13th NE block limit": 3.0684391107900293,
+        "Walnut E 13th SW block limit": 4.704009389096541,
+        "Walnut E 13th SE block limit": 4.427673550537781,
+        "Court E 13th NW block limit": 5.566367666230386,
+        "Court E 13th NE block limit": 5.44728525394863,
+        "Court E 13th SW block limit": 5.465522868649855,
+        "Court E 13th SE block limit": 5.676822227081149,
+        "Vine E 13th NW block limit": 6.2099113655352065,
+        "Vine E 13th NE block limit": 6.21295992415511,
+        "Vine SE 13th SW block limit": 5.72007802866815,
+        "Vine SE 13th SE block limit": 5.741131526133251,
+        "Walnut E 12th NW block limit": 4.526074467398939,
+        "Walnut E 12th NE block limit": 5.50412344283146,
+        "Court E 11th NW block limit": 1.8537561722612368,
+        "Court E 11th SW block limit": 2.7938213469233624
+      }
+    },
+    "similarity-north4-west0": {
+      "anchors": [
+        [
+          41.59033683167021,
+          -93.60321399532125
+        ],
+        [
+          41.59109678478188,
+          -93.5992231787816
+        ],
+        [
+          41.58678129008155,
+          -93.60189920563951
+        ]
+      ],
+      "holdoutRMSEM": 6.628985737750991,
+      "northRMSEM": 1.2967649727324588,
+      "westRMSEM": 8.295648562605871,
+      "eastRMSEM": 8.603517670574925,
+      "seams": {
+        "Walnut E 13th NW block limit": 1.074493505273416,
+        "Walnut E 13th NE block limit": 1.4861569554178582,
+        "Walnut E 13th SW block limit": 5.238333903548413,
+        "Walnut E 13th SE block limit": 5.71633053862127,
+        "Court E 13th NW block limit": 7.680733776367589,
+        "Court E 13th NE block limit": 8.616011477483244,
+        "Court E 13th SW block limit": 8.40597856115828,
+        "Court E 13th SE block limit": 9.601680297602622,
+        "Vine E 13th NW block limit": 11.542843867569905,
+        "Vine E 13th NE block limit": 11.996176811315275,
+        "Vine SE 13th SW block limit": 12.445147969099795,
+        "Vine SE 13th SE block limit": 12.873117583287565,
+        "Walnut E 12th NW block limit": 1.4298695566936637,
+        "Walnut E 12th NE block limit": 2.731956066784461,
+        "Court E 11th NW block limit": 8.209893464924095,
+        "Court E 11th SW block limit": 8.38052620323607
+      }
+    },
+    "affine-north4-west0": {
+      "anchors": [
+        [
+          41.590256567437514,
+          -93.60316724131397
+        ],
+        [
+          41.59111893471939,
+          -93.59921933880388
+        ],
+        [
+          41.58675292855681,
+          -93.6020082318227
+        ]
+      ],
+      "holdoutRMSEM": 5.279285086745827,
+      "northRMSEM": 0.5028667200743513,
+      "westRMSEM": 13.957370112588652,
+      "eastRMSEM": 3.6118268437845122,
+      "seams": {
+        "Walnut E 13th NW block limit": 0.47490051501617725,
+        "Walnut E 13th NE block limit": 0.5293575135520808,
+        "Walnut E 13th SW block limit": 5.239286253514909,
+        "Walnut E 13th SE block limit": 5.443309030263794,
+        "Court E 13th NW block limit": 3.561004222697622,
+        "Court E 13th NE block limit": 4.00884043310883,
+        "Court E 13th SW block limit": 3.1122627930896978,
+        "Court E 13th SE block limit": 3.707214616458102,
+        "Vine E 13th NW block limit": 2.733979785212316,
+        "Vine E 13th NE block limit": 2.441251620164229,
+        "Vine SE 13th SW block limit": 3.9711151710151773,
+        "Vine SE 13th SE block limit": 3.5785821332637693,
+        "Walnut E 12th NW block limit": 3.5639914274991233,
+        "Walnut E 12th NE block limit": 4.882760840684988,
+        "Court E 11th NW block limit": 13.776313500305248,
+        "Court E 11th SW block limit": 14.136107924774533
+      }
+    },
+    "rigid-north4-west1": {
+      "anchors": [
+        [
+          41.590357036675144,
+          -93.60311059887059
+        ],
+        [
+          41.59107365014906,
+          -93.59925337508577
+        ],
+        [
+          41.586920038380974,
+          -93.60186827943687
+        ]
+      ],
+      "holdoutRMSEM": 3.450400590233628,
+      "northRMSEM": 2.67847205844808,
+      "westRMSEM": 1.0589373496068892,
+      "eastRMSEM": 4.760999823488875,
+      "seams": {
+        "Walnut E 13th NW block limit": 2.057254708317678,
+        "Walnut E 13th NE block limit": 3.180586141087667,
+        "Walnut E 13th SW block limit": 4.607620296247035,
+        "Walnut E 13th SE block limit": 4.42044058385272,
+        "Court E 13th NW block limit": 4.826724811846698,
+        "Court E 13th NE block limit": 4.789330509599046,
+        "Court E 13th SW block limit": 4.559171021366549,
+        "Court E 13th SE block limit": 4.862867233999207,
+        "Vine E 13th NW block limit": 4.509471884406309,
+        "Vine E 13th NE block limit": 4.509628851255154,
+        "Vine SE 13th SW block limit": 3.877530796907818,
+        "Vine SE 13th SE block limit": 3.912685202318945,
+        "Walnut E 12th NW block limit": 4.591239304475541,
+        "Walnut E 12th NE block limit": 5.441502144375371,
+        "Court E 11th NW block limit": 0.5108405639536499,
+        "Court E 11th SW block limit": 1.40774235533511
+      }
+    },
+    "similarity-north4-west1": {
+      "anchors": [
+        [
+          41.59035720083262,
+          -93.60314985699435
+        ],
+        [
+          41.59108434048033,
+          -93.59923597712528
+        ],
+        [
+          41.58686971935596,
+          -93.6018892889427
+        ]
+      ],
+      "holdoutRMSEM": 2.8008704996250637,
+      "northRMSEM": 1.6892699316112205,
+      "westRMSEM": 2.5301832853214785,
+      "eastRMSEM": 6.148490007633533,
+      "seams": {
+        "Walnut E 13th NW block limit": 1.1774006450661771,
+        "Walnut E 13th NE block limit": 2.078699960237,
+        "Walnut E 13th SW block limit": 5.1665363632713355,
+        "Walnut E 13th SE block limit": 5.197190978906041,
+        "Court E 13th NW block limit": 5.837014654851122,
+        "Court E 13th NE block limit": 6.285555006304041,
+        "Court E 13th SW block limit": 5.8169039557724895,
+        "Court E 13th SE block limit": 6.618187368681505,
+        "Vine E 13th NW block limit": 6.170764837377676,
+        "Vine E 13th NE block limit": 6.4928043666780875,
+        "Vine SE 13th SW block limit": 6.211809834813775,
+        "Vine SE 13th SE block limit": 6.551561105259438,
+        "Walnut E 12th NW block limit": 3.753427172102747,
+        "Walnut E 12th NE block limit": 4.740792983054274,
+        "Court E 11th NW block limit": 2.602574764368166,
+        "Court E 11th SW block limit": 2.4556586714188047
+      }
+    },
+    "affine-north4-west1": {
+      "anchors": [
+        [
+          41.59034320664098,
+          -93.60311288237641
+        ],
+        [
+          41.591088419220426,
+          -93.59923824057792
+        ],
+        [
+          41.58687219650851,
+          -93.60193554196165
+        ]
+      ],
+      "holdoutRMSEM": 1.8785258592200578,
+      "northRMSEM": 1.4812215483860067,
+      "westRMSEM": 3.04875385936417,
+      "eastRMSEM": 3.6340831599253525,
+      "seams": {
+        "Walnut E 13th NW block limit": 0.9563091629813453,
+        "Walnut E 13th NE block limit": 1.8637347814546998,
+        "Walnut E 13th SW block limit": 5.0914478553726275,
+        "Walnut E 13th SE block limit": 4.832960539459551,
+        "Court E 13th NW block limit": 3.7802348918647484,
+        "Court E 13th NE block limit": 3.899294294540868,
+        "Court E 13th SW block limit": 3.1538385721440103,
+        "Court E 13th SE block limit": 3.6585341437190557,
+        "Vine E 13th NW block limit": 1.1282219400961893,
+        "Vine E 13th NE block limit": 1.3234293935722328,
+        "Vine SE 13th SW block limit": 1.3998020174818182,
+        "Vine SE 13th SE block limit": 1.5760644510561719,
+        "Walnut E 12th NW block limit": 4.739077103045467,
+        "Walnut E 12th NE block limit": 5.800646492126067,
+        "Court E 11th NW block limit": 3.0177061611429576,
+        "Court E 11th SW block limit": 3.079488547628596
+      }
+    }
+  },
+  "axis": [
+    {
+      "axisMetres": [
+        331.19326914637253,
+        395.3905183983336
+      ],
+      "angleDeg": 88.71850263063848
+    },
+    {
+      "axisMetres": [
+        333.37649844716526,
+        397.6650333439215
+      ],
+      "angleDeg": 90.08395579218839
+    }
+  ],
+  "historicAerialChecks": {
+    "Walnut E 13th": {
+      "1930": [
+        5.799737314471725,
+        2.999171665016386
+      ],
+      "1950": [
+        5.384615637529703,
+        2.496273897433941
+      ]
+    },
+    "Court E 13th": {
+      "1930": [
+        9.417753364258616,
+        3.267197549306562
+      ],
+      "1950": [
+        5.880987889228977,
+        1.5226358504216855
+      ]
+    }
+  }
+}
