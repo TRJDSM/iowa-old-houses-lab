@@ -7726,7 +7726,7 @@
       "key": "g02629190102:02629_02_1901-0165:",
       "sheet": 165,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -7736,6 +7736,65 @@
             "data/controls/east-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "The constrained affine fit improves the held Court and Vine corners and both archived historical aerial checks, while keeping the Walnut seam against approved 156 within paired picking uncertainty.",
+          "source": [
+            "docs/runs/20261229T005225Z-sheet-165-correction/placement.json",
+            "data/controls/east-screen-01.json",
+            "docs/runs/20261229T005225Z-sheet-165-correction/model-comparison.json",
+            "docs/runs/20261229T005225Z-sheet-165-correction/safari-checks.json",
+            "docs/runs/20261220T120248Z-sheets-156-165-166-8b/README.md"
+          ],
+          "basis": "Frozen cadastral controls with separate Court and Vine geography held out, the fixed approved 156 Walnut witness, the deferred 164 west Court witness, archived aerials, and actual SCV/PBX checks.",
+          "measurements": {
+            "heldCourtVineRMSEGridMetres": [
+              10.034979424579229,
+              1.8785258592200578
+            ],
+            "heldPointCount": 6,
+            "approved156WalnutRMSEGridMetres": [
+              1.4283334867868362,
+              1.4812215483860067
+            ],
+            "deferred164CourtRMSEGridMetres": [
+              7.0778452089709045,
+              3.04875385936417
+            ],
+            "deferred166CourtRMSEGridMetres": [
+              10.34836029173591,
+              3.6340831599253525
+            ],
+            "deferred166VineRMSEGridMetres": [
+              12.777022898631868,
+              1.366361495717233
+            ],
+            "aerialPointDistancesGridMetres": {
+              "Walnut E 13th": {
+                "1930": [
+                  5.799737314471725,
+                  2.999171665016386
+                ],
+                "1950": [
+                  5.384615637529703,
+                  2.496273897433941
+                ]
+              },
+              "Court E 13th": {
+                "1930": [
+                  9.417753364258616,
+                  3.267197549306562
+                ],
+                "1950": [
+                  5.880987889228977,
+                  1.5226358504216855
+                ]
+              }
+            }
+          },
+          "limitations": "The 156 and 164 joins entered the fit and are not held tests. The six cadastral checks share lineage, and the 1930s/1950s use travel centers and have unbounded local registration bias. The uncertain west and east joins involve deferred sheets. The bounded renderer found a pre-existing clipped Grand Avenue probe on locked 156 outside the 165 work area."
         }
       ],
       "initialTrackerStatus": "deferred",

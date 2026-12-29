@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "f42c8790014a85228bcce49d88d0cd050b0b7272",
+  "reviewBlob": "db7688aa48cc60fc47de2b95e0569cb928a72ea5",
   "approvedCount": 57,
   "entries": [
     {
@@ -9260,7 +9260,7 @@
       "key": "g02629190102:02629_02_1901-0165:",
       "sheet": 165,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5903418,
@@ -9277,20 +9277,20 @@
       ],
       "currentAnchors": [
         [
-          41.5903418,
-          -93.6030671
+          41.59034320664098,
+          -93.60311288237641
         ],
         [
-          41.5911068,
-          -93.5992264
+          41.591088419220426,
+          -93.59923824057792
         ],
         [
-          41.5869209,
-          -93.6017483
+          41.58687219650851,
+          -93.60193554196165
         ]
       ],
-      "report": "data/controls/east-screen-01.json",
-      "note": "Large absolute gain conflicts with the E 13th and Walnut join to 156. Rotation leaves that conflict. Verify historic lot continuity after Capitol expansion and resolve the northern seam."
+      "report": "docs/runs/20261229T005225Z-sheet-165-correction/placement.json",
+      "note": "The constrained affine fit improves the held Court and Vine corners and both archived historical aerial checks, while keeping the Walnut seam against approved 156 within paired picking uncertainty."
     },
     {
       "key": "g02629190102:02629_02_1901-0166:",

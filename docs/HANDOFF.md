@@ -4,12 +4,18 @@ Updated 2026-12-28. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, four corrected pending placements on Sheets 172, 176 and 213, 170 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, five corrected pending placements across Sheets 165, 172, 176 and 213, 169 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Sheet 165 correction · December 28, 2026
+
+Started at verified research `e766f3fcf87d7d82327eb5a9b8a18258ec9f29af`. Both live maps byte-matched the 172 checkpoint. Sheet 165 is **moderate-high** confidence. Its constrained affine reduces six held Court and Vine residuals from 10.03 to 1.88 m RMSE and preserves the Walnut join to approved 156 within pick uncertainty. The new fit also accommodates the deferred west and east Court outlines. Historical centerlines favor the correction. Local history and property evidence in the remodeled Capitol grounds remain limited. [Exact anchors, frozen checks and browser evidence](runs/20261229T005225Z-sheet-165-correction/README.md).
+
+The paired publication targets are lab `e1c50b56370d304f0133527c8f0bb901ea92c56e` and main `3586a1cb45f4997d904cc711e5a833a2f36253f2`. Revised has 86 entries with five corrected placements across four distinct sheets. Lab and research Node integrity and historical checks, main scope and syntax checks and three bounded 18-state Safari windows passed. The inherited 156 Grand clip is outside this change. Local image and browser evidence is in `scratch/20261229T005225Z-geographic-corrections`. Next, checkpoint the measured 71b correction if the Forest split and Indiana composite checks support it.
 
 ## Sheet 172 correction · December 28, 2026
 

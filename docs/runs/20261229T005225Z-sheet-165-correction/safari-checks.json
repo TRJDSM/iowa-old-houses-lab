@@ -1,0 +1,1802 @@
+{
+  "windows": [
+    {
+      "center": [
+        41.589040222768155,
+        -93.60211979695974
+      ],
+      "completed": 18,
+      "rendererSHA256": "92cd050b6f749f2fc4a51b517aa0d2a26779a64bc4fda9d4f3c04b707162fb15",
+      "responses": {
+        "155/2400,/0/default.jpg": {
+          "sha256": "532d202a5895d16521e3db0203957a39f029155623074981aee5d96d4c1a5875",
+          "bytes": 1155510,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0155:",
+          "source_sha256": "93a9c381e5942baabcbe5e95fa68f8a2db1514a19d16501162e4b50b9f94e017"
+        },
+        "156/2400,/0/default.jpg": {
+          "sha256": "b838c1ef7af64ed3bae955fb88e678ee35fd84b379eb1256c8be5e7bcbfd5efe",
+          "bytes": 1322096,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0156:",
+          "source_sha256": "d5d8c1c12ffbd6d43c9c0e3fb90cc74e4ee8073cc1d5b9d4289c89be0606b14a"
+        },
+        "164/2400,/0/default.jpg": {
+          "sha256": "e69db00ec7dafd5ed674f35b0dd4a36da54231e0e0c9b8231aac037de603b8be",
+          "bytes": 1109036,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0164:",
+          "source_sha256": "b26d78857cb520f9fa71a77e0e00d2affcada039e3d16df1ffd9e09d59083ffb"
+        },
+        "165/2400,/0/default.jpg": {
+          "sha256": "602adf477e7dfda3a0c88b274571e599f2f2ebc6545fc03a4e503fc99f1dad4e",
+          "bytes": 1003303,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0165:",
+          "source_sha256": "081b2e68d59dca7928448eb2e0557dab4bd98bc9b8590f0a1e1055530c0daf14"
+        },
+        "166/2400,/0/default.jpg": {
+          "sha256": "1132e5ce106a968b1340bec719948418d57499805f991e044230a016360c8adf",
+          "bytes": 1024253,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0166:",
+          "source_sha256": "6a2a0d644ed7c9401a49af64be19b25303cb00b064c7055df3eef811800e40d3"
+        },
+        "167/2400,/0/default.jpg": {
+          "sha256": "3e3c8ce47d5231f096cc7fa3d15af648e1f131acec4ac7920bbe435dec61ab30",
+          "bytes": 949723,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0167:",
+          "source_sha256": "b5b4d82d9d90c3a35c6cde2a5f3a099e7e10ae1c294dcebb5cb2fac62b506abd"
+        },
+        "155/500,/0/default.jpg": {
+          "sha256": "9d07d36fb0a9825947d3aa02ae01ec96773a6e85d94e09995968a5a274568802",
+          "bytes": 81901,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0155:",
+          "source_sha256": "93a9c381e5942baabcbe5e95fa68f8a2db1514a19d16501162e4b50b9f94e017"
+        },
+        "156/500,/0/default.jpg": {
+          "sha256": "45733dddc985b1df5ceed723515242c0c184b05b7e847241e918f41b9d733dad",
+          "bytes": 98737,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0156:",
+          "source_sha256": "d5d8c1c12ffbd6d43c9c0e3fb90cc74e4ee8073cc1d5b9d4289c89be0606b14a"
+        },
+        "164/500,/0/default.jpg": {
+          "sha256": "7956f79e128788de4d7d0004d4972e8f559b958ace87312038330abdb3711fba",
+          "bytes": 78085,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0164:",
+          "source_sha256": "b26d78857cb520f9fa71a77e0e00d2affcada039e3d16df1ffd9e09d59083ffb"
+        },
+        "165/500,/0/default.jpg": {
+          "sha256": "78282b240d883508a3febe1d9f68e332e0139e87d9bbbc39e0eb456d3b6ea92d",
+          "bytes": 70460,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0165:",
+          "source_sha256": "081b2e68d59dca7928448eb2e0557dab4bd98bc9b8590f0a1e1055530c0daf14"
+        },
+        "166/500,/0/default.jpg": {
+          "sha256": "3e9ce7fdb915f1cfb6ce8ca97ba3cf5f79c916abfae45896839a2ffa1b366300",
+          "bytes": 70382,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0166:",
+          "source_sha256": "6a2a0d644ed7c9401a49af64be19b25303cb00b064c7055df3eef811800e40d3"
+        },
+        "167/500,/0/default.jpg": {
+          "sha256": "36257169a859031fa860cf92debd746810118f55bca207ceabc66ffb95e7a5f0",
+          "bytes": 62128,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0167:",
+          "source_sha256": "b5b4d82d9d90c3a35c6cde2a5f3a099e7e10ae1c294dcebb5cb2fac62b506abd"
+        },
+        "155/900,/0/default.jpg": {
+          "sha256": "3601b0eafe9d24d97f3b9313960353bba7d1f916e16470e3f947a954d09d986d",
+          "bytes": 215683,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0155:",
+          "source_sha256": "93a9c381e5942baabcbe5e95fa68f8a2db1514a19d16501162e4b50b9f94e017"
+        },
+        "164/900,/0/default.jpg": {
+          "sha256": "1a687172b99df7d241c4e751d6b7a11f12329fa5897d4fa209672f97cc5e76e1",
+          "bytes": 206264,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0164:",
+          "source_sha256": "b26d78857cb520f9fa71a77e0e00d2affcada039e3d16df1ffd9e09d59083ffb"
+        },
+        "165/900,/0/default.jpg": {
+          "sha256": "02fb4ad15d17e345476b42a0b0fff1f067ab581c69c7652b749c9cec21779763",
+          "bytes": 182802,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0165:",
+          "source_sha256": "081b2e68d59dca7928448eb2e0557dab4bd98bc9b8590f0a1e1055530c0daf14"
+        },
+        "166/900,/0/default.jpg": {
+          "sha256": "199383b32e11d93ca46d707e4835abec3bd52cfdf0d5b81957fd7bdb88945dae",
+          "bytes": 185452,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0166:",
+          "source_sha256": "6a2a0d644ed7c9401a49af64be19b25303cb00b064c7055df3eef811800e40d3"
+        },
+        "156/900,/0/default.jpg": {
+          "sha256": "3c8704968c8eda6174bc9efe42265ade8614d47e36f77b682a95a5a2eb524826",
+          "bytes": 255899,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0156:",
+          "source_sha256": "d5d8c1c12ffbd6d43c9c0e3fb90cc74e4ee8073cc1d5b9d4289c89be0606b14a"
+        },
+        "167/900,/0/default.jpg": {
+          "sha256": "15f1d81941b2b0c275fccebb0540bc5e7eabe6f35c27a3a3445d43319de94c92",
+          "bytes": 165779,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0167:",
+          "source_sha256": "b5b4d82d9d90c3a35c6cde2a5f3a099e7e10ae1c294dcebb5cb2fac62b506abd"
+        }
+      },
+      "features": [
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0156:",
+            "owner": "156",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "Grand north-side eastern brick building",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.9250720461095101,
+                    0.24390243902439024
+                  ],
+                  [
+                    0.9250720461095101,
+                    0.2926829268292683
+                  ],
+                  [
+                    0.8885686839577329,
+                    0.2926829268292683
+                  ],
+                  [
+                    0.8885686839577329,
+                    0.24390243902439024
+                  ],
+                  [
+                    0.9250720461095101,
+                    0.24390243902439024
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": []
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0156:",
+            "owner": "156",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "Walnut west-side corner building",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.22382324687800192,
+                    0.8967479674796748
+                  ],
+                  [
+                    0.22382324687800192,
+                    0.926829268292683
+                  ],
+                  [
+                    0.18539865513928913,
+                    0.926829268292683
+                  ],
+                  [
+                    0.18539865513928913,
+                    0.8967479674796748
+                  ],
+                  [
+                    0.22382324687800192,
+                    0.8967479674796748
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 192,
+              "isolated": 192,
+              "composite": 192
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 192,
+              "isolated": 192,
+              "composite": 192
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 192,
+              "isolated": 192,
+              "composite": 192
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0165:",
+            "owner": "165",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "Court west-side dwelling",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.7761767531219981,
+                    0.3178861788617886
+                  ],
+                  [
+                    0.7761767531219981,
+                    0.34959349593495936
+                  ],
+                  [
+                    0.7425552353506244,
+                    0.34959349593495936
+                  ],
+                  [
+                    0.7425552353506244,
+                    0.3178861788617886
+                  ],
+                  [
+                    0.7761767531219981,
+                    0.3178861788617886
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 175,
+              "isolated": 175,
+              "composite": 175
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 175,
+              "isolated": 175,
+              "composite": 175
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 175,
+              "isolated": 175,
+              "composite": 175
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0165:",
+            "owner": "165",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "Walnut east-edge outbuilding",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.7857829010566763,
+                    0.16504065040650406
+                  ],
+                  [
+                    0.7857829010566763,
+                    0.1772357723577236
+                  ],
+                  [
+                    0.7752161383285303,
+                    0.1772357723577236
+                  ],
+                  [
+                    0.7752161383285303,
+                    0.16504065040650406
+                  ],
+                  [
+                    0.7857829010566763,
+                    0.16504065040650406
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 21,
+              "isolated": 21,
+              "composite": 21
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 21,
+              "isolated": 21,
+              "composite": 21
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 21,
+              "isolated": 21,
+              "composite": 21
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "center": [
+        41.589534728182365,
+        -93.59961124990312
+      ],
+      "completed": 18,
+      "rendererSHA256": "92cd050b6f749f2fc4a51b517aa0d2a26779a64bc4fda9d4f3c04b707162fb15",
+      "responses": {
+        "155/2400,/0/default.jpg": {
+          "sha256": "532d202a5895d16521e3db0203957a39f029155623074981aee5d96d4c1a5875",
+          "bytes": 1155510,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0155:",
+          "source_sha256": "93a9c381e5942baabcbe5e95fa68f8a2db1514a19d16501162e4b50b9f94e017"
+        },
+        "156/2400,/0/default.jpg": {
+          "sha256": "b838c1ef7af64ed3bae955fb88e678ee35fd84b379eb1256c8be5e7bcbfd5efe",
+          "bytes": 1322096,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0156:",
+          "source_sha256": "d5d8c1c12ffbd6d43c9c0e3fb90cc74e4ee8073cc1d5b9d4289c89be0606b14a"
+        },
+        "164/2400,/0/default.jpg": {
+          "sha256": "e69db00ec7dafd5ed674f35b0dd4a36da54231e0e0c9b8231aac037de603b8be",
+          "bytes": 1109036,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0164:",
+          "source_sha256": "b26d78857cb520f9fa71a77e0e00d2affcada039e3d16df1ffd9e09d59083ffb"
+        },
+        "165/2400,/0/default.jpg": {
+          "sha256": "602adf477e7dfda3a0c88b274571e599f2f2ebc6545fc03a4e503fc99f1dad4e",
+          "bytes": 1003303,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0165:",
+          "source_sha256": "081b2e68d59dca7928448eb2e0557dab4bd98bc9b8590f0a1e1055530c0daf14"
+        },
+        "166/2400,/0/default.jpg": {
+          "sha256": "1132e5ce106a968b1340bec719948418d57499805f991e044230a016360c8adf",
+          "bytes": 1024253,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0166:",
+          "source_sha256": "6a2a0d644ed7c9401a49af64be19b25303cb00b064c7055df3eef811800e40d3"
+        },
+        "167/2400,/0/default.jpg": {
+          "sha256": "3e3c8ce47d5231f096cc7fa3d15af648e1f131acec4ac7920bbe435dec61ab30",
+          "bytes": 949723,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0167:",
+          "source_sha256": "b5b4d82d9d90c3a35c6cde2a5f3a099e7e10ae1c294dcebb5cb2fac62b506abd"
+        },
+        "155/500,/0/default.jpg": {
+          "sha256": "9d07d36fb0a9825947d3aa02ae01ec96773a6e85d94e09995968a5a274568802",
+          "bytes": 81901,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0155:",
+          "source_sha256": "93a9c381e5942baabcbe5e95fa68f8a2db1514a19d16501162e4b50b9f94e017"
+        },
+        "156/500,/0/default.jpg": {
+          "sha256": "45733dddc985b1df5ceed723515242c0c184b05b7e847241e918f41b9d733dad",
+          "bytes": 98737,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0156:",
+          "source_sha256": "d5d8c1c12ffbd6d43c9c0e3fb90cc74e4ee8073cc1d5b9d4289c89be0606b14a"
+        },
+        "164/500,/0/default.jpg": {
+          "sha256": "7956f79e128788de4d7d0004d4972e8f559b958ace87312038330abdb3711fba",
+          "bytes": 78085,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0164:",
+          "source_sha256": "b26d78857cb520f9fa71a77e0e00d2affcada039e3d16df1ffd9e09d59083ffb"
+        },
+        "165/500,/0/default.jpg": {
+          "sha256": "78282b240d883508a3febe1d9f68e332e0139e87d9bbbc39e0eb456d3b6ea92d",
+          "bytes": 70460,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0165:",
+          "source_sha256": "081b2e68d59dca7928448eb2e0557dab4bd98bc9b8590f0a1e1055530c0daf14"
+        },
+        "166/500,/0/default.jpg": {
+          "sha256": "3e9ce7fdb915f1cfb6ce8ca97ba3cf5f79c916abfae45896839a2ffa1b366300",
+          "bytes": 70382,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0166:",
+          "source_sha256": "6a2a0d644ed7c9401a49af64be19b25303cb00b064c7055df3eef811800e40d3"
+        },
+        "167/500,/0/default.jpg": {
+          "sha256": "36257169a859031fa860cf92debd746810118f55bca207ceabc66ffb95e7a5f0",
+          "bytes": 62128,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0167:",
+          "source_sha256": "b5b4d82d9d90c3a35c6cde2a5f3a099e7e10ae1c294dcebb5cb2fac62b506abd"
+        },
+        "155/900,/0/default.jpg": {
+          "sha256": "3601b0eafe9d24d97f3b9313960353bba7d1f916e16470e3f947a954d09d986d",
+          "bytes": 215683,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0155:",
+          "source_sha256": "93a9c381e5942baabcbe5e95fa68f8a2db1514a19d16501162e4b50b9f94e017"
+        },
+        "164/900,/0/default.jpg": {
+          "sha256": "1a687172b99df7d241c4e751d6b7a11f12329fa5897d4fa209672f97cc5e76e1",
+          "bytes": 206264,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0164:",
+          "source_sha256": "b26d78857cb520f9fa71a77e0e00d2affcada039e3d16df1ffd9e09d59083ffb"
+        },
+        "165/900,/0/default.jpg": {
+          "sha256": "02fb4ad15d17e345476b42a0b0fff1f067ab581c69c7652b749c9cec21779763",
+          "bytes": 182802,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0165:",
+          "source_sha256": "081b2e68d59dca7928448eb2e0557dab4bd98bc9b8590f0a1e1055530c0daf14"
+        },
+        "166/900,/0/default.jpg": {
+          "sha256": "199383b32e11d93ca46d707e4835abec3bd52cfdf0d5b81957fd7bdb88945dae",
+          "bytes": 185452,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0166:",
+          "source_sha256": "6a2a0d644ed7c9401a49af64be19b25303cb00b064c7055df3eef811800e40d3"
+        },
+        "167/900,/0/default.jpg": {
+          "sha256": "15f1d81941b2b0c275fccebb0540bc5e7eabe6f35c27a3a3445d43319de94c92",
+          "bytes": 165779,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0167:",
+          "source_sha256": "b5b4d82d9d90c3a35c6cde2a5f3a099e7e10ae1c294dcebb5cb2fac62b506abd"
+        },
+        "156/900,/0/default.jpg": {
+          "sha256": "3c8704968c8eda6174bc9efe42265ade8614d47e36f77b682a95a5a2eb524826",
+          "bytes": 255899,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0156:",
+          "source_sha256": "d5d8c1c12ffbd6d43c9c0e3fb90cc74e4ee8073cc1d5b9d4289c89be0606b14a"
+        }
+      },
+      "features": [
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0156:",
+            "owner": "156",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "Grand north-side eastern brick building",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.9250720461095101,
+                    0.24390243902439024
+                  ],
+                  [
+                    0.9250720461095101,
+                    0.2926829268292683
+                  ],
+                  [
+                    0.8885686839577329,
+                    0.2926829268292683
+                  ],
+                  [
+                    0.8885686839577329,
+                    0.24390243902439024
+                  ],
+                  [
+                    0.9250720461095101,
+                    0.24390243902439024
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": []
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0156:",
+            "owner": "156",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "Walnut west-side corner building",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.22382324687800192,
+                    0.8967479674796748
+                  ],
+                  [
+                    0.22382324687800192,
+                    0.926829268292683
+                  ],
+                  [
+                    0.18539865513928913,
+                    0.926829268292683
+                  ],
+                  [
+                    0.18539865513928913,
+                    0.8967479674796748
+                  ],
+                  [
+                    0.22382324687800192,
+                    0.8967479674796748
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 192,
+              "isolated": 192,
+              "composite": 192
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 192,
+              "isolated": 192,
+              "composite": 192
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 192,
+              "isolated": 192,
+              "composite": 192
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0165:",
+            "owner": "165",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "Court west-side dwelling",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.7761767531219981,
+                    0.3178861788617886
+                  ],
+                  [
+                    0.7761767531219981,
+                    0.34959349593495936
+                  ],
+                  [
+                    0.7425552353506244,
+                    0.34959349593495936
+                  ],
+                  [
+                    0.7425552353506244,
+                    0.3178861788617886
+                  ],
+                  [
+                    0.7761767531219981,
+                    0.3178861788617886
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 175,
+              "isolated": 175,
+              "composite": 175
+            },
+            {
+              "state": "state-0-1.json",
+              "zoom": 20,
+              "tested": 11358,
+              "isolated": 11358,
+              "composite": 11358
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 175,
+              "isolated": 175,
+              "composite": 175
+            },
+            {
+              "state": "state-1-0.json",
+              "zoom": 20,
+              "tested": 11358,
+              "isolated": 11358,
+              "composite": 11358
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 175,
+              "isolated": 175,
+              "composite": 175
+            },
+            {
+              "state": "state-1-2.json",
+              "zoom": 20,
+              "tested": 11358,
+              "isolated": 11358,
+              "composite": 11358
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            },
+            {
+              "state": "state-2-1.json",
+              "zoom": 20,
+              "tested": 45417,
+              "isolated": 45417,
+              "composite": 45417
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            },
+            {
+              "state": "state-3-0.json",
+              "zoom": 20,
+              "tested": 45417,
+              "isolated": 45417,
+              "composite": 45417
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            },
+            {
+              "state": "state-3-2.json",
+              "zoom": 20,
+              "tested": 45417,
+              "isolated": 45417,
+              "composite": 45417
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            },
+            {
+              "state": "state-4-1.json",
+              "zoom": 20,
+              "tested": 45417,
+              "isolated": 45417,
+              "composite": 45417
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            },
+            {
+              "state": "state-5-0.json",
+              "zoom": 20,
+              "tested": 45417,
+              "isolated": 45417,
+              "composite": 45417
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            },
+            {
+              "state": "state-5-2.json",
+              "zoom": 20,
+              "tested": 45417,
+              "isolated": 45417,
+              "composite": 45417
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0165:",
+            "owner": "165",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "Walnut east-edge outbuilding",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.7857829010566763,
+                    0.16504065040650406
+                  ],
+                  [
+                    0.7857829010566763,
+                    0.1772357723577236
+                  ],
+                  [
+                    0.7752161383285303,
+                    0.1772357723577236
+                  ],
+                  [
+                    0.7752161383285303,
+                    0.16504065040650406
+                  ],
+                  [
+                    0.7857829010566763,
+                    0.16504065040650406
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 21,
+              "isolated": 21,
+              "composite": 21
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 21,
+              "isolated": 21,
+              "composite": 21
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 21,
+              "isolated": 21,
+              "composite": 21
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "center": [
+        41.590794340273746,
+        -93.59990767069162
+      ],
+      "completed": 18,
+      "rendererSHA256": "92cd050b6f749f2fc4a51b517aa0d2a26779a64bc4fda9d4f3c04b707162fb15",
+      "responses": {
+        "155/2400,/0/default.jpg": {
+          "sha256": "532d202a5895d16521e3db0203957a39f029155623074981aee5d96d4c1a5875",
+          "bytes": 1155510,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0155:",
+          "source_sha256": "93a9c381e5942baabcbe5e95fa68f8a2db1514a19d16501162e4b50b9f94e017"
+        },
+        "156/2400,/0/default.jpg": {
+          "sha256": "b838c1ef7af64ed3bae955fb88e678ee35fd84b379eb1256c8be5e7bcbfd5efe",
+          "bytes": 1322096,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0156:",
+          "source_sha256": "d5d8c1c12ffbd6d43c9c0e3fb90cc74e4ee8073cc1d5b9d4289c89be0606b14a"
+        },
+        "164/2400,/0/default.jpg": {
+          "sha256": "e69db00ec7dafd5ed674f35b0dd4a36da54231e0e0c9b8231aac037de603b8be",
+          "bytes": 1109036,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0164:",
+          "source_sha256": "b26d78857cb520f9fa71a77e0e00d2affcada039e3d16df1ffd9e09d59083ffb"
+        },
+        "165/2400,/0/default.jpg": {
+          "sha256": "602adf477e7dfda3a0c88b274571e599f2f2ebc6545fc03a4e503fc99f1dad4e",
+          "bytes": 1003303,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0165:",
+          "source_sha256": "081b2e68d59dca7928448eb2e0557dab4bd98bc9b8590f0a1e1055530c0daf14"
+        },
+        "166/2400,/0/default.jpg": {
+          "sha256": "1132e5ce106a968b1340bec719948418d57499805f991e044230a016360c8adf",
+          "bytes": 1024253,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0166:",
+          "source_sha256": "6a2a0d644ed7c9401a49af64be19b25303cb00b064c7055df3eef811800e40d3"
+        },
+        "167/2400,/0/default.jpg": {
+          "sha256": "3e3c8ce47d5231f096cc7fa3d15af648e1f131acec4ac7920bbe435dec61ab30",
+          "bytes": 949723,
+          "pixels": [
+            2400,
+            2834
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0167:",
+          "source_sha256": "b5b4d82d9d90c3a35c6cde2a5f3a099e7e10ae1c294dcebb5cb2fac62b506abd"
+        },
+        "155/500,/0/default.jpg": {
+          "sha256": "9d07d36fb0a9825947d3aa02ae01ec96773a6e85d94e09995968a5a274568802",
+          "bytes": 81901,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0155:",
+          "source_sha256": "93a9c381e5942baabcbe5e95fa68f8a2db1514a19d16501162e4b50b9f94e017"
+        },
+        "156/500,/0/default.jpg": {
+          "sha256": "45733dddc985b1df5ceed723515242c0c184b05b7e847241e918f41b9d733dad",
+          "bytes": 98737,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0156:",
+          "source_sha256": "d5d8c1c12ffbd6d43c9c0e3fb90cc74e4ee8073cc1d5b9d4289c89be0606b14a"
+        },
+        "164/500,/0/default.jpg": {
+          "sha256": "7956f79e128788de4d7d0004d4972e8f559b958ace87312038330abdb3711fba",
+          "bytes": 78085,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0164:",
+          "source_sha256": "b26d78857cb520f9fa71a77e0e00d2affcada039e3d16df1ffd9e09d59083ffb"
+        },
+        "165/500,/0/default.jpg": {
+          "sha256": "78282b240d883508a3febe1d9f68e332e0139e87d9bbbc39e0eb456d3b6ea92d",
+          "bytes": 70460,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0165:",
+          "source_sha256": "081b2e68d59dca7928448eb2e0557dab4bd98bc9b8590f0a1e1055530c0daf14"
+        },
+        "166/500,/0/default.jpg": {
+          "sha256": "3e9ce7fdb915f1cfb6ce8ca97ba3cf5f79c916abfae45896839a2ffa1b366300",
+          "bytes": 70382,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0166:",
+          "source_sha256": "6a2a0d644ed7c9401a49af64be19b25303cb00b064c7055df3eef811800e40d3"
+        },
+        "167/500,/0/default.jpg": {
+          "sha256": "36257169a859031fa860cf92debd746810118f55bca207ceabc66ffb95e7a5f0",
+          "bytes": 62128,
+          "pixels": [
+            500,
+            590
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0167:",
+          "source_sha256": "b5b4d82d9d90c3a35c6cde2a5f3a099e7e10ae1c294dcebb5cb2fac62b506abd"
+        },
+        "155/900,/0/default.jpg": {
+          "sha256": "3601b0eafe9d24d97f3b9313960353bba7d1f916e16470e3f947a954d09d986d",
+          "bytes": 215683,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0155:",
+          "source_sha256": "93a9c381e5942baabcbe5e95fa68f8a2db1514a19d16501162e4b50b9f94e017"
+        },
+        "164/900,/0/default.jpg": {
+          "sha256": "1a687172b99df7d241c4e751d6b7a11f12329fa5897d4fa209672f97cc5e76e1",
+          "bytes": 206264,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0164:",
+          "source_sha256": "b26d78857cb520f9fa71a77e0e00d2affcada039e3d16df1ffd9e09d59083ffb"
+        },
+        "156/900,/0/default.jpg": {
+          "sha256": "3c8704968c8eda6174bc9efe42265ade8614d47e36f77b682a95a5a2eb524826",
+          "bytes": 255899,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0156:",
+          "source_sha256": "d5d8c1c12ffbd6d43c9c0e3fb90cc74e4ee8073cc1d5b9d4289c89be0606b14a"
+        },
+        "165/900,/0/default.jpg": {
+          "sha256": "02fb4ad15d17e345476b42a0b0fff1f067ab581c69c7652b749c9cec21779763",
+          "bytes": 182802,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0165:",
+          "source_sha256": "081b2e68d59dca7928448eb2e0557dab4bd98bc9b8590f0a1e1055530c0daf14"
+        },
+        "166/900,/0/default.jpg": {
+          "sha256": "199383b32e11d93ca46d707e4835abec3bd52cfdf0d5b81957fd7bdb88945dae",
+          "bytes": 185452,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0166:",
+          "source_sha256": "6a2a0d644ed7c9401a49af64be19b25303cb00b064c7055df3eef811800e40d3"
+        },
+        "167/900,/0/default.jpg": {
+          "sha256": "15f1d81941b2b0c275fccebb0540bc5e7eabe6f35c27a3a3445d43319de94c92",
+          "bytes": 165779,
+          "pixels": [
+            900,
+            1063
+          ],
+          "basis": "Verified archived JP2 derivative",
+          "source": "g02629190102:02629_02_1901-0167:",
+          "source_sha256": "b5b4d82d9d90c3a35c6cde2a5f3a099e7e10ae1c294dcebb5cb2fac62b506abd"
+        }
+      },
+      "features": [
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0156:",
+            "owner": "156",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "Grand north-side eastern brick building",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.9250720461095101,
+                    0.24390243902439024
+                  ],
+                  [
+                    0.9250720461095101,
+                    0.2926829268292683
+                  ],
+                  [
+                    0.8885686839577329,
+                    0.2926829268292683
+                  ],
+                  [
+                    0.8885686839577329,
+                    0.24390243902439024
+                  ],
+                  [
+                    0.9250720461095101,
+                    0.24390243902439024
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 295,
+              "isolated": 230,
+              "composite": 230
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 295,
+              "isolated": 230,
+              "composite": 230
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 295,
+              "isolated": 230,
+              "composite": 230
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 1183,
+              "isolated": 899,
+              "composite": 898
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 1183,
+              "isolated": 899,
+              "composite": 898
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 1183,
+              "isolated": 899,
+              "composite": 898
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 1183,
+              "isolated": 899,
+              "composite": 898
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 1183,
+              "isolated": 899,
+              "composite": 898
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 1183,
+              "isolated": 899,
+              "composite": 898
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0156:",
+            "owner": "156",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "Walnut west-side corner building",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.22382324687800192,
+                    0.8967479674796748
+                  ],
+                  [
+                    0.22382324687800192,
+                    0.926829268292683
+                  ],
+                  [
+                    0.18539865513928913,
+                    0.926829268292683
+                  ],
+                  [
+                    0.18539865513928913,
+                    0.8967479674796748
+                  ],
+                  [
+                    0.22382324687800192,
+                    0.8967479674796748
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 192,
+              "isolated": 192,
+              "composite": 192
+            },
+            {
+              "state": "state-0-1.json",
+              "zoom": 20,
+              "tested": 12249,
+              "isolated": 12249,
+              "composite": 12249
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 192,
+              "isolated": 192,
+              "composite": 192
+            },
+            {
+              "state": "state-1-0.json",
+              "zoom": 20,
+              "tested": 12249,
+              "isolated": 12249,
+              "composite": 12249
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 192,
+              "isolated": 192,
+              "composite": 192
+            },
+            {
+              "state": "state-1-2.json",
+              "zoom": 20,
+              "tested": 12249,
+              "isolated": 12249,
+              "composite": 12249
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-2-1.json",
+              "zoom": 20,
+              "tested": 49010,
+              "isolated": 49010,
+              "composite": 49010
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-3-0.json",
+              "zoom": 20,
+              "tested": 49010,
+              "isolated": 49010,
+              "composite": 49010
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-3-2.json",
+              "zoom": 20,
+              "tested": 49010,
+              "isolated": 49010,
+              "composite": 49010
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-4-1.json",
+              "zoom": 20,
+              "tested": 27916,
+              "isolated": 27916,
+              "composite": 27916
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-5-0.json",
+              "zoom": 20,
+              "tested": 27916,
+              "isolated": 27916,
+              "composite": 27916
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 766,
+              "isolated": 766,
+              "composite": 766
+            },
+            {
+              "state": "state-5-2.json",
+              "zoom": 20,
+              "tested": 27916,
+              "isolated": 27916,
+              "composite": 27916
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0165:",
+            "owner": "165",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "Court west-side dwelling",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.7761767531219981,
+                    0.3178861788617886
+                  ],
+                  [
+                    0.7761767531219981,
+                    0.34959349593495936
+                  ],
+                  [
+                    0.7425552353506244,
+                    0.34959349593495936
+                  ],
+                  [
+                    0.7425552353506244,
+                    0.3178861788617886
+                  ],
+                  [
+                    0.7761767531219981,
+                    0.3178861788617886
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 175,
+              "isolated": 175,
+              "composite": 175
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 175,
+              "isolated": 175,
+              "composite": 175
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 175,
+              "isolated": 175,
+              "composite": 175
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 714,
+              "isolated": 714,
+              "composite": 714
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190102:02629_02_1901-0165:",
+            "owner": "165",
+            "region": "full",
+            "frame": "full-source-uv",
+            "feature": "Walnut east-edge outbuilding",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.7857829010566763,
+                    0.16504065040650406
+                  ],
+                  [
+                    0.7857829010566763,
+                    0.1772357723577236
+                  ],
+                  [
+                    0.7752161383285303,
+                    0.1772357723577236
+                  ],
+                  [
+                    0.7752161383285303,
+                    0.16504065040650406
+                  ],
+                  [
+                    0.7857829010566763,
+                    0.16504065040650406
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 21,
+              "isolated": 21,
+              "composite": 21
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 21,
+              "isolated": 21,
+              "composite": 21
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 21,
+              "isolated": 21,
+              "composite": 21
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 87,
+              "isolated": 87,
+              "composite": 87
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
