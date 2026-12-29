@@ -1,0 +1,388 @@
+{
+  "controls": [
+    {
+      "feature": "SE 6th / Elm",
+      "scanPx": [
+        237,
+        781
+      ],
+      "scanUV": [
+        0.2276657060518732,
+        0.6354759967453214
+      ],
+      "aerialPx": [
+        947,
+        1377
+      ],
+      "models": {
+        "original": {
+          "predictedAerialPx": [
+            945.403331595473,
+            1368.6378841563128
+          ],
+          "errorENM": [
+            -0.7677652823622338,
+            4.164238441735506
+          ],
+          "gridDistanceM": 4.234423848462565
+        },
+        "translation": {
+          "predictedAerialPx": [
+            938.4012854397298,
+            1390.5709893289022
+          ],
+          "errorENM": [
+            -4.339938925753813,
+            -6.718872816301882
+          ],
+          "gridDistanceM": 7.998644997805163
+        },
+        "rigid": {
+          "predictedAerialPx": [
+            939.0979773625733,
+            1390.1231210441329
+          ],
+          "errorENM": [
+            -3.990586678031832,
+            -6.498588646762073
+          ],
+          "gridDistanceM": 7.626036744909511
+        },
+        "similarity": {
+          "predictedAerialPx": [
+            941.7490633204579,
+            1386.6224522776902
+          ],
+          "errorENM": [
+            -2.6549243039335124,
+            -4.766961196437478
+          ],
+          "gridDistanceM": 5.4564220976714655
+        }
+      }
+    },
+    {
+      "feature": "SE 7th / Elm",
+      "scanPx": [
+        614,
+        781
+      ],
+      "scanUV": [
+        0.5898174831892411,
+        0.6354759967453214
+      ],
+      "aerialPx": [
+        1173,
+        1316
+      ],
+      "models": {
+        "original": {
+          "predictedAerialPx": [
+            1182.0477327089757,
+            1304.49136153562
+          ],
+          "errorENM": [
+            4.556747816328425,
+            5.691695117391646
+          ],
+          "gridDistanceM": 7.291045464880449
+        },
+        "translation": {
+          "predictedAerialPx": [
+            1175.0452965600416,
+            1326.424451331608
+          ],
+          "errorENM": [
+            0.9845741551253013,
+            -5.191416140645742
+          ],
+          "gridDistanceM": 5.283955697420053
+        },
+        "rigid": {
+          "predictedAerialPx": [
+            1175.414434206672,
+            1324.7711939653382
+          ],
+          "errorENM": [
+            1.1746201652567834,
+            -4.370519469492137
+          ],
+          "gridDistanceM": 4.525612993378655
+        },
+        "similarity": {
+          "predictedAerialPx": [
+            1173.8706509275362,
+            1322.430625656154
+          ],
+          "errorENM": [
+            0.412154549441766,
+            -3.2011041110381484
+          ],
+          "gridDistanceM": 3.2275282961317133
+        }
+      }
+    },
+    {
+      "feature": "SE 8th / Elm",
+      "scanPx": [
+        987,
+        781
+      ],
+      "scanUV": [
+        0.9481268011527377,
+        0.6354759967453214
+      ],
+      "aerialPx": [
+        1399,
+        1258
+      ],
+      "models": {
+        "original": {
+          "predictedAerialPx": [
+            1416.1813178937882,
+            1241.0254386230372
+          ],
+          "errorENM": [
+            8.635880600428209,
+            8.381562010385096
+          ],
+          "gridDistanceM": 12.034492738739882
+        },
+        "translation": {
+          "predictedAerialPx": [
+            1409.1784958923236,
+            1262.958513207268
+          ],
+          "errorENM": [
+            5.0637069243821315,
+            -2.5015492560341954
+          ],
+          "gridDistanceM": 5.647909037546619
+        },
+        "rigid": {
+          "predictedAerialPx": [
+            1409.2235546344891,
+            1260.1126560349949
+          ],
+          "errorENM": [
+            5.096119049412664,
+            -1.0864231884479523
+          ],
+          "gridDistanceM": 5.210637649096706
+        },
+        "similarity": {
+          "predictedAerialPx": [
+            1403.5294100213796,
+            1258.919879422523
+          ],
+          "errorENM": [
+            2.2578237768029794,
+            -0.4733166676014662
+          ],
+          "gridDistanceM": 2.306902008089253
+        }
+      }
+    },
+    {
+      "feature": "SE 6th / Raccoon",
+      "scanPx": [
+        237,
+        1109
+      ],
+      "scanUV": [
+        0.2276657060518732,
+        0.9023596419853539
+      ],
+      "aerialPx": [
+        1000,
+        1594
+      ],
+      "models": {
+        "original": {
+          "predictedAerialPx": [
+            1001.4782470632346,
+            1580.2586971689016
+          ],
+          "errorENM": [
+            0.7860300464672036,
+            6.8286981685087085
+          ],
+          "gridDistanceM": 6.873788032121984
+        },
+        "translation": {
+          "predictedAerialPx": [
+            994.4762151930482,
+            1602.1914564413019
+          ],
+          "errorENM": [
+            -2.7861436038510874,
+            -4.054413083009422
+          ],
+          "gridDistanceM": 4.919437125216491
+        },
+        "rigid": {
+          "predictedAerialPx": [
+            996.2427222216501,
+            1601.455039773602
+          ],
+          "errorENM": [
+            -1.9017249859170988,
+            -3.694380127824843
+          ],
+          "gridDistanceM": 4.155117621792251
+        },
+        "similarity": {
+          "predictedAerialPx": [
+            997.8793765325098,
+            1594.2031428446062
+          ],
+          "errorENM": [
+            -1.0593268138472922,
+            -0.09357858542352915
+          ],
+          "gridDistanceM": 1.0634520441400845
+        }
+      }
+    },
+    {
+      "feature": "SE 7th / Raccoon",
+      "scanPx": [
+        614,
+        1109
+      ],
+      "scanUV": [
+        0.5898174831892411,
+        0.9023596419853539
+      ],
+      "aerialPx": [
+        1219,
+        1525
+      ],
+      "models": {
+        "original": {
+          "predictedAerialPx": [
+            1238.1226481767371,
+            1516.1121745482087
+          ],
+          "errorENM": [
+            9.577016979281325,
+            4.353092780336738
+          ],
+          "gridDistanceM": 10.519917821716223
+        },
+        "translation": {
+          "predictedAerialPx": [
+            1231.12022631336,
+            1538.0449184440076
+          ],
+          "errorENM": [
+            6.0048433056799695,
+            -6.530018474906683
+          ],
+          "gridDistanceM": 8.871261714569814
+        },
+        "rigid": {
+          "predictedAerialPx": [
+            1232.559179062955,
+            1536.1031126948074
+          ],
+          "errorENM": [
+            6.72994616383221,
+            -5.569356857798994
+          ],
+          "gridDistanceM": 8.735554428746498
+        },
+        "similarity": {
+          "predictedAerialPx": [
+            1230.0009641395882,
+            1530.01131622307
+          ],
+          "errorENM": [
+            5.4741603104630485,
+            -2.530800551176071
+          ],
+          "gridDistanceM": 6.0308691359108435
+        }
+      }
+    },
+    {
+      "feature": "SE 8th / Raccoon",
+      "scanPx": [
+        987,
+        1109
+      ],
+      "scanUV": [
+        0.9481268011527377,
+        0.9023596419853539
+      ],
+      "aerialPx": [
+        1456,
+        1465
+      ],
+      "models": {
+        "original": {
+          "predictedAerialPx": [
+            1472.2562333615497,
+            1452.646251637023
+          ],
+          "errorENM": [
+            8.158075997082051,
+            6.086927210912108
+          ],
+          "gridDistanceM": 10.17864857656008
+        },
+        "translation": {
+          "predictedAerialPx": [
+            1465.253425645642,
+            1474.5789803196676
+          ],
+          "errorENM": [
+            4.585902302118484,
+            -4.796184052713215
+          ],
+          "gridDistanceM": 6.6358029952731545
+        },
+        "rigid": {
+          "predictedAerialPx": [
+            1466.3682994935662,
+            1471.444574764464
+          ],
+          "errorENM": [
+            5.153361855016556,
+            -3.2412770483642817
+          ],
+          "gridDistanceM": 6.087940153532453
+        },
+        "similarity": {
+          "predictedAerialPx": [
+            1459.6597232334316,
+            1466.500569989439
+          ],
+          "errorENM": [
+            1.821690904616844,
+            -0.7590623740106821
+          ],
+          "gridDistanceM": 1.9735079020876678
+        }
+      }
+    }
+  ],
+  "raster": {
+    "href": "https://programs.iowadnr.gov/geospatial/rest/directories/arcgisoutput/reference/imagery1930x_MapServer/_ags_map31e9fd2dd2a34711bfe654cc7ce6c2f0.jpg",
+    "width": 1710,
+    "height": 1890,
+    "extent": {
+      "xmin": -10421000,
+      "ymin": 5098590,
+      "xmax": -10419860,
+      "ymax": 5099850,
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857
+      }
+    },
+    "scale": 2519.68
+  },
+  "imageSHA256": "49973e5c037a2ec461b0b37ef125b0b4d87aa7c4ba971b1014443f903c1c768c",
+  "uncertainty": "Approximate travel-center intersections, with model positions visible before picking. Diagnosis only. Shadows and historical travel-axis displacement affect registration. Photo run used no controls for fitting."
+}

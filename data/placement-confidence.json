@@ -6007,7 +6007,7 @@
       "key": "g02629190102:02629_02_1901-0172:",
       "sheet": 172,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -6017,6 +6017,36 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "The similarity fit improves withheld Elm and Raccoon corners, the historical street axes, and six property-edge ties to approved 173 and 174. The opposite-side Vine hydrant marks do not support treating that pair as the same point.",
+          "source": [
+            "docs/runs/20261229T005225Z-sheet-172-correction/placement.json",
+            "data/controls/east-screen-02.json",
+            "docs/runs/20261229T005225Z-sheet-172-correction/historical-aerial-checks.json",
+            "docs/runs/20261229T005225Z-sheet-172-correction/safari-checks.json"
+          ],
+          "basis": "Archived Market and Elm cadastral fit, separate Elm/Raccoon holdouts, measured relative joins to two locked neighbors, and bounded 1930s historical travel-axis corroboration.",
+          "measurements": {
+            "heldParcelRMSEGridMetres": [
+              8.518301618860631,
+              2.32524099322651
+            ],
+            "heldParcelCount": 8,
+            "heldNonhydrantApprovedJoinsRMSEGridMetres": [
+              7.568313066111012,
+              3.789684199683838
+            ],
+            "heldNonhydrantApprovedJoinCount": 6,
+            "historicalStreetAxisRMSEGridMetres": [
+              8.920400070526357,
+              3.805879751767537
+            ],
+            "historicalStreetAxisCount": 6
+          },
+          "limitations": "1930s travel axes and later cadastral corners have differing conventions. The rail corridor and sheet extents outside measured areas remain less constrained. The 163-owned shed remains absent in Revised until that sheet is eligible. Exact live IIIF bytes remain unverified."
         }
       ],
       "initialTrackerStatus": "deferred",

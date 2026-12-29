@@ -4,12 +4,18 @@ Updated 2026-12-28. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, three corrected pending placements on Sheets 176 and 213, 171 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, four corrected pending placements on Sheets 172, 176 and 213, 170 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Sheet 172 correction · December 28, 2026
+
+Started from paired and verified Sheet 176 GitHub commits at research `60723879e61c5fd9bc6bee53febe6463430a1171`. Sheet 172 is **moderate-high** confidence. Its similarity correction lowers held Elm and Raccoon error from 8.52 to 2.33 m RMSE, and six property edges against approved 173 and 174 from 7.57 to 3.79 m. The 1930s aerial and water-main comparisons favor the corrected geometry. The Vine hydrant comparison is unresolved because the two maps mark opposite sides. The comparable rail-side shed belongs to deferred Sheet 163's displayed crop and remains absent from Revised. [Exact anchors, controls, renderer verification and rollback](runs/20261229T005225Z-sheet-172-correction/README.md).
+
+Paired publication targets are lab `2fe3d9b39df09585743baf7c03d7874c30b640b8` and main `95efc8aa4b4e7c448c9b8828a6e267f37f97d345`. Revised has 85 entries, including the 57 approvals, 24 pending originals and four corrected entries across three sheets. The lab and research Node and historical checks, main scope and inline syntax, and two 18-state Safari windows passed. Deployment is checked separately. Bounded public aerials and scratch replays remain under `scratch/20261229T005225Z-geographic-corrections`. Next, finish the Sheet 165 renderer checks on the constrained affine that preserves the approved Walnut seam.
 
 ## Sheet 176 correction · December 28, 2026
 

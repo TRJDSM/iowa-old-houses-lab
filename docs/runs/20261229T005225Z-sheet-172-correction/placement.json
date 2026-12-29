@@ -1,0 +1,97 @@
+{
+  "key": "g02629190102:02629_02_1901-0172:",
+  "sheet": 172,
+  "part": null,
+  "status": "candidate_pending_review",
+  "confidence": "moderate-high",
+  "reason": "The similarity fit improves withheld Elm and Raccoon corners, the historical street axes, and six property-edge ties to approved 173 and 174. The opposite-side Vine hydrant marks do not support treating that pair as the same point.",
+  "inputResearch": "60723879e61c5fd9bc6bee53febe6463430a1171",
+  "previousTrackerEntry": {
+    "key": "g02629190102:02629_02_1901-0172:",
+    "sheet": 172,
+    "part": null,
+    "status": "deferred",
+    "originalAnchors": [
+      [
+        41.5865512,
+        -93.6094645
+      ],
+      [
+        41.5873446,
+        -93.6055512
+      ],
+      [
+        41.5829993,
+        -93.6082062
+      ]
+    ],
+    "currentAnchors": [
+      [
+        41.5865512,
+        -93.6094645
+      ],
+      [
+        41.5873446,
+        -93.6055512
+      ],
+      [
+        41.5829993,
+        -93.6082062
+      ]
+    ],
+    "report": "data/controls/east-screen-02.json",
+    "note": "A uniform scale test lowers withheld error from 8.52 to 2.33 m but the Vine hydrant discrepancy with 163 rises from 2.31 to 11.20 m. Resolve the symbol drawn on opposite sides of the water pipe."
+  },
+  "anchorBefore": [
+    [
+      41.5865512,
+      -93.6094645
+    ],
+    [
+      41.5873446,
+      -93.6055512
+    ],
+    [
+      41.5829993,
+      -93.6082062
+    ]
+  ],
+  "anchorAfter": [
+    [
+      41.58642742286886,
+      -93.6094701469392
+    ],
+    [
+      41.58722138473271,
+      -93.60563163901541
+    ],
+    [
+      41.58294332850868,
+      -93.60821060383469
+    ]
+  ],
+  "basis": "Archived Market and Elm cadastral fit, separate Elm/Raccoon holdouts, measured relative joins to two locked neighbors, and bounded 1930s historical travel-axis corroboration.",
+  "evidence": [
+    "data/controls/east-screen-02.json",
+    "docs/runs/20261229T005225Z-sheet-172-correction/historical-aerial-checks.json",
+    "docs/runs/20261229T005225Z-sheet-172-correction/safari-checks.json"
+  ],
+  "measurements": {
+    "heldParcelRMSEGridMetres": [
+      8.518301618860631,
+      2.32524099322651
+    ],
+    "heldParcelCount": 8,
+    "heldNonhydrantApprovedJoinsRMSEGridMetres": [
+      7.568313066111012,
+      3.789684199683838
+    ],
+    "heldNonhydrantApprovedJoinCount": 6,
+    "historicalStreetAxisRMSEGridMetres": [
+      8.920400070526357,
+      3.805879751767537
+    ],
+    "historicalStreetAxisCount": 6
+  },
+  "limitations": "1930s travel axes and later cadastral corners have differing conventions. The rail corridor and sheet extents outside measured areas remain less constrained. The 163-owned shed remains absent in Revised until that sheet is eligible. Exact live IIIF bytes remain unverified."
+}

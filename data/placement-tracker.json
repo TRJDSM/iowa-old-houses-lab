@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "a9bfe4ce0c80f562d7d54b46dba04d96956ad8ff",
+  "reviewBlob": "f42c8790014a85228bcce49d88d0cd050b0b7272",
   "approvedCount": 57,
   "entries": [
     {
@@ -6920,7 +6920,7 @@
       "key": "g02629190102:02629_02_1901-0172:",
       "sheet": 172,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5865512,
@@ -6937,20 +6937,20 @@
       ],
       "currentAnchors": [
         [
-          41.5865512,
-          -93.6094645
+          41.58642742286886,
+          -93.6094701469392
         ],
         [
-          41.5873446,
-          -93.6055512
+          41.58722138473271,
+          -93.60563163901541
         ],
         [
-          41.5829993,
-          -93.6082062
+          41.58294332850868,
+          -93.60821060383469
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "A uniform scale test lowers withheld error from 8.52 to 2.33 m but the Vine hydrant discrepancy with 163 rises from 2.31 to 11.20 m. Resolve the symbol drawn on opposite sides of the water pipe."
+      "report": "docs/runs/20261229T005225Z-sheet-172-correction/placement.json",
+      "note": "The similarity fit improves withheld Elm and Raccoon corners, the historical street axes, and six property-edge ties to approved 173 and 174. The opposite-side Vine hydrant marks do not support treating that pair as the same point."
     },
     {
       "key": "g02629190102:02629_02_1901-0184:",
