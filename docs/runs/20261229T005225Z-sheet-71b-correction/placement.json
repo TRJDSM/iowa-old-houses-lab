@@ -1,0 +1,124 @@
+{
+  "key": "g02629190101:02629_01_1901-0071:b",
+  "sheet": 71,
+  "part": "b",
+  "status": "candidate_pending_review",
+  "confidence": "moderate-high",
+  "reason": "Removing the excessive north-to-south scale and westward skew brings the Indiana frontage into agreement with the 1930s street grid, the withheld parcel corners and the adjacent 67 and 68 returns.",
+  "previousTrackerEntry": {
+    "key": "g02629190101:02629_01_1901-0071:b",
+    "sheet": 71,
+    "part": "b",
+    "status": "deferred",
+    "originalAnchors": [
+      [
+        41.6039314,
+        -93.6271124
+      ],
+      [
+        41.6039463,
+        -93.6230364
+      ],
+      [
+        41.6020767,
+        -93.6272618
+      ]
+    ],
+    "currentAnchors": [
+      [
+        41.6039314,
+        -93.6271124
+      ],
+      [
+        41.6039463,
+        -93.6230364
+      ],
+      [
+        41.6020767,
+        -93.6272618
+      ]
+    ],
+    "report": "data/controls/north-screen-02.json",
+    "note": "Forest fits locally but Indiana offsets are much larger across the entire southern edge. Check historical width and the skew against 67, 68 and 71a. No common translation."
+  },
+  "anchorBefore": [
+    [
+      41.6039314,
+      -93.6271124
+    ],
+    [
+      41.6039463,
+      -93.6230364
+    ],
+    [
+      41.6020767,
+      -93.6272618
+    ]
+  ],
+  "anchorAfter": [
+    [
+      41.60392680256727,
+      -93.62705531162999
+    ],
+    [
+      41.60389947927586,
+      -93.62302988553729
+    ],
+    [
+      41.602216449730165,
+      -93.62706182059486
+    ]
+  ],
+  "basis": "Archive crop, separate fit and held streets using saved cadastral observations, independent 1930s travel-axis comparison, qualified joins to adjoining sheets and a bounded browser replay.",
+  "evidence": [
+    "docs/runs/20261229T005225Z-sheet-71b-correction/model-comparison.json",
+    "docs/runs/20261229T005225Z-sheet-71b-correction/historical-and-seam-checks.json",
+    "docs/runs/20261229T005225Z-sheet-71b-correction/safari-checks.json",
+    "data/controls/north-screen-02.json"
+  ],
+  "measurements": {
+    "held7thAnd4thRMSEGridMetres": [
+      14.207347408991312,
+      1.1078338140554804
+    ],
+    "heldCount": 4,
+    "historicalAerialRMSEGridMetres": [
+      15.831401387321446,
+      1.8966108638826418
+    ],
+    "aerialPointCount": 6,
+    "relativeNeighborRMSEGridMetres": {
+      "67": {
+        "original": 20.777322326040466,
+        "affine": 1.5846989083942218
+      },
+      "68": {
+        "original": 20.836273936474022,
+        "affine": 5.108437758793169
+      },
+      "72": {
+        "original": 29.381794052513,
+        "affine": 26.539668071771008
+      }
+    },
+    "sameSourceCutGridMetres": {
+      "original": [
+        5.558110388286181,
+        3.1914846131162,
+        2.8212428153677913
+      ],
+      "5th,6th": [
+        3.4972277334697677,
+        2.643143752965377,
+        1.8069512144282107
+      ],
+      "4th,6th,7th": [
+        3.4833659431790958,
+        2.6846810498273808,
+        1.8922312371128474
+      ]
+    }
+  },
+  "limitations": "The old cadastral observations had previously been exposed, and fit and checks share a cadastral source. The 1930s photo identifies approximate travel axes, without well-established absolute registration. Historic northern cut co-registration remains limited at 1.81\u20133.50 m. The rejected 72 east seam differs by 24\u201329 m after the correction. The original crop and browser playback use nominal archive derivatives.",
+  "inputResearch": "7d2d647d2893884de2a352a27dfcf63d27dba5e2"
+}

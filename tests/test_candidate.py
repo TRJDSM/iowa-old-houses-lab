@@ -131,7 +131,23 @@ class CandidateTests(unittest.TestCase):
                 [sys.executable, "-B", str(ROOT / "scripts/pipeline.py"), "evaluate", key, "--json"], text=True,
             ))
 
-        result = replay(KEY)
+        def historical_replay(key, checkpoint):
+            registries = {"data/placement-tracker.json", "data/approved-anchors.json"}
+
+            def read(path):
+                if path in registries:
+                    return json.loads(subprocess.check_output(
+                        ["git", "show", f"{checkpoint}:{path}"], cwd=ROOT, text=True,
+                    ))
+                return json.loads((ROOT / path).read_text())
+
+            paths = subprocess.check_output(
+                ["git", "ls-tree", "-r", "--name-only", checkpoint], cwd=ROOT, text=True,
+            ).splitlines()
+            return candidate_report(read, build_index(ROOT, paths, key, read_json=read), key)
+
+        # The archived seam outcomes were measured before the east-sheet corrections.
+        result = historical_replay(KEY, "136d736093ed33f4e15006836deb2a55983212fa")
         self.assertEqual(result["diagnosis"]["rigid"]["label"], "conflicting evidence")
         self.assertAlmostEqual(result["absolute"]["summary"]["rigid"]["evaluation"]["rmse"]["m"], 1.47433921)
         summary = result["relative"]["summary"]
@@ -140,19 +156,15 @@ class CandidateTests(unittest.TestCase):
         self.assertEqual(summary["all"]["rigid"]["changes_vs_original"]["worsened"], 8)
         self.assertEqual(len(result["relative"]["pairs"]), 7)
         self.assertIsNone(result["rendered_visibility"])
+        live = replay(KEY)
+        peer = "g02629190102:02629_02_1901-0172:"
+        tracker = json.loads((ROOT / "data/placement-tracker.json").read_text())
+        entry = next(row for row in tracker["entries"] if row["key"] == peer)
+        actual_neighbor = live["relative"]["pairs"][peer]["placements"][peer]
+        self.assertEqual(actual_neighbor["anchors"], entry["currentAnchors"])
+        self.assertEqual(live["absolute"]["summary"]["rigid"], result["absolute"]["summary"]["rigid"])
         key = "g02629190102:02629_02_1901-0157:"
-        # Use the tracker and locks from the checkpoint that introduced this replay.
-        archived_registries = {"data/placement-tracker.json", "data/approved-anchors.json"}
-
-        def read(path):
-            if path in archived_registries:
-                return json.loads(subprocess.check_output(
-                    ["git", "show", f"03f152d817c1c0f4f6caf64b8668ccaf50809d86:{path}"], cwd=ROOT, text=True,
-                ))
-            return json.loads((ROOT / path).read_text())
-
-        paths = subprocess.check_output(["git", "ls-files"], cwd=ROOT, text=True).splitlines()
-        contrast = candidate_report(read, build_index(ROOT, paths, key, read_json=read), key)
+        contrast = historical_replay(key, "03f152d817c1c0f4f6caf64b8668ccaf50809d86")
         self.assertEqual(contrast["diagnosis"]["rigid"]["label"], "retain original")
         self.assertIn("better_fit_worse_evaluation", contrast["diagnosis"]["rigid"]["findings"])
         self.assertFalse(contrast["relative"]["pairs"])

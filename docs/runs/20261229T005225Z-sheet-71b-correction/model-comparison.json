@@ -1,0 +1,555 @@
+{
+  "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0071/pct:0,52.88,100,47.12/2400,/0/default.jpg",
+  "sourcePixels": [
+    2400,
+    1330
+  ],
+  "sha256": "368c4f963be3eeba488053d1939882c7873f155df012bd875f6836430200914d",
+  "heldRoleNote": "Re-group archived exploratory control points by north-south street and hold two streets out. Prior coordinates and error were already exposed. Photo and adjoining geometries are withheld.",
+  "anchorBefore": [
+    [
+      41.6039314,
+      -93.6271124
+    ],
+    [
+      41.6039463,
+      -93.6230364
+    ],
+    [
+      41.6020767,
+      -93.6272618
+    ]
+  ],
+  "originalAxesMetres": [
+    339.665120430192,
+    206.29388493488491
+  ],
+  "models": {
+    "5th,6th": {
+      "anchors": [
+        [
+          41.60392680256727,
+          -93.62705531162999
+        ],
+        [
+          41.60389947927586,
+          -93.62302988553729
+        ],
+        [
+          41.602216449730165,
+          -93.62706182059486
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "7th / Forest SE",
+          "role": "check",
+          "uv": [
+            0.038125,
+            0.02894736842105263
+          ],
+          "parcelOID": 1718817,
+          "lonLat": [
+            -93.62688393944549,
+            41.603875042765694
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 6.458892807890361,
+            "affine": 1.513538837918393
+          }
+        },
+        {
+          "feature": "6th / Forest SW",
+          "role": "fit",
+          "uv": [
+            0.291875,
+            0.02744360902255639
+          ],
+          "parcelOID": 1722461,
+          "lonLat": [
+            -93.62587940107399,
+            41.60387258427729
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 4.17939976101031,
+            "affine": 0.12415907639212705
+          }
+        },
+        {
+          "feature": "6th / Forest SE",
+          "role": "fit",
+          "uv": [
+            0.34520833333333334,
+            0.02593984962406015
+          ],
+          "parcelOID": 1726785,
+          "lonLat": [
+            -93.625660010922,
+            41.6038720462311
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 4.485146719394429,
+            "affine": 0.499695748516144
+          }
+        },
+        {
+          "feature": "5th / Forest SW",
+          "role": "fit",
+          "uv": [
+            0.5960416666666667,
+            0.02443609022556391
+          ],
+          "parcelOID": 1722460,
+          "lonLat": [
+            -93.6246627785487,
+            41.60386959714669
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 3.4445549868717436,
+            "affine": 0.5609144930322841
+          }
+        },
+        {
+          "feature": "5th / Forest SE",
+          "role": "fit",
+          "uv": [
+            0.6414583333333334,
+            0.2883458646616541
+          ],
+          "parcelOID": 1735338,
+          "lonLat": [
+            -93.6244756361189,
+            41.603415329340585
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 5.532469366859993,
+            "affine": 0.09940475199966169
+          }
+        },
+        {
+          "feature": "4th / Forest SW",
+          "role": "check",
+          "uv": [
+            0.8864583333333333,
+            0.28458646616541355
+          ],
+          "parcelOID": 1737740,
+          "lonLat": [
+            -93.6235037766608,
+            41.60341547443279
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 3.164717731867924,
+            "affine": 1.2494232018062004
+          }
+        },
+        {
+          "feature": "7th / Indiana NE",
+          "role": "check",
+          "uv": [
+            0.045625,
+            0.9484962406015037
+          ],
+          "parcelOID": 1733488,
+          "lonLat": [
+            -93.6268722927879,
+            41.602303522975895
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 21.832646769368473,
+            "affine": 0.46174795660987783
+          }
+        },
+        {
+          "feature": "6th / Indiana NW",
+          "role": "fit",
+          "uv": [
+            0.2972916666666667,
+            0.9462406015037594
+          ],
+          "parcelOID": 1733435,
+          "lonLat": [
+            -93.6258696471667,
+            41.60230108726671
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 19.609903325076832,
+            "affine": 0.4183439121723663
+          }
+        },
+        {
+          "feature": "6th / Indiana NE",
+          "role": "fit",
+          "uv": [
+            0.350625,
+            0.9447368421052632
+          ],
+          "parcelOID": 1735116,
+          "lonLat": [
+            -93.6256502659979,
+            41.602300551894295
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 19.41146502203193,
+            "affine": 0.09483560112386608
+          }
+        },
+        {
+          "feature": "5th / Indiana NW",
+          "role": "fit",
+          "uv": [
+            0.6002083333333333,
+            0.9424812030075188
+          ],
+          "parcelOID": 1733434,
+          "lonLat": [
+            -93.62464783327738,
+            41.6022981047654
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 17.70098063606279,
+            "affine": 0.2098786441526968
+          }
+        },
+        {
+          "feature": "5th / Indiana NE",
+          "role": "fit",
+          "uv": [
+            0.643125,
+            0.9424812030075188
+          ],
+          "parcelOID": 1735053,
+          "lonLat": [
+            -93.6244650081507,
+            41.6022978898104
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 18.137512577688646,
+            "affine": 0.6360725195266274
+          }
+        },
+        {
+          "feature": "4th / Indiana NW",
+          "role": "check",
+          "uv": [
+            0.8835416666666667,
+            0.9379699248120301
+          ],
+          "parcelOID": 1733487,
+          "lonLat": [
+            -93.62349377212338,
+            41.60229801744
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 16.7032237013355,
+            "affine": 0.9187566118001202
+          }
+        }
+      ],
+      "axesMetres": [
+        335.46051744924614,
+        189.8925065369105
+      ],
+      "heldRMSEM": {
+        "original": 14.207347408991312,
+        "affine": 1.1078338140554804
+      }
+    },
+    "4th,6th,7th": {
+      "anchors": [
+        [
+          41.60392635828621,
+          -93.62704662614904
+        ],
+        [
+          41.603898831529605,
+          -93.62303445713768
+        ],
+        [
+          41.60221651215508,
+          -93.6270546147334
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "7th / Forest SE",
+          "role": "fit",
+          "uv": [
+            0.038125,
+            0.02894736842105263
+          ],
+          "parcelOID": 1718817,
+          "lonLat": [
+            -93.62688393944549,
+            41.603875042765694
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 6.458892807890361,
+            "affine": 0.8338949337361368
+          }
+        },
+        {
+          "feature": "6th / Forest SW",
+          "role": "fit",
+          "uv": [
+            0.291875,
+            0.02744360902255639
+          ],
+          "parcelOID": 1722461,
+          "lonLat": [
+            -93.62587940107399,
+            41.60387258427729
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 4.17939976101031,
+            "affine": 0.328111087796504
+          }
+        },
+        {
+          "feature": "6th / Forest SE",
+          "role": "fit",
+          "uv": [
+            0.34520833333333334,
+            0.02593984962406015
+          ],
+          "parcelOID": 1726785,
+          "lonLat": [
+            -93.625660010922,
+            41.6038720462311
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 4.485146719394429,
+            "affine": 0.15742147329040132
+          }
+        },
+        {
+          "feature": "5th / Forest SW",
+          "role": "check",
+          "uv": [
+            0.5960416666666667,
+            0.02443609022556391
+          ],
+          "parcelOID": 1722460,
+          "lonLat": [
+            -93.6246627785487,
+            41.60386959714669
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 3.4445549868717436,
+            "affine": 0.6348462487046678
+          }
+        },
+        {
+          "feature": "5th / Forest SE",
+          "role": "check",
+          "uv": [
+            0.6414583333333334,
+            0.2883458646616541
+          ],
+          "parcelOID": 1735338,
+          "lonLat": [
+            -93.6244756361189,
+            41.603415329340585
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 5.532469366859993,
+            "affine": 0.04829727011409029
+          }
+        },
+        {
+          "feature": "4th / Forest SW",
+          "role": "fit",
+          "uv": [
+            0.8864583333333333,
+            0.28458646616541355
+          ],
+          "parcelOID": 1737740,
+          "lonLat": [
+            -93.6235037766608,
+            41.60341547443279
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 3.164717731867924,
+            "affine": 0.9582163366315619
+          }
+        },
+        {
+          "feature": "7th / Indiana NE",
+          "role": "fit",
+          "uv": [
+            0.045625,
+            0.9484962406015037
+          ],
+          "parcelOID": 1733488,
+          "lonLat": [
+            -93.6268722927879,
+            41.602303522975895
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 21.832646769368473,
+            "affine": 0.09799784008607301
+          }
+        },
+        {
+          "feature": "6th / Indiana NW",
+          "role": "fit",
+          "uv": [
+            0.2972916666666667,
+            0.9462406015037594
+          ],
+          "parcelOID": 1733435,
+          "lonLat": [
+            -93.6258696471667,
+            41.60230108726671
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 19.609903325076832,
+            "affine": 0.6934581784091637
+          }
+        },
+        {
+          "feature": "6th / Indiana NE",
+          "role": "fit",
+          "uv": [
+            0.350625,
+            0.9447368421052632
+          ],
+          "parcelOID": 1735116,
+          "lonLat": [
+            -93.6256502659979,
+            41.602300551894295
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 19.41146502203193,
+            "affine": 0.2543524475145951
+          }
+        },
+        {
+          "feature": "5th / Indiana NW",
+          "role": "check",
+          "uv": [
+            0.6002083333333333,
+            0.9424812030075188
+          ],
+          "parcelOID": 1733434,
+          "lonLat": [
+            -93.62464783327738,
+            41.6022981047654
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 17.70098063606279,
+            "affine": 0.15350543150565482
+          }
+        },
+        {
+          "feature": "5th / Indiana NE",
+          "role": "check",
+          "uv": [
+            0.643125,
+            0.9424812030075188
+          ],
+          "parcelOID": 1735053,
+          "lonLat": [
+            -93.6244650081507,
+            41.6022978898104
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 18.137512577688646,
+            "affine": 0.739556519882535
+          }
+        },
+        {
+          "feature": "4th / Indiana NW",
+          "role": "fit",
+          "uv": [
+            0.8835416666666667,
+            0.9379699248120301
+          ],
+          "parcelOID": 1733487,
+          "lonLat": [
+            -93.62349377212338,
+            41.60229801744
+          ],
+          "uncertainty_m": 1.5,
+          "errorsM": {
+            "original": 16.7032237013355,
+            "affine": 1.285994026474122
+          }
+        }
+      ],
+      "axesMetres": [
+        334.35603214949447,
+        189.8366419706069
+      ],
+      "heldRMSEM": {
+        "original": 13.08402895075625,
+        "affine": 0.4939307009584862
+      }
+    }
+  },
+  "sameSourceCut": {
+    "fullScanV": 0.53575,
+    "sourceU": [
+      0.15,
+      0.5,
+      0.85
+    ],
+    "differencesM": {
+      "original": [
+        5.558110388286181,
+        3.1914846131162,
+        2.8212428153677913
+      ],
+      "5th,6th": [
+        3.4972277334697677,
+        2.643143752965377,
+        1.8069512144282107
+      ],
+      "4th,6th,7th": [
+        3.4833659431790958,
+        2.6846810498273808,
+        1.8922312371128474
+      ]
+    }
+  },
+  "verifiedArchive": {
+    "sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d",
+    "identity": {
+      "type": "archive",
+      "archive": "Des-Moines-Sanborn-1901-Part-02-of-03.zip",
+      "member": "Volume-1/Sheet-071.jp2",
+      "source": "g02629190101:02629_01_1901-0071",
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd415m/g4154m/g4154dm/g02629190101/02629_01_1901-0071.jp2",
+      "volume": "1",
+      "sequence": 74,
+      "bytes": 8184875,
+      "width": 6723,
+      "height": 7913,
+      "sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d",
+      "crc32": 3692050331
+    }
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "previewSize": [
+    1062,
+    1250
+  ],
+  "partRegion": "pct:0,52.88,100,47.12",
+  "reference": {
+    "service": "Iowa DNR 1930s registered imagery",
+    "response": {
+      "href": "https://programs.iowadnr.gov/geospatial/rest/directories/arcgisoutput/reference/imagery1930x_MapServer/_ags_map839db619b39b42679c51ed32e1d3ae03.jpg",
+      "width": 1440,
+      "height": 864,
+      "extent": {
+        "xmin": -10422610,
+        "ymin": 5101520,
+        "xmax": -10422010,
+        "ymax": 5101880,
+        "spatialReference": {
+          "wkid": 102100,
+          "latestWkid": 3857
+        }
+      },
+      "scale": 1574.8
+    },
+    "sha256": "c3397bee9640d7ac0781f11337d3168a6e2a1802b60fa2d57904b4dd5429f16b",
+    "provenance": "Model and parcel positions exposed before manual aerial picking. Nominal scan crop geometry. Aerial camera flight metadata not established. Travel axes are used to challenge gross skew and span, not to certify historical property lines."
+  },
+  "aerial": [
+    {
+      "feature": "7th / Forest",
+      "fullSourcePreviewPx": [
+        27,
+        662
+      ],
+      "referencePx": [
+        250,
+        107
+      ],
+      "gridDistancesM": {
+        "original": 4.1607919521676635,
+        "affine": 2.343352834539553
+      }
+    },
+    {
+      "feature": "6th / Forest",
+      "fullSourcePreviewPx": [
+        345,
+        660
+      ],
+      "referencePx": [
+        576,
+        104
+      ],
+      "gridDistancesM": {
+        "original": 4.005337803465902,
+        "affine": 3.4136675936687273
+      }
+    },
+    {
+      "feature": "7th / Indiana",
+      "fullSourcePreviewPx": [
+        28,
+        1238
+      ],
+      "referencePx": [
+        250,
+        716
+      ],
+      "gridDistancesM": {
+        "original": 20.850083171551326,
+        "affine": 1.4782660562307532
+      }
+    },
+    {
+      "feature": "6th / Indiana",
+      "fullSourcePreviewPx": [
+        344,
+        1235
+      ],
+      "referencePx": [
+        574,
+        712
+      ],
+      "gridDistancesM": {
+        "original": 20.600957214934986,
+        "affine": 0.6540837502086091
+      }
+    },
+    {
+      "feature": "5th / Indiana",
+      "fullSourcePreviewPx": [
+        666,
+        1234
+      ],
+      "referencePx": [
+        899,
+        717
+      ],
+      "gridDistancesM": {
+        "original": 17.8089912880982,
+        "affine": 1.1617730089933764
+      }
+    },
+    {
+      "feature": "4th / Indiana",
+      "fullSourcePreviewPx": [
+        961,
+        1235
+      ],
+      "referencePx": [
+        1199,
+        717
+      ],
+      "gridDistancesM": {
+        "original": 17.15106765184188,
+        "affine": 0.6896050007510531
+      }
+    }
+  ],
+  "aerialRMSEM": {
+    "original": 15.831401387321446,
+    "affine": 1.8966108638826418
+  },
+  "relative": [
+    {
+      "feature": "7th and Indiana NE",
+      "sourcePx": [
+        47,
+        1220
+      ],
+      "neighbor": 67,
+      "neighborPx": [
+        389,
+        175
+      ],
+      "neighborSize": [
+        1065,
+        1250
+      ],
+      "gridDistancesM": {
+        "original": 22.49579488901638,
+        "affine": 1.1749967049794967
+      }
+    },
+    {
+      "feature": "6th and Indiana NW",
+      "sourcePx": [
+        316,
+        1217
+      ],
+      "neighbor": 67,
+      "neighborPx": [
+        662,
+        176
+      ],
+      "neighborSize": [
+        1065,
+        1250
+      ],
+      "gridDistancesM": {
+        "original": 21.26580884752465,
+        "affine": 1.777358121258108
+      }
+    },
+    {
+      "feature": "6th and Indiana NE",
+      "sourcePx": [
+        365,
+        1217
+      ],
+      "neighbor": 67,
+      "neighborPx": [
+        712,
+        177
+      ],
+      "neighborSize": [
+        1065,
+        1250
+      ],
+      "gridDistancesM": {
+        "original": 21.10190873074265,
+        "affine": 2.122197019262254
+      }
+    },
+    {
+      "feature": "5th and Indiana NW",
+      "sourcePx": [
+        636,
+        1215
+      ],
+      "neighbor": 67,
+      "neighborPx": [
+        978,
+        178
+      ],
+      "neighborSize": [
+        1065,
+        1250
+      ],
+      "gridDistancesM": {
+        "original": 17.977834309281306,
+        "affine": 1.000871212785606
+      }
+    },
+    {
+      "feature": "5th and Indiana NE",
+      "sourcePx": [
+        681,
+        1214
+      ],
+      "neighbor": 68,
+      "neighborPx": [
+        96,
+        139
+      ],
+      "neighborSize": [
+        1065,
+        1250
+      ],
+      "gridDistancesM": {
+        "original": 22.13770834984465,
+        "affine": 5.893374727622566
+      }
+    },
+    {
+      "feature": "4th and Indiana NW",
+      "sourcePx": [
+        939,
+        1213
+      ],
+      "neighbor": 68,
+      "neighborPx": [
+        354,
+        140
+      ],
+      "neighborSize": [
+        1065,
+        1250
+      ],
+      "gridDistancesM": {
+        "original": 19.447943133627057,
+        "affine": 4.1785651832593445
+      }
+    },
+    {
+      "feature": "4th and Forest SW",
+      "sourcePx": [
+        942,
+        827
+      ],
+      "neighbor": 72,
+      "neighborPx": [
+        115,
+        827
+      ],
+      "neighborSize": [
+        1062,
+        1250
+      ],
+      "gridDistancesM": {
+        "original": 32.34721683623933,
+        "affine": 28.642145606499632
+      }
+    },
+    {
+      "feature": "4th and Forest NW",
+      "sourcePx": [
+        995,
+        797
+      ],
+      "neighbor": 72,
+      "neighborPx": [
+        146,
+        791
+      ],
+      "neighborSize": [
+        1062,
+        1250
+      ],
+      "gridDistancesM": {
+        "original": 26.08135745006175,
+        "affine": 24.255627342446466
+      }
+    }
+  ],
+  "neighborRMSEM": {
+    "67": {
+      "original": 20.777322326040466,
+      "affine": 1.5846989083942218
+    },
+    "68": {
+      "original": 20.836273936474022,
+      "affine": 5.108437758793169
+    },
+    "72": {
+      "original": 29.381794052513,
+      "affine": 26.539668071771008
+    }
+  }
+}

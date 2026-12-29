@@ -4,12 +4,20 @@ Updated 2026-12-28. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, five corrected pending placements across Sheets 165, 172, 176 and 213, 169 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, six corrected pending placements across Sheets 71, 165, 172, 176 and 213, 168 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Five corrected sheets for owner review · December 28, 2026
+
+Started the final checkpoint at verified research `7d2d647d2893884de2a352a27dfcf63d27dba5e2`. Sheet 71b is **moderate-high** confidence. The affine corrects the Forest-to-Indiana span and skew, reducing held error from 14.21 to 1.11 m RMSE, and historical aerial axis error from 15.83 to 1.90 m. The Sheet 68 Indiana seam improves to 5.11 m, with a 26.54 m difference remaining against rejected Sheet 72. The 71a/71b cut and the sampled church and dwellings were checked in Safari. [Individual anchors, measurements and rollback](runs/20261229T005225Z-sheet-71b-correction/README.md).
+
+The paired publication targets are lab `83b79f0dbbb7db921880ebcf17d320b9e85d9060` and main `4f9cf147061c876a004f7cf12578007995aecebc`. Both Revised layers contain 87 entries, including 57 owner-approved placements, 24 pending originals and six corrected entries across five distinct sheets. Only the eastern c/d pair of 213 was corrected. All 117 Python tests, the viewer and renderer checks, archive audit and 77 preserved hashes passed. Historical 162/163/172 replay assertions now read the pre-correction registry while the live test verifies current tracker geometry. The five checkpoints retain the original Full Map geometry and unrelated main-site code. The main and lab Git refs, readback paths and deployment are verified separately.
+
+Local raw materials, comparisons and browser runs remain in `scratch/20261229T005225Z-geographic-corrections`, and the initial dirty checkout remains preserved. Sheet 226's verified local rigid trial lowers held error from 19.34 to 7.90 m. Publication remains deferred pending explicit authorization for its Revised-only church mask extension. The fairgrounds printed scale diagnosis also remains local. Stop at five distinct corrected sheets. Under a future grant, the most direct follow-up is the already measured 226 release if the owner authorizes the mask remedy. The exact archived proof is in the south-residential report and local replay.
 
 ## Sheet 165 correction · December 28, 2026
 

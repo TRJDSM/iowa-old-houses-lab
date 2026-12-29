@@ -12,7 +12,8 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from lab_joint import distinct_states
+from lab_evidence import build_index
+from lab_joint import distinct_states, joint_report
 from lab_joint_fit import experiment
 from lab_seams import Endpoint, Seam, group_observations
 
@@ -187,8 +188,33 @@ class TranslationTests(unittest.TestCase):
 class ReplayTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.report = cli("joint", *KEYS)
+        checkpoint = "136d736093ed33f4e15006836deb2a55983212fa"
+        registries = {"data/placement-tracker.json", "data/approved-anchors.json"}
+
+        def read(path):
+            if path in registries:
+                return json.loads(subprocess.check_output(
+                    ["git", "show", f"{checkpoint}:{path}"], cwd=ROOT, text=True,
+                ))
+            return json.loads((ROOT / path).read_text())
+
+        paths = subprocess.check_output(
+            ["git", "ls-tree", "-r", "--name-only", checkpoint], cwd=ROOT, text=True,
+        ).splitlines()
+        cls.report = joint_report(read, build_index(ROOT, paths, read_json=read), KEYS)
         cls.rows = cls.report["combinations"]
+
+    def test_live_replay_starts_from_current_tracker_geometry(self):
+        live = cli("joint", *KEYS)
+        tracker = json.loads((ROOT / "data/placement-tracker.json").read_text())
+        entries = {row["key"]: row for row in tracker["entries"]}
+        for key, place in live["placements"].items():
+            state = live["combinations"][0]["states"][key]
+            self.assertEqual(place["placement"]["tracker_status"], entries[key]["status"])
+            self.assertEqual(place["states"][state]["anchors"], entries[key]["currentAnchors"])
+            self.assertEqual(place["states"]["original"]["anchors"], entries[key]["originalAnchors"])
+        ids = [row["id"] for row in live["combinations"]]
+        self.assertEqual(len(ids), len(set(ids)))
 
     def test_distinct_and_protected_choices(self):
         self.assertEqual(len(self.rows), 36)

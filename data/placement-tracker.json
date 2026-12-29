@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "db7688aa48cc60fc47de2b95e0569cb928a72ea5",
+  "reviewBlob": "c3e0e4adaeed01f875cd340aa4cdd09375d4a54e",
   "approvedCount": 57,
   "entries": [
     {
@@ -2816,7 +2816,7 @@
       "key": "g02629190101:02629_01_1901-0071:b",
       "sheet": 71,
       "part": "b",
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6039314,
@@ -2833,20 +2833,20 @@
       ],
       "currentAnchors": [
         [
-          41.6039314,
-          -93.6271124
+          41.60392680256727,
+          -93.62705531162999
         ],
         [
-          41.6039463,
-          -93.6230364
+          41.60389947927586,
+          -93.62302988553729
         ],
         [
-          41.6020767,
-          -93.6272618
+          41.602216449730165,
+          -93.62706182059486
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "Forest fits locally but Indiana offsets are much larger across the entire southern edge. Check historical width and the skew against 67, 68 and 71a. No common translation."
+      "report": "docs/runs/20261229T005225Z-sheet-71b-correction/placement.json",
+      "note": "Removing the excessive north-to-south scale and westward skew brings the Indiana frontage into agreement with the 1930s street grid, the withheld parcel corners and the adjacent 67 and 68 returns."
     },
     {
       "key": "g02629190101:02629_01_1901-0019:",
