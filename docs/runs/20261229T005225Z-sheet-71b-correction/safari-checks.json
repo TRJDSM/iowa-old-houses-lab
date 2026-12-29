@@ -1,0 +1,2165 @@
+{
+  "windows": [
+    {
+      "center": [
+        41.603859262342304,
+        -93.62608898658569
+      ],
+      "completed": 18,
+      "rendererSHA256": "92cd050b6f749f2fc4a51b517aa0d2a26779a64bc4fda9d4f3c04b707162fb15",
+      "responses": {
+        "67/2400,/0/default.jpg": {
+          "sha256": "0731d32190f65300b43a5b598444edc532f479587bbbe595d29aeb8112fb4084",
+          "bytes": 1272968,
+          "pixels": [
+            2400,
+            2817
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0067",
+          "source_sha256": "7c7ae32b36ac8b80d10eb2f3716b213c5a1d4f95fcc1ad80c426e0d571b5090a"
+        },
+        "68/2400,/0/default.jpg": {
+          "sha256": "539c579da86c2f42a16af9a7f5a88ca25caee3d79aa0acfedf78b95ae209be96",
+          "bytes": 929112,
+          "pixels": [
+            2400,
+            2817
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0068",
+          "source_sha256": "bd9c18c2e2feb0a6e8b137f7e09e63462da456841308a59f1ab6c174effed3fe"
+        },
+        "71a/2400,/0/default.jpg": {
+          "sha256": "b8cf5be9d3a9f1c00fad684691694399a691b3c33fe2c3a92456ef9fa636c1b6",
+          "bytes": 717246,
+          "pixels": [
+            2400,
+            1533
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "71b/2400,/0/default.jpg": {
+          "sha256": "b51223102b6f608a20dbd68dc8163574dd4b0ef47bf1729e3e13f63e86af9372",
+          "bytes": 592939,
+          "pixels": [
+            2400,
+            1331
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "72/2400,/0/default.jpg": {
+          "sha256": "358bfbda125c6a52c7e84f5edac48dc3a4d966b6e989289419b6bf33edf2d866",
+          "bytes": 946981,
+          "pixels": [
+            2400,
+            2825
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0072",
+          "source_sha256": "3fae8235e6db2073e1011a1a3749ab774386cb64ea4affc69f155c0d8cb6b09c"
+        },
+        "67/500,/0/default.jpg": {
+          "sha256": "9a7bc1e077cca03834ce2601ed3f2e8af9857b838ef96ac5b246ed6cf182de01",
+          "bytes": 90074,
+          "pixels": [
+            500,
+            587
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0067",
+          "source_sha256": "7c7ae32b36ac8b80d10eb2f3716b213c5a1d4f95fcc1ad80c426e0d571b5090a"
+        },
+        "68/500,/0/default.jpg": {
+          "sha256": "4c845bd3a812c7f58d31f38e44b0fa19480186532d9ef815dd786f7a93f55ba7",
+          "bytes": 59276,
+          "pixels": [
+            500,
+            587
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0068",
+          "source_sha256": "bd9c18c2e2feb0a6e8b137f7e09e63462da456841308a59f1ab6c174effed3fe"
+        },
+        "72/500,/0/default.jpg": {
+          "sha256": "dbb2dc33638ad3b215736c0915e2887a2472733ff12001065a15dc0c8daed46e",
+          "bytes": 60631,
+          "pixels": [
+            500,
+            589
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0072",
+          "source_sha256": "3fae8235e6db2073e1011a1a3749ab774386cb64ea4affc69f155c0d8cb6b09c"
+        },
+        "71a/500,/0/default.jpg": {
+          "sha256": "541a0e703b65c82c352260f5b9613d90de8a9a78c08785ef834b23bfa6248dfe",
+          "bytes": 52098,
+          "pixels": [
+            500,
+            319
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "71b/500,/0/default.jpg": {
+          "sha256": "8b65a01a9e49e6c7cd9087ea78a578fc07747c8199202ab70c64063dccbc38bc",
+          "bytes": 43163,
+          "pixels": [
+            500,
+            277
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "67/900,/0/default.jpg": {
+          "sha256": "76776293fb869e157ff571321d3de18f9201f2e1675d08276b800b965bfe4bf0",
+          "bytes": 239018,
+          "pixels": [
+            900,
+            1056
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0067",
+          "source_sha256": "7c7ae32b36ac8b80d10eb2f3716b213c5a1d4f95fcc1ad80c426e0d571b5090a"
+        },
+        "72/900,/0/default.jpg": {
+          "sha256": "f16c957e3b1a39bf5880a68b08e115675c7a0af09d0bfb563e54000b48473302",
+          "bytes": 164146,
+          "pixels": [
+            900,
+            1059
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0072",
+          "source_sha256": "3fae8235e6db2073e1011a1a3749ab774386cb64ea4affc69f155c0d8cb6b09c"
+        },
+        "68/900,/0/default.jpg": {
+          "sha256": "2157aa89a63aa3dbec32de558251b305c640c4d02414b6f754ce9b43de042493",
+          "bytes": 160287,
+          "pixels": [
+            900,
+            1056
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0068",
+          "source_sha256": "bd9c18c2e2feb0a6e8b137f7e09e63462da456841308a59f1ab6c174effed3fe"
+        },
+        "71a/900,/0/default.jpg": {
+          "sha256": "efa9f17d987ef1a8f1c96776db23754cf61811104d22a164afa66c6ed2284185",
+          "bytes": 140278,
+          "pixels": [
+            900,
+            575
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "71b/900,/0/default.jpg": {
+          "sha256": "f76dbf6eeb6fc31060065522e161f931dbb45bc9d8b8510903eee1d40db02b22",
+          "bytes": 116521,
+          "pixels": [
+            900,
+            499
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        }
+      },
+      "features": [
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0071:a",
+            "owner": "71a",
+            "region": "pct:0,0,100,54.275",
+            "frame": "crop-uv",
+            "feature": "Coal yard office at the north side of Forest",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.2655367231638418,
+                    0.8578535237217872
+                  ],
+                  [
+                    0.2655367231638418,
+                    0.9551358820819899
+                  ],
+                  [
+                    0.2024482109227872,
+                    0.9551358820819899
+                  ],
+                  [
+                    0.2024482109227872,
+                    0.8578535237217872
+                  ],
+                  [
+                    0.2655367231638418,
+                    0.8578535237217872
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 575,
+              "isolated": 575,
+              "composite": 575
+            },
+            {
+              "state": "state-0-1.json",
+              "zoom": 20,
+              "tested": 37655,
+              "isolated": 37655,
+              "composite": 37655
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 575,
+              "isolated": 575,
+              "composite": 575
+            },
+            {
+              "state": "state-1-0.json",
+              "zoom": 20,
+              "tested": 37655,
+              "isolated": 37655,
+              "composite": 37655
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 575,
+              "isolated": 575,
+              "composite": 575
+            },
+            {
+              "state": "state-1-2.json",
+              "zoom": 20,
+              "tested": 37655,
+              "isolated": 37655,
+              "composite": 37655
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            },
+            {
+              "state": "state-2-1.json",
+              "zoom": 20,
+              "tested": 150622,
+              "isolated": 150622,
+              "composite": 150622
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            },
+            {
+              "state": "state-3-0.json",
+              "zoom": 20,
+              "tested": 150622,
+              "isolated": 150622,
+              "composite": 150622
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            },
+            {
+              "state": "state-3-2.json",
+              "zoom": 20,
+              "tested": 150622,
+              "isolated": 150622,
+              "composite": 150622
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            },
+            {
+              "state": "state-4-1.json",
+              "zoom": 20,
+              "tested": 150622,
+              "isolated": 150622,
+              "composite": 150622
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            },
+            {
+              "state": "state-5-0.json",
+              "zoom": 20,
+              "tested": 150622,
+              "isolated": 150622,
+              "composite": 150622
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            },
+            {
+              "state": "state-5-2.json",
+              "zoom": 20,
+              "tested": 150622,
+              "isolated": 150622,
+              "composite": 150622
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0071:b",
+            "owner": "71b",
+            "region": "pct:0,52.88,100,47.12",
+            "frame": "crop-uv",
+            "feature": "North Park Congregational Church",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.2674199623352166,
+                    0.03395585738539878
+                  ],
+                  [
+                    0.2674199623352166,
+                    0.13921901528013583
+                  ],
+                  [
+                    0.1958568738229755,
+                    0.13921901528013583
+                  ],
+                  [
+                    0.1958568738229755,
+                    0.03395585738539878
+                  ],
+                  [
+                    0.2674199623352166,
+                    0.03395585738539878
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 594,
+              "isolated": 594,
+              "composite": 594
+            },
+            {
+              "state": "state-0-1.json",
+              "zoom": 20,
+              "tested": 38575,
+              "isolated": 38575,
+              "composite": 38575
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 594,
+              "isolated": 594,
+              "composite": 594
+            },
+            {
+              "state": "state-1-0.json",
+              "zoom": 20,
+              "tested": 38575,
+              "isolated": 38575,
+              "composite": 38575
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 594,
+              "isolated": 594,
+              "composite": 594
+            },
+            {
+              "state": "state-1-2.json",
+              "zoom": 20,
+              "tested": 38575,
+              "isolated": 38575,
+              "composite": 38575
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            },
+            {
+              "state": "state-2-1.json",
+              "zoom": 20,
+              "tested": 154273,
+              "isolated": 154273,
+              "composite": 154273
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            },
+            {
+              "state": "state-3-0.json",
+              "zoom": 20,
+              "tested": 154273,
+              "isolated": 154273,
+              "composite": 154273
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            },
+            {
+              "state": "state-3-2.json",
+              "zoom": 20,
+              "tested": 154273,
+              "isolated": 154273,
+              "composite": 154273
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            },
+            {
+              "state": "state-4-1.json",
+              "zoom": 20,
+              "tested": 154273,
+              "isolated": 154273,
+              "composite": 154273
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            },
+            {
+              "state": "state-5-0.json",
+              "zoom": 20,
+              "tested": 154273,
+              "isolated": 154273,
+              "composite": 154273
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            },
+            {
+              "state": "state-5-2.json",
+              "zoom": 20,
+              "tested": 154273,
+              "isolated": 154273,
+              "composite": 154273
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0071:b",
+            "owner": "71b",
+            "region": "pct:0,52.88,100,47.12",
+            "frame": "crop-uv",
+            "feature": "East Forest corner dwelling",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.6949152542372882,
+                    0.008488964346349754
+                  ],
+                  [
+                    0.6949152542372882,
+                    0.07979626485568754
+                  ],
+                  [
+                    0.647834274952919,
+                    0.07979626485568754
+                  ],
+                  [
+                    0.647834274952919,
+                    0.008488964346349754
+                  ],
+                  [
+                    0.6949152542372882,
+                    0.008488964346349754
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 270,
+              "isolated": 270,
+              "composite": 270
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 270,
+              "isolated": 270,
+              "composite": 270
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 270,
+              "isolated": 270,
+              "composite": 270
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0071:b",
+            "owner": "71b",
+            "region": "pct:0,52.88,100,47.12",
+            "frame": "crop-uv",
+            "feature": "Indiana west dwelling",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.1120527306967985,
+                    0.9083191850594227
+                  ],
+                  [
+                    0.1120527306967985,
+                    0.967741935483871
+                  ],
+                  [
+                    0.06120527306967985,
+                    0.967741935483871
+                  ],
+                  [
+                    0.06120527306967985,
+                    0.9083191850594227
+                  ],
+                  [
+                    0.1120527306967985,
+                    0.9083191850594227
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 228,
+              "isolated": 228,
+              "composite": 228
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 228,
+              "isolated": 228,
+              "composite": 228
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 228,
+              "isolated": 228,
+              "composite": 228
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 974,
+              "isolated": 974,
+              "composite": 974
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 974,
+              "isolated": 974,
+              "composite": 974
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 974,
+              "isolated": 974,
+              "composite": 974
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 974,
+              "isolated": 974,
+              "composite": 974
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 974,
+              "isolated": 974,
+              "composite": 974
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 974,
+              "isolated": 974,
+              "composite": 974
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0068:",
+            "owner": "68",
+            "region": "full",
+            "frame": "crop-uv",
+            "feature": "Fifth Street dwelling south of Indiana",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.3192488262910798,
+                    0.2
+                  ],
+                  [
+                    0.3192488262910798,
+                    0.2336
+                  ],
+                  [
+                    0.2676056338028169,
+                    0.2336
+                  ],
+                  [
+                    0.2676056338028169,
+                    0.2
+                  ],
+                  [
+                    0.3192488262910798,
+                    0.2
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 285,
+              "isolated": 285,
+              "composite": 285
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 285,
+              "isolated": 285,
+              "composite": 285
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 285,
+              "isolated": 285,
+              "composite": 285
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "center": [
+        41.60230670575678,
+        -93.62452941111935
+      ],
+      "completed": 18,
+      "rendererSHA256": "92cd050b6f749f2fc4a51b517aa0d2a26779a64bc4fda9d4f3c04b707162fb15",
+      "responses": {
+        "67/2400,/0/default.jpg": {
+          "sha256": "0731d32190f65300b43a5b598444edc532f479587bbbe595d29aeb8112fb4084",
+          "bytes": 1272968,
+          "pixels": [
+            2400,
+            2817
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0067",
+          "source_sha256": "7c7ae32b36ac8b80d10eb2f3716b213c5a1d4f95fcc1ad80c426e0d571b5090a"
+        },
+        "68/2400,/0/default.jpg": {
+          "sha256": "539c579da86c2f42a16af9a7f5a88ca25caee3d79aa0acfedf78b95ae209be96",
+          "bytes": 929112,
+          "pixels": [
+            2400,
+            2817
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0068",
+          "source_sha256": "bd9c18c2e2feb0a6e8b137f7e09e63462da456841308a59f1ab6c174effed3fe"
+        },
+        "71a/2400,/0/default.jpg": {
+          "sha256": "b8cf5be9d3a9f1c00fad684691694399a691b3c33fe2c3a92456ef9fa636c1b6",
+          "bytes": 717246,
+          "pixels": [
+            2400,
+            1533
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "71b/2400,/0/default.jpg": {
+          "sha256": "b51223102b6f608a20dbd68dc8163574dd4b0ef47bf1729e3e13f63e86af9372",
+          "bytes": 592939,
+          "pixels": [
+            2400,
+            1331
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "72/2400,/0/default.jpg": {
+          "sha256": "358bfbda125c6a52c7e84f5edac48dc3a4d966b6e989289419b6bf33edf2d866",
+          "bytes": 946981,
+          "pixels": [
+            2400,
+            2825
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0072",
+          "source_sha256": "3fae8235e6db2073e1011a1a3749ab774386cb64ea4affc69f155c0d8cb6b09c"
+        },
+        "67/500,/0/default.jpg": {
+          "sha256": "9a7bc1e077cca03834ce2601ed3f2e8af9857b838ef96ac5b246ed6cf182de01",
+          "bytes": 90074,
+          "pixels": [
+            500,
+            587
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0067",
+          "source_sha256": "7c7ae32b36ac8b80d10eb2f3716b213c5a1d4f95fcc1ad80c426e0d571b5090a"
+        },
+        "68/500,/0/default.jpg": {
+          "sha256": "4c845bd3a812c7f58d31f38e44b0fa19480186532d9ef815dd786f7a93f55ba7",
+          "bytes": 59276,
+          "pixels": [
+            500,
+            587
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0068",
+          "source_sha256": "bd9c18c2e2feb0a6e8b137f7e09e63462da456841308a59f1ab6c174effed3fe"
+        },
+        "72/500,/0/default.jpg": {
+          "sha256": "dbb2dc33638ad3b215736c0915e2887a2472733ff12001065a15dc0c8daed46e",
+          "bytes": 60631,
+          "pixels": [
+            500,
+            589
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0072",
+          "source_sha256": "3fae8235e6db2073e1011a1a3749ab774386cb64ea4affc69f155c0d8cb6b09c"
+        },
+        "71a/500,/0/default.jpg": {
+          "sha256": "541a0e703b65c82c352260f5b9613d90de8a9a78c08785ef834b23bfa6248dfe",
+          "bytes": 52098,
+          "pixels": [
+            500,
+            319
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "71b/500,/0/default.jpg": {
+          "sha256": "8b65a01a9e49e6c7cd9087ea78a578fc07747c8199202ab70c64063dccbc38bc",
+          "bytes": 43163,
+          "pixels": [
+            500,
+            277
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "67/900,/0/default.jpg": {
+          "sha256": "76776293fb869e157ff571321d3de18f9201f2e1675d08276b800b965bfe4bf0",
+          "bytes": 239018,
+          "pixels": [
+            900,
+            1056
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0067",
+          "source_sha256": "7c7ae32b36ac8b80d10eb2f3716b213c5a1d4f95fcc1ad80c426e0d571b5090a"
+        },
+        "68/900,/0/default.jpg": {
+          "sha256": "2157aa89a63aa3dbec32de558251b305c640c4d02414b6f754ce9b43de042493",
+          "bytes": 160287,
+          "pixels": [
+            900,
+            1056
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0068",
+          "source_sha256": "bd9c18c2e2feb0a6e8b137f7e09e63462da456841308a59f1ab6c174effed3fe"
+        },
+        "72/900,/0/default.jpg": {
+          "sha256": "f16c957e3b1a39bf5880a68b08e115675c7a0af09d0bfb563e54000b48473302",
+          "bytes": 164146,
+          "pixels": [
+            900,
+            1059
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0072",
+          "source_sha256": "3fae8235e6db2073e1011a1a3749ab774386cb64ea4affc69f155c0d8cb6b09c"
+        },
+        "71a/900,/0/default.jpg": {
+          "sha256": "efa9f17d987ef1a8f1c96776db23754cf61811104d22a164afa66c6ed2284185",
+          "bytes": 140278,
+          "pixels": [
+            900,
+            575
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "71b/900,/0/default.jpg": {
+          "sha256": "f76dbf6eeb6fc31060065522e161f931dbb45bc9d8b8510903eee1d40db02b22",
+          "bytes": 116521,
+          "pixels": [
+            900,
+            499
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        }
+      },
+      "features": [
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0071:a",
+            "owner": "71a",
+            "region": "pct:0,0,100,54.275",
+            "frame": "crop-uv",
+            "feature": "Coal yard office at the north side of Forest",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.2655367231638418,
+                    0.8578535237217872
+                  ],
+                  [
+                    0.2655367231638418,
+                    0.9551358820819899
+                  ],
+                  [
+                    0.2024482109227872,
+                    0.9551358820819899
+                  ],
+                  [
+                    0.2024482109227872,
+                    0.8578535237217872
+                  ],
+                  [
+                    0.2655367231638418,
+                    0.8578535237217872
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 575,
+              "isolated": 575,
+              "composite": 575
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 575,
+              "isolated": 575,
+              "composite": 575
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 575,
+              "isolated": 575,
+              "composite": 575
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0071:b",
+            "owner": "71b",
+            "region": "pct:0,52.88,100,47.12",
+            "frame": "crop-uv",
+            "feature": "North Park Congregational Church",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.2674199623352166,
+                    0.03395585738539878
+                  ],
+                  [
+                    0.2674199623352166,
+                    0.13921901528013583
+                  ],
+                  [
+                    0.1958568738229755,
+                    0.13921901528013583
+                  ],
+                  [
+                    0.1958568738229755,
+                    0.03395585738539878
+                  ],
+                  [
+                    0.2674199623352166,
+                    0.03395585738539878
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 594,
+              "isolated": 594,
+              "composite": 594
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 594,
+              "isolated": 594,
+              "composite": 594
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 594,
+              "isolated": 594,
+              "composite": 594
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0071:b",
+            "owner": "71b",
+            "region": "pct:0,52.88,100,47.12",
+            "frame": "crop-uv",
+            "feature": "East Forest corner dwelling",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.6949152542372882,
+                    0.008488964346349754
+                  ],
+                  [
+                    0.6949152542372882,
+                    0.07979626485568754
+                  ],
+                  [
+                    0.647834274952919,
+                    0.07979626485568754
+                  ],
+                  [
+                    0.647834274952919,
+                    0.008488964346349754
+                  ],
+                  [
+                    0.6949152542372882,
+                    0.008488964346349754
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 270,
+              "isolated": 270,
+              "composite": 270
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 270,
+              "isolated": 270,
+              "composite": 270
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 270,
+              "isolated": 270,
+              "composite": 270
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0071:b",
+            "owner": "71b",
+            "region": "pct:0,52.88,100,47.12",
+            "frame": "crop-uv",
+            "feature": "Indiana west dwelling",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.1120527306967985,
+                    0.9083191850594227
+                  ],
+                  [
+                    0.1120527306967985,
+                    0.967741935483871
+                  ],
+                  [
+                    0.06120527306967985,
+                    0.967741935483871
+                  ],
+                  [
+                    0.06120527306967985,
+                    0.9083191850594227
+                  ],
+                  [
+                    0.1120527306967985,
+                    0.9083191850594227
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 228,
+              "isolated": 228,
+              "composite": 228
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 228,
+              "isolated": 228,
+              "composite": 228
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 228,
+              "isolated": 228,
+              "composite": 228
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 974,
+              "isolated": 974,
+              "composite": 974
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 974,
+              "isolated": 974,
+              "composite": 974
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 974,
+              "isolated": 974,
+              "composite": 974
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 50,
+              "isolated": 50,
+              "composite": 50
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 50,
+              "isolated": 50,
+              "composite": 50
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 50,
+              "isolated": 50,
+              "composite": 50
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0068:",
+            "owner": "68",
+            "region": "full",
+            "frame": "crop-uv",
+            "feature": "Fifth Street dwelling south of Indiana",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.3192488262910798,
+                    0.2
+                  ],
+                  [
+                    0.3192488262910798,
+                    0.2336
+                  ],
+                  [
+                    0.2676056338028169,
+                    0.2336
+                  ],
+                  [
+                    0.2676056338028169,
+                    0.2
+                  ],
+                  [
+                    0.3192488262910798,
+                    0.2
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 285,
+              "isolated": 285,
+              "composite": 285
+            },
+            {
+              "state": "state-0-1.json",
+              "zoom": 20,
+              "tested": 2045,
+              "isolated": 2045,
+              "composite": 2045
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 285,
+              "isolated": 285,
+              "composite": 285
+            },
+            {
+              "state": "state-1-0.json",
+              "zoom": 20,
+              "tested": 2045,
+              "isolated": 2045,
+              "composite": 2045
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 285,
+              "isolated": 285,
+              "composite": 285
+            },
+            {
+              "state": "state-1-2.json",
+              "zoom": 20,
+              "tested": 2045,
+              "isolated": 2045,
+              "composite": 2045
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            },
+            {
+              "state": "state-2-1.json",
+              "zoom": 20,
+              "tested": 8179,
+              "isolated": 8179,
+              "composite": 8179
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            },
+            {
+              "state": "state-3-0.json",
+              "zoom": 20,
+              "tested": 8179,
+              "isolated": 8179,
+              "composite": 8179
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            },
+            {
+              "state": "state-3-2.json",
+              "zoom": 20,
+              "tested": 8179,
+              "isolated": 8179,
+              "composite": 8179
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "center": [
+        41.603483699512445,
+        -93.62338019550772
+      ],
+      "completed": 18,
+      "rendererSHA256": "92cd050b6f749f2fc4a51b517aa0d2a26779a64bc4fda9d4f3c04b707162fb15",
+      "responses": {
+        "67/2400,/0/default.jpg": {
+          "sha256": "0731d32190f65300b43a5b598444edc532f479587bbbe595d29aeb8112fb4084",
+          "bytes": 1272968,
+          "pixels": [
+            2400,
+            2817
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0067",
+          "source_sha256": "7c7ae32b36ac8b80d10eb2f3716b213c5a1d4f95fcc1ad80c426e0d571b5090a"
+        },
+        "68/2400,/0/default.jpg": {
+          "sha256": "539c579da86c2f42a16af9a7f5a88ca25caee3d79aa0acfedf78b95ae209be96",
+          "bytes": 929112,
+          "pixels": [
+            2400,
+            2817
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0068",
+          "source_sha256": "bd9c18c2e2feb0a6e8b137f7e09e63462da456841308a59f1ab6c174effed3fe"
+        },
+        "71a/2400,/0/default.jpg": {
+          "sha256": "b8cf5be9d3a9f1c00fad684691694399a691b3c33fe2c3a92456ef9fa636c1b6",
+          "bytes": 717246,
+          "pixels": [
+            2400,
+            1533
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "71b/2400,/0/default.jpg": {
+          "sha256": "b51223102b6f608a20dbd68dc8163574dd4b0ef47bf1729e3e13f63e86af9372",
+          "bytes": 592939,
+          "pixels": [
+            2400,
+            1331
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "72/2400,/0/default.jpg": {
+          "sha256": "358bfbda125c6a52c7e84f5edac48dc3a4d966b6e989289419b6bf33edf2d866",
+          "bytes": 946981,
+          "pixels": [
+            2400,
+            2825
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0072",
+          "source_sha256": "3fae8235e6db2073e1011a1a3749ab774386cb64ea4affc69f155c0d8cb6b09c"
+        },
+        "67/500,/0/default.jpg": {
+          "sha256": "9a7bc1e077cca03834ce2601ed3f2e8af9857b838ef96ac5b246ed6cf182de01",
+          "bytes": 90074,
+          "pixels": [
+            500,
+            587
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0067",
+          "source_sha256": "7c7ae32b36ac8b80d10eb2f3716b213c5a1d4f95fcc1ad80c426e0d571b5090a"
+        },
+        "68/500,/0/default.jpg": {
+          "sha256": "4c845bd3a812c7f58d31f38e44b0fa19480186532d9ef815dd786f7a93f55ba7",
+          "bytes": 59276,
+          "pixels": [
+            500,
+            587
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0068",
+          "source_sha256": "bd9c18c2e2feb0a6e8b137f7e09e63462da456841308a59f1ab6c174effed3fe"
+        },
+        "72/500,/0/default.jpg": {
+          "sha256": "dbb2dc33638ad3b215736c0915e2887a2472733ff12001065a15dc0c8daed46e",
+          "bytes": 60631,
+          "pixels": [
+            500,
+            589
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0072",
+          "source_sha256": "3fae8235e6db2073e1011a1a3749ab774386cb64ea4affc69f155c0d8cb6b09c"
+        },
+        "71a/500,/0/default.jpg": {
+          "sha256": "541a0e703b65c82c352260f5b9613d90de8a9a78c08785ef834b23bfa6248dfe",
+          "bytes": 52098,
+          "pixels": [
+            500,
+            319
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "71b/500,/0/default.jpg": {
+          "sha256": "8b65a01a9e49e6c7cd9087ea78a578fc07747c8199202ab70c64063dccbc38bc",
+          "bytes": 43163,
+          "pixels": [
+            500,
+            277
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "67/900,/0/default.jpg": {
+          "sha256": "76776293fb869e157ff571321d3de18f9201f2e1675d08276b800b965bfe4bf0",
+          "bytes": 239018,
+          "pixels": [
+            900,
+            1056
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0067",
+          "source_sha256": "7c7ae32b36ac8b80d10eb2f3716b213c5a1d4f95fcc1ad80c426e0d571b5090a"
+        },
+        "68/900,/0/default.jpg": {
+          "sha256": "2157aa89a63aa3dbec32de558251b305c640c4d02414b6f754ce9b43de042493",
+          "bytes": 160287,
+          "pixels": [
+            900,
+            1056
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0068",
+          "source_sha256": "bd9c18c2e2feb0a6e8b137f7e09e63462da456841308a59f1ab6c174effed3fe"
+        },
+        "72/900,/0/default.jpg": {
+          "sha256": "f16c957e3b1a39bf5880a68b08e115675c7a0af09d0bfb563e54000b48473302",
+          "bytes": 164146,
+          "pixels": [
+            900,
+            1059
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0072",
+          "source_sha256": "3fae8235e6db2073e1011a1a3749ab774386cb64ea4affc69f155c0d8cb6b09c"
+        },
+        "71a/900,/0/default.jpg": {
+          "sha256": "efa9f17d987ef1a8f1c96776db23754cf61811104d22a164afa66c6ed2284185",
+          "bytes": 140278,
+          "pixels": [
+            900,
+            575
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        },
+        "71b/900,/0/default.jpg": {
+          "sha256": "f76dbf6eeb6fc31060065522e161f931dbb45bc9d8b8510903eee1d40db02b22",
+          "bytes": 116521,
+          "pixels": [
+            900,
+            499
+          ],
+          "basis": "Nominal unrotated crop of verified archive JP2 derivative",
+          "source": "g02629190101:02629_01_1901-0071",
+          "source_sha256": "d85779a02ba92332a0c5d127e55b8c63c1f70f1a6d82667af2c7606954950b1d"
+        }
+      },
+      "features": [
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0071:a",
+            "owner": "71a",
+            "region": "pct:0,0,100,54.275",
+            "frame": "crop-uv",
+            "feature": "Coal yard office at the north side of Forest",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.2655367231638418,
+                    0.8578535237217872
+                  ],
+                  [
+                    0.2655367231638418,
+                    0.9551358820819899
+                  ],
+                  [
+                    0.2024482109227872,
+                    0.9551358820819899
+                  ],
+                  [
+                    0.2024482109227872,
+                    0.8578535237217872
+                  ],
+                  [
+                    0.2655367231638418,
+                    0.8578535237217872
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 575,
+              "isolated": 575,
+              "composite": 575
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 575,
+              "isolated": 575,
+              "composite": 575
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 575,
+              "isolated": 575,
+              "composite": 575
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 2397,
+              "isolated": 2397,
+              "composite": 2397
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0071:b",
+            "owner": "71b",
+            "region": "pct:0,52.88,100,47.12",
+            "frame": "crop-uv",
+            "feature": "North Park Congregational Church",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.2674199623352166,
+                    0.03395585738539878
+                  ],
+                  [
+                    0.2674199623352166,
+                    0.13921901528013583
+                  ],
+                  [
+                    0.1958568738229755,
+                    0.13921901528013583
+                  ],
+                  [
+                    0.1958568738229755,
+                    0.03395585738539878
+                  ],
+                  [
+                    0.2674199623352166,
+                    0.03395585738539878
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 594,
+              "isolated": 594,
+              "composite": 594
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 594,
+              "isolated": 594,
+              "composite": 594
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 594,
+              "isolated": 594,
+              "composite": 594
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 2383,
+              "isolated": 2383,
+              "composite": 2383
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0071:b",
+            "owner": "71b",
+            "region": "pct:0,52.88,100,47.12",
+            "frame": "crop-uv",
+            "feature": "East Forest corner dwelling",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.6949152542372882,
+                    0.008488964346349754
+                  ],
+                  [
+                    0.6949152542372882,
+                    0.07979626485568754
+                  ],
+                  [
+                    0.647834274952919,
+                    0.07979626485568754
+                  ],
+                  [
+                    0.647834274952919,
+                    0.008488964346349754
+                  ],
+                  [
+                    0.6949152542372882,
+                    0.008488964346349754
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 270,
+              "isolated": 270,
+              "composite": 270
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 270,
+              "isolated": 270,
+              "composite": 270
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 270,
+              "isolated": 270,
+              "composite": 270
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 1050,
+              "isolated": 1050,
+              "composite": 1050
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0071:b",
+            "owner": "71b",
+            "region": "pct:0,52.88,100,47.12",
+            "frame": "crop-uv",
+            "feature": "Indiana west dwelling",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.1120527306967985,
+                    0.9083191850594227
+                  ],
+                  [
+                    0.1120527306967985,
+                    0.967741935483871
+                  ],
+                  [
+                    0.06120527306967985,
+                    0.967741935483871
+                  ],
+                  [
+                    0.06120527306967985,
+                    0.9083191850594227
+                  ],
+                  [
+                    0.1120527306967985,
+                    0.9083191850594227
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 228,
+              "isolated": 228,
+              "composite": 228
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 228,
+              "isolated": 228,
+              "composite": 228
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 228,
+              "isolated": 228,
+              "composite": 228
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 974,
+              "isolated": 974,
+              "composite": 974
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 974,
+              "isolated": 974,
+              "composite": 974
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 974,
+              "isolated": 974,
+              "composite": 974
+            }
+          ]
+        },
+        {
+          "feature": {
+            "key": "g02629190101:02629_01_1901-0068:",
+            "owner": "68",
+            "region": "full",
+            "frame": "crop-uv",
+            "feature": "Fifth Street dwelling south of Indiana",
+            "provenance": "Full archive original",
+            "uncertainty": "Ink envelope",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    0.3192488262910798,
+                    0.2
+                  ],
+                  [
+                    0.3192488262910798,
+                    0.2336
+                  ],
+                  [
+                    0.2676056338028169,
+                    0.2336
+                  ],
+                  [
+                    0.2676056338028169,
+                    0.2
+                  ],
+                  [
+                    0.3192488262910798,
+                    0.2
+                  ]
+                ]
+              ]
+            }
+          },
+          "states": [
+            {
+              "state": "state-0-0.json",
+              "zoom": 17,
+              "tested": 285,
+              "isolated": 285,
+              "composite": 285
+            },
+            {
+              "state": "state-0-2.json",
+              "zoom": 17,
+              "tested": 285,
+              "isolated": 285,
+              "composite": 285
+            },
+            {
+              "state": "state-1-1.json",
+              "zoom": 17,
+              "tested": 285,
+              "isolated": 285,
+              "composite": 285
+            },
+            {
+              "state": "state-2-0.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            },
+            {
+              "state": "state-2-2.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            },
+            {
+              "state": "state-3-1.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            },
+            {
+              "state": "state-4-0.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            },
+            {
+              "state": "state-4-2.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            },
+            {
+              "state": "state-5-1.json",
+              "zoom": 17,
+              "tested": 1102,
+              "isolated": 1102,
+              "composite": 1102
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coverageNote": "All sampled envelopes retain their tested in-view owner pixels. The shared 71a/71b Forest cut shows a thin paper seam in the full-map diagnostic, and the 68 Indiana composite shows duplicate annotation and linework. 71a is not in Revised."
+}
