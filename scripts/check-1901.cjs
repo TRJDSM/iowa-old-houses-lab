@@ -132,10 +132,28 @@ for (const [key, polygon] of Object.entries(southMasks)) {
   assert.ok(polygon.length >= 3 && polygon.every(p=>p.length===2 && p.every(n=>Number.isFinite(n)&&n>=0&&n<=1)));
 }
 const southMaskFragment = 'k:revisedSouthMasks[s.id+":"+(s.part||"")]||s.k';
-assert.equal(html.split(southMaskLine).length,2);
-assert.equal(html.split(southMaskFragment).length,2);
-assert.ok(html.split('const sanReviewed=new SCV(')[1].split('\n')[0].includes(southMaskFragment));
-const withoutSouthMasks = html.replace(southMaskLine,'').replace(southMaskFragment,'k:s.k');
+// Review-only seam cuts include the measured outer paper bounds. Prevent a second variable first-load crop.
+const batchFile = 'data/controls/revised-trims-20261231.json';
+const batchTrim = JSON.parse(read(batchFile));
+assert.equal(hash(batchFile),'25a542670a3d365d44387302af5cf304e63013e7');
+assert.equal(Object.keys(batchTrim).length,39);
+const batchLine = 'const reviewTrims='+JSON.stringify(batchTrim)+';\n';
+const batchUse = 'k:reviewTrims[s.id+":"+(s.part||"")]||revisedSouthMasks[s.id+":"+(s.part||"")]||s.k';
+const batchPaper = 'display1901.forEach((s,i)=>{if(reviewTrims[s.id+":"+(s.part||"")])sanReviewed._S[i].pb=null;});\n';
+for(const fragment of [batchLine,batchUse,batchPaper]) assert.equal(html.split(fragment).length,2);
+assert.ok(html.split('const sanReviewed=new SCV(')[1].split('\n')[0].includes(batchUse));
+assert.ok(html.indexOf(batchPaper)>html.indexOf('const sanReviewed=new SCV('));
+for(const [id,points] of Object.entries(batchTrim)){
+  const e=tracker.entries.find(x=>x.key===id);
+  assert.ok(e && (e.status==='approved'||unchanged.includes(id)));
+  assert.ok(!(id in southMasks));
+  assert.ok(points.length>=3&&points.every(p=>p.length===2&&p.every(v=>Number.isFinite(v)&&v>=0&&v<=1)));
+}
+const withoutBatch=html.replace(batchLine,'').replace(batchUse,southMaskFragment).replace(batchPaper,'');
+assert.equal(withoutBatch.split(southMaskLine).length,2);
+assert.equal(withoutBatch.split(southMaskFragment).length,2);
+assert.ok(withoutBatch.split('const sanReviewed=new SCV(')[1].split('\n')[0].includes(southMaskFragment));
+const withoutSouthMasks = withoutBatch.replace(southMaskLine,'').replace(southMaskFragment,'k:s.k');
 const block65=withoutSouthMasks.slice(withoutSouthMasks.indexOf('// Linked 65a/c'),withoutSouthMasks.indexOf('// Separate margin exception'));
 assert.equal(require('node:crypto').createHash('sha256').update(block65).digest('hex'),'b727c6d40dcaddfeec2bc75dfca03d1553018c685379b568aa61a8501ab90076');
 const legacyReviewed=original.slice(original.indexOf('window.REVIEWED1901_=REVIEWED1901;'),original.indexOf('const SHEETS84='));

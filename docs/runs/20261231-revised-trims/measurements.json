@@ -1,0 +1,1073 @@
+{
+  "pairs": [
+    [
+      "71b",
+      "68",
+      6805.79,
+      0.0
+    ],
+    [
+      "159",
+      "160a",
+      19134.54,
+      0.0
+    ],
+    [
+      "159",
+      "168",
+      1229.19,
+      0.0
+    ],
+    [
+      "159",
+      "186",
+      2164.42,
+      0.0
+    ],
+    [
+      "159",
+      "188",
+      1382.63,
+      0.0
+    ],
+    [
+      "159",
+      "158",
+      36108.68,
+      0.0
+    ],
+    [
+      "165",
+      "156",
+      752.0,
+      0.0
+    ],
+    [
+      "172",
+      "174",
+      14180.31,
+      0.0
+    ],
+    [
+      "172",
+      "173",
+      7819.02,
+      0.0
+    ],
+    [
+      "176",
+      "175",
+      19551.87,
+      0.0
+    ],
+    [
+      "178",
+      "175",
+      10517.71,
+      0.0
+    ],
+    [
+      "178",
+      "177a",
+      6655.28,
+      0.0
+    ],
+    [
+      "178",
+      "174",
+      9093.64,
+      0.0
+    ],
+    [
+      "204",
+      "201",
+      1579.57,
+      0.0
+    ],
+    [
+      "204",
+      "202",
+      14633.41,
+      0.0
+    ],
+    [
+      "204",
+      "203",
+      8554.28,
+      0.0
+    ],
+    [
+      "204",
+      "198b",
+      3935.86,
+      0.0
+    ],
+    [
+      "207",
+      "209",
+      10376.4,
+      0.0
+    ],
+    [
+      "207",
+      "210",
+      1280.81,
+      0.0
+    ],
+    [
+      "209",
+      "210",
+      7729.72,
+      0.0
+    ],
+    [
+      "209",
+      "212",
+      1380.27,
+      0.0
+    ],
+    [
+      "209",
+      "211",
+      21071.31,
+      0.0
+    ],
+    [
+      "211",
+      "210",
+      2245.01,
+      0.0
+    ],
+    [
+      "211",
+      "212",
+      13146.28,
+      0.0
+    ],
+    [
+      "212",
+      "210",
+      21769.46,
+      0.0
+    ],
+    [
+      "224",
+      "225",
+      624.5,
+      0.0
+    ],
+    [
+      "224",
+      "223",
+      798.87,
+      0.0
+    ],
+    [
+      "225",
+      "223",
+      131.23,
+      0.0
+    ],
+    [
+      "230b",
+      "230a",
+      1916.01,
+      0.0
+    ],
+    [
+      "239",
+      "240",
+      14742.11,
+      0.0
+    ],
+    [
+      "240",
+      "238c",
+      4965.85,
+      0.0
+    ],
+    [
+      "203",
+      "201",
+      19527.2,
+      0.0
+    ],
+    [
+      "203",
+      "202",
+      977.87,
+      0.0
+    ],
+    [
+      "213c",
+      "213d",
+      0.0,
+      0.0
+    ],
+    [
+      "229p1",
+      "229p2",
+      2068.42,
+      0.0
+    ],
+    [
+      "160a",
+      "188",
+      6205.18,
+      0.0
+    ]
+  ],
+  "lost_union_m2": 6e-05,
+  "colored_loss_regions": {
+    "201": [
+      [
+        28,
+        378.7,
+        383.7,
+        51.0,
+        57.2
+      ]
+    ],
+    "168": [
+      [
+        38,
+        248.2,
+        253.3,
+        6.2,
+        12.0
+      ]
+    ],
+    "209": [
+      [
+        15,
+        137.7,
+        143.0,
+        422.8,
+        429.2
+      ]
+    ],
+    "210": [
+      [
+        1622,
+        312.5,
+        324.7,
+        409.3,
+        420.0
+      ],
+      [
+        5417,
+        275.3,
+        295.0,
+        424.7,
+        438.5
+      ],
+      [
+        3811,
+        308.3,
+        320.3,
+        427.5,
+        444.7
+      ],
+      [
+        930,
+        333.7,
+        340.8,
+        434.3,
+        443.0
+      ]
+    ],
+    "204": [
+      [
+        43,
+        27.7,
+        33.8,
+        433.3,
+        439.3
+      ]
+    ],
+    "158": [
+      [
+        13,
+        345.8,
+        350.3,
+        174.8,
+        179.2
+      ],
+      [
+        1432,
+        326.3,
+        332.0,
+        419.0,
+        441.7
+      ]
+    ]
+  },
+  "inputs": {
+    "201": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0201/full/2400,/0/default.jpg",
+      "sha256": "a609fbdf87717d5106e2827277e9b3d1182ec378ad51f025da53b7c866330cc2",
+      "size": [
+        2400,
+        2827
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.014134275618374558
+        ],
+        [
+          0.9791666666666666,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "202": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0202/full/2400,/0/default.jpg",
+      "sha256": "119e81cbb3c508bb96c60cd744c5b70666fdbd70b85f526c8aa4d5d4aa303e73",
+      "size": [
+        2400,
+        2825
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.010638297872340425
+        ],
+        [
+          0.9833333333333333,
+          0.9893617021276596
+        ]
+      ]
+    },
+    "159": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0159/full/2400,/0/default.jpg",
+      "sha256": "c27f0720a38b4cb2bddbf6d43f70d6498771f9736a330d78078246fb0deed9d4",
+      "size": [
+        2400,
+        2834
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0125,
+          0.0
+        ],
+        [
+          0.9875,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "160a": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0160/full/2400,/0/default.jpg",
+      "sha256": "deffadd077ec0d4924e84dcb5c41a1f5877428e6c4c19c6bb702d5cba88d900b",
+      "size": [
+        2400,
+        2834
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0125,
+          0.01060070671378092
+        ],
+        [
+          0.9875,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "203": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0203/full/2400,/0/default.jpg",
+      "sha256": "b729142b01c02c2bb28ee1b828262b3e95301f3b9e5a49c1dd764c8bf507925c",
+      "size": [
+        2400,
+        2825
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.03546099290780142
+        ],
+        [
+          0.9791666666666666,
+          0.9893617021276596
+        ]
+      ]
+    },
+    "71b": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0071/pct:0,52.88,100,47.12/2400,/0/default.jpg",
+      "sha256": "368c4f963be3eeba488053d1939882c7873f155df012bd875f6836430200914d",
+      "size": [
+        2400,
+        1330
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0125,
+          0.0
+        ],
+        [
+          0.9875,
+          1.0
+        ]
+      ]
+    },
+    "168": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0168/full/2400,/0/default.jpg",
+      "sha256": "09f50e0cacd2de993dda86fed9f071bb6824db871eaf59ced929e66c3301df56",
+      "size": [
+        2400,
+        2834
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0125,
+          0.01060070671378092
+        ],
+        [
+          0.9875,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "209": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0209/full/2400,/0/default.jpg",
+      "sha256": "9070a928a38a05852a11696ec96a5edb2e8295f1db15e3844346b0ae2a5effb6",
+      "size": [
+        2400,
+        2825
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.014184397163120567
+        ],
+        [
+          0.9791666666666666,
+          0.9893617021276596
+        ]
+      ]
+    },
+    "178": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0178/full/2400,/0/default.jpg",
+      "sha256": "79a9fc32dc6474f53a3292929ea0a77b894f0586e9e33a2c125017a10edbe917",
+      "size": [
+        2400,
+        2834
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.01060070671378092
+        ],
+        [
+          0.9833333333333333,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "210": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0210/full/2400,/0/default.jpg",
+      "sha256": "90b9a69647517ef70e2771efa5d79851c050d9c2bde36cbb71edcae7f8b6ad60",
+      "size": [
+        2400,
+        2825
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0125,
+          0.014184397163120567
+        ],
+        [
+          0.9833333333333333,
+          0.9893617021276596
+        ]
+      ]
+    },
+    "212": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0212/full/2400,/0/default.jpg",
+      "sha256": "6f0542a293553f3e1d031d46e46cc34e47b1bfee12dddb512a2fae0ab9aa41d9",
+      "size": [
+        2400,
+        2825
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.014184397163120567
+        ],
+        [
+          0.9833333333333333,
+          0.9893617021276596
+        ]
+      ]
+    },
+    "175": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0175/full/2400,/0/default.jpg",
+      "sha256": "068877340216712767e49ab41c52164478f346fd107b1ab517a0e22155f817ed",
+      "size": [
+        2400,
+        2834
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.01060070671378092
+        ],
+        [
+          0.9833333333333333,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "207": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0207/full/2400,/0/default.jpg",
+      "sha256": "d25efefd9d3e8a1376c0a7e9e6fe103801b739b289435036a9cb72020325ed21",
+      "size": [
+        2400,
+        2825
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.01773049645390071
+        ],
+        [
+          0.975,
+          0.9893617021276596
+        ]
+      ]
+    },
+    "229p1": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0229/pct:0,0,90.5,47.8/2400,/0/default.jpg",
+      "sha256": "466b3b1243d8eb29a961c3a210db7ab07a8fee37c2d14814730404d72b59eccb",
+      "size": [
+        2400,
+        1503
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.02666666666666667
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    "229p2": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0229/pct:5.5,47.8,94.5,33.5/2400,/0/default.jpg",
+      "sha256": "584d51779e61a988bb41b72e6de5feebe32cc090e418d99a01f560bc383d150d",
+      "size": [
+        2400,
+        1009
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.9833333333333333,
+          1.0
+        ]
+      ]
+    },
+    "186": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0186/full/2400,/0/default.jpg",
+      "sha256": "54fc459a476be3f81d4818048e23598c97e4da9e29a596c2b66d8277360a272f",
+      "size": [
+        2400,
+        2827
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.01060070671378092
+        ],
+        [
+          0.9833333333333333,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "188": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0188/full/2400,/0/default.jpg",
+      "sha256": "425544ac77d30fcbc084856d47c5d183ac1f497960c55fbf776eaec963bc093b",
+      "size": [
+        2400,
+        2827
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.01060070671378092
+        ],
+        [
+          0.9833333333333333,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "204": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0204/full/2400,/0/default.jpg",
+      "sha256": "796035f9c13c6da6d7609063607e0a1af176426037e66fe737570675563c6402",
+      "size": [
+        2400,
+        2825
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.010638297872340425
+        ],
+        [
+          0.9791666666666666,
+          0.9893617021276596
+        ]
+      ]
+    },
+    "213c": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0213/pct:52,80,23,20/2400,/0/default.jpg",
+      "sha256": "94e5b427c509d3792e7c45cf7a3f144c7f5631761c3f1e59406d8140dfad7780",
+      "size": [
+        2400,
+        2454
+      ],
+      "approximatePaperBounds": [
+        [
+          0.041666666666666664,
+          0.0
+        ],
+        [
+          0.9625,
+          0.9469387755102041
+        ]
+      ]
+    },
+    "213d": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0213/pct:75,70,22,30/2400,/0/default.jpg",
+      "sha256": "57aff0e39d4fa3bfb1352906f90dcc8bf74f6e32f9ebb1a8a367ee09abb6699b",
+      "size": [
+        2400,
+        3850
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0375,
+          0.0
+        ],
+        [
+          1.0,
+          0.961038961038961
+        ]
+      ]
+    },
+    "158": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0158/full/2400,/0/default.jpg",
+      "sha256": "7593e637fefa5e055ef1e9ef623d555f10e55c9ff34381d5b73b3ef3badb1928",
+      "size": [
+        2400,
+        2834
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0125,
+          0.01060070671378092
+        ],
+        [
+          0.9916666666666667,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "177a": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0177/pct:0,0,100,62/2400,/0/default.jpg",
+      "sha256": "b9062e0c74588853847afd6b741ddd03d7b0e924fa2c0fddf14adfe51d7e8efd",
+      "size": [
+        2400,
+        1757
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.017045454545454544
+        ],
+        [
+          0.9833333333333333,
+          1.0
+        ]
+      ]
+    },
+    "205": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0205/full/2400,/0/default.jpg",
+      "sha256": "2c1f9081d822c9ed0cb695d2383ae550c8096e856e37766d2a6f1160d5d14a4e",
+      "size": [
+        2400,
+        2825
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.04964539007092199
+        ],
+        [
+          0.9791666666666666,
+          0.9893617021276596
+        ]
+      ]
+    },
+    "174": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0174/full/2400,/0/default.jpg",
+      "sha256": "93a5480a2d3746ed14d4828db19b893ccd175cf28103e5f0b7fe4cc13cac78ff",
+      "size": [
+        2400,
+        2834
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0125,
+          0.01060070671378092
+        ],
+        [
+          0.9875,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "176": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0176/full/2400,/0/default.jpg",
+      "sha256": "ae4279dfa7a6b43ee292de2b2b7f06c0528cc5dee104418f5add6a85ad4b66ea",
+      "size": [
+        2400,
+        2834
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0125,
+          0.01060070671378092
+        ],
+        [
+          0.9833333333333333,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "225": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0225/full/2400,/0/default.jpg",
+      "sha256": "aa2856375583e99ed8067d2118f9167efae70c94335fe09b7cb229eaa3c2cd51",
+      "size": [
+        2400,
+        2846
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.014035087719298246
+        ],
+        [
+          0.9875,
+          0.9894736842105263
+        ]
+      ]
+    },
+    "211": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0211/full/2400,/0/default.jpg",
+      "sha256": "295abd814f7523ea5dc82406347c26c66b577a2a914036871d24d8aaf367039c",
+      "size": [
+        2400,
+        2825
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.014184397163120567
+        ],
+        [
+          0.9791666666666666,
+          0.9893617021276596
+        ]
+      ]
+    },
+    "224": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0224/full/2400,/0/default.jpg",
+      "sha256": "1b5157f4a80ec8eac89eda7c3d50f2ee7e3a3c76c506939c34602e9462e214a1",
+      "size": [
+        2400,
+        2846
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.014035087719298246
+        ],
+        [
+          0.9875,
+          0.9894736842105263
+        ]
+      ]
+    },
+    "206": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0206/full/2400,/0/default.jpg",
+      "sha256": "ac4e030e2386636e4ac9fd1947aa0502643f457b6f39fa2c14bf15e1cc45dcbf",
+      "size": [
+        2400,
+        2825
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.014184397163120567
+        ],
+        [
+          0.9791666666666666,
+          0.9893617021276596
+        ]
+      ]
+    },
+    "223": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0223/full/2400,/0/default.jpg",
+      "sha256": "8bc21162bcda8fbf3d38e5737451d2a56d00525366875511e3d6bf60101a41e8",
+      "size": [
+        2400,
+        2846
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.014035087719298246
+        ],
+        [
+          0.9875,
+          0.9894736842105263
+        ]
+      ]
+    },
+    "240": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0240/full/2400,/0/default.jpg",
+      "sha256": "43d7b43816795ea8f5782cebe8ff01a0ef68a754dcff4e269b3657968309ae3a",
+      "size": [
+        2400,
+        2853
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0125,
+          0.010526315789473684
+        ],
+        [
+          0.9916666666666667,
+          0.9894736842105263
+        ]
+      ]
+    },
+    "239": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0239/full/2400,/0/default.jpg",
+      "sha256": "72fad8a1a43851548a8531566425abb21f121d614916b2603ff87b70ec04bc0e",
+      "size": [
+        2400,
+        2846
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.014035087719298246
+        ],
+        [
+          0.9833333333333333,
+          0.9894736842105263
+        ]
+      ]
+    },
+    "238c": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0238/pct:34.545,81,65.455,17.5/2400,/0/default.jpg",
+      "sha256": "e2d4314e1cf5a26d8b8a013a775f8066438dc44b314444b67f8a320e457047d6",
+      "size": [
+        2400,
+        761
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0,
+          0.013157894736842105
+        ],
+        [
+          0.975,
+          1.0
+        ]
+      ]
+    },
+    "173": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0173/full/2400,/0/default.jpg",
+      "sha256": "42a573a4d864a336a90ff47e0671a9811b722a293ca9e8ec56f2316022ed2e27",
+      "size": [
+        2400,
+        2834
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0125,
+          0.01060070671378092
+        ],
+        [
+          0.9875,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "230a": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0230/full/2400,/0/default.jpg",
+      "sha256": "2a1736f0348f01209c8d9029e140b189686fb902064075b3544258677202f5e4",
+      "size": [
+        2400,
+        2846
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.014035087719298246
+        ],
+        [
+          0.9875,
+          0.9894736842105263
+        ]
+      ]
+    },
+    "230b": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0230/full/2400,/0/default.jpg",
+      "sha256": "2a1736f0348f01209c8d9029e140b189686fb902064075b3544258677202f5e4",
+      "size": [
+        2400,
+        2846
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.014035087719298246
+        ],
+        [
+          0.9875,
+          0.9894736842105263
+        ]
+      ]
+    },
+    "156": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0156/full/2400,/0/default.jpg",
+      "sha256": "b11bab3f852ee74e9e7ab9dea025b9bea6e490ec44b935a0076a366e9e1801bc",
+      "size": [
+        2400,
+        2834
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0125,
+          0.01060070671378092
+        ],
+        [
+          0.9916666666666667,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "172": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0172/full/2400,/0/default.jpg",
+      "sha256": "bf0d0448260df2ac6f0e93d372b3b216d8fd673cfe1e7cdc31f72df2828a751c",
+      "size": [
+        2400,
+        2834
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0125,
+          0.01060070671378092
+        ],
+        [
+          0.9875,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "68": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190101:02629_01_1901-0068/full/2400,/0/default.jpg",
+      "sha256": "38e8a141b1fadfa8f84932b72d800539cf40a8414f2769bdec3defe90f586f6d",
+      "size": [
+        2400,
+        2817
+      ],
+      "approximatePaperBounds": [
+        [
+          0.0125,
+          0.014184397163120567
+        ],
+        [
+          0.9625,
+          0.9893617021276596
+        ]
+      ]
+    },
+    "198b": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0198/full/2400,/0/default.jpg",
+      "sha256": "7e9663d5cb8e3ac92fc1f9786a998d3f2e350bc0ebdddc7c48a62cb514866d6d",
+      "size": [
+        2400,
+        2827
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.0353356890459364
+        ],
+        [
+          0.9791666666666666,
+          0.9893992932862191
+        ]
+      ]
+    },
+    "165": {
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0165/full/2400,/0/default.jpg",
+      "sha256": "1ea334c8c7c01a515b2bcde38ef35921d8286d7c5c43bc27927acd20c5b7cfaf",
+      "size": [
+        2400,
+        2834
+      ],
+      "approximatePaperBounds": [
+        [
+          0.008333333333333333,
+          0.01060070671378092
+        ],
+        [
+          0.9833333333333333,
+          0.9893992932862191
+        ]
+      ]
+    }
+  },
+  "gain_union_m2": 4680.763,
+  "ovidEdges": {
+    "reference": "207 frame at width 400, strip minima. 0.840627 m per unit. W to E",
+    "207": [
+      [
+        187.2,
+        193.2
+      ],
+      [
+        307.4,
+        313.2
+      ]
+    ],
+    "209": [
+      [
+        190.4,
+        195.4
+      ],
+      [
+        306.0,
+        311.8
+      ]
+    ],
+    "offsetEastMetres": [
+      2.27,
+      -1.18
+    ]
+  }
+}

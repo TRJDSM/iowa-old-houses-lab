@@ -1,58 +1,55 @@
 # Revised owner review and open trimming work · December 31, 2026
 
-Tyler [approved 29 positions](review-20261231-batch.md). Only 198b remains pending. Keep all 30 trimming checks open. Overlapping street names, boundary lines and sheet numbers are separate from placement approval.
+Tyler [approved 29 positions](review-20261231-batch.md). Only 198b remains pending. See the inspection outcomes below. Overlapping street names, boundary lines and sheet numbers are separate from placement approval.
 
-## Owner priorities
+## December 31 offline pass
 
-- [ ] 198b is the small Washington and E 14th inset. The mask takes only the upper left of the source scan. Check the complete school and street edges against both viewers before calling this a load failure. The larger 198a is deferred and must not be revealed by expanding the inset.
-- [ ] 210 has pronounced south edge overlap. First compare adjacent scans using the existing Sheet 22 Revised mask approach. Check an identical redraw before measuring loss, then verify all buildings, sheds and street lines before publication. Keep anchors fixed.
-- [ ] 223 looks accurate to the owner despite its overlap with today's river. Check dated bank and rail evidence before attributing this to channel change. The five earlier checks at S 2nd and S 4th do not establish the northern shoreline.
+[Measurements, review points and remaining limits](runs/20261231-revised-trims/README.md). Checked boxes mean the initial seam audit ran. They do not certify every building or close the owner follow-up list.
 
-## Open geographic check
+- [ ] Review 210 and 212 along Boston, including the four structures at the east end. Check Vassar with 209 and 211.
+- [ ] Confirm the Washington school inset 198b against 204 before approval. Only the inset belongs here. Keep 198a deferred.
+- [ ] Check the 207 and 209 alleys across Ovid. Two observed displacements have opposite signs, approximately 2.3 m east and 1.2 m west going south. Street lettering was trimmed. Positions remain locked.
+- [ ] Check the 159 and 160a join at E 17th. Missing eastern 160b needs its own placement. Do not unmask it at the western anchors.
+- [ ] Check the 213c and 213d internal cut. The former automatic paper crop could open a gap.
+- [ ] Keep the 68 local alignment and 223 river history questions open. Trimming does not establish the 1901 bank.
 
-- [ ] Check where the alleys on 209 meet 207. Tyler reports a small offset. The [saved measurements](runs/20261227T080928Z-highland-park/highland-observations.json) compare southeast corners at Ovid and 6th (1.62 m) and Ovid and Yale (0.71 m). Neither measures the reported alley directly. Compare matching alley edges on both scans before changing either position. Preserve the good street ties. Do not trim away evidence of a geographic disagreement.
-
-## Open trimming review
-
-Keep this list even after owner approval. It covers all 30 placements pending at research commit b96bee5, including both parts of split sheets. The boxes track trimming review only. They do not assert a defect on every placement.
-
-The street names are printed on the scan images. The viewer draws both scans together. Disabling a label layer cannot separate those markings. Use saved scans and offline masks first. Preserve buildings, sheds, property boundaries and unique annotations. Compare coverage on both sides of each seam and leave the Full Map unchanged. Only publish verified Revised changes to both sites together.
+## Initial review list
 
 ### Moderate-high
 
-- [ ] 71b (corrected)
-- [ ] 159 (original)
-- [ ] 165 (corrected)
-- [ ] 172 (corrected)
-- [ ] 176 (corrected)
-- [ ] 178 (original)
-- [ ] 204 (original)
-- [ ] 205 (original)
-- [ ] 206 (original)
-- [ ] 207 (original) · See alley check above.
-- [ ] 209 (original) · See alley check above.
-- [ ] 211 (original)
-- [ ] 212 (original)
-- [ ] 224 (original)
-- [ ] 225 (original)
-- [ ] 230b (original)
-- [ ] 239 (original)
-- [ ] 240 (original)
+- [x] 71b (corrected)
+- [x] 159 (original)
+- [x] 165 (corrected)
+- [x] 172 (corrected)
+- [x] 176 (corrected)
+- [x] 178 (original)
+- [x] 204 (original)
+- [x] 205 (original)
+- [x] 206 (original)
+- [x] 207 (original) · Check Ovid alleys above.
+- [x] 209 (original) · Check Ovid alleys above.
+- [x] 211 (original)
+- [x] 212 (original)
+- [x] 224 (original)
+- [x] 225 (original)
+- [x] 230b (original)
+- [x] 239 (original)
+- [x] 240 (original)
 
 ### Moderate
 
-- [ ] 198b (original)
-- [ ] 203 (original)
-- [ ] 210 (original)
-- [ ] 213c (corrected)
-- [ ] 213d (corrected)
-- [ ] 223 (original)
-- [ ] 229p1 (original)
-- [ ] 229p2 (original)
-- [ ] 230a (original)
-- [ ] 238c (original)
+- [x] 198b (original)
+- [x] 203 (original)
+- [x] 210 (original)
+- [x] 213c (corrected)
+- [x] 213d (corrected)
+- [x] 223 (original)
+- [x] 229p1 (original)
+- [x] 229p2 (original)
+- [x] 230a (original)
+- [x] 238c (original)
 
 ### Moderate-low
 
-- [ ] 68 (original)
-- [ ] 160a (original)
+- [x] 68 (original)
+- [x] 160a (original)

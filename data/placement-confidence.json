@@ -1876,6 +1876,16 @@
             "docs/runs/20261222T062644Z-east-residential/decisions.json"
           ],
           "basis": "owner visual approval; no change in measured confidence"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1927,6 +1937,16 @@
             "docs/runs/20261222T062644Z-east-residential/decisions.json"
           ],
           "basis": "owner visual approval; no change in measured confidence"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1979,6 +1999,16 @@
             "docs/runs/20261227T082126Z-outstanding-controls/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -2083,6 +2113,16 @@
             "docs/runs/20261227T082126Z-outstanding-controls/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. 160b is deferred. East coverage remains unresolved.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "retained_original",
@@ -2240,6 +2280,16 @@
             "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2414,6 +2464,16 @@
             "docs/runs/20261229T005225Z-sheet-71b-correction/placement.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -2521,6 +2581,16 @@
             "data/controls/east-screen-01.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2613,6 +2683,16 @@
             "docs/runs/20261227T080928Z-highland-park/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Ovid alley offsets have opposing signs.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2900,6 +2980,16 @@
             "docs/runs/20261227T082126Z-outstanding-controls/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "retained_original",
@@ -3022,6 +3112,16 @@
             "docs/runs/20261227T080928Z-highland-park/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Four repeated building images retained on 212 at Boston.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3072,6 +3172,16 @@
             "docs/runs/20261227T080928Z-highland-park/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Kept the Boston buildings also drawn on 210.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3215,6 +3325,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -3328,6 +3448,16 @@
             "docs/runs/20261227T080928Z-highland-park/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Ovid alley offsets have opposing signs.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3584,6 +3714,16 @@
             "docs/runs/20261227T083257Z-south-residential/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3632,6 +3772,16 @@
             "docs/runs/20261227T083257Z-south-residential/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3765,6 +3915,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -3797,6 +3957,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4012,6 +4182,16 @@
             "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4155,6 +4335,16 @@
             "docs/runs/20261229T005225Z-sheet-213-correction/213c.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Preserved the internal cut without automatic paper cropping.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4230,6 +4420,16 @@
             "docs/runs/20261229T005225Z-sheet-213-correction/213d.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Preserved the internal cut without automatic paper cropping.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4360,6 +4560,16 @@
             "docs/review-20261220-seven-originals.md"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4392,6 +4602,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4567,6 +4787,16 @@
             "docs/runs/20261227T083257Z-south-residential/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "No active overlap requiring a shared trim found. Position and mask unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4965,6 +5195,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -5031,6 +5271,16 @@
             "docs/runs/20261229T005225Z-sheet-176-correction/placement.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -5143,6 +5393,16 @@
             "docs/runs/20261227T083257Z-south-residential/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5292,6 +5552,16 @@
             "docs/runs/20261227T080928Z-highland-park/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5342,6 +5612,16 @@
             "docs/runs/20261227T083257Z-south-residential/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5434,6 +5714,16 @@
             "docs/runs/20261227T080928Z-highland-park/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "No active overlap requiring a shared trim found. Position and mask unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5484,6 +5774,16 @@
             "docs/runs/20261227T083257Z-south-residential/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Modern river discrepancy remains historically unresolved.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5534,6 +5834,16 @@
             "docs/runs/20261228T233753Z-valley-junction/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5584,6 +5894,16 @@
             "docs/runs/20261228T233753Z-valley-junction/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5712,6 +6032,16 @@
             "docs/runs/20261228T233753Z-valley-junction/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5975,6 +6305,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -6060,6 +6400,16 @@
             "docs/runs/20261228T234533Z-targeted-insets/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6110,6 +6460,16 @@
             "docs/runs/20261228T234533Z-targeted-insets/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6380,6 +6740,16 @@
             "data/controls/east-screen-01.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -6558,6 +6928,16 @@
             "docs/runs/20261229T005225Z-sheet-172-correction/placement.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -7606,6 +7986,16 @@
             "docs/runs/20261227T082126Z-outstanding-controls/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Prior local disagreement remains open.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "retained_original",
@@ -8122,6 +8512,16 @@
             "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. School inset remains pending.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -8339,6 +8739,16 @@
             "docs/runs/20261229T005225Z-sheet-165-correction/placement.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "deferred",

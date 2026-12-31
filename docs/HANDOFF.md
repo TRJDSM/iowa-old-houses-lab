@@ -11,6 +11,14 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
+## Revised trimming pass · December 31, 2026
+
+From research `bcf83b2162b23e786ea77cf3ded0a89beb02660c`, checked the 30 placements in the [owner checklist](review-20261231-overlaps.md). Verified [lab a759df1](https://github.com/TRJDSM/iowa-old-houses-lab/commit/a759df13e57661bc584146178ebad9d7819715a8) and [main 6d03ad2](https://github.com/TRJDSM/iowa-old-houses/commit/6d03ad28dad0edbe3ae8c8f8634681c231984652). Both retain 88 approvals and 198b pending, 89 total. Only Revised display edges changed. No new placements or approval changes.
+
+[Results and rollback](runs/20261231-revised-trims/README.md) cover the 39 fixed display masks, including 11 facing neighbors. No shared trim needed for 205/206. Updated viewers, display controls, checker, tracker blob references and confidence history without changing ratings. Local comparison of both viewers, Node viewer and renderer checks and 77 historical hashes passed. No full Python suite or live browser replay. Temporary images and diagnostics in pub/trim are private and disposable.
+
+Next owner review should focus on Boston at 210/212, the Washington school inset 198b, Ovid at 207/209 and the rejoined 213c/d. The two Ovid alley offsets have opposite signs. Do not translate either approved sheet to align one. Keep 68, 160b and the 223 north bank questions separate from trim work. Save owner feedback before additional edits.
+
 ## Owner review of the 30 pending placements · December 31, 2026
 
 From research `d4012a2d`, Tyler [approved 29 positions](review-20261231-batch.md), including 23 originals and six corrections. Both [lab 2c366ce](https://github.com/TRJDSM/iowa-old-houses-lab/commit/2c366ceaee7815a4ba661d50764187286fc308a6) and [main b472d39](https://github.com/TRJDSM/iowa-old-houses/commit/b472d39a61da6be307ea2558c902267a32c4181b) commits verified. All 89 Revised placements stay in place. Only 198b remains pending. The viewer edits change only review text. Both trackers, approval locks, confidence history and the Node checker reflect the decisions. No ratings, Full Map geometry or masks changed.
