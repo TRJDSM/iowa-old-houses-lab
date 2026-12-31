@@ -11,6 +11,14 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
+## Offline trial replay and 183 draft · December 31, 2026
+
+Started from `4f06d364e4c28f1b9a514bb698206387fa50bae9`. [Measured results, confidence and commands](runs/20261231-offline-trials/README.md) · [183 trial and rollback](runs/20261231-offline-trials/183.json). Research only. No changes to maps, approvals, confidence, tracker or Mac checkout. No new Pages check. Counts remain 57 approved, 30 pending, 168 deferred, five rejected.
+
+Run `~/oih-env/bin/python -B scripts/offline_trials.py` directly for a bounded replay. This supersedes the three-sheet diagnostic for this task. Keep `--json` output local. Compared 52 models on 17 placements in 0.54 s here. Skipped 191 due to inconsistent check membership. Eight offline trial tests and six fast-check tests passed. Synthetic ZIP and JP2 extraction passed. Full suite, real Mac scans, browser and allowance savings unverified.
+
+Next check only 182/183 with `~/oih-env/bin/python -B scripts/offline_trials.py 183 --west-preview` from this revision. Compare to the interrupted Mac trial and check ownership of the eight areas before considering any trim. Verify independent pre-freeway evidence and all rendered edges. The Walker comparison shares cadastral evidence and 192 is deferred. Sheet 35's gain is below pick tolerance. Sheet 162 regresses against protected 153. Do not restart a collection sweep or count any of these as published.
+
 ## Offline comparison command · following the owner repairs
 
 Starting research `190e5c15503c0b75a2475eee2be6069f7bb6e67e`. Only `scripts/pipeline.py`, `scripts/lab_fast_check.py`, `tests/test_fast_check.py` and this handoff change. No placements, approvals, confidence records or viewer files changed. 57 approved, 30 pending, 168 deferred, five rejected. Sheet 22's earlier repair is already in lab main `b1be709` and production main `9c5d18a`, superseding the preparation note below. No new Pages check here.

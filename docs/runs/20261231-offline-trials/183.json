@@ -1,0 +1,179 @@
+{
+  "key": "g02629190102:02629_02_1901-0183:",
+  "source": "data/controls/east-screen-02.json",
+  "confidence": "unassessed",
+  "prior_note": "Translation improves pooled checks but the E 12th and Des Moines corner regresses. Freeway crosses former blocks. Verify pre-freeway Maple and Lyon boundaries.",
+  "original_anchors_lat_lon": [
+    [
+      41.5963239,
+      -93.6071249
+    ],
+    [
+      41.597042,
+      -93.6032923
+    ],
+    [
+      41.5928192,
+      -93.6058467
+    ]
+  ],
+  "fit_count": 9,
+  "trials": {
+    "affine": {
+      "trial_anchors_lat_lon": [
+        [
+          41.596213304465856,
+          -93.60719232875864
+        ],
+        [
+          41.59702003731091,
+          -93.60332722982193
+        ],
+        [
+          41.5927631719544,
+          -93.60595947555612
+        ]
+      ],
+      "held": {
+        "count": 11,
+        "before_m": 7.132979771304822,
+        "after_m": 0.8714178620393292,
+        "worst_after_m": 1.3347423397809313,
+        "regressions": []
+      },
+      "joins": null,
+      "flags": [
+        "needs join evidence"
+      ],
+      "witnesses": {},
+      "walker_192_vector": {
+        "status": "deferred",
+        "count": 2,
+        "before_m": 7.89328327901306,
+        "after_m": 0.7584089301168876,
+        "worst_after_m": 0.8539068774990733,
+        "regressions": []
+      }
+    }
+  },
+  "skipped_models": {},
+  "excluded_seams": 0,
+  "shared_parcel_ids": [],
+  "west_edge": {
+    "preview": "data/history/2026-12-17/previews/183-similarity.jpg",
+    "boxes_px": [
+      [
+        63,
+        274,
+        70,
+        293
+      ],
+      [
+        78,
+        274,
+        85,
+        293
+      ],
+      [
+        97,
+        277,
+        105,
+        297
+      ],
+      [
+        131,
+        277,
+        138,
+        296
+      ],
+      [
+        56,
+        311,
+        73,
+        317
+      ],
+      [
+        75,
+        364,
+        81,
+        377
+      ],
+      [
+        37,
+        403,
+        46,
+        420
+      ],
+      [
+        91,
+        409,
+        101,
+        421
+      ]
+    ],
+    "original_mask": [
+      [
+        0.928,
+        0.048
+      ],
+      [
+        0.928,
+        0.958
+      ],
+      [
+        0.244,
+        0.958
+      ],
+      [
+        0.244,
+        0.346
+      ],
+      [
+        0.058,
+        0.346
+      ],
+      [
+        0.155,
+        0.057
+      ]
+    ],
+    "draft_mask": [
+      [
+        0.928,
+        0.048
+      ],
+      [
+        0.928,
+        0.958
+      ],
+      [
+        0.244,
+        0.958
+      ],
+      [
+        0.244,
+        0.65
+      ],
+      [
+        0.0,
+        0.65
+      ],
+      [
+        0.0,
+        0.58
+      ],
+      [
+        0.058,
+        0.346
+      ],
+      [
+        0.155,
+        0.057
+      ]
+    ],
+    "original_all_corners": 0,
+    "draft_all_corners": 8,
+    "neighbor_182_footprint_only": 8,
+    "warning": "Sample corners only. Inspect 182 ownership, duplicates and both live renderer paths."
+  }
+}
