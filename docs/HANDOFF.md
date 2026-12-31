@@ -4,12 +4,20 @@ Updated 2026-12-31. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 59 protected approvals, 24 pending preliminary originals, six corrected pending placements across Sheets 71, 165, 172, 176 and 213, 166 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 88 protected approvals, one pending original inset (198b), zero pending corrections, 166 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Owner review of the 30 pending placements · December 31, 2026
+
+From research `d4012a2d`, Tyler [approved 29 positions](review-20261231-batch.md), including 23 originals and six corrections. Both [lab 2c366ce](https://github.com/TRJDSM/iowa-old-houses-lab/commit/2c366ceaee7815a4ba661d50764187286fc308a6) and [main b472d39](https://github.com/TRJDSM/iowa-old-houses/commit/b472d39a61da6be307ea2558c902267a32c4181b) commits verified. All 89 Revised placements stay in place. Only 198b remains pending. The viewer edits change only review text. Both trackers, approval locks, confidence history and the Node checker reflect the decisions. No ratings, Full Map geometry or masks changed.
+
+Next check the 198b school inset at Washington and E 14th. The mask covers 7.72% of the full scan. 198a is separately deferred. The owner saw a small section and could not judge the inset. Keep the [trimming review](review-20261231-overlaps.md) open for all 30 including approved positions. Prioritize the major 210 south overlap, retaining buildings as in the Sheet 22 work. Keep the 207 and 209 alley comparison and 223 river question open. No historical channel explanation established.
+
+Lab Node viewer and renderer checks and the historical audit including 77 hashes passed. Both HTML scripts parsed, Revised arrays matched and both trackers agreed with all 88 locks. No browser replay, new scans, full Python suite or aerial requests. No new local evidence needed to resume.
 
 ## Review progress and open overlap work · December 31, 2026
 

@@ -1968,6 +1968,17 @@
             "heldPointCount": 4
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -2061,6 +2072,17 @@
             "heldPointCount": 8
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open. Keep the reported coverage issue east of E 18th open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "retained_original",
@@ -2207,6 +2229,17 @@
             "heldPointCount": 4
           },
           "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2370,6 +2403,17 @@
             }
           },
           "limitations": "The old cadastral observations had previously been exposed, and fit and checks share a cadastral source. The 1930s photo identifies approximate travel axes, without well-established absolute registration. Historic northern cut co-registration remains limited at 1.81–3.50 m. The rejected 72 east seam differs by 24–29 m after the correction. The original crop and browser playback use nominal archive derivatives."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261229T005225Z-sheet-71b-correction/placement.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -2558,6 +2602,17 @@
             "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
           ],
           "basis": "Owner observation and prior street checks. No new fit or approval."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open. Compare the reported alley mismatch with 207.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2834,6 +2889,17 @@
             "heldPointCount": 8
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "retained_original",
@@ -2945,6 +3011,17 @@
             "heldPointCount": 4
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open. Owner reports major overlap along the south edge. Prioritize a Revised-only trim comparison before any crop change.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2984,6 +3061,17 @@
             "heldPointCount": 5
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3229,6 +3317,17 @@
             "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
           ],
           "basis": "Owner observation and prior street checks. No new fit or approval."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open. Compare the reported alley mismatch with 209.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3474,6 +3573,17 @@
             "heldPointCount": 2
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T083257Z-south-residential/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3511,6 +3621,17 @@
             "heldPointCount": 3
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T083257Z-south-residential/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3880,6 +4001,17 @@
             "heldPointCount": 4
           },
           "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4012,6 +4144,17 @@
             }
           },
           "limitations": "The same 2017 cadastral lineage provides fit and held corners. The 1930s and 1950s photos corroborate the corridor but cannot identify exact legal frontages. Their date within the collection and common registration remain unresolved. The archived replay used nominal unrotated crop derivatives, not exact live IIIF responses."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261229T005225Z-sheet-213-correction/213c.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4076,6 +4219,17 @@
             }
           },
           "limitations": "The same 2017 cadastral lineage provides fit and held corners. The 1930s and 1950s photos corroborate the corridor but cannot identify exact legal frontages. Their date within the collection and common registration remain unresolved. The archived replay used nominal unrotated crop derivatives, not exact live IIIF responses."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261229T005225Z-sheet-213-correction/213d.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4402,6 +4556,17 @@
             "heldPointCount": 4
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T083257Z-south-residential/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4855,6 +5020,17 @@
             ]
           },
           "limitations": "Eastern corridor, viaduct take, rail geometry, and cadastral lineage leave locally weaker support. Aerial values compare travel axes, share unresolved registration lineage, and have about 5 m point-picking uncertainty. Renderer verification uses verified archive-derived JPEGs."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261229T005225Z-sheet-176-correction/placement.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -4956,6 +5132,17 @@
             "heldPointCount": 5
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T083257Z-south-residential/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5094,6 +5281,17 @@
             "heldPointCount": 5
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5133,6 +5331,17 @@
             "heldPointCount": 5
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T083257Z-south-residential/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5214,6 +5423,17 @@
             "heldPointCount": 3
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5253,6 +5473,17 @@
             "heldPointCount": 5
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open. Owner accepted placement and questioned the modern river overlap. Historical channel change remains unverified.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T083257Z-south-residential/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5292,6 +5523,17 @@
             "heldPointCount": 6
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261228T233753Z-valley-junction/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5331,6 +5573,17 @@
             "heldPointCount": 6
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261228T233753Z-valley-junction/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5448,6 +5701,17 @@
             "heldPointCount": 4
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261228T233753Z-valley-junction/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5785,6 +6049,17 @@
             "heldPointCount": 4
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261228T234533Z-targeted-insets/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5824,6 +6099,17 @@
             "heldPointCount": 5
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261228T234533Z-targeted-insets/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6261,6 +6547,17 @@
           ],
           "basis": "fresh same-era joins and bounded renderer replay",
           "limitations": "Shared historical drawing and neighbor registration; approximate street-frontage picks; Vine hydrant identity and the deferred 163 shed remain unresolved."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open. Preserve the earlier Raccoon Street observations.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261229T005225Z-sheet-172-correction/placement.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -7298,6 +7595,17 @@
             "heldPointCount": 6
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open. Keep the reported uneven local alignment open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "retained_original",
@@ -7803,6 +8111,17 @@
             "heldPointCount": 2
           },
           "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner saw only a small area and withheld approval. Verify the complete Washington and E 14th school inset. 198a remains deferred.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -8009,6 +8328,17 @@
             }
           },
           "limitations": "The 156 and 164 joins entered the fit and are not held tests. The six cadastral checks share lineage, and the 1930s/1950s use travel centers and have unbounded local registration bias. The uncertain west and east joins involve deferred sheets. The bounded renderer found a pre-existing clipped Grand Avenue probe on locked 156 outside the 165 work area."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261229T005225Z-sheet-165-correction/placement.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
         }
       ],
       "initialTrackerStatus": "deferred",

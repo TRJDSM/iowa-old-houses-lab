@@ -1,6 +1,12 @@
 # Revised owner review and open trimming work · December 31, 2026
 
-Tyler finished reviewing the moderate-high group and is working through moderate and moderate-low. The first group shows overlapping street names, property lines, sheet numbers and other printed information. Geographic accuracy takes priority. Record review progress separately from approval locks. No decision on the other groups is inferred.
+Tyler [approved 29 positions](review-20261231-batch.md). Only 198b remains pending. Keep all 30 trimming checks open. Overlapping street names, boundary lines and sheet numbers are separate from placement approval.
+
+## Owner priorities
+
+- [ ] 198b is the small Washington and E 14th inset. The mask takes only the upper left of the source scan. Check the complete school and street edges against both viewers before calling this a load failure. The larger 198a is deferred and must not be revealed by expanding the inset.
+- [ ] 210 has pronounced south edge overlap. First compare adjacent scans using the existing Sheet 22 Revised mask approach. Check an identical redraw before measuring loss, then verify all buildings, sheds and street lines before publication. Keep anchors fixed.
+- [ ] 223 looks accurate to the owner despite its overlap with today's river. Check dated bank and rail evidence before attributing this to channel change. The five earlier checks at S 2nd and S 4th do not establish the northern shoreline.
 
 ## Open geographic check
 
