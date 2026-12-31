@@ -11,6 +11,12 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
+## Small Street comparison with 1957 · December 31, 2026
+
+Research start `658fb89cddec964436bd20b1cb4a75415e3033f0`. [Observations, repeatable checks and limitations](runs/20261231-west-1957/README.md). The owner ran the aerial command below. Both GIS requests returned errors. **Do not repeat it unchanged.** The county backup was too coarse. Used the main viewer's 1957 mosaic to compare 31 distinct printed corners. Retain the paired trial for research. The measured 1957 discrepancy fell from 16.10 to 5.16 m RMSE on 182 (moderate-low trial confidence), and 11.04 to 3.89 m on 183 (moderate). The reference is not survey truth. Reject a blanket 8.5 m shift south. It worsens the southern blocks and Sheet 183's eleven held parcel checks.
+
+Both numerical replays passed. No approval, placement or website changes. No unverified browser coverage claim. Current originals remain deferred at moderate-low. Seek a dated plat or independent dimensions at Small, Maple and Pennsylvania to test whether the block depth or right of way changed. Lyon hydrant and outward coverage checks remain open. No further owner input needed to preserve this work.
+
 ## Targeted aerial follow-up · December 31, 2026
 
 Starting checkpoint `4705deb901d45984fa3d4daf10d9a4fdad423fdc`. The local ZIP confirmed only the scans. It did not log why the historical imagery was omitted. Use `~/oih-env/bin/python -B scripts/west_packet.py --aerials-only --fetch --reveal` once to collect just the missing evidence. Reuses exact cached exports first. Otherwise requests a smaller ISU image per decade with its own returned extent, dimensions and hash. The resulting private ZIP contains source metadata and status even when both requests fail. Never substitute this for the older export's pixel grid. Three packet tests passed here, including a simulated new reference and rejection of a shifted extent. Live Mac download and imagery remain unverified.
