@@ -8572,6 +8572,15 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved the school inset after trimming. Only 198b was approved. Keep 198a deferred.",
+          "source": [
+            "docs/review-20261231-198b.md"
+          ],
+          "basis": "Visual acceptance. No new geographic measurement."
         }
       ],
       "initialTrackerStatus": "unexamined",

@@ -4,12 +4,18 @@ Updated 2026-12-31. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 88 protected approvals, one pending original inset (198b), zero pending corrections, 166 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 89 protected approvals, zero pending placements, 166 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Current review queue complete · December 31, 2026
+
+Starting at research `6d9a78bd`, Tyler [approved 198b](review-20261231-198b.md) at moderate confidence. The remaining 198a drawing stays in the 166 deferred placements. All 89 placements visible on Revised are now approved across 84 sheet numbers. The five rejected placements need new evidence before reconsideration. Visual approval locks the current position. It does not certify every property line or crop. No owner reviews outstanding.
+
+Verified remote lab `3e9c5ed2` and main `5c9d4995`. Only viewer review notes changed in HTML. The trackers, approval lock, checklist and confidence history now reflect the approval. Both renderer lists matched, and the lab viewer, renderer fixtures and 77 historical hashes passed. No imagery, new fit or full Python run. Next work is new placements using saved evidence. Treat 198a separately and resolve the Parnell and river frontage discrepancies before publishing it.
 
 ## Easton follow-up and count reconciliation · December 31, 2026
 
