@@ -42,3 +42,32 @@ class WestPacket(unittest.TestCase):
             with zipfile.ZipFile(wp.build()) as z:
                 self.assertEqual(z.namelist(), ["sheet-182.jpg", "sheet-183.jpg", "sources.json"])
                 self.assertEqual(len(json.loads(z.read("sources.json"))), 2)
+
+    def test_new_aerial_extent_and_failure_without_archive(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(wp.cache, "guard"), \
+                patch.object(wp, "local_images", return_value={}), \
+                patch.object(wp.lab_inventory, "inventory", side_effect=AssertionError), \
+                patch.object(wp.tempfile, "mkdtemp", return_value=tmp):
+            photo = Path(tmp) / "a.jpg"
+            im = Image.new("RGB", (2136, 1794), "white")
+            im.paste("black", (0, 0, 64, 64))
+            im.save(photo)
+            meta = Path(tmp) / "info.json"
+            extent = dict(xmin=-10420698, ymin=5100001, xmax=-10419630, ymax=5100898,
+                          spatialReference=dict(wkid=102100, latestWkid=3857))
+            def fetch(url, kind, limit):
+                if kind == "json":
+                    if "1950" in url:
+                        extent["xmax"] += 100
+                    meta.write_text(json.dumps(dict(width=2136, height=1794, extent=extent,
+                        href="https://ortho.gis.iastate.edu/arcgis/rest/test.jpg")))
+                    return {"path": str(meta), "sha256": wp.cache.digest(meta)}
+                return {"path": str(photo)}
+            with patch.object(wp.cache, "fetch", side_effect=fetch) as mock_fetch:
+                with zipfile.ZipFile(wp.build(fetch=True, aerials_only=True)) as z:
+                    self.assertEqual(mock_fetch.call_count, 3)
+                    self.assertEqual(z.read("aerial-1930.jpg"), photo.read_bytes())
+                    self.assertIn("coverage", json.loads(z.read("status.json"))["errors"]["1950"])
+                    self.assertEqual(json.loads(z.read("sources.json"))["aerial-1930.jpg"]["bounds_3857"],
+                                     [-10420698, 5100001, -10419630, 5100898])
+                    self.assertNotIn("aerial-1950.jpg", z.namelist())

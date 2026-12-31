@@ -11,6 +11,12 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
+## Targeted aerial follow-up · December 31, 2026
+
+Starting checkpoint `4705deb901d45984fa3d4daf10d9a4fdad423fdc`. The local ZIP confirmed only the scans. It did not log why the historical imagery was omitted. Use `~/oih-env/bin/python -B scripts/west_packet.py --aerials-only --fetch --reveal` once to collect just the missing evidence. Reuses exact cached exports first. Otherwise requests a smaller ISU image per decade with its own returned extent, dimensions and hash. The resulting private ZIP contains source metadata and status even when both requests fail. Never substitute this for the older export's pixel grid. Three packet tests passed here, including a simulated new reference and rejection of a shifted extent. Live Mac download and imagery remain unverified.
+
+Next inspect the packet status and verify hashes. Compare Pennsylvania, Small and Lyon features against the saved pair before further fitting. Do not assume the parcel or hydrant correspondence. No changes to the trial, confidence register, tracker, approvals or viewer. Neither sheet is published.
+
 ## Paired 182 and 183 preview · December 31, 2026
 
 Started at research `c439fd0313886b9cbb4d858ed0145f82d55f19e7`. [Trial, exact data and limitations](runs/20261231-west-pair/README.md). The Mac ZIP contained both verified previews and no aerials. Reused 183's affine and fitted 182 from scan pixels. Seven withheld relative corners improved from 6.13 m RMSE for the two originals to 0.67 m for the paired trial. Full scan picks supersede screenshot estimates. A private composite restored the affected E 9th building detail. Ten shared trim vertices agree before rendering. Replay and nine offline trial tests passed. No Pages or browser coverage check. No raw imagery in Git.
