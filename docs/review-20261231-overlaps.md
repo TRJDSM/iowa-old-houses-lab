@@ -10,7 +10,7 @@ Tyler [approved 29 positions](review-20261231-batch.md). Only 198b remains pendi
 - [ ] Confirm the Washington school inset 198b against 204 before approval. Only the inset belongs here. Keep 198a deferred.
 - [x] Tyler reports 207 and 209 look good after trimming. No further visual repair requested across Ovid. Two observed displacements have opposite signs, approximately 2.3 m east and 1.2 m west going south. Street lettering was trimmed. Positions remain locked.
 - [ ] Check the 159 and 160a join at E 17th. Revisit eastern 160b with neighboring sheets and independent controls east of E 18th. Do not unmask it at the western anchors.
-- [ ] Check the 213c and 213d internal cut. The former automatic paper crop could open a gap.
+- [x] Tyler confirmed the Easton and Searle inset on 213c and 213d looks good after trimming. Both positions were already approved.
 - [x] Tyler sees no issue on 68 after trimming. Retain the University and 67 comparison notes for future reference.
 - [ ] Keep the 223 river history question open. Trimming does not establish the 1901 bank.
 
