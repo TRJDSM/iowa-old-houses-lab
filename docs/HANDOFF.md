@@ -4,12 +4,18 @@ Updated 2026-12-31. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, eight corrected pending placements across Sheets 71, 165, 172, 176, 182, 183 and 213, 166 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 59 protected approvals, 24 pending preliminary originals, six corrected pending placements across Sheets 71, 165, 172, 176 and 213, 166 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Owner approval of 182 and 183 · December 31, 2026
+
+From research `e83db9cf`, Tyler [visually approved both corrected placements](review-20261231-west-pair.md). Both remote updates verified at [lab ade9fa4](https://github.com/TRJDSM/iowa-old-houses-lab/commit/ade9fa4030c8f9f9e008ccfd1d0aad1bb9f3ff37) and [main 29bfb7f](https://github.com/TRJDSM/iowa-old-houses/commit/29bfb7fd5994a29d537d7da2e30aae6012d4d42e). Both keep all 89 placements, now 59 approved and 30 pending. Only the viewer notes changed in HTML. Full Map and Revised geometry and masks are identical to the reviewed versions.
+
+Updated both trackers, approval locks, viewer checker and confidence history. Keep 182 moderate-low and 183 moderate. Small Street, the Lyon hydrant and future outward joins remain uncertain. The Node viewer and renderer checks and 77 historical hashes passed on the lab snapshot. No new imagery, full Python suite or live browser replay. Next use these locked sheets as fixed neighbors for the offline 191/192 clipping review when authorized. Skip the failing aerial requests.
 
 ## Corrected 182 and 183 published for owner review · December 31, 2026
 

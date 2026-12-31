@@ -4312,6 +4312,16 @@
             "docs/runs/20261231-west-1957/README.md"
           ],
           "basis": "Paired Revised candidate. Model comparison reused the outline checks. No certification of absolute error."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Owner visually approved the corrected placement. Small Street, the Lyon hydrant and future outward joins remain open.",
+          "source": [
+            "docs/review-20261231-west-pair.md",
+            "docs/runs/20261231-west-review/182.json"
+          ],
+          "basis": "Visual acceptance at the published geometry. No new geographic measurement."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -4877,6 +4887,16 @@
             "docs/runs/20261231-west-1957/README.md"
           ],
           "basis": "Paired Revised candidate. Model comparison reused the outline checks. No certification of absolute error."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner visually approved the corrected placement. Small Street, the Lyon hydrant and future outward joins remain open.",
+          "source": [
+            "docs/review-20261231-west-pair.md",
+            "docs/runs/20261231-west-review/183.json"
+          ],
+          "basis": "Visual acceptance at the published geometry. No new geographic measurement."
         }
       ],
       "initialTrackerStatus": "deferred",

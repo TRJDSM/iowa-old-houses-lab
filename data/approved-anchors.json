@@ -1084,6 +1084,44 @@
       ],
       "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
       "approvalRecord": "docs/review-20261221-east-residential.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0182:",
+      "anchors": [
+        [
+          41.59569177914003,
+          -93.60974290400375
+        ],
+        [
+          41.59646486746343,
+          -93.60585269797004
+        ],
+        [
+          41.592252003433806,
+          -93.60852976698011
+        ]
+      ],
+      "report": "docs/runs/20261231-west-review/182.json",
+      "approvalRecord": "docs/review-20261231-west-pair.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0183:",
+      "anchors": [
+        [
+          41.596213304465856,
+          -93.60719232875864
+        ],
+        [
+          41.59702003731091,
+          -93.60332722982193
+        ],
+        [
+          41.5927631719544,
+          -93.60595947555612
+        ]
+      ],
+      "report": "docs/runs/20261231-west-review/183.json",
+      "approvalRecord": "docs/review-20261231-west-pair.md"
     }
   ],
   "sheet65": {

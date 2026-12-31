@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "53dcddf1f511a70eb0ec20abc85154c77b12df5c",
-  "approvedCount": 57,
+  "reviewBlob": "7391ffa467c0a1a3f2527eb70c1b0047ed57400c",
+  "approvedCount": 59,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -4832,7 +4832,7 @@
       "key": "g02629190102:02629_02_1901-0182:",
       "sheet": 182,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5957633,
@@ -4862,7 +4862,7 @@
         ]
       ],
       "report": "docs/runs/20261231-west-review/182.json",
-      "note": "Similarity from scan pixels. 21 comparisons to 1957 improve from 16.10 to 5.16 m RMSE. Pennsylvania lacks verified west control. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Pending owner review."
+      "note": "Similarity from scan pixels. 21 comparisons to 1957 improve from 16.10 to 5.16 m RMSE. Pennsylvania lacks verified west control. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Owner visually approved on 2026-12-31. Keep the displayed geometry locked."
     },
     {
       "key": "g02629190102:02629_02_1901-0190:",
@@ -5336,7 +5336,7 @@
       "key": "g02629190102:02629_02_1901-0183:",
       "sheet": 183,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5963239,
@@ -5366,7 +5366,7 @@
         ]
       ],
       "report": "docs/runs/20261231-west-review/183.json",
-      "note": "Affine. 11 same-source parcel checks improve from 7.13 to 0.87 m RMSE. 19 comparisons to 1957 improve from 11.04 to 3.89 m. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Pending owner review."
+      "note": "Affine. 11 same-source parcel checks improve from 7.13 to 0.87 m RMSE. 19 comparisons to 1957 improve from 11.04 to 3.89 m. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Owner visually approved on 2026-12-31. Keep the displayed geometry locked."
     },
     {
       "key": "g02629190102:02629_02_1901-0225:",
