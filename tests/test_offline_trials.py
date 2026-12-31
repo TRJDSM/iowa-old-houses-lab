@@ -103,3 +103,46 @@ class OfflineTrials(unittest.TestCase):
         for p, q in zip(a["trial_anchors_lat_lon"], original["trial_anchors_lat_lon"]):
             for x, y in zip(p, q):
                 self.assertAlmostEqual(x, y, places=8)
+
+
+class OneSheetCheckpoint(unittest.TestCase):
+    def test_private_receipt_reuses_exact_inputs_and_refuses_stale(self):
+        import contextlib
+        import io
+        import json
+        import tempfile
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            root = folder / "repo"
+            (root / "scripts").mkdir(parents=True)
+            for p in ("offline_trials.py", "lab_fast_check.py", "lab_coordinates.py", "lab_transform.py"):
+                (root / "scripts" / p).write_text(p)
+            control = root / "control.json"
+            control.write_text('{"v":1}')
+            result = folder / "sheet.json"
+
+            def run(names, load):
+                self.assertEqual(names, ["226"])
+                return {"226": {"skip": str(load("control.json")["v"])}}
+
+            with patch.object(ot, "ROOT", root), patch.object(ot, "run", side_effect=run) as replay:
+                packet, reused = ot.checkpoint_one("226", result)
+                self.assertFalse(reused)
+                original = result.read_bytes()
+                self.assertEqual(ot.checkpoint_one("226", result), (packet, True))
+                self.assertEqual(replay.call_count, 1)
+                self.assertFalse(packet["release_authorized"])
+                with self.assertRaisesRegex(ValueError, "inputs changed"):
+                    ot.checkpoint_one("227", result)
+                with self.assertRaisesRegex(ValueError, "outside"):
+                    ot.checkpoint_one("226", root / "result.json")
+                control.write_text('{"v":2}')
+                with self.assertRaisesRegex(ValueError, "inputs changed"):
+                    ot.checkpoint_one("226", result)
+                self.assertEqual(original, result.read_bytes())
+                self.assertEqual(replay.call_count, 1)
+                with contextlib.redirect_stdout(io.StringIO()) as out:
+                    ot.print_checkpoint(packet, False)
+                self.assertIn("STOP", out.getvalue())

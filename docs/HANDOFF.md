@@ -11,6 +11,14 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
+## Bounded one-sheet offline checkpoint · December 31, 2026
+
+Start at research `d0993ecf9edffd08ab4b6b6dc6dd85177e4d7f9e`. The owner authorized one diagnostic to test usage efficiency. [Report and exact replay](runs/20261231-one-sheet-226/README.md). Extended the existing `scripts/offline_trials.py` with `--checkpoint` which requires one explicit label, persists the full result outside Git and returns a brief summary. It verifies input/code hashes and runtime before reusing an unchanged result. A changed input requires a new receipt. No collection-wide research or additional model calls are required for the numerical replay.
+
+Today's single test on 226 took 0.47 seconds wall time (0.0294 seconds calculation) and returned 539 bytes. Reuse took 0.341 seconds wall time. Affine improves held error 19.34 to 2.56 m and six joins to approved 225 from 10.91 to 2.57 m, but two Garfield joins worsen and two held checks worsen. The far-east geography and church crop still need verification. Keep deferred, no publication. All 89 approvals and both viewers unchanged. Ten focused tests pass, including checkpoint reuse and stale input rejection. The available partial Python suite ran 23 tests with one unrelated inspection failure because Shapely is absent on this host. No full repository suite or live browser run. Usage allowance percentage could not be measured.
+
+For the next authorized trial, run the one-sheet replay in a plain terminal using existing Python. Use no Codex session for this calculation. Use a fresh low-reasoning session only for bounded unresolved evidence and publishing a verified result. Take a usage reading before and after; target five percentage points of the five-hour allowance. No automatic percentage enforcement is available. Stop after the specified sheet. Do not paste full logs or repeat a diagnostic that has a valid receipt.
+
 ## Current review queue complete · December 31, 2026
 
 Starting at research `6d9a78bd`, Tyler [approved 198b](review-20261231-198b.md) at moderate confidence. The remaining 198a drawing stays in the 166 deferred placements. All 89 placements visible on Revised are now approved across 84 sheet numbers. The five rejected placements need new evidence before reconsideration. Visual approval locks the current position. It does not certify every property line or crop. No owner reviews outstanding.

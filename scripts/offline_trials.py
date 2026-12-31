@@ -348,13 +348,112 @@ def summary(rows):
               "|", ", ".join(t["flags"]) or "inspect independent evidence")
 
 
+def checkpoint_one(name, destination):
+    """Persist one diagnostic and reuse it only with identical inputs."""
+    import hashlib
+    import os
+    import platform
+    import tempfile
+    import time
+    import numpy
+    import pyproj
+
+    if not __import__("re").fullmatch(r"[0-9]{1,3}[a-z]?[0-9]?", name):
+        raise ValueError("Supply one exact sheet label")
+    destination = Path(destination).expanduser()
+    # Reports remain private, outside the tracked repository.
+    if destination.resolve().is_relative_to(ROOT.resolve()):
+        raise ValueError("Checkpoint must be outside the repository")
+    if not destination.parent.is_dir():
+        raise ValueError("Checkpoint parent must already exist")
+
+    def digest(path):
+        return hashlib.sha256(path.read_bytes()).hexdigest()
+
+    runtime = {
+        "python": platform.python_version(), "numpy": numpy.__version__,
+        "pyproj": pyproj.__version__, "proj": pyproj.proj_version_str,
+        "epsg_db": pyproj.database.get_database_metadata("EPSG.VERSION"),
+    }
+    code = {p: digest(ROOT / "scripts" / p) for p in (
+        "offline_trials.py", "lab_fast_check.py", "lab_coordinates.py", "lab_transform.py")}
+    if destination.exists():
+        saved = json.loads(destination.read_text(encoding="utf-8"))
+        if (saved.get("sheet") != name or saved.get("runtime") != runtime
+                or saved.get("code_sha256") != code
+                or not saved.get("input_sha256")
+                or any(digest(ROOT / p) != v for p, v in saved["input_sha256"].items())):
+            raise ValueError("Checkpoint inputs changed. Use a new checkpoint path; preserve the prior result.")
+        return saved, True
+
+    inputs, data = {}, {}
+
+    def load(path):
+        if path not in data:
+            raw = (ROOT / path).read_bytes()
+            inputs[path] = hashlib.sha256(raw).hexdigest()
+            data[path] = json.loads(raw)
+        return data[path]
+
+    start = time.monotonic()
+    row = run([name], load)[name]
+    packet = dict(sheet=name, runtime=runtime, code_sha256=code,
+                  input_sha256=inputs, diagnostic=row,
+                  elapsed_seconds=round(time.monotonic() - start, 4),
+                  release_authorized=False)
+    # Publish a complete local receipt atomically. Never overwrite an older receipt.
+    temp = None
+    try:
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=destination.parent,
+                                         prefix=".sheet-", delete=False) as f:
+            temp = Path(f.name)
+            json.dump(packet, f, allow_nan=False, indent=2)
+            f.write("\n")
+            f.flush()
+            os.fsync(f.fileno())
+        os.link(temp, destination)
+    finally:
+        if temp is not None:
+            temp.unlink(missing_ok=True)
+    return packet, False
+
+
+def print_checkpoint(packet, reused):
+    """Small review brief. The full numeric output remains in the receipt."""
+    row = packet["diagnostic"]
+    print(packet["sheet"], "reused" if reused else "fresh", "offline diagnostic")
+    if row.get("skip"):
+        print("STOP:", row["skip"])
+        return
+    if not row.get("trials"):
+        print("STOP: no usable models")
+        return
+    for model, trial in row["trials"].items():
+        held, joins = trial["held"], trial["joins"]
+        seam = f'{joins["before_m"]:.2f}->{joins["after_m"]:.2f} m' if joins else "missing"
+        print(f'{model}: held {held["before_m"]:.2f}->{held["after_m"]:.2f} m; '
+              f'locked joins {seam}; {", ".join(trial["flags"]) or "no sampled regression"}')
+    if row.get("shared_parcel_ids"):
+        print("Shared parcel identifiers across fit and held checks.")
+    print("STOP: independent geographic and rendered coverage review required. No publication.")
+    print(f'Local computation {packet["elapsed_seconds"]:.4f}s; usage percentage unavailable here.')
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("sheets", nargs="*", default=DEFAULT)
     parser.add_argument("--json", action="store_true", help="Exact trial anchors, errors and warnings")
     parser.add_argument("--west-preview", action="store_true",
                         help="Create a private temporary PNG for 182/183 from local archive ZIPs")
+    parser.add_argument("--checkpoint", type=Path,
+                        help="One explicit sheet only; private JSON path outside the repository")
     args = parser.parse_args()
+    if args.checkpoint:
+        if len(args.sheets) != 1 or args.json or args.west_preview:
+            parser.error("--checkpoint requires exactly one sheet and no other output mode")
+        packet, reused = checkpoint_one(args.sheets[0], args.checkpoint)
+        print_checkpoint(packet, reused)
+        raise SystemExit(0)
     rows = run(args.sheets)
     if args.west_preview:
         import os
