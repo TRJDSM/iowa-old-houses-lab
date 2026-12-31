@@ -11,6 +11,16 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
+## Offline comparison command · following the owner repairs
+
+Starting research `190e5c15503c0b75a2475eee2be6069f7bb6e67e`. Only `scripts/pipeline.py`, `scripts/lab_fast_check.py`, `tests/test_fast_check.py` and this handoff change. No placements, approvals, confidence records or viewer files changed. 57 approved, 30 pending, 168 deferred, five rejected. Sheet 22's earlier repair is already in lab main `b1be709` and production main `9c5d18a`, superseding the preparation note below. No new Pages check here.
+
+From a checkout containing this update, run `~/oih-env/bin/python -B scripts/pipeline.py fast-check 162 163 183` offline. Add `--json` for exact trial anchors, held errors and regressing features. Keep full output locally and read the short summary first. This command compares saved point pairs for requested unsplit, deferred originals in East Screen 01/02 only. It uses same-point joins to locked neighbors with unrotated records. No new feature identification, line-only checks, browser verification, model selection, approval or publication. Small increases flagged at centimetre display precision may lie within picking uncertainty.
+
+In the partial Linux checkout, six new tests passed, plus three of four existing pipeline tests. The Sheet 47 history inspection failed before and after the edit because Shapely is absent here. Full Mac suite, archive, browser and usage measurements were not run. No Mac checkout or cache was modified. The interrupted local trial files remain on the owner's machine.
+
+162, 163 and 183 remain unassessed in the confidence register. In this diagnostic, 162's affine improved the archived parcel score but worsened one join against protected 153. On 163 every trial worsened a held alley point. On 183 the affine reduced 11 previously seen checks from 7.13 to 0.87 m RMSE using nine fit points, all from the same parcel source. No supported approved point join for 183. Under a future mapping grant compare the trial to the interrupted local 183 work, verify independent neighboring features and the reported dwelling clipping before considering release. Do not restart a collection scan.
+
 ## Owner-reported south edges and Raccoon Street · December 31, 2026
 
 Started at research `afe5982a78eb55043d303617d48eedc3057473af`, with lab `83b79f0dbbb7db921880ebcf17d320b9e85d9060` and main `4f9cf147061c876a004f7cf12578007995aecebc`. Both live HTML responses matched the published blobs and began with 87 placements. The original dirty checkout was preserved. [Report, exact anchors, original and repaired masks, and measurements](runs/20261231-owner-repairs/README.md).
