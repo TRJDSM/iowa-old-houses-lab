@@ -11,6 +11,10 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
+## Review progress and open overlap work · December 31, 2026
+
+From `b96bee5941304c3b7613a149be4b16770558016f`, Tyler finished the moderate-high group and is checking the other ratings. [Keep the 30 placement trimming checklist open after approvals](review-20261231-overlaps.md). First verify the 209 and 207 alleys independently of the two measured Ovid street corners. Both ratings remain moderate-high with this concern appended to the confidence register. Overprinted scan lettering needs local mask checks. Defer cosmetic work. No viewer, geometry, approval or count changes. Checked the roster against the tracker and saved Highland Park evidence. No new imagery, rendering or fit run.
+
 ## Owner approval of 182 and 183 · December 31, 2026
 
 From research `e83db9cf`, Tyler [visually approved both corrected placements](review-20261231-west-pair.md). Both remote updates verified at [lab ade9fa4](https://github.com/TRJDSM/iowa-old-houses-lab/commit/ade9fa4030c8f9f9e008ccfd1d0aad1bb9f3ff37) and [main 29bfb7f](https://github.com/TRJDSM/iowa-old-houses/commit/29bfb7fd5994a29d537d7da2e30aae6012d4d42e). Both keep all 89 placements, now 59 approved and 30 pending. Only the viewer notes changed in HTML. Full Map and Revised geometry and masks are identical to the reviewed versions.

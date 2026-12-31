@@ -2548,6 +2548,16 @@
             "heldPointCount": 4
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner reports a small apparent alley mismatch between 209 and 207. The measured Ovid street corners differ by 1.62 m at 6th and 0.71 m at Yale. The alley edges still need direct comparison.",
+          "source": [
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Owner observation and prior street checks. No new fit or approval."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3209,6 +3219,16 @@
             "heldPointCount": 4
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner reports a small apparent alley mismatch between 209 and 207. The measured Ovid street corners differ by 1.62 m at 6th and 0.71 m at Yale. The alley edges still need direct comparison.",
+          "source": [
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Owner observation and prior street checks. No new fit or approval."
         }
       ],
       "initialTrackerStatus": "unexamined",
