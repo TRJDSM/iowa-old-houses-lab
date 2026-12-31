@@ -11,6 +11,12 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
+## Paired 182 and 183 preview · December 31, 2026
+
+Started at research `c439fd0313886b9cbb4d858ed0145f82d55f19e7`. [Trial, exact data and limitations](runs/20261231-west-pair/README.md). The Mac ZIP contained both verified previews and no aerials. Reused 183's affine and fitted 182 from scan pixels. Seven withheld relative corners improved from 6.13 m RMSE for the two originals to 0.67 m for the paired trial. Full scan picks supersede screenshot estimates. A private composite restored the affected E 9th building detail. Ten shared trim vertices agree before rendering. Replay and nine offline trial tests passed. No Pages or browser coverage check. No raw imagery in Git.
+
+Both originals remain deferred at moderate-low confidence. Trial 182 is moderate-low and trial 183 moderate. The fitted pair sits about 8.5–8.7 m north of an uncertain Small Street reference. The Lyon hydrant comparison differs by 15.74 m and may not identify the same object. Seek an independently located pre-freeway Pennsylvania corner and corroborate E 9th at Small and Lyon before adjusting or releasing. Reuse the saved picks, check outer joins and browser coverage. No changes to tracker, approvals or either viewer. Counts remain 57 approved, 30 pending, 168 deferred and five rejected.
+
 ## Offline trial replay and 183 draft · December 31, 2026
 
 Started from `4f06d364e4c28f1b9a514bb698206387fa50bae9`. [Measured results, confidence and commands](runs/20261231-offline-trials/README.md) · [183 trial and rollback](runs/20261231-offline-trials/183.json). Research only. No changes to maps, approvals, confidence, tracker or Mac checkout. No new Pages check. Counts remain 57 approved, 30 pending, 168 deferred, five rejected.

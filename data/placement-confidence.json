@@ -4271,7 +4271,7 @@
       "key": "g02629190102:02629_02_1901-0182:",
       "sheet": 182,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -4281,6 +4281,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Original joins to 183 have 6.13 m RMSE on seven outline checks. A relative similarity trial against the 183 affine gives 0.67 m, but lacks a verified west control. Small NW is 8.74 m from the parcel lead. The Lyon hydrant identification is unresolved.",
+          "source": [
+            "docs/runs/20261231-west-pair/README.md",
+            "docs/runs/20261231-west-pair/pair.json"
+          ],
+          "basis": "Current deferred original. Trial ratings are separate. No change to coordinates or ownership."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -4805,7 +4815,7 @@
       "key": "g02629190102:02629_02_1901-0183:",
       "sheet": 183,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -4815,6 +4825,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Original held parcel RMSE 7.13 m. The moderate-confidence affine trial gives 0.87 m and recovers clipped detail with a paired trim. Small NW is 8.50 m from the parcel lead. Absolute west alignment and outer coverage remain open.",
+          "source": [
+            "docs/runs/20261231-west-pair/README.md",
+            "docs/runs/20261231-west-pair/pair.json"
+          ],
+          "basis": "Current deferred original. Trial ratings are separate. No change to coordinates or ownership."
         }
       ],
       "initialTrackerStatus": "deferred",
