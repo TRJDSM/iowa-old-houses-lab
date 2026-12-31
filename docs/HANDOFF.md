@@ -11,6 +11,12 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
+## Owner follow-up after trimming · December 31, 2026
+
+From `c7e43baabe42da0ab5b4fe62247ea4230cacfc86`, Tyler reports 68, 207 and 209 look good. Updated the [review checklist](review-20261231-overlaps.md) and appended owner feedback to the confidence register. Keep earlier measurements and ratings. Revisit 160b with eastern neighbors. [Original Sheet 213](https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:g02629190102:02629_02_1901-0213/full/2400,/0/default.jpg) visually checked. The lower right inset has four dwellings at Searle and Easton. The two crops 213c/d represent that one inset. No scan saved in Git.
+
+No viewer, lock or geometry changes. Both sites remain at 88 approved plus 198b pending. Checked tracker and register, no new renderer run. Next confirm 198b with Tyler when convenient.
+
 ## Revised trimming pass · December 31, 2026
 
 From research `bcf83b2162b23e786ea77cf3ded0a89beb02660c`, checked the 30 placements in the [owner checklist](review-20261231-overlaps.md). Verified [lab a759df1](https://github.com/TRJDSM/iowa-old-houses-lab/commit/a759df13e57661bc584146178ebad9d7819715a8) and [main 6d03ad2](https://github.com/TRJDSM/iowa-old-houses/commit/6d03ad28dad0edbe3ae8c8f8634681c231984652). Both retain 88 approvals and 198b pending, 89 total. Only Revised display edges changed. No new placements or approval changes.

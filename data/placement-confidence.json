@@ -2693,6 +2693,16 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner reports no visible issue after trimming. Retain prior measurements for future neighboring comparisons.",
+          "source": [
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261231-revised-trims/README.md"
+          ],
+          "basis": "Owner visual follow-up. No new geographic measurement."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3458,6 +3468,16 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner reports no visible issue after trimming. Retain prior measurements for future neighboring comparisons.",
+          "source": [
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261231-revised-trims/README.md"
+          ],
+          "basis": "Owner visual follow-up. No new geographic measurement."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -7996,6 +8016,16 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Owner reports no visible issue after trimming. Retain prior measurements for future neighboring comparisons.",
+          "source": [
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261231-revised-trims/README.md"
+          ],
+          "basis": "Owner visual follow-up. No new geographic measurement."
         }
       ],
       "initialTrackerStatus": "retained_original",
