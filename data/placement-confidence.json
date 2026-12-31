@@ -4301,6 +4301,17 @@
             "docs/runs/20261231-west-1957/corners.csv"
           ],
           "basis": "Deferred original unchanged. Approximate historical comparison with uncertain registration. Reject a uniform shift."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Similarity from scan pixels. 21 comparisons to 1957 improve from 16.10 to 5.16 m RMSE. Pennsylvania lacks verified west control. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Pending owner review.",
+          "source": [
+            "docs/runs/20261231-west-review/182.json",
+            "docs/runs/20261231-west-pair/README.md",
+            "docs/runs/20261231-west-1957/README.md"
+          ],
+          "basis": "Paired Revised candidate. Model comparison reused the outline checks. No certification of absolute error."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -4825,7 +4836,7 @@
       "key": "g02629190102:02629_02_1901-0183:",
       "sheet": 183,
       "part": null,
-      "confidence": "moderate-low",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -4855,6 +4866,17 @@
             "docs/runs/20261231-west-1957/corners.csv"
           ],
           "basis": "Deferred original unchanged. Approximate historical comparison with uncertain registration. Reject a uniform shift."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Affine. 11 same-source parcel checks improve from 7.13 to 0.87 m RMSE. 19 comparisons to 1957 improve from 11.04 to 3.89 m. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Pending owner review.",
+          "source": [
+            "docs/runs/20261231-west-review/183.json",
+            "docs/runs/20261231-west-pair/README.md",
+            "docs/runs/20261231-west-1957/README.md"
+          ],
+          "basis": "Paired Revised candidate. Model comparison reused the outline checks. No certification of absolute error."
         }
       ],
       "initialTrackerStatus": "deferred",

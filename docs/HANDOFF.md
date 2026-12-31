@@ -4,12 +4,20 @@ Updated 2026-12-31. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, six corrected pending placements across Sheets 71, 165, 172, 176 and 213, 168 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 57 protected approvals, 24 pending preliminary originals, eight corrected pending placements across Sheets 71, 165, 172, 176, 182, 183 and 213, 166 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Corrected 182 and 183 published for owner review · December 31, 2026
+
+Starting research head `e91861747abbde0b1c6202b07b501018aea3de42`. Verified [lab 96b544a](https://github.com/TRJDSM/iowa-old-houses-lab/commit/96b544a8ca09948049ddc46259a48e463d6da7ce) and [main 381b905](https://github.com/TRJDSM/iowa-old-houses/commit/381b905a80c49d9ad879edda2f0a9b9a6c24c0a8). Both Pages deployments succeeded. Both Revised maps have 89 placements including 32 pending. Full Map and all 57 approvals preserved. This supersedes the earlier deferrals below for review only.
+
+- [182, moderate-low](runs/20261231-west-review/182.json) and [183, moderate](runs/20261231-west-review/183.json) record geometry and paired rollback. The [paired correction](runs/20261231-west-pair/README.md) improved seven relative corner checks from 6.13 to 0.67 m RMSE. All 31 distinct [1957 comparison corners](runs/20261231-west-1957/README.md) improved. Absolute accuracy remains uncertain, especially at Small Street. Keep the Lyon hydrant from 182 only. Check outward joins before adding adjacent deferred sheets.
+- Updated both HTML viewers, tracker, confidence history, Revised mask overrides and viewer checker. Node viewer and renderer checks and historical verification including 77 hashes passed on the assembled lab publication snapshot. Offline recording canvas with Pillow thumbnails from private westwork previews retained all eight previously hidden 183 sample windows and only the 182 Lyon hydrant. No private scans committed. No full Python suite or live browser replay. Usage savings unmeasured.
+- Next review Small at Pennsylvania and E 9th and the Maple to Lyon dwellings on Revised. Use dated block dimensions if available. Tyler confirms aerial failures. Skip repeated aerial requests and browser exploration. Reuse offline checks and publish defensible candidates on both maps promptly. Avoid any further shift from the Small discrepancy alone.
 
 ## Small Street comparison with 1957 · December 31, 2026
 

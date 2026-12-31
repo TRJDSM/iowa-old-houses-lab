@@ -101,7 +101,7 @@ const names = tracker.entries.filter(e=>e.status==='candidate_pending_review')
 const currentNote = tracker.approvedCount+' approved placements.'+(names.length
   ? ' '+(names.length===1?'Sheet ':'Sheets ')+new Intl.ListFormat('en').format(names)
     +(names.length===1?' awaits human review. Choose 1901 Full Map to compare its original.':' await human review. Choose 1901 Full Map to compare their originals.')
-  : unchanged.length?'':' No pending candidates.')+(unchanged.length?' '+unchanged.length+' provisional unchanged placements await human review: '+new Intl.ListFormat('en').format(unchangedNames)+'. No coordinate changes; preliminary review is not certification.':'');
+  : unchanged.length?'':' No pending candidates.')+(unchanged.length?' '+unchanged.length+' provisional unchanged placements await human review: '+new Intl.ListFormat('en').format(unchangedNames)+'. No coordinate changes; preliminary review is not certification.':'')+" Check Small Street near Pennsylvania and E 9th on provisional Sheets 182 and 183.";
 assert.ok(html.includes(full) && html.includes(currentNote));
 // Pin the reviewed search block separately and still verify every other viewer byte.
 const search = h => h.slice(h.indexOf('var RX='),h.indexOf("M.on('click',function(ev){var b=document.querySelector('button[data-k="));
@@ -114,9 +114,19 @@ assert.deepEqual(JSON.parse(html.match(/const margin47=(.*?);/)[1]),JSON.parse(r
 const southMasks = JSON.parse(read('data/controls/revised-south-edge-masks.json'));
 const southMaskLine = 'const revisedSouthMasks='+JSON.stringify(southMasks)+';\n';
 const approvedSouthKeys = ['0020:', '0022:'].map(n=>'g02629190101:02629_01_1901-'+n);
-assert.ok(Object.keys(southMasks).length > 0);
+const westKeys = ['0182:', '0183:'].map(n=>'g02629190102:02629_02_1901-'+n);
+for (const key of westKeys) {
+  const e=tracker.entries.find(e=>e.key===key);
+  assert.ok(['candidate_pending_review','approved'].includes(e.status));
+  const trial=JSON.parse(read('docs/runs/20261231-west-review/'+e.sheet+'.json'));
+  assert.equal(trial.key,key);
+  assert.deepEqual(e.currentAnchors,trial.anchorAfter);
+  assert.deepEqual(southMasks[key],trial.maskAfter);
+  assert.deepEqual(base.sheets[tracker.entries.indexOf(e)].k,trial.maskBefore);
+}
+assert.ok(Object.keys(southMasks).some(k=>approvedSouthKeys.includes(k)));
 for (const [key, polygon] of Object.entries(southMasks)) {
-  assert.ok(approvedSouthKeys.includes(key));
+  assert.ok(approvedSouthKeys.includes(key)||westKeys.includes(key));
   assert.ok(polygon.length >= 3 && polygon.every(p=>p.length===2 && p.every(n=>Number.isFinite(n)&&n>=0&&n<=1)));
 }
 const southMaskFragment = 'k:revisedSouthMasks[s.id+":"+(s.part||"")]||s.k';

@@ -1,0 +1,143 @@
+{
+  "key": "g02629190102:02629_02_1901-0182:",
+  "anchorBefore": [
+    [
+      41.5957633,
+      -93.6096097
+    ],
+    [
+      41.5966499,
+      -93.6056078
+    ],
+    [
+      41.5922008,
+      -93.6085393
+    ]
+  ],
+  "anchorAfter": [
+    [
+      41.59569177914003,
+      -93.60974290400375
+    ],
+    [
+      41.59646486746343,
+      -93.60585269797004
+    ],
+    [
+      41.592252003433806,
+      -93.60852976698011
+    ]
+  ],
+  "maskBefore": [
+    [
+      0.167,
+      0.96
+    ],
+    [
+      0.146,
+      0.061
+    ],
+    [
+      0.867,
+      0.159
+    ],
+    [
+      0.909,
+      0.96
+    ]
+  ],
+  "maskAfter": [
+    [
+      0.1375,
+      0.9596745666784577
+    ],
+    [
+      0.14583333333333334,
+      0.060841881853555005
+    ],
+    [
+      0.7862502881397279,
+      0.1541047999418092
+    ],
+    [
+      0.7841770305022422,
+      0.2631486975687808
+    ],
+    [
+      0.7669809574961958,
+      0.3279617711553583
+    ],
+    [
+      0.7629012052547415,
+      0.34718125651523535
+    ],
+    [
+      0.7517470044464286,
+      0.362924039549543
+    ],
+    [
+      0.6808177972608336,
+      0.6044428868566951
+    ],
+    [
+      0.683794759743671,
+      0.6225226918602517
+    ],
+    [
+      0.6838711517571363,
+      0.6424086480098526
+    ],
+    [
+      0.8878093322825581,
+      0.6416813448554747
+    ],
+    [
+      0.8890138706694822,
+      0.9552402606049173
+    ]
+  ],
+  "confidence": "moderate-low",
+  "decision": "Similarity from scan pixels. 21 comparisons to 1957 improve from 16.10 to 5.16 m RMSE. Pennsylvania lacks verified west control. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Pending owner review.",
+  "priorTrackerEntry": {
+    "key": "g02629190102:02629_02_1901-0182:",
+    "sheet": 182,
+    "part": null,
+    "status": "deferred",
+    "originalAnchors": [
+      [
+        41.5957633,
+        -93.6096097
+      ],
+      [
+        41.5966499,
+        -93.6056078
+      ],
+      [
+        41.5922008,
+        -93.6085393
+      ]
+    ],
+    "currentAnchors": [
+      [
+        41.5957633,
+        -93.6096097
+      ],
+      [
+        41.5966499,
+        -93.6056078
+      ],
+      [
+        41.5922008,
+        -93.6085393
+      ]
+    ],
+    "report": "data/controls/east-screen-02.json",
+    "note": "Diagonal and regular blocks give conflicting shifts. Check older Pennsylvania corners and the 183 split."
+  },
+  "evidence": [
+    "https://github.com/TRJDSM/iowa-old-houses-lab/blob/e91861747abbde0b1c6202b07b501018aea3de42/docs/runs/20261231-west-pair/README.md",
+    "https://github.com/TRJDSM/iowa-old-houses-lab/blob/e91861747abbde0b1c6202b07b501018aea3de42/docs/runs/20261231-west-1957/README.md"
+  ],
+  "coverage": "Revised only. Complementary masks keep the Maple to Lyon dwellings and the 182 Lyon hydrant. The conflicting 183 margin symbol is omitted. No overlapping protected placement found. Future joins including 181, 190, 191, 192 and 184 remain open. No aerial control or complete live coverage verification.",
+  "rollback": "Revert the paired publication on both websites together and restore both prior tracker entries. Keep the confidence history. Full Map uses the original anchors and masks."
+}

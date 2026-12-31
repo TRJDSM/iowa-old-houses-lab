@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "d1185d6df2ad990f08af0d227111b6032dd2ced6",
+  "reviewBlob": "53dcddf1f511a70eb0ec20abc85154c77b12df5c",
   "approvedCount": 57,
   "entries": [
     {
@@ -4832,7 +4832,7 @@
       "key": "g02629190102:02629_02_1901-0182:",
       "sheet": 182,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5957633,
@@ -4849,20 +4849,20 @@
       ],
       "currentAnchors": [
         [
-          41.5957633,
-          -93.6096097
+          41.59569177914003,
+          -93.60974290400375
         ],
         [
-          41.5966499,
-          -93.6056078
+          41.59646486746343,
+          -93.60585269797004
         ],
         [
-          41.5922008,
-          -93.6085393
+          41.592252003433806,
+          -93.60852976698011
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Diagonal and regular blocks give conflicting shifts. Check older Pennsylvania corners and the 183 split."
+      "report": "docs/runs/20261231-west-review/182.json",
+      "note": "Similarity from scan pixels. 21 comparisons to 1957 improve from 16.10 to 5.16 m RMSE. Pennsylvania lacks verified west control. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Pending owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0190:",
@@ -5336,7 +5336,7 @@
       "key": "g02629190102:02629_02_1901-0183:",
       "sheet": 183,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5963239,
@@ -5353,20 +5353,20 @@
       ],
       "currentAnchors": [
         [
-          41.5963239,
-          -93.6071249
+          41.596213304465856,
+          -93.60719232875864
         ],
         [
-          41.597042,
-          -93.6032923
+          41.59702003731091,
+          -93.60332722982193
         ],
         [
-          41.5928192,
-          -93.6058467
+          41.5927631719544,
+          -93.60595947555612
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Translation improves pooled checks but the E 12th and Des Moines corner regresses. Freeway crosses former blocks. Verify pre-freeway Maple and Lyon boundaries."
+      "report": "docs/runs/20261231-west-review/183.json",
+      "note": "Affine. 11 same-source parcel checks improve from 7.13 to 0.87 m RMSE. 19 comparisons to 1957 improve from 11.04 to 3.89 m. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Pending owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0225:",
