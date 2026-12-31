@@ -1122,6 +1122,557 @@
       ],
       "report": "docs/runs/20261231-west-review/183.json",
       "approvalRecord": "docs/review-20261231-west-pair.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0068:",
+      "anchors": [
+        [
+          41.6026915,
+          -93.6247708
+        ],
+        [
+          41.6027066,
+          -93.6208186
+        ],
+        [
+          41.59916,
+          -93.624726
+        ]
+      ],
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0071:b",
+      "anchors": [
+        [
+          41.60392680256727,
+          -93.62705531162999
+        ],
+        [
+          41.60389947927586,
+          -93.62302988553729
+        ],
+        [
+          41.602216449730165,
+          -93.62706182059486
+        ]
+      ],
+      "report": "docs/runs/20261229T005225Z-sheet-71b-correction/placement.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0159:",
+      "anchors": [
+        [
+          41.5955395,
+          -93.5936104
+        ],
+        [
+          41.596326,
+          -93.5897947
+        ],
+        [
+          41.5921147,
+          -93.5923617
+        ]
+      ],
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0160:a",
+      "anchors": [
+        [
+          41.5961953,
+          -93.5904975
+        ],
+        [
+          41.5969701,
+          -93.5865313
+        ],
+        [
+          41.5927856,
+          -93.5891951
+        ]
+      ],
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0165:",
+      "anchors": [
+        [
+          41.59034320664098,
+          -93.60311288237641
+        ],
+        [
+          41.591088419220426,
+          -93.59923824057792
+        ],
+        [
+          41.58687219650851,
+          -93.60193554196165
+        ]
+      ],
+      "report": "docs/runs/20261229T005225Z-sheet-165-correction/placement.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0172:",
+      "anchors": [
+        [
+          41.58642742286886,
+          -93.6094701469392
+        ],
+        [
+          41.58722138473271,
+          -93.60563163901541
+        ],
+        [
+          41.58294332850868,
+          -93.60821060383469
+        ]
+      ],
+      "report": "docs/runs/20261229T005225Z-sheet-172-correction/placement.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0176:",
+      "anchors": [
+        [
+          41.58442185185634,
+          -93.60071950871448
+        ],
+        [
+          41.58519962670457,
+          -93.59683874903655
+        ],
+        [
+          41.580984499214125,
+          -93.59954423845655
+        ]
+      ],
+      "report": "docs/runs/20261229T005225Z-sheet-176-correction/placement.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0178:",
+      "anchors": [
+        [
+          41.5812144,
+          -93.6046716
+        ],
+        [
+          41.5819735,
+          -93.6008356
+        ],
+        [
+          41.5777967,
+          -93.6034591
+        ]
+      ],
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0203:",
+      "anchors": [
+        [
+          41.6084367,
+          -93.6086532
+        ],
+        [
+          41.6084508,
+          -93.6045477
+        ],
+        [
+          41.6048921,
+          -93.6086419
+        ]
+      ],
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0204:",
+      "anchors": [
+        [
+          41.6084226,
+          -93.6049064
+        ],
+        [
+          41.6084389,
+          -93.6009151
+        ],
+        [
+          41.6048817,
+          -93.6049601
+        ]
+      ],
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0205:",
+      "anchors": [
+        [
+          41.6228037,
+          -93.6072499
+        ],
+        [
+          41.6227977,
+          -93.6032195
+        ],
+        [
+          41.6192518,
+          -93.6073026
+        ]
+      ],
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0206:",
+      "anchors": [
+        [
+          41.6305494,
+          -93.6201515
+        ],
+        [
+          41.6305494,
+          -93.6161398
+        ],
+        [
+          41.6269888,
+          -93.6201251
+        ]
+      ],
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0207:",
+      "anchors": [
+        [
+          41.6293288,
+          -93.6260468
+        ],
+        [
+          41.6293398,
+          -93.6220086
+        ],
+        [
+          41.6257963,
+          -93.6260596
+        ]
+      ],
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0209:",
+      "anchors": [
+        [
+          41.6261926,
+          -93.6262145
+        ],
+        [
+          41.6261815,
+          -93.6221829
+        ],
+        [
+          41.6226687,
+          -93.6262557
+        ]
+      ],
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0210:",
+      "anchors": [
+        [
+          41.6262333,
+          -93.6225787
+        ],
+        [
+          41.6262466,
+          -93.6184932
+        ],
+        [
+          41.6226808,
+          -93.6225865
+        ]
+      ],
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0211:",
+      "anchors": [
+        [
+          41.6233565,
+          -93.6261056
+        ],
+        [
+          41.6233502,
+          -93.6220327
+        ],
+        [
+          41.6198218,
+          -93.6261119
+        ]
+      ],
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0212:",
+      "anchors": [
+        [
+          41.6233839,
+          -93.6225718
+        ],
+        [
+          41.6233543,
+          -93.6185154
+        ],
+        [
+          41.6198499,
+          -93.6225674
+        ]
+      ],
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0213:c",
+      "anchors": [
+        [
+          41.60573610170334,
+          -93.57734721878444
+        ],
+        [
+          41.60573610158519,
+          -93.57640131850114
+        ],
+        [
+          41.60501250170473,
+          -93.57734721894491
+        ]
+      ],
+      "report": "docs/runs/20261229T005225Z-sheet-213-correction/213c.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0213:d",
+      "anchors": [
+        [
+          41.60609790158446,
+          -93.57640131842089
+        ],
+        [
+          41.606097901471436,
+          -93.57549661814993
+        ],
+        [
+          41.60501250158655,
+          -93.57640131866161
+        ]
+      ],
+      "report": "docs/runs/20261229T005225Z-sheet-213-correction/213d.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0223:",
+      "anchors": [
+        [
+          41.580376,
+          -93.615553
+        ],
+        [
+          41.5794515,
+          -93.6118112
+        ],
+        [
+          41.5770531,
+          -93.6170168
+        ]
+      ],
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0224:",
+      "anchors": [
+        [
+          41.5778736,
+          -93.6167608
+        ],
+        [
+          41.5769134,
+          -93.6129306
+        ],
+        [
+          41.574498,
+          -93.6183251
+        ]
+      ],
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0225:",
+      "anchors": [
+        [
+          41.5771535,
+          -93.6131774
+        ],
+        [
+          41.5762379,
+          -93.6093717
+        ],
+        [
+          41.573794,
+          -93.614751
+        ]
+      ],
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0229:p1",
+      "anchors": [
+        [
+          41.5713994,
+          -93.6173758
+        ],
+        [
+          41.5714088,
+          -93.6137558
+        ],
+        [
+          41.5696999,
+          -93.6173402
+        ]
+      ],
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0229:p2",
+      "anchors": [
+        [
+          41.5708688,
+          -93.6139301
+        ],
+        [
+          41.5708688,
+          -93.6101025
+        ],
+        [
+          41.5697007,
+          -93.6139194
+        ]
+      ],
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0230:a",
+      "anchors": [
+        [
+          41.5699436,
+          -93.6061049
+        ],
+        [
+          41.5699401,
+          -93.6020956
+        ],
+        [
+          41.5663838,
+          -93.6061103
+        ]
+      ],
+      "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0230:b",
+      "anchors": [
+        [
+          41.5667818,
+          -93.606809
+        ],
+        [
+          41.5668047,
+          -93.6027801
+        ],
+        [
+          41.5632047,
+          -93.6067728
+        ]
+      ],
+      "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0238:c",
+      "anchors": [
+        [
+          41.5730389,
+          -93.7079165
+        ],
+        [
+          41.5730043,
+          -93.7052759
+        ],
+        [
+          41.5724209,
+          -93.7079309
+        ]
+      ],
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0239:",
+      "anchors": [
+        [
+          41.5729178,
+          -93.7125786
+        ],
+        [
+          41.5728904,
+          -93.7086091
+        ],
+        [
+          41.5693687,
+          -93.7125831
+        ]
+      ],
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0240:",
+      "anchors": [
+        [
+          41.5726591,
+          -93.7092265
+        ],
+        [
+          41.5726439,
+          -93.7051661
+        ],
+        [
+          41.569113,
+          -93.7092113
+        ]
+      ],
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
     }
   ],
   "sheet65": {

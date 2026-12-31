@@ -85,7 +85,8 @@ function without1891(viewer) {
 }
 const strip = h => h.trimEnd().replace(/const SHEETS=.*?;/,'').replace(/const REVIEWED1901=.*?;/,'');
 // Keep the reviewed Full Map comparison for 63/73 as well as pending sheets.
-const comparison = e=>e.status==='candidate_pending_review'||[63,73,182,183].includes(e.sheet)||(e.sheet===65&&["a","c"].includes(e.part));
+const comparison = e=>e.status==='candidate_pending_review'||[63,73,165,172,176,182,183].includes(e.sheet)
+  ||(e.sheet===71&&e.part==='b')||(e.sheet===213&&['c','d'].includes(e.part))||(e.sheet===65&&["a","c"].includes(e.part));
 const rollback = Object.fromEntries(tracker.entries.filter(comparison)
   .sort((a,b)=>a.key.localeCompare(b.key)).map(e=>[e.key,e.originalAnchors]));
 const full = 'window.SHEETS_=SHEETS.map(s=>{const a='+JSON.stringify(rollback)+'[s.id+":"+(s.part||"")];return a?{...s,a}:s});const san=new SCV(window.SHEETS_.filter';
@@ -98,7 +99,8 @@ assert.ok(unchanged.every(k=>tracker.entries.some(e=>e.key===k&&e.status==='reta
 const unchangedNames=tracker.entries.filter(e=>unchanged.includes(e.key)).sort((a,b)=>a.sheet-b.sheet||String(a.part||'').localeCompare(String(b.part||''))).map(e=>String(e.sheet)+(e.part||''));
 const names = tracker.entries.filter(e=>e.status==='candidate_pending_review')
   .sort((a,b)=>a.sheet-b.sheet).map(e=>String(e.sheet)+(e.part||''));
-const currentNote = tracker.approvedCount+' approved placements.'+(names.length
+const insetOnly = !names.length && unchangedNames.length===1 && unchangedNames[0]==='198b';
+const currentNote = insetOnly ? tracker.approvedCount+' approved placements. Only the 198b school inset near Washington and E 14th awaits review. The rest of Sheet 198 is separate. Trimming checks remain open. Small Street alignment remains uncertain near Pennsylvania and E 9th on Sheets 182 and 183.' : tracker.approvedCount+' approved placements.'+(names.length
   ? ' '+(names.length===1?'Sheet ':'Sheets ')+new Intl.ListFormat('en').format(names)
     +(names.length===1?' awaits human review. Choose 1901 Full Map to compare its original.':' await human review. Choose 1901 Full Map to compare their originals.')
   : unchanged.length?'':' No pending candidates.')+(unchanged.length?' '+unchanged.length+' provisional unchanged placements await human review: '+new Intl.ListFormat('en').format(unchangedNames)+'. No coordinate changes; preliminary review is not certification.':'')+" Small Street alignment remains uncertain near Pennsylvania and E 9th on Sheets 182 and 183.";
@@ -151,6 +153,21 @@ assert.equal(locked.size,lock.approvals.length);
 const key = s => s.id+':'+(s.part||'');
 const frozen = ['0011:','0019:','0020:','0021:','0022:','0024:','0026:a','0027:','0028:','0049:'].map(s=>'g02629190101:02629_01_1901-'+s);
 assert.equal(tracker.approvedCount,locked.size);
+const ownerBatch=JSON.parse(read('docs/review-20261231-batch.json'));
+assert.equal(new Set(ownerBatch.map(e=>e.key)).size,29);
+for (const entry of ownerBatch) {
+  const approved=locked.get(entry.key);
+  assert.ok(approved);
+  assert.deepEqual(approved.anchors,entry.anchors);
+  assert.equal(approved.report,entry.report);
+  assert.equal(approved.approvalRecord,'docs/review-20261231-batch.md');
+  if(entry.corrected) {
+    const r=JSON.parse(read(approved.report));
+    assert.equal(r.key,entry.key);
+    assert.deepEqual(r.anchorAfter,approved.anchors);
+    assert.deepEqual(r.anchorBefore,tracker.entries.find(e=>e.key===entry.key).originalAnchors);
+  }
+}
 for (const k of frozen) {
   assert.ok(locked.has(k));
   assert.deepEqual(locked.get(k).anchors,lockedViewer.find(s=>key(s)===k).a);

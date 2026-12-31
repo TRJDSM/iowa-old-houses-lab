@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "7391ffa467c0a1a3f2527eb70c1b0047ed57400c",
-  "approvedCount": 59,
+  "reviewBlob": "830f4b4ae285946a543d3f6250e9c9a661be9484",
+  "approvedCount": 88,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -2420,7 +2420,7 @@
       "key": "g02629190102:02629_02_1901-0159:",
       "sheet": 159,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5955395,
@@ -2450,7 +2450,7 @@
         ]
       ],
       "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
-      "note": "Four held checks give 1.74 m at baseline. Small model gains worsen all five E 16th joins to approved 158. The separately supported 160a conflict is documented."
+      "note": "Four held checks give 1.74 m at baseline. Small model gains worsen all five E 16th joins to approved 158. The separately supported 160a conflict is documented. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190101:02629_01_1901-0070:a",
@@ -2528,7 +2528,7 @@
       "key": "g02629190102:02629_02_1901-0160:a",
       "sheet": 160,
       "part": "a",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5961953,
@@ -2558,7 +2558,7 @@
         ]
       ],
       "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
-      "note": "E 17th joins differ by 11.8–14.8 m at baseline; preliminary status is preserved. Translation reduces them to 0.23–2.19 m but worsens four plausible interior parcel divisions to 11.2–12.8 m. The existing split needs historical adjudication."
+      "note": "E 17th joins differ by 11.8–14.8 m at baseline; preliminary status is preserved. Translation reduces them to 0.23–2.19 m but worsens four plausible interior parcel divisions to 11.2–12.8 m. The existing split needs historical adjudication. Owner approved the position on 2026-12-31. Trimming review remains open. Keep the reported coverage issue east of E 18th open."
     },
     {
       "key": "g02629190101:02629_01_1901-0021:",
@@ -2672,7 +2672,7 @@
       "key": "g02629190102:02629_02_1901-0203:",
       "sheet": 203,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6084367,
@@ -2702,7 +2702,7 @@
         ]
       ],
       "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
-      "note": "Polk held RMSE is 2.74 m and both fitted alternatives worsen it. Two Polk joins to 201 agree within 0.96 m. Pennsylvania and the 197 ties remain unresolved."
+      "note": "Polk held RMSE is 2.74 m and both fitted alternatives worsen it. Two Polk joins to 201 agree within 0.96 m. Pennsylvania and the 197 ties remain unresolved. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0215:",
@@ -2816,7 +2816,7 @@
       "key": "g02629190101:02629_01_1901-0071:b",
       "sheet": 71,
       "part": "b",
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6039314,
@@ -2846,7 +2846,7 @@
         ]
       ],
       "report": "docs/runs/20261229T005225Z-sheet-71b-correction/placement.json",
-      "note": "Removing the excessive north-to-south scale and westward skew brings the Indiana frontage into agreement with the 1930s street grid, the withheld parcel corners and the adjacent 67 and 68 returns."
+      "note": "Removing the excessive north-to-south scale and westward skew brings the Indiana frontage into agreement with the 1930s street grid, the withheld parcel corners and the adjacent 67 and 68 returns. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190101:02629_01_1901-0019:",
@@ -2996,7 +2996,7 @@
       "key": "g02629190102:02629_02_1901-0209:",
       "sheet": 209,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6261926,
@@ -3026,7 +3026,7 @@
         ]
       ],
       "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
-      "note": "Original held RMSE is 1.32 m. The 0.08 m translation gain increases worst held error and worsens both Boston ties in the paired comparison."
+      "note": "Original held RMSE is 1.32 m. The 0.08 m translation gain increases worst held error and worsens both Boston ties in the paired comparison. Owner approved the position on 2026-12-31. Trimming review remains open. Compare the reported alley mismatch with 207."
     },
     {
       "key": "g02629190101:02629_01_1901-0076:",
@@ -3284,7 +3284,7 @@
       "key": "g02629190102:02629_02_1901-0178:",
       "sheet": 178,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5812144,
@@ -3314,7 +3314,7 @@
         ]
       ],
       "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
-      "note": "Eight held points give 1.78 m at the original and 13.65–16.14 m under one-lot shifts. Four Shaw ties to approved 174 and 175 agree within 2.12 m. Exact historic interior lot identities and full west composite remain open."
+      "note": "Eight held points give 1.78 m at the original and 13.65–16.14 m under one-lot shifts. Four Shaw ties to approved 174 and 175 agree within 2.12 m. Exact historic interior lot identities and full west composite remain open. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0187:",
@@ -3392,7 +3392,7 @@
       "key": "g02629190102:02629_02_1901-0210:",
       "sheet": 210,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6262333,
@@ -3422,13 +3422,13 @@
         ]
       ],
       "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
-      "note": "Original held RMSE is 2.52 m, with 3.41 m worst. Both fit trials increase held RMSE. Boston margin ties to 212 differ by 2.8–3.7 m."
+      "note": "Original held RMSE is 2.52 m, with 3.41 m worst. Both fit trials increase held RMSE. Boston margin ties to 212 differ by 2.8–3.7 m. Owner approved the position on 2026-12-31. Trimming review remains open. Owner reports major overlap along the south edge. Prioritize a Revised-only trim comparison before any crop change."
     },
     {
       "key": "g02629190102:02629_02_1901-0212:",
       "sheet": 212,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6233839,
@@ -3458,7 +3458,7 @@
         ]
       ],
       "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
-      "note": "Five original checks give 1.57 m RMSE with 3.16 m worst. The rigid trial improves only 0.28 m and worsens the paired Boston joins to 210."
+      "note": "Five original checks give 1.57 m RMSE with 3.16 m worst. The rigid trial improves only 0.28 m and worsens the paired Boston joins to 210. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190101:02629_01_1901-0086:",
@@ -3680,7 +3680,7 @@
       "key": "g02629190102:02629_02_1901-0207:",
       "sheet": 207,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6293288,
@@ -3710,7 +3710,7 @@
         ]
       ],
       "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
-      "note": "Four original Euclid and Ovid checks give 0.70 m RMSE. Sampled Vassar and Ovid joins agree within 1.64 m, and the original far-east trim excludes paper and outline margin."
+      "note": "Four original Euclid and Ovid checks give 0.70 m RMSE. Sampled Vassar and Ovid joins agree within 1.64 m, and the original far-east trim excludes paper and outline margin. Owner approved the position on 2026-12-31. Trimming review remains open. Compare the reported alley mismatch with 209."
     },
     {
       "key": "g02629190102:02629_02_1901-0208:a",
@@ -3932,7 +3932,7 @@
       "key": "g02629190102:02629_02_1901-0229:p1",
       "sheet": 229,
       "part": "p1",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5713994,
@@ -3962,13 +3962,13 @@
         ]
       ],
       "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
-      "note": "Five usable points place the Hillside panel. Original held RMSE of 2.34 m changes only to 2.08 m translated. School envelope is inside the crop and the Indianola join remains incomplete."
+      "note": "Five usable points place the Hillside panel. Original held RMSE of 2.34 m changes only to 2.08 m translated. School envelope is inside the crop and the Indianola join remains incomplete. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0229:p2",
       "sheet": 229,
       "part": "p2",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5708688,
@@ -3998,7 +3998,7 @@
         ]
       ],
       "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
-      "note": "Three held points give 3.13 m at the original. The translation gain uses common cadastral and periodic alley evidence. The original frame includes the tested strip and the separate p3 panel is unresolved."
+      "note": "Three held points give 3.13 m at the original. The translation gain uses common cadastral and periodic alley evidence. The original frame includes the tested strip and the separate p3 panel is unresolved. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0229:p3",
@@ -4400,7 +4400,7 @@
       "key": "g02629190102:02629_02_1901-0204:",
       "sheet": 204,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6084226,
@@ -4430,7 +4430,7 @@
         ]
       ],
       "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
-      "note": "Four Polk checks give 0.66 m original RMSE. The Polk returns agree with approved 202 within 1.11 m. Replatted railroad boundaries and the eastern inset remain locally uncertain."
+      "note": "Four Polk checks give 0.66 m original RMSE. The Polk returns agree with approved 202 within 1.11 m. Replatted railroad boundaries and the eastern inset remain locally uncertain. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0213:a",
@@ -4508,7 +4508,7 @@
       "key": "g02629190102:02629_02_1901-0213:c",
       "sheet": 213,
       "part": "c",
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6057168,
@@ -4538,13 +4538,13 @@
         ]
       ],
       "report": "docs/runs/20261229T005225Z-sheet-213-correction/213c.json",
-      "note": "The joint translation improves withheld Easton frontage comparisons and moves the drawn road axis toward both the 1930s and 1950s roadway traces. It preserves the shared 213c/d cut; the legal frontage and whole-crop coverage remain uncertain."
+      "note": "The joint translation improves withheld Easton frontage comparisons and moves the drawn road axis toward both the 1930s and 1950s roadway traces. It preserves the shared 213c/d cut; the legal frontage and whole-crop coverage remain uncertain. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0213:d",
       "sheet": 213,
       "part": "d",
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6060786,
@@ -4574,7 +4574,7 @@
         ]
       ],
       "report": "docs/runs/20261229T005225Z-sheet-213-correction/213d.json",
-      "note": "The joint translation improves withheld Easton frontage comparisons and moves the drawn road axis toward both the 1930s and 1950s roadway traces. It preserves the shared 213c/d cut; the legal frontage and whole-crop coverage remain uncertain."
+      "note": "The joint translation improves withheld Easton frontage comparisons and moves the drawn road axis toward both the 1930s and 1950s roadway traces. It preserves the shared 213c/d cut; the legal frontage and whole-crop coverage remain uncertain. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0197:a",
@@ -4904,7 +4904,7 @@
       "key": "g02629190102:02629_02_1901-0205:",
       "sheet": 205,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6228037,
@@ -4934,7 +4934,7 @@
         ]
       ],
       "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
-      "note": "Original held RMSE is 0.62 m across four Hull and Morton corners. Translation and rigid worsen them. Former Grand View college interior and outward ties remain unverified."
+      "note": "Original held RMSE is 0.62 m across four Hull and Morton corners. Translation and rigid worsen them. Former Grand View college interior and outward ties remain unverified. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0221:a",
@@ -5300,7 +5300,7 @@
       "key": "g02629190102:02629_02_1901-0176:",
       "sheet": 176,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.584285,
@@ -5330,7 +5330,7 @@
         ]
       ],
       "report": "docs/runs/20261229T005225Z-sheet-176-correction/placement.json",
-      "note": "Affine placement improves the held Shaw cadastral grid, independently observed historic street axes, and all nine measured joins to approved Sheet 175. The former SE 14th corridor and rail-edge parcels remain less constrained."
+      "note": "Affine placement improves the held Shaw cadastral grid, independently observed historic street axes, and all nine measured joins to approved Sheet 175. The former SE 14th corridor and rail-edge parcels remain less constrained. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0183:",
@@ -5372,7 +5372,7 @@
       "key": "g02629190102:02629_02_1901-0225:",
       "sheet": 225,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5771535,
@@ -5402,7 +5402,7 @@
         ]
       ],
       "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
-      "note": "Five original held corners give 0.50 m RMSE and both fitted models worsen them. S 7th ties to 228 agree within 0.25 m. 226 has a separately measured Garfield discrepancy."
+      "note": "Five original held corners give 0.50 m RMSE and both fitted models worsen them. S 7th ties to 228 agree within 0.25 m. 226 has a separately measured Garfield discrepancy. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0226:",
@@ -5516,7 +5516,7 @@
       "key": "g02629190102:02629_02_1901-0211:",
       "sheet": 211,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6233565,
@@ -5546,13 +5546,13 @@
         ]
       ],
       "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
-      "note": "Five original held checks give 0.60 m RMSE. The translation gain is only 0.11 m, and Corning/Vassar ties already agree within 0.8 m."
+      "note": "Five original held checks give 0.60 m RMSE. The translation gain is only 0.11 m, and Corning/Vassar ties already agree within 0.8 m. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0224:",
       "sheet": 224,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5778736,
@@ -5582,7 +5582,7 @@
         ]
       ],
       "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
-      "note": "Five S 4th and 7th checks give 1.31 m at the original. S 7th outline ties to 227 agree within 0.9 m. Clay and the old rail blocks limit continuity claims."
+      "note": "Five S 4th and 7th checks give 1.31 m at the original. S 7th outline ties to 227 agree within 0.9 m. Clay and the old rail blocks limit continuity claims. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190101:02629_01_1901-0091:",
@@ -5660,7 +5660,7 @@
       "key": "g02629190102:02629_02_1901-0206:",
       "sheet": 206,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6305494,
@@ -5690,13 +5690,13 @@
         ]
       ],
       "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
-      "note": "Original holds 0.89 m RMSE across three Euclid checks. Bowman ties to 208b differ by 0.4 and 6.4 m, and campus redevelopment limits the interior checks."
+      "note": "Original holds 0.89 m RMSE across three Euclid checks. Bowman ties to 208b differ by 0.4 and 6.4 m, and campus redevelopment limits the interior checks. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0223:",
       "sheet": 223,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.580376,
@@ -5726,13 +5726,13 @@
         ]
       ],
       "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
-      "note": "Five S 2nd and 4th checks give 1.48 m at the original. Minor gains do not establish northern coverage near the changed river and rail area."
+      "note": "Five S 2nd and 4th checks give 1.48 m at the original. Minor gains do not establish northern coverage near the changed river and rail area. Owner approved the position on 2026-12-31. Trimming review remains open. Owner accepted placement and questioned the modern river overlap. Historical channel change remains unverified."
     },
     {
       "key": "g02629190102:02629_02_1901-0240:",
       "sheet": 240,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5726591,
@@ -5762,13 +5762,13 @@
         ]
       ],
       "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
-      "note": "Six local checks give 1.32 m at the original. Fits improve that by under 0.4 m and worsen important Maple and Elm returns. The rail boundary remains limited."
+      "note": "Six local checks give 1.32 m at the original. Fits improve that by under 0.4 m and worsen important Maple and Elm returns. The rail boundary remains limited. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0239:",
       "sheet": 239,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5729178,
@@ -5798,7 +5798,7 @@
         ]
       ],
       "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
-      "note": "Six local checks give 0.96 m with 1.84 m worst. Fits raise the worst error. Two Maple joins to 240 agree within 0.91 m; the depot footprint is not independently fixed."
+      "note": "Six local checks give 0.96 m with 1.84 m worst. Fits raise the worst error. Two Maple joins to 240 agree within 0.91 m; the depot footprint is not independently fixed. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0237:a",
@@ -5876,7 +5876,7 @@
       "key": "g02629190102:02629_02_1901-0238:c",
       "sheet": 238,
       "part": "c",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5730389,
@@ -5906,7 +5906,7 @@
         ]
       ],
       "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
-      "note": "Four Elm checks give 0.73 m and three outward ties to 240 agree within 0.94 m. The Sacred Heart and Longfellow School sample envelopes lie in this crop. The checked strip is narrow."
+      "note": "Four Elm checks give 0.73 m and three outward ties to 240 agree within 0.94 m. The Sacred Heart and Longfellow School sample envelopes lie in this crop. The checked strip is narrow. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0238:a",
@@ -6272,7 +6272,7 @@
       "key": "g02629190102:02629_02_1901-0230:a",
       "sheet": 230,
       "part": "a",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5699436,
@@ -6302,13 +6302,13 @@
         ]
       ],
       "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
-      "note": "Four held Main Street comparisons give 1.41 m at the original against 2.59 m translated. Historic brewery lot identity and the separate frame transition remain limited."
+      "note": "Four held Main Street comparisons give 1.41 m at the original against 2.59 m translated. Historic brewery lot identity and the separate frame transition remain limited. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0230:b",
       "sheet": 230,
       "part": "b",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5667818,
@@ -6338,7 +6338,7 @@
         ]
       ],
       "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
-      "note": "Five held Franklin checks give 2.01 m at the original. Translation gains only 0.16 m while rigid substantially worsens it. Full composite transition remains open."
+      "note": "Five held Franklin checks give 2.01 m at the original. Translation gains only 0.16 m while rigid substantially worsens it. Full composite transition remains open. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0231:a",
@@ -6920,7 +6920,7 @@
       "key": "g02629190102:02629_02_1901-0172:",
       "sheet": 172,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5865512,
@@ -6950,7 +6950,7 @@
         ]
       ],
       "report": "docs/runs/20261229T005225Z-sheet-172-correction/placement.json",
-      "note": "The similarity fit improves withheld Elm and Raccoon corners, the historical street axes, and six property-edge ties to approved 173 and 174. The opposite-side Vine hydrant marks do not support treating that pair as the same point."
+      "note": "The similarity fit improves withheld Elm and Raccoon corners, the historical street axes, and six property-edge ties to approved 173 and 174. The opposite-side Vine hydrant marks do not support treating that pair as the same point. Owner approved the position on 2026-12-31. Trimming review remains open. Preserve the earlier Raccoon Street observations."
     },
     {
       "key": "g02629190102:02629_02_1901-0184:",
@@ -8396,7 +8396,7 @@
       "key": "g02629190101:02629_01_1901-0068:",
       "sheet": 68,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6026915,
@@ -8426,7 +8426,7 @@
         ]
       ],
       "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
-      "note": "Original 1.85 m held RMSE and worst University diagnostic 3.85 m. Creighton agrees more closely, while the 67 joins differ by about 5 m and southern historical lot divisions remain unresolved."
+      "note": "Original 1.85 m held RMSE and worst University diagnostic 3.85 m. Creighton agrees more closely, while the 67 joins differ by about 5 m and southern historical lot divisions remain unresolved. Owner approved the position on 2026-12-31. Trimming review remains open. Keep the reported uneven local alignment open."
     },
     {
       "key": "g02629190101:02629_01_1901-0072:",
@@ -9146,7 +9146,7 @@
         ]
       ],
       "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
-      "note": "The two Washington/E 14th fit points agree within 2.03 m; two local checks give 3.75 m at the original. One parcel is shared across roles. The static mask contains the school envelope."
+      "note": "The two Washington/E 14th fit points agree within 2.03 m; two local checks give 3.75 m at the original. One parcel is shared across roles. The static mask contains the school envelope. Owner saw only a small area and withheld approval. Verify the complete Washington and E 14th school inset. 198a remains deferred."
     },
     {
       "key": "g02629190102:02629_02_1901-0219:a",
@@ -9260,7 +9260,7 @@
       "key": "g02629190102:02629_02_1901-0165:",
       "sheet": 165,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5903418,
@@ -9290,7 +9290,7 @@
         ]
       ],
       "report": "docs/runs/20261229T005225Z-sheet-165-correction/placement.json",
-      "note": "The constrained affine fit improves the held Court and Vine corners and both archived historical aerial checks, while keeping the Walnut seam against approved 156 within paired picking uncertainty."
+      "note": "The constrained affine fit improves the held Court and Vine corners and both archived historical aerial checks, while keeping the Walnut seam against approved 156 within paired picking uncertainty. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0166:",
@@ -9366,29 +9366,6 @@
     }
   ],
   "unchangedReview": [
-    "g02629190102:02629_02_1901-0160:a",
-    "g02629190101:02629_01_1901-0068:",
-    "g02629190102:02629_02_1901-0203:",
-    "g02629190102:02629_02_1901-0204:",
-    "g02629190102:02629_02_1901-0198:b",
-    "g02629190102:02629_02_1901-0206:",
-    "g02629190102:02629_02_1901-0207:",
-    "g02629190102:02629_02_1901-0209:",
-    "g02629190102:02629_02_1901-0210:",
-    "g02629190102:02629_02_1901-0211:",
-    "g02629190102:02629_02_1901-0212:",
-    "g02629190102:02629_02_1901-0159:",
-    "g02629190102:02629_02_1901-0178:",
-    "g02629190102:02629_02_1901-0205:",
-    "g02629190102:02629_02_1901-0223:",
-    "g02629190102:02629_02_1901-0224:",
-    "g02629190102:02629_02_1901-0225:",
-    "g02629190102:02629_02_1901-0229:p1",
-    "g02629190102:02629_02_1901-0229:p2",
-    "g02629190102:02629_02_1901-0239:",
-    "g02629190102:02629_02_1901-0240:",
-    "g02629190102:02629_02_1901-0238:c",
-    "g02629190102:02629_02_1901-0230:a",
-    "g02629190102:02629_02_1901-0230:b"
+    "g02629190102:02629_02_1901-0198:b"
   ]
 }
