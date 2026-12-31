@@ -110,10 +110,24 @@ assert.equal(require('node:crypto').createHash('sha256').update(search(html)).di
 const margin=html.slice(html.indexOf('// Separate margin exception'),html.indexOf('const SHEETS84='));
 assert.equal(require('node:crypto').createHash('sha256').update(margin).digest('hex'),'b2378a0ab2bf197c4c9e7ed04e07629868c387cfc8517c1fc645da51895a36f9');
 assert.deepEqual(JSON.parse(html.match(/const margin47=(.*?);/)[1]),JSON.parse(read('data/controls/65-47-display.json')).masks);
-const block65=html.slice(html.indexOf('// Linked 65a/c'),html.indexOf('// Separate margin exception'));
+// Validate the independently recorded south masks and reverse only their exact viewer fragment.
+const southMasks = JSON.parse(read('data/controls/revised-south-edge-masks.json'));
+const southMaskLine = 'const revisedSouthMasks='+JSON.stringify(southMasks)+';\n';
+const approvedSouthKeys = ['0020:', '0022:'].map(n=>'g02629190101:02629_01_1901-'+n);
+assert.ok(Object.keys(southMasks).length > 0);
+for (const [key, polygon] of Object.entries(southMasks)) {
+  assert.ok(approvedSouthKeys.includes(key));
+  assert.ok(polygon.length >= 3 && polygon.every(p=>p.length===2 && p.every(n=>Number.isFinite(n)&&n>=0&&n<=1)));
+}
+const southMaskFragment = 'k:revisedSouthMasks[s.id+":"+(s.part||"")]||s.k';
+assert.equal(html.split(southMaskLine).length,2);
+assert.equal(html.split(southMaskFragment).length,2);
+assert.ok(html.split('const sanReviewed=new SCV(')[1].split('\n')[0].includes(southMaskFragment));
+const withoutSouthMasks = html.replace(southMaskLine,'').replace(southMaskFragment,'k:s.k');
+const block65=withoutSouthMasks.slice(withoutSouthMasks.indexOf('// Linked 65a/c'),withoutSouthMasks.indexOf('// Separate margin exception'));
 assert.equal(require('node:crypto').createHash('sha256').update(block65).digest('hex'),'b727c6d40dcaddfeec2bc75dfca03d1553018c685379b568aa61a8501ab90076');
 const legacyReviewed=original.slice(original.indexOf('window.REVIEWED1901_=REVIEWED1901;'),original.indexOf('const SHEETS84='));
-const comparable=without1891(without1957(withoutIndex1901(html))).replace(margin,'').replace('\n'+block65,()=>legacyReviewed);
+const comparable=without1891(without1957(withoutIndex1901(withoutSouthMasks))).replace(margin,'').replace('\n'+block65,()=>legacyReviewed);
 assert.equal(strip(comparable).replace(search(html),()=>search(original)),strip(original).replace(legacy,full).replace(priorNote,currentNote));
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).filter(s=>s.trim());
 assert.ok(scripts.length);
