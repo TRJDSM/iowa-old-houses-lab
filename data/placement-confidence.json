@@ -1691,6 +1691,17 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "The Sheet 15 scan owns the buildings south of Woodland. Rendered comparison confirms duplicated road and frontage in the overlapping margin. The mask trial reduced duplicate frontage but left a small band with lost ink-proxy pixels. The current mask was retained.",
+          "source": [
+            "docs/runs/20261231-owner-repairs/README.md",
+            "docs/runs/20261231-owner-repairs/measurements.json"
+          ],
+          "basis": "fresh same-era joins and bounded renderer replay",
+          "limitations": "Approved anchors held fixed; archive-derived Safari imagery; windowed checks do not establish full-sheet building coverage."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2082,6 +2093,17 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "The bounded clipped strip contains the Sheet 22 cross-reference and Park right-of-way lines. Broad extension duplicates roadway ink over as-owned Sheet 22 detail.",
+          "source": [
+            "docs/runs/20261231-owner-repairs/README.md",
+            "docs/runs/20261231-owner-repairs/measurements.json"
+          ],
+          "basis": "fresh same-era joins and bounded renderer replay",
+          "limitations": "Approved anchors held fixed; archive-derived Safari imagery; windowed checks do not establish full-sheet building coverage."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2380,6 +2402,17 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Same-era Sheet 20 supplies corresponding south buildings. Broad extension adds duplicated outlines; a tightened trial removes marked building detail. The transition remains unresolved.",
+          "source": [
+            "docs/runs/20261231-owner-repairs/README.md",
+            "docs/runs/20261231-owner-repairs/measurements.json"
+          ],
+          "basis": "fresh same-era joins and bounded renderer replay",
+          "limitations": "Approved anchors held fixed; archive-derived Safari imagery; windowed checks do not establish full-sheet building coverage."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -3318,6 +3351,17 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "The Sheet 16 scan owns the structures south of Woodland. Rendered comparison confirms an offset duplicate frontage line and cross-reference. The Revised-only mask removes overlapping margin ink in the verified window.",
+          "source": [
+            "docs/runs/20261231-owner-repairs/README.md",
+            "docs/runs/20261231-owner-repairs/measurements.json"
+          ],
+          "basis": "fresh same-era joins and bounded renderer replay",
+          "limitations": "Approved anchors held fixed; archive-derived Safari imagery; windowed checks do not establish full-sheet building coverage."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -6104,6 +6148,17 @@
             "historicalStreetAxisCount": 6
           },
           "limitations": "1930s travel axes and later cadastral corners have differing conventions. The rail corridor and sheet extents outside measured areas remain less constrained. The 163-owned shed remains absent in Revised until that sheet is eligible. Exact live IIIF bytes remain unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Fresh same-era ties on each side of Raccoon agree better with the current fit and fixed Sheets 173 and 174. The prior upper fit was retained.",
+          "source": [
+            "docs/runs/20261231-owner-repairs/README.md",
+            "docs/runs/20261231-owner-repairs/measurements.json"
+          ],
+          "basis": "fresh same-era joins and bounded renderer replay",
+          "limitations": "Shared historical drawing and neighbor registration; approximate street-frontage picks; Vine hydrant identity and the deferred 163 shed remain unresolved."
         }
       ],
       "initialTrackerStatus": "deferred",

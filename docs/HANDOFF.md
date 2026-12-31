@@ -1,6 +1,6 @@
 # Current handoff — Des Moines 1901 lab
 
-Updated 2026-12-28. This is the single living entry point for ChatGPT, Codex, Claude and any successor. Read [AGENTS.md](../AGENTS.md) first. This file is context, not authorization to start a run, change billing, install software or publish. Follow Tyler's current instructions. Do not auto-resume. The authoritative current research checkpoint is the verified remote head of `research/second-run-preparation`, not a SHA in an old report.
+Updated 2026-12-31. This is the single living entry point for ChatGPT, Codex, Claude and any successor. Read [AGENTS.md](../AGENTS.md) first. This file is context, not authorization to start a run, change billing, install software or publish. Follow Tyler's current instructions. Do not auto-resume. The authoritative current research checkpoint is the verified remote head of `research/second-run-preparation`, not a SHA in an old report.
 
 ## Goal and state
 
@@ -10,6 +10,14 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Owner-reported south edges and Raccoon Street · December 31, 2026
+
+Started at research `afe5982a78eb55043d303617d48eedc3057473af`, with lab `83b79f0dbbb7db921880ebcf17d320b9e85d9060` and main `4f9cf147061c876a004f7cf12578007995aecebc`. Both live HTML responses matched the published blobs and began with 87 placements. The original dirty checkout was preserved. [Report, exact anchors, original and repaired masks, and measurements](runs/20261231-owner-repairs/README.md).
+
+Sheet 22's Revised-only mask suppresses displaced duplicate Woodland frontage over Sheet 16. Its sampled probes retain full combined coverage. Sheet 19 still has unresolved frame-crossing detail. Sheet 20 retains its mask after the ownership trial removed a small ink-bearing band. The Sheet 21 strip repeats the Sheet 22 cross-reference and Park roadway lines. All four remain moderate confidence with their approved anchors fixed. Sheet 172 remains moderate-high confidence. Against fixed 173 and 174, north-side tie RMSE falls from 7.56 to 2.06 m and south-side tie RMSE from 6.75 to 3.13 m from original to current. The Vine hydrant and deferred Sheet 163 shed remain open.
+
+The paired Sheet 22 patches preserve 87 Revised placements and are prepared locally. Recheck the live hashes before a fast-forward publication. Rollback removes the exact Sheet 22 override in both viewers and updates the corresponding integrity evidence. The archive-derived Safari replays are in `scratch/20261231-owner-repairs`. At this checkpoint no additional corrected sheets have passed. Resume with the paired Sheet 22 verification, then the five new sheets. Sheet 226 remains subject to explicit owner authorization for the church mask. A held-error improvement requires a sound independent join.
 
 ## Five corrected sheets for owner review · December 28, 2026
 
