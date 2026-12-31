@@ -85,7 +85,7 @@ function without1891(viewer) {
 }
 const strip = h => h.trimEnd().replace(/const SHEETS=.*?;/,'').replace(/const REVIEWED1901=.*?;/,'');
 // Keep the reviewed Full Map comparison for 63/73 as well as pending sheets.
-const comparison = e=>e.status==='candidate_pending_review'||[63,73].includes(e.sheet)||(e.sheet===65&&["a","c"].includes(e.part));
+const comparison = e=>e.status==='candidate_pending_review'||[63,73,182,183].includes(e.sheet)||(e.sheet===65&&["a","c"].includes(e.part));
 const rollback = Object.fromEntries(tracker.entries.filter(comparison)
   .sort((a,b)=>a.key.localeCompare(b.key)).map(e=>[e.key,e.originalAnchors]));
 const full = 'window.SHEETS_=SHEETS.map(s=>{const a='+JSON.stringify(rollback)+'[s.id+":"+(s.part||"")];return a?{...s,a}:s});const san=new SCV(window.SHEETS_.filter';
@@ -101,7 +101,7 @@ const names = tracker.entries.filter(e=>e.status==='candidate_pending_review')
 const currentNote = tracker.approvedCount+' approved placements.'+(names.length
   ? ' '+(names.length===1?'Sheet ':'Sheets ')+new Intl.ListFormat('en').format(names)
     +(names.length===1?' awaits human review. Choose 1901 Full Map to compare its original.':' await human review. Choose 1901 Full Map to compare their originals.')
-  : unchanged.length?'':' No pending candidates.')+(unchanged.length?' '+unchanged.length+' provisional unchanged placements await human review: '+new Intl.ListFormat('en').format(unchangedNames)+'. No coordinate changes; preliminary review is not certification.':'')+" Check Small Street near Pennsylvania and E 9th on provisional Sheets 182 and 183.";
+  : unchanged.length?'':' No pending candidates.')+(unchanged.length?' '+unchanged.length+' provisional unchanged placements await human review: '+new Intl.ListFormat('en').format(unchangedNames)+'. No coordinate changes; preliminary review is not certification.':'')+" Small Street alignment remains uncertain near Pennsylvania and E 9th on Sheets 182 and 183.";
 assert.ok(html.includes(full) && html.includes(currentNote));
 // Pin the reviewed search block separately and still verify every other viewer byte.
 const search = h => h.slice(h.indexOf('var RX='),h.indexOf("M.on('click',function(ev){var b=document.querySelector('button[data-k="));
@@ -117,7 +117,7 @@ const approvedSouthKeys = ['0020:', '0022:'].map(n=>'g02629190101:02629_01_1901-
 const westKeys = ['0182:', '0183:'].map(n=>'g02629190102:02629_02_1901-'+n);
 for (const key of westKeys) {
   const e=tracker.entries.find(e=>e.key===key);
-  assert.ok(['candidate_pending_review','approved'].includes(e.status));
+  assert.equal(e.status,'approved');
   const trial=JSON.parse(read('docs/runs/20261231-west-review/'+e.sheet+'.json'));
   assert.equal(trial.key,key);
   assert.deepEqual(e.currentAnchors,trial.anchorAfter);
