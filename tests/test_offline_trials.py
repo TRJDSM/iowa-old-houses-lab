@@ -89,3 +89,17 @@ class OfflineTrials(unittest.TestCase):
         self.assertEqual(im.getpixel((x + 770, y)), (255, 0, 0))
         self.assertEqual(im.getpixel((x, y + 1040)), (226, 232, 237))
         self.assertEqual(im.getpixel((x + 770, y + 1040)), (255, 0, 0))
+
+    def test_west_outline_challenges_but_does_not_fit_183(self):
+        r = self.rows["183"]
+        for trial in r["trials"].values():
+            self.assertIn("E 9th outline regression vs 182", trial["flags"])
+        a = r["trials"]["affine"]
+        w = a["west_outline_approx"]
+        self.assertEqual((round(w["before_m"]), round(w["after_m"])), (5, 15))
+        self.assertEqual(len(w["regressions"]), 4)
+        self.assertNotIn("183", dict(ot.leads(self.rows)))
+        original = ot.read("docs/runs/20261231-offline-trials/183.json")["trials"]["affine"]
+        for p, q in zip(a["trial_anchors_lat_lon"], original["trial_anchors_lat_lon"]):
+            for x, y in zip(p, q):
+                self.assertAlmostEqual(x, y, places=8)

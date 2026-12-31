@@ -1,0 +1,77 @@
+{
+  "scope": "Approximate diagnostic only. Corresponding printed outline returns along the east side of E 9th, all on one block. Sheet 182 omits interior detail here. No fit, absolute control or ground truth.",
+  "source": "Owner screenshot of west183 preview from e2d6ac0. Top panels only. No private image included.",
+  "mapping": "Subtract top panel origins (34,58) and (549.5,58), multiply by 1550/1037.5, add (0,900), divide by (2400,2828). For 182 invert viewer_web from archived 183 affine frame to original 182. Use unrounded UVs for replay only. Report to nearest metre.",
+  "left": "g02629190102:02629_02_1901-0182:",
+  "right": "g02629190102:02629_02_1901-0183:",
+  "relative": [
+    {
+      "feature": "E 9th east side at Maple south line",
+      "screen_xyxy": [
+        278,
+        134,
+        716,
+        170
+      ],
+      "leftCropUV": [
+        0.7606737172494327,
+        0.3756917114526078
+      ],
+      "rightCropUV": [
+        0.10364457831325301,
+        0.37741347284470267
+      ]
+    },
+    {
+      "feature": "E 9th east side at alley north line",
+      "screen_xyxy": [
+        210,
+        361,
+        658,
+        391
+      ],
+      "leftCropUV": [
+        0.725451573999086,
+        0.49264959241331596
+      ],
+      "rightCropUV": [
+        0.06754016064257028,
+        0.49416335781598814
+      ]
+    },
+    {
+      "feature": "E 9th east side at alley south line",
+      "screen_xyxy": [
+        203,
+        387,
+        652,
+        416
+      ],
+      "leftCropUV": [
+        0.7218896898352167,
+        0.5060520512355526
+      ],
+      "rightCropUV": [
+        0.06380522088353414,
+        0.5073703583783508
+      ]
+    },
+    {
+      "feature": "E 9th east side at Lyon north line",
+      "screen_xyxy": [
+        135,
+        611,
+        596,
+        635
+      ],
+      "leftCropUV": [
+        0.6865946938587327,
+        0.6214569372251464
+      ],
+      "rightCropUV": [
+        0.02894578313253012,
+        0.6230636833046471
+      ]
+    }
+  ]
+}

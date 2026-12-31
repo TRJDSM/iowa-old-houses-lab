@@ -126,6 +126,22 @@ def evaluate(item, tracker, locked):
     return result
 
 
+def west_outline(row, tracker, load):
+    """Keep the owner's screenshot separate from surveyed controls, even after approval."""
+    path = "docs/runs/20261231-offline-trials/west-joins.json"
+    data = load(path)
+    neighbor = tracker[data["left"]]
+    if data["right"] != row["key"] or label(neighbor) != "182" or len(data["relative"]) != 4:
+        raise ValueError("Unexpected west outline record")
+    samples = [(s["feature"], s["rightCropUV"], grid(neighbor["currentAnchors"], s["leftCropUV"]))
+               for s in data["relative"]]
+    for trial in row["trials"].values():
+        value = compare(samples, row["original_anchors_lat_lon"], trial["trial_anchors_lat_lon"])
+        trial["west_outline_approx"] = dict(source=path, status=neighbor["status"], **value)
+        if value["regressions"]:
+            trial["flags"].append("E 9th outline regression vs 182")
+
+
 def walker_vectors(row, item, tracker, load):
     """Opposing corners are separated by Walker. Compare vectors, never snap them together."""
     north = load(EAST)["records"]["192"]
@@ -307,6 +323,7 @@ def run(names=DEFAULT, load=read):
                 row.update(evaluate(item, tracker, locked))
                 if name == "183":
                     walker_vectors(row, item, tracker, load)
+                    west_outline(row, tracker, load)
                     if "affine" in row["trials"]:
                         row["west_edge"] = west_edge(row, load)
             except ValueError as exc:
