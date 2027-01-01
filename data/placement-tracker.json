@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "641fb2e5548134385f1b6c909abe76ada2fcdd89",
-  "approvedCount": 81,
+  "reviewBlob": "be64542b50a1e467270f6a76c8003c8febd2ef25",
+  "approvedCount": 79,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -3392,7 +3392,7 @@
       "key": "g02629190102:02629_02_1901-0210:",
       "sheet": 210,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6262333,
@@ -3421,8 +3421,8 @@
           -93.6225865
         ]
       ],
-      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
-      "note": "Original held RMSE is 2.52 m, with 3.41 m worst. Both fit trials increase held RMSE. Boston margin ties to 212 differ by 2.8–3.7 m. Owner approved the position on 2026-12-31. Trimming review remains open. Owner reports major overlap along the south edge. Prioritize a Revised-only trim comparison before any crop change."
+      "report": "docs/runs/20261231-compass-cleanup/decisions.json",
+      "note": "Removed the printed 208 and 210, title and empty outline that lay over the south row of 208 above Ovid. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0212:",
@@ -3745,8 +3745,8 @@
           -93.6225647
         ]
       ],
-      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
-      "note": "Joined to 208b down 2nd Ave instead of the block 6 alley. Remaining: Margin printing from 206 and 210 remains. Awaiting owner review."
+      "report": "docs/runs/20261231-compass-cleanup/decisions.json",
+      "note": "Now draws 2nd Ave south of Euclid itself, where 206 was trimmed. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0208:b",
@@ -3781,8 +3781,8 @@
           -93.6195581
         ]
       ],
-      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
-      "note": "Now draws all of block 6 at its own better fitting position, so the number 6 appears once. Remaining: Margin printing from 206 and 210 remains, including a compass and scale bar over block 6. Awaiting owner review."
+      "report": "docs/runs/20261231-compass-cleanup/decisions.json",
+      "note": "Now draws all of block 6 from Euclid to Ovid, without 206 or 210 printing over it. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0063:",
@@ -5660,7 +5660,7 @@
       "key": "g02629190102:02629_02_1901-0206:",
       "sheet": 206,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6305494,
@@ -5689,8 +5689,8 @@
           -93.6201251
         ]
       ],
-      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
-      "note": "Original holds 0.89 m RMSE across three Euclid checks. Bowman ties to 208b differ by 0.4 and 6.4 m, and campus redevelopment limits the interior checks. Owner approved the position on 2026-12-31. Trimming review remains open."
+      "report": "docs/runs/20261231-compass-cleanup/decisions.json",
+      "note": "Removed the compass, scale bar, printed 208 and empty outline that lay over 208 west of 1st, south of Euclid. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0223:",
@@ -5797,8 +5797,8 @@
           -93.7125831
         ]
       ],
-      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
-      "note": "Removed the empty outline, printed 237 and compass arrow that lay over 237a and 237b north of Elm. Awaiting owner review."
+      "report": "docs/runs/20261231-compass-cleanup/decisions.json",
+      "note": "Removed the compass star from Elm and the first strip of lots 17 and 18. Its thin south pointer remains because no other sheet draws that ground. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0237:a",
@@ -5869,8 +5869,8 @@
           -93.7099549
         ]
       ],
-      "report": "docs/runs/20261231-edge-repairs/decisions.json",
-      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. Halves differ 0.5 to 2.1 m, now along streets and an alley. 239 compass remains over the church."
+      "report": "docs/runs/20261231-compass-cleanup/decisions.json",
+      "note": "Now draws Elm and the blank front strip of the lots south of it where the 239 star was, including the printed ELM. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0238:c",
@@ -9370,6 +9370,7 @@
     "g02629190102:02629_02_1901-0191:",
     "g02629190102:02629_02_1901-0187:",
     "g02629190102:02629_02_1901-0200:",
+    "g02629190102:02629_02_1901-0210:",
     "g02629190102:02629_02_1901-0193:",
     "g02629190102:02629_02_1901-0208:a",
     "g02629190102:02629_02_1901-0208:b",
@@ -9378,6 +9379,7 @@
     "g02629190102:02629_02_1901-0186:",
     "g02629190102:02629_02_1901-0188:",
     "g02629190102:02629_02_1901-0213:a",
+    "g02629190102:02629_02_1901-0206:",
     "g02629190102:02629_02_1901-0239:",
     "g02629190102:02629_02_1901-0237:a",
     "g02629190102:02629_02_1901-0237:b",
