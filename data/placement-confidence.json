@@ -3200,6 +3200,16 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Removed the printed 208 and 210, title and empty outline that lay over the south row of 208 above Ovid. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-compass-cleanup/README.md",
+            "docs/runs/20261231-compass-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images with lost building and lost ink checks. No position change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3615,6 +3625,16 @@
             "docs/runs/20261231-seam-cleanup/decisions.json"
           ],
           "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Now draws 2nd Ave south of Euclid itself, where 206 was trimmed.",
+          "source": [
+            "docs/runs/20261231-compass-cleanup/README.md",
+            "docs/runs/20261231-compass-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images with lost building and lost ink checks. No position change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3674,6 +3694,16 @@
             "docs/runs/20261231-seam-cleanup/decisions.json"
           ],
           "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Now draws all of block 6 from Euclid to Ovid, without 206 or 210 printing over it.",
+          "source": [
+            "docs/runs/20261231-compass-cleanup/README.md",
+            "docs/runs/20261231-compass-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images with lost building and lost ink checks. No position change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5962,6 +5992,16 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Removed the compass, scale bar, printed 208 and empty outline that lay over 208 west of 1st, south of Euclid. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-compass-cleanup/README.md",
+            "docs/runs/20261231-compass-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images with lost building and lost ink checks. No position change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6152,6 +6192,16 @@
             "docs/runs/20261231-seam-cleanup/decisions.json"
           ],
           "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Removed the compass star from Elm and the first strip of lots 17 and 18. Its thin south pointer remains because no other sheet draws that ground.",
+          "source": [
+            "docs/runs/20261231-compass-cleanup/README.md",
+            "docs/runs/20261231-compass-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images with lost building and lost ink checks. No position change."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6250,6 +6300,16 @@
             "docs/runs/20261231-edge-repairs/decisions.json"
           ],
           "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Now draws Elm and the blank front strip of the lots south of it where the 239 star was, including the printed ELM.",
+          "source": [
+            "docs/runs/20261231-compass-cleanup/README.md",
+            "docs/runs/20261231-compass-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images with lost building and lost ink checks. No position change."
         }
       ],
       "initialTrackerStatus": "unexamined",

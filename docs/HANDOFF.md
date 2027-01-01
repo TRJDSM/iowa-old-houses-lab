@@ -4,12 +4,18 @@ Updated 2026-12-31. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 81 protected approvals, 18 pending placements, 156 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 79 protected approvals, 20 pending placements, 156 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Compass and scale bar cleanup awaiting owner review · December 31, 2026
+
+From research `69eacc5`. Tyler asked to fix 208 and Elm first and approved nothing yet. [Report and rollback](runs/20261231-compass-cleanup/README.md). Trimmed 206 and 210 off 208, and replaced 239's compass star in Elm with 237b. No sheet moved. 206 and 210 return to pending, so Revised shows 99 placements: 79 approved and 20 pending (the 18 listed below plus 206 and 210). The thin south pointer of the 239 star stays because only 239 draws that ground.
+
+Publication: prepared and checked locally; not yet verified live.
 
 ## Seam cleanup awaiting owner review · December 31, 2026
 
@@ -23,7 +29,7 @@ His rules with it: trim only blank margin, labels or a duplicate drawing; never 
 
 `edgeRepairs` now takes priority over older trims, only for sheets awaiting review. Before publishing any trim, check lost black ink as well as lost buildings: a colour check alone missed two street and place names in this batch.
 
-Publication: live on both sites. [Lab ec24dad](https://github.com/TRJDSM/iowa-old-houses-lab/commit/ec24dad95a66266cb06187ee9eeb2d185359940b) and [main 3acf75d](https://github.com/TRJDSM/iowa-old-houses/commit/3acf75dfc2f4ca110ad5b1678a503e27e03ac007) served pages matched the committed files byte for byte on December 31, 2026, and both were opened in Chrome. Next: Tyler reviews the 18 pending placements. Do not restart this cleanup.
+Publication: live on both sites. [Lab ec24dad](https://github.com/TRJDSM/iowa-old-houses-lab/commit/ec24dad95a66266cb06187ee9eeb2d185359940b) and [main 3acf75d](https://github.com/TRJDSM/iowa-old-houses/commit/3acf75dfc2f4ca110ad5b1678a503e27e03ac007) served pages matched the committed files byte for byte on December 31, 2026, and both were opened in Chrome. Superseded counts: see the compass cleanup above.
 
 ## Edge repairs, first batch · December 31, 2026
 
