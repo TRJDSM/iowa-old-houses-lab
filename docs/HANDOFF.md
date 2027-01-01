@@ -15,7 +15,7 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 
 From research `69eacc5`. Tyler asked to fix 208 and Elm first and approved nothing yet. [Report and rollback](runs/20261231-compass-cleanup/README.md). Trimmed 206 and 210 off 208, and replaced 239's compass star in Elm with 237b. No sheet moved. 206 and 210 return to pending, so Revised shows 99 placements: 79 approved and 20 pending (the 18 listed below plus 206 and 210). The thin south pointer of the 239 star stays because only 239 draws that ground.
 
-Publication: prepared and checked locally; not yet verified live.
+Publication: live on both sites. [Lab b8d58bb](https://github.com/TRJDSM/iowa-old-houses-lab/commit/b8d58bb768757efeb61a2dbe7b514951b3e3e86c) and [main d80af2d](https://github.com/TRJDSM/iowa-old-houses/commit/d80af2d1042923daece0efb26c9dfd3f7a0f368c) served pages matched the committed files byte for byte on December 31, 2026. Next: Tyler reviews the 20 pending placements. Nothing is approved until Tyler says so.
 
 ## Seam cleanup awaiting owner review · December 31, 2026
 
