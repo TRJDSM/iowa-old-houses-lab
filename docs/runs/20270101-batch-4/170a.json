@@ -1,0 +1,127 @@
+{
+ "key": "g02629190102:02629_02_1901-0170:a",
+ "sheet": 170,
+ "part": "a",
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 17,
+  "ftWas": 4.3,
+  "ftNow": 3.5,
+  "ftMedian": 2.5,
+  "ftWorst": 13.9,
+  "moved": 3.8
+ },
+ "anchorBefore": [
+  [
+   41.5822752,
+   -93.6141738
+  ],
+  [
+   41.5830846,
+   -93.6102676
+  ],
+  [
+   41.5803072,
+   -93.6134262
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5822709,
+   -93.6141649
+  ],
+  [
+   41.5830709,
+   -93.6102639
+  ],
+  [
+   41.5803073,
+   -93.6134453
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "r": "full",
+  "a": [
+   [
+    41.58227090000001,
+    -93.6141649
+   ],
+   [
+    41.58307089999999,
+    -93.6102639
+   ],
+   [
+    41.57882594820805,
+    -93.61290244385965
+   ]
+  ],
+  "k": [
+   [
+    0.60115,
+    0.057863
+   ],
+   [
+    0.128168,
+    0.05408
+   ],
+   [
+    0.127632,
+    0.100067
+   ],
+   [
+    0.011889,
+    0.099142
+   ],
+   [
+    0.011889,
+    0.480094
+   ],
+   [
+    0.239889,
+    0.480094
+   ],
+   [
+    0.239889,
+    0.570594
+   ],
+   [
+    0.942834,
+    0.570594
+   ],
+   [
+    0.949054,
+    0.102554
+   ],
+   [
+    0.601055,
+    0.10246
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-02.json",
+  "note": "The diagonal at Allen introduces a possible one-lot alias. Check both angled frontages against 170b.",
+  "currentAnchors": [
+   [
+    41.5822752,
+    -93.6141738
+   ],
+   [
+    41.5830846,
+    -93.6102676
+   ],
+   [
+    41.5803072,
+    -93.6134262
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. E Raccoon and SE 4th meet 169, 171 and 173.",
+ "limitations": "One of 17 spots is 14 ft off. 169 and 171 repeat some outlines along E Raccoon.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-4/README.md"
+}

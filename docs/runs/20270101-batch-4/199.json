@@ -1,0 +1,132 @@
+{
+ "key": "g02629190102:02629_02_1901-0199:",
+ "sheet": 199,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 16,
+  "ftWas": 4.9,
+  "ftNow": 4.5,
+  "ftMedian": 1.6,
+  "ftWorst": 18.0,
+  "moved": 14.5
+ },
+ "anchorBefore": [
+  [
+   41.6026603,
+   -93.6085826
+  ],
+  [
+   41.6026336,
+   -93.6045147
+  ],
+  [
+   41.5992048,
+   -93.6085736
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.6027003,
+   -93.6085631
+  ],
+  [
+   41.6026992,
+   -93.6045182
+  ],
+  [
+   41.5991374,
+   -93.6085648
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.187924,
+    0.975094
+   ],
+   [
+    0.186339,
+    0.899351
+   ],
+   [
+    0.48887,
+    0.874302
+   ],
+   [
+    0.523077,
+    0.84246
+   ],
+   [
+    0.572394,
+    0.842502
+   ],
+   [
+    0.899658,
+    0.768494
+   ],
+   [
+    0.89315,
+    0.115906
+   ],
+   [
+    0.504889,
+    0.115906
+   ],
+   [
+    0.504889,
+    0.122906
+   ],
+   [
+    0.282111,
+    0.122906
+   ],
+   [
+    0.282111,
+    0.079906
+   ],
+   [
+    0.011889,
+    0.079906
+   ],
+   [
+    0.011889,
+    0.627094
+   ],
+   [
+    0.175889,
+    0.627094
+   ],
+   [
+    0.175889,
+    0.975094
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+  "note": "The original Filmore held RMSE is 5.03 m. Translation and rigid trials worsen it to 7.15 and 6.81 m. The eastern bend behaves differently from the western returns.",
+  "currentAnchors": [
+   [
+    41.6026603,
+    -93.6085826
+   ],
+   [
+    41.6026336,
+    -93.6045147
+   ],
+   [
+    41.5992048,
+    -93.6085736
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. Hubbell, E 9th and Filmore meet 201 and 192.",
+ "limitations": "Half the spots are within 2 ft, but one is 18 ft off.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-4/README.md"
+}

@@ -1,0 +1,88 @@
+{
+ "key": "g02629190101:02629_01_1901-0086:",
+ "sheet": 86,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 26,
+  "ftWas": 7.2,
+  "ftNow": 4.4,
+  "ftMedian": 3.3,
+  "ftWorst": 15.6,
+  "moved": 25.7
+ },
+ "anchorBefore": [
+  [
+   41.6092538,
+   -93.6464102
+  ],
+  [
+   41.609255,
+   -93.6424765
+  ],
+  [
+   41.6057823,
+   -93.6464379
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.6092838,
+   -93.6465147
+  ],
+  [
+   41.6092807,
+   -93.6424698
+  ],
+  [
+   41.605725,
+   -93.6465196
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.011889,
+    0.946094
+   ],
+   [
+    0.980111,
+    0.946094
+   ],
+   [
+    0.980111,
+    0.012906
+   ],
+   [
+    0.011889,
+    0.012906
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/north-screen-02.json",
+  "note": "The Meek area and diagonal give inconsistent offsets at the northern edge. Need independent historic controls beyond the bend.",
+  "currentAnchors": [
+   [
+    41.6092538,
+    -93.6464102
+   ],
+   [
+    41.609255,
+    -93.6424765
+   ],
+   [
+    41.6057823,
+    -93.6464379
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. Clark, 19th and 20th meet 59 and 61.",
+ "limitations": "One of 26 spots is 16 ft off. Nothing is shown north or west of it yet.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-4/README.md"
+}

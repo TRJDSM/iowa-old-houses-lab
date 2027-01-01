@@ -1,0 +1,111 @@
+{
+ "key": "g02629190102:02629_02_1901-0170:b",
+ "sheet": 170,
+ "part": "b",
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 5,
+  "ftWas": 5.7,
+  "ftNow": 4.4,
+  "ftMedian": 3.3,
+  "ftWorst": 9.0,
+  "moved": 8.5
+ },
+ "anchorBefore": [
+  [
+   41.5807673,
+   -93.6112923
+  ],
+  [
+   41.5810936,
+   -93.6095401
+  ],
+  [
+   41.579287,
+   -93.6107853
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.58074731460608,
+   -93.61129975000001
+  ],
+  [
+   41.58110732432652,
+   -93.6095443
+  ],
+  [
+   41.57926597290743,
+   -93.61075689385966
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "r": "full",
+  "a": [
+   [
+    41.58227090000001,
+    -93.6141649
+   ],
+   [
+    41.58307090000002,
+    -93.6102639
+   ],
+   [
+    41.57882594820805,
+    -93.61290244385965
+   ]
+  ],
+  "k": [
+   [
+    0.983111,
+    0.959249
+   ],
+   [
+    0.937674,
+    0.958814
+   ],
+   [
+    0.942843,
+    0.569906
+   ],
+   [
+    0.552889,
+    0.569906
+   ],
+   [
+    0.552889,
+    0.975094
+   ],
+   [
+    0.983111,
+    0.975094
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-02.json",
+  "note": "Small Shaw riverside fragment with little support across the width. Need earlier river and street evidence.",
+  "currentAnchors": [
+   [
+    41.5807673,
+    -93.6112923
+   ],
+   [
+    41.5810936,
+    -93.6095401
+   ],
+   [
+    41.579287,
+    -93.6107853
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. Same position as 170a; the drawing continues across.",
+ "limitations": "Only five clear spots. The boxed SE 5th and Shaw inset on this page is not shown.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-4/README.md"
+}

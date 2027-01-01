@@ -1,0 +1,100 @@
+{
+ "key": "g02629190102:02629_02_1901-0160:b",
+ "sheet": 160,
+ "part": "b",
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 11,
+  "ftWas": 2.8,
+  "ftNow": 5.9,
+  "ftMedian": 5.7,
+  "ftWorst": 9.8,
+  "moved": 10.7
+ },
+ "anchorBefore": [
+  [
+   41.5961843,
+   -93.5906195
+  ],
+  [
+   41.5969449,
+   -93.5866952
+  ],
+  [
+   41.5927146,
+   -93.589419
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5961967,
+   -93.5905766
+  ],
+  [
+   41.5969577,
+   -93.5866617
+  ],
+  [
+   41.5927395,
+   -93.589375
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.599056,
+    0.989094
+   ],
+   [
+    0.983111,
+    0.989094
+   ],
+   [
+    0.983111,
+    0.06316
+   ],
+   [
+    0.891214,
+    0.063905
+   ],
+   [
+    0.893545,
+    0.05533
+   ],
+   [
+    0.866079,
+    0.055358
+   ],
+   [
+    0.855145,
+    0.079778
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+  "note": "Original held RMSE is 4.09 m against 6.45 m translated. Shared source cut differs from 160a by 13.48–22.49 m. Copying 160a anchors would displace the held east-side corners by 13.96–20.55 m.",
+  "currentAnchors": [
+   [
+    41.5961843,
+    -93.5906195
+   ],
+   [
+    41.5969449,
+    -93.5866952
+   ],
+   [
+    41.5927146,
+    -93.589419
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. Same position as 160a, so E 18th has its printed width.",
+ "limitations": "Averages 6 ft off. Sliding it 50 ft would match the spots better, but would close up E 18th.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-4/README.md"
+}

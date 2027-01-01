@@ -1,0 +1,140 @@
+{
+ "key": "g02629190102:02629_02_1901-0190:",
+ "sheet": 190,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 20,
+  "ftWas": 23.9,
+  "ftNow": 3.2,
+  "ftMedian": 3.3,
+  "ftWorst": 9.8,
+  "moved": 56.6
+ },
+ "anchorBefore": [
+  [
+   41.5977864,
+   -93.6124273
+  ],
+  [
+   41.5977796,
+   -93.6084997
+  ],
+  [
+   41.5946659,
+   -93.6123014
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5978955,
+   -93.6124245
+  ],
+  [
+   41.597922,
+   -93.6083797
+  ],
+  [
+   41.5943324,
+   -93.6123827
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.836761,
+    0.119296
+   ],
+   [
+    0.397283,
+    0.114744
+   ],
+   [
+    0.396693,
+    0.155742
+   ],
+   [
+    0.238488,
+    0.154103
+   ],
+   [
+    0.239538,
+    0.081108
+   ],
+   [
+    0.20154,
+    0.080714
+   ],
+   [
+    0.202487,
+    0.014906
+   ],
+   [
+    0.011889,
+    0.014906
+   ],
+   [
+    0.011889,
+    0.973094
+   ],
+   [
+    0.184824,
+    0.973094
+   ],
+   [
+    0.13549,
+    0.822053
+   ],
+   [
+    0.186546,
+    0.810034
+   ],
+   [
+    0.596365,
+    0.812197
+   ],
+   [
+    0.644383,
+    0.959206
+   ],
+   [
+    0.888177,
+    0.901818
+   ],
+   [
+    0.815864,
+    0.652327
+   ],
+   [
+    0.838818,
+    0.650755
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-02.json",
+  "note": "Buchanan and Walker differ across former lots. Verify old alignment at Pennsylvania and the southern boundary.",
+  "currentAnchors": [
+   [
+    41.5977864,
+    -93.6124273
+   ],
+   [
+    41.5977796,
+    -93.6084997
+   ],
+   [
+    41.5946659,
+    -93.6123014
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. The original was 24 ft off. Pennsylvania, Buchanan and Maple meet 191, 196, 181 and 182.",
+ "limitations": "No neighbor is shown on the west side.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-4/README.md"
+}

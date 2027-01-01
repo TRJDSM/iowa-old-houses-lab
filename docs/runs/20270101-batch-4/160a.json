@@ -1,0 +1,135 @@
+{
+ "key": "g02629190102:02629_02_1901-0160:a",
+ "sheet": 160,
+ "part": "a",
+ "review": "pending",
+ "confidence": "high",
+ "wasApproved": true,
+ "feet": {
+  "spots": 20,
+  "ftWas": 24.9,
+  "ftNow": 2.8,
+  "ftMedian": 2.5,
+  "ftWorst": 5.7,
+  "moved": 53.4
+ },
+ "anchorBefore": [
+  [
+   41.5961953,
+   -93.5904975
+  ],
+  [
+   41.5969701,
+   -93.5865313
+  ],
+  [
+   41.5927856,
+   -93.5891951
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5961967,
+   -93.5905766
+  ],
+  [
+   41.5969577,
+   -93.5866617
+  ],
+  [
+   41.5927395,
+   -93.589375
+  ]
+ ],
+ "displayBefore": {
+  "k": [
+   [
+    0.8604389555,
+    0.0529287227
+   ],
+   [
+    0.0189872078,
+    0.0529287227
+   ],
+   [
+    0.0125,
+    0.518564246
+   ],
+   [
+    0.0125,
+    0.9893992933
+   ],
+   [
+    0.5851166078,
+    0.9893992933
+   ]
+  ]
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.038522,
+    0.056205
+   ],
+   [
+    0.045029,
+    0.519191
+   ],
+   [
+    0.058268,
+    0.987303
+   ],
+   [
+    0.199464,
+    0.987158
+   ],
+   [
+    0.199453,
+    0.986368
+   ],
+   [
+    0.568354,
+    0.98599
+   ],
+   [
+    0.567322,
+    0.989094
+   ],
+   [
+    0.600088,
+    0.989094
+   ],
+   [
+    0.856106,
+    0.080028
+   ],
+   [
+    0.867153,
+    0.055357
+   ]
+  ]
+ },
+ "before": {
+  "status": "approved",
+  "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+  "note": "E 17th joins differ by 11.8–14.8 m at baseline; preliminary status is preserved. Translation reduces them to 0.23–2.19 m but worsens four plausible interior parcel divisions to 11.2–12.8 m. The existing split needs historical adjudication. Owner approved the position on 2026-12-31. Trimming review remains open. Keep the reported coverage issue east of E 18th open.",
+  "currentAnchors": [
+   [
+    41.5961953,
+    -93.5904975
+   ],
+   [
+    41.5969701,
+    -93.5865313
+   ],
+   [
+    41.5927856,
+    -93.5891951
+   ]
+  ]
+ },
+ "change": "Corrected position. It was one lot width (52 ft) too far east.",
+ "limitations": "None known.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-4/README.md"
+}
