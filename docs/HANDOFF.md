@@ -19,7 +19,7 @@ After each batch send one TYLER: CHECK THIS list by page number, new pages first
 
 - **Batch 1, pending review:** new 12, 48, 57a, 59a, 59b, 59c, 60e (21st to 20th only), 152, 154, 161, 163 and 169. Trimmed and pending again: 11, 47, 60w, 66, 162 and 171. [Report, table, tools and rollback](runs/20270101-batch-1/README.md). Published and verified byte for byte on both sites: [lab 2f14dca](https://github.com/TRJDSM/iowa-old-houses-lab/commit/2f14dca098d56c27e0aee2e7f61325c30a99e5ae), [main 19399f6](https://github.com/TRJDSM/iowa-old-houses/commit/19399f6c2d23a463cd9bd148a82ddbfa4a13eef3).
 - **Method:** most old errors were stretching. Every full scan should be about 0.1403 m per pixel. `tools/std.py` holds that scale and only slides and turns. [Results for every unfinished sheet](runs/20270101-batch-1/all-sheet-scan.json).
-- **In progress:** batch 2. Strongest candidates: 6, 7, 8, 45, 46, 61a, 61b, 71a, 80, 166, 181 and 184. Nothing from it is on the map yet.
+- **In progress:** batch 2. Measured and cut, not on the map yet: 6, 7, 8, 45, 46, 61a, 61b, 62n, 80, 166, 181 and 184, plus a correction to 11. Trims: 9, 26a, 182. Also 12 and 154. [Positions](runs/20270101-batch-2/positions.json) and [edges](runs/20270101-batch-2/tools/plan2.py) are saved; run them with the batch 1 tools and `PLAN=plan2`.
 - **Next:** measure, cut, check and publish batch 2, then stop. Approved 11 averages about 10 ft off and may deserve a correction.
 
 ## Owner approval of 20 more placements · January 1, 2027
