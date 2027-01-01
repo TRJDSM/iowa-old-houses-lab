@@ -23,7 +23,7 @@ His rules with it: trim only blank margin, labels or a duplicate drawing; never 
 
 `edgeRepairs` now takes priority over older trims, only for sheets awaiting review. Before publishing any trim, check lost black ink as well as lost buildings: a colour check alone missed two street and place names in this batch.
 
-Publication: prepared and checked locally; not yet verified live.
+Publication: live on both sites. [Lab ec24dad](https://github.com/TRJDSM/iowa-old-houses-lab/commit/ec24dad95a66266cb06187ee9eeb2d185359940b) and [main 3acf75d](https://github.com/TRJDSM/iowa-old-houses/commit/3acf75dfc2f4ca110ad5b1678a503e27e03ac007) served pages matched the committed files byte for byte on December 31, 2026, and both were opened in Chrome. Next: Tyler reviews the 18 pending placements. Do not restart this cleanup.
 
 ## Edge repairs, first batch · December 31, 2026
 
