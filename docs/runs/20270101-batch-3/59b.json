@@ -1,0 +1,157 @@
+{
+ "key": "g02629190101:02629_01_1901-0059:b",
+ "sheet": 59,
+ "part": "b",
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 7,
+  "ftWas": 4.9,
+  "ftNow": 2.6,
+  "ftMedian": 2.5,
+  "ftWorst": 3.3,
+  "moved": 10.2
+ },
+ "anchorBefore": [
+  [
+   41.6064663,
+   -93.64526
+  ],
+  [
+   41.6064663,
+   -93.6438256
+  ],
+  [
+   41.6029737,
+   -93.64526
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.6064668734,
+   -93.6452365389
+  ],
+  [
+   41.6064668734,
+   -93.6438490634
+  ],
+  [
+   41.603000126,
+   -93.6452365389
+  ]
+ ],
+ "displayBefore": {
+  "r": "full",
+  "a": [
+   [
+    41.606452700000006,
+    -93.64664238464479
+   ],
+   [
+    41.606452700000006,
+    -93.64259760460918
+   ],
+   [
+    41.60291657561308,
+    -93.64664238464479
+   ]
+  ],
+  "k": [
+   [
+    0.694111,
+    0.975095
+   ],
+   [
+    0.694111,
+    0.012905
+   ],
+   [
+    0.344384,
+    0.012905
+   ],
+   [
+    0.344384,
+    0.834347
+   ],
+   [
+    0.678689,
+    0.831834
+   ],
+   [
+    0.680142,
+    0.975095
+   ]
+  ]
+ },
+ "displayAfter": {
+  "r": "full",
+  "a": [
+   [
+    41.60646687338029,
+    -93.6466425
+   ],
+   [
+    41.60646687338029,
+    -93.6425975
+   ],
+   [
+    41.602929374118965,
+    -93.6466425
+   ]
+  ],
+  "k": [
+   [
+    0.34639,
+    0.012905
+   ],
+   [
+    0.344394,
+    0.442748
+   ],
+   [
+    0.344394,
+    0.838029
+   ],
+   [
+    0.678681,
+    0.835517
+   ],
+   [
+    0.680097,
+    0.975095
+   ],
+   [
+    0.694111,
+    0.975095
+   ],
+   [
+    0.694111,
+    0.012905
+   ]
+  ]
+ },
+ "before": {
+  "status": "candidate_pending_review",
+  "report": "docs/runs/20270101-batch-1/59b.json",
+  "note": "Corrected position, at Sanborn's own scale. Remaining: One of seven spots is 19 ft off, north of Clark. Houses shared with 60e differ by about 5 ft. 20th and 21st St are labelled twice. Awaiting owner review.",
+  "currentAnchors": [
+   [
+    41.6064527,
+    -93.6452365
+   ],
+   [
+    41.6064527,
+    -93.6438491
+   ],
+   [
+    41.6029873,
+    -93.6452365
+   ]
+  ]
+ },
+ "change": "Moved about 5 ft to fit the block edges better.",
+ "limitations": "Only seven clear spots. 20th and 21st St are labelled twice.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-3/README.md"
+}

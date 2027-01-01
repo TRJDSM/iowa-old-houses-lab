@@ -1,0 +1,153 @@
+{
+ "key": "g02629190101:02629_01_1901-0046:",
+ "sheet": 46,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 11,
+  "ftWas": 2.7,
+  "ftNow": 1.6,
+  "ftMedian": 0.8,
+  "ftWorst": 6.6,
+  "moved": 47.9
+ },
+ "anchorBefore": [
+  [
+   41.6004431,
+   -93.6437651
+  ],
+  [
+   41.6004431,
+   -93.6401927
+  ],
+  [
+   41.5973339,
+   -93.6437597
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.6004211168,
+   -93.6437842974
+  ],
+  [
+   41.6004390542,
+   -93.6401925554
+  ],
+  [
+   41.5974674835,
+   -93.6437579524
+  ]
+ ],
+ "displayBefore": {
+  "r": "full",
+  "a": [
+   [
+    41.600670328541135,
+    -93.64403186323867
+   ],
+   [
+    41.60067663488758,
+    -93.63998699786855
+   ],
+   [
+    41.59712792837162,
+    -93.64402202756636
+   ]
+  ],
+  "k": [
+   [
+    0.985111,
+    0.941095
+   ],
+   [
+    0.985111,
+    0.069905
+   ],
+   [
+    0.097895,
+    0.069905
+   ],
+   [
+    0.097877,
+    0.888107
+   ],
+   [
+    0.077889,
+    0.88809
+   ],
+   [
+    0.077889,
+    0.941095
+   ]
+  ]
+ },
+ "displayAfter": {
+  "r": "full",
+  "a": [
+   [
+    41.6007362,
+    -93.6440436
+   ],
+   [
+    41.6007564,
+    -93.6399988
+   ],
+   [
+    41.5971934,
+    -93.644012
+   ]
+  ],
+  "k": [
+   [
+    0.985111,
+    0.941095
+   ],
+   [
+    0.985111,
+    0.069905
+   ],
+   [
+    0.100376,
+    0.069905
+   ],
+   [
+    0.095854,
+    0.906971
+   ],
+   [
+    0.077889,
+    0.906886
+   ],
+   [
+    0.077889,
+    0.941095
+   ]
+  ]
+ },
+ "before": {
+  "status": "candidate_pending_review",
+  "report": "docs/runs/20270101-batch-2/46.json",
+  "note": "Corrected position, at Sanborn's own scale. Remaining: One of twelve spots is 21 ft off, near the south edge. Nothing is shown east or south of it yet. Awaiting owner review.",
+  "currentAnchors": [
+   [
+    41.6003544,
+    -93.6437745
+   ],
+   [
+    41.60036,
+    -93.6401827
+   ],
+   [
+    41.5974011,
+    -93.6437663
+   ]
+  ]
+ },
+ "change": "Corrected position, at Sanborn's own scale. Batch 2 had it 29 ft too far south. University now meets 60 across the street.",
+ "limitations": "Nothing is shown east or south of it yet.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-3/README.md"
+}

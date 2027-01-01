@@ -1,0 +1,2006 @@
+{
+ "schema": "oih-next-batch-v1",
+ "date": "2027-01-01",
+ "entries": [
+  {
+   "key": "g02629190101:02629_01_1901-0011:",
+   "sheet": 11,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 26,
+    "ftWas": 62.4,
+    "ftNow": 1.9,
+    "ftMedian": 0.8,
+    "ftWorst": 11.5,
+    "moved": 100.4
+   },
+   "anchorBefore": [
+    [
+     41.58781084260351,
+     -93.63227643328293
+    ],
+    [
+     41.58871696265125,
+     -93.62825901472546
+    ],
+    [
+     41.58427575943459,
+     -93.63085375059201
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5876208,
+     -93.6319179
+    ],
+    [
+     41.5884214,
+     -93.6280171
+    ],
+    [
+     41.5841926,
+     -93.6306603
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.015171,
+      0.325905
+     ],
+     [
+      0.01887,
+      0.838848
+     ],
+     [
+      0.032088,
+      0.838827
+     ],
+     [
+      0.032154,
+      0.868828
+     ],
+     [
+      0.647153,
+      0.867865
+     ],
+     [
+      0.647145,
+      0.864366
+     ],
+     [
+      0.945162,
+      0.862844
+     ],
+     [
+      0.951523,
+      0.105637
+     ],
+     [
+      0.707875,
+      0.099905
+     ],
+     [
+      0.624889,
+      0.099905
+     ],
+     [
+      0.624889,
+      0.121905
+     ],
+     [
+      0.319889,
+      0.121905
+     ],
+     [
+      0.319889,
+      0.325905
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.01887,
+      0.838848
+     ],
+     [
+      0.032088,
+      0.838827
+     ],
+     [
+      0.032154,
+      0.868828
+     ],
+     [
+      0.647153,
+      0.867865
+     ],
+     [
+      0.647145,
+      0.864366
+     ],
+     [
+      0.945162,
+      0.862844
+     ],
+     [
+      0.951523,
+      0.105637
+     ],
+     [
+      0.707875,
+      0.099905
+     ],
+     [
+      0.624889,
+      0.099905
+     ],
+     [
+      0.624889,
+      0.121905
+     ],
+     [
+      0.315889,
+      0.121905
+     ],
+     [
+      0.315889,
+      0.319905
+     ],
+     [
+      0.008889,
+      0.319905
+     ],
+     [
+      0.008889,
+      0.329414
+     ],
+     [
+      0.015196,
+      0.329379
+     ]
+    ]
+   },
+   "before": {
+    "status": "candidate_pending_review",
+    "report": "docs/runs/20270101-batch-2/11.json",
+    "note": "Corrected position, at Sanborn's own scale. It was approved while stretched and about 10 ft off. Walnut and High now run straight into 6, 12 and 28. Remaining: One of 26 spots is 11 ft off. 11th St is labelled twice. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.5876208,
+      -93.6319179
+     ],
+     [
+      41.5884214,
+      -93.6280171
+     ],
+     [
+      41.5841926,
+      -93.6306603
+     ]
+    ]
+   },
+   "change": "Edge recut to meet the moved 26a.",
+   "limitations": "One of 26 spots is 11 ft off. 11th St is labelled twice.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0026:a",
+   "sheet": 26,
+   "part": "a",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "feet": {
+    "spots": 18,
+    "ftWas": 65.4,
+    "ftNow": 4.6,
+    "ftMedian": 4.9,
+    "ftWorst": 15.6,
+    "moved": 106.9
+   },
+   "anchorBefore": [
+    [
+     41.58974858728926,
+     -93.63428904001105
+    ],
+    [
+     41.59062375731336,
+     -93.63040884300564
+    ],
+    [
+     41.58634328012552,
+     -93.63291858525014
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5895573,
+     -93.6340395
+    ],
+    [
+     41.5903648,
+     -93.6301413
+    ],
+    [
+     41.58614,
+     -93.6327739
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.672111,
+      0.010582
+     ],
+     [
+      0.008223,
+      0.010582
+     ],
+     [
+      0.008223,
+      0.992977
+     ],
+     [
+      0.34338,
+      0.992977
+     ],
+     [
+      0.343936,
+      0.967277
+     ],
+     [
+      0.647973,
+      0.973777
+     ],
+     [
+      0.653854,
+      0.769924
+     ],
+     [
+      0.958176,
+      0.77643
+     ],
+     [
+      0.95881,
+      0.754446
+     ],
+     [
+      0.987611,
+      0.755062
+     ],
+     [
+      0.987611,
+      0.381906
+     ],
+     [
+      0.672111,
+      0.381906
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.008112,
+      0.993072
+     ],
+     [
+      0.343489,
+      0.993072
+     ],
+     [
+      0.34335,
+      0.967132
+     ],
+     [
+      0.648258,
+      0.967751
+     ],
+     [
+      0.650583,
+      0.887167
+     ],
+     [
+      0.650919,
+      0.769263
+     ],
+     [
+      0.958476,
+      0.769887
+     ],
+     [
+      0.958918,
+      0.754543
+     ],
+     [
+      0.959965,
+      0.754565
+     ],
+     [
+      0.959984,
+      0.747835
+     ],
+     [
+      0.987722,
+      0.747891
+     ],
+     [
+      0.987722,
+      0.381811
+     ],
+     [
+      0.672222,
+      0.381811
+     ],
+     [
+      0.672222,
+      0.010487
+     ],
+     [
+      0.008112,
+      0.010487
+     ]
+    ]
+   },
+   "before": {
+    "status": "candidate_pending_review",
+    "report": "docs/runs/20270101-batch-2/26a.json",
+    "note": "Removed the margin, scale bar and partial outlines south of High and Grand that lay over 11. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.589506914218106,
+      -93.63410511199633
+     ],
+     [
+      41.59038207798744,
+      -93.63022492686149
+     ],
+     [
+      41.586101604615465,
+      -93.63273467214265
+     ]
+    ]
+   },
+   "change": "Corrected position, at Sanborn's own scale, replacing a stretched one.",
+   "limitations": "A few spots are still 6 to 10 ft off. Two scale bars cross at Pleasant and 9th.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0035:",
+   "sheet": 35,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": true,
+   "feet": {
+    "spots": 23,
+    "ftWas": 3.7,
+    "ftNow": 3.7,
+    "ftMedian": 4.1,
+    "ftWorst": 8.2,
+    "moved": 0.0
+   },
+   "anchorBefore": [
+    [
+     41.5974907,
+     -93.6483605
+    ],
+    [
+     41.5974908,
+     -93.6449234
+    ],
+    [
+     41.5939699,
+     -93.6483495
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5974907,
+     -93.6483605
+    ],
+    [
+     41.5974908,
+     -93.6449234
+    ],
+    [
+     41.5939699,
+     -93.6483495
+    ]
+   ],
+   "displayBefore": {
+    "r": "full",
+    "a": [
+     [
+      41.59749069541167,
+      -93.64851820497906
+     ],
+     [
+      41.59749081240084,
+      -93.64449717032684
+     ],
+     [
+      41.59396989541143,
+      -93.64850720497905
+     ]
+    ],
+    "k": [
+     [
+      0.923839,
+      0.010741
+     ],
+     [
+      0.07051,
+      0.010741
+     ],
+     [
+      0.076301,
+      0.737228
+     ],
+     [
+      0.056299,
+      0.737578
+     ],
+     [
+      0.056299,
+      0.989843
+     ],
+     [
+      0.886432,
+      0.989843
+     ],
+     [
+      0.886856,
+      0.830579
+     ],
+     [
+      0.923839,
+      0.830789
+     ]
+    ]
+   },
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.59749069541167,
+      -93.64851820497906
+     ],
+     [
+      41.59749081240084,
+      -93.64449717032684
+     ],
+     [
+      41.59396989541143,
+      -93.64850720497905
+     ]
+    ],
+    "k": [
+     [
+      0.076189,
+      0.737135
+     ],
+     [
+      0.056187,
+      0.737485
+     ],
+     [
+      0.056187,
+      0.989938
+     ],
+     [
+      0.886543,
+      0.989938
+     ],
+     [
+      0.886967,
+      0.830675
+     ],
+     [
+      0.923951,
+      0.830885
+     ],
+     [
+      0.923951,
+      0.010646
+     ],
+     [
+      0.881815,
+      0.010646
+     ],
+     [
+      0.881806,
+      0.03906
+     ],
+     [
+      0.438801,
+      0.039468
+     ],
+     [
+      0.438811,
+      0.010646
+     ],
+     [
+      0.070398,
+      0.010646
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "docs/runs/20261231-next-batch/decisions.json",
+    "note": "First display, including the margin strip the old crop cut. 22 of 23 block edges within 2 m; held-out error 1.26 m. Remaining: 23rd St is labelled twice, once by 34 and once by 35. South blocks sit about 1.5 m off. Approved by Tyler as displayed on January 1, 2027.",
+    "currentAnchors": [
+     [
+      41.5974907,
+      -93.6483605
+     ],
+     [
+      41.5974908,
+      -93.6449234
+     ],
+     [
+      41.5939699,
+      -93.6483495
+     ]
+    ]
+   },
+   "change": "Removed its faint copy of a house on 22nd St that 45 draws whole.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0045:",
+   "sheet": 45,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 11,
+    "ftWas": 1.2,
+    "ftNow": 1.2,
+    "ftMedian": 0.8,
+    "ftWorst": 4.9,
+    "moved": 0.0
+   },
+   "anchorBefore": [
+    [
+     41.6005053,
+     -93.646969
+    ],
+    [
+     41.6005081,
+     -93.6436171
+    ],
+    [
+     41.5975619,
+     -93.6469609
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6005053,
+     -93.646969
+    ],
+    [
+     41.6005081,
+     -93.6436171
+    ],
+    [
+     41.5975619,
+     -93.6469609
+    ]
+   ],
+   "displayBefore": {
+    "r": "full",
+    "a": [
+     [
+      41.60082737366067,
+      -93.64726326852163
+     ],
+     [
+      41.60083078125479,
+      -93.6431839928824
+     ],
+     [
+      41.59728920936991,
+      -93.64725353177444
+     ]
+    ],
+    "k": [
+     [
+      0.455932,
+      0.112398
+     ],
+     [
+      0.12189,
+      0.112076
+     ],
+     [
+      0.12189,
+      0.963095
+     ],
+     [
+      0.56011,
+      0.963095
+     ],
+     [
+      0.56011,
+      0.935095
+     ],
+     [
+      0.89011,
+      0.935095
+     ],
+     [
+      0.89011,
+      0.074905
+     ],
+     [
+      0.833353,
+      0.074905
+     ],
+     [
+      0.833743,
+      0.125797
+     ],
+     [
+      0.456054,
+      0.128295
+     ]
+    ]
+   },
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.60082737366067,
+      -93.64726326852163
+     ],
+     [
+      41.60083078125479,
+      -93.6431839928824
+     ],
+     [
+      41.59728920936991,
+      -93.64725353177444
+     ]
+    ],
+    "k": [
+     [
+      0.455932,
+      0.112398
+     ],
+     [
+      0.12189,
+      0.112076
+     ],
+     [
+      0.12189,
+      0.983095
+     ],
+     [
+      0.56011,
+      0.983095
+     ],
+     [
+      0.56011,
+      0.935095
+     ],
+     [
+      0.89011,
+      0.935095
+     ],
+     [
+      0.89011,
+      0.074905
+     ],
+     [
+      0.833353,
+      0.074905
+     ],
+     [
+      0.833743,
+      0.125797
+     ],
+     [
+      0.456054,
+      0.128295
+     ]
+    ]
+   },
+   "before": {
+    "status": "retained_original",
+    "report": "docs/runs/20270101-batch-2/decisions.json",
+    "note": "First display at the original position. Remaining: No clear check on the west edge at 22nd St. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.6005053,
+      -93.646969
+     ],
+     [
+      41.6005081,
+      -93.6436171
+     ],
+     [
+      41.5975619,
+      -93.6469609
+     ]
+    ]
+   },
+   "change": "Now draws its last house on 22nd St once, instead of half hidden under 35.",
+   "limitations": "The sheet is about 30 ft short between University and its bottom edge, so the join with 35 is uneven.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0046:",
+   "sheet": 46,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 11,
+    "ftWas": 2.7,
+    "ftNow": 1.6,
+    "ftMedian": 0.8,
+    "ftWorst": 6.6,
+    "moved": 47.9
+   },
+   "anchorBefore": [
+    [
+     41.6004431,
+     -93.6437651
+    ],
+    [
+     41.6004431,
+     -93.6401927
+    ],
+    [
+     41.5973339,
+     -93.6437597
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6004211168,
+     -93.6437842974
+    ],
+    [
+     41.6004390542,
+     -93.6401925554
+    ],
+    [
+     41.5974674835,
+     -93.6437579524
+    ]
+   ],
+   "displayBefore": {
+    "r": "full",
+    "a": [
+     [
+      41.600670328541135,
+      -93.64403186323867
+     ],
+     [
+      41.60067663488758,
+      -93.63998699786855
+     ],
+     [
+      41.59712792837162,
+      -93.64402202756636
+     ]
+    ],
+    "k": [
+     [
+      0.985111,
+      0.941095
+     ],
+     [
+      0.985111,
+      0.069905
+     ],
+     [
+      0.097895,
+      0.069905
+     ],
+     [
+      0.097877,
+      0.888107
+     ],
+     [
+      0.077889,
+      0.88809
+     ],
+     [
+      0.077889,
+      0.941095
+     ]
+    ]
+   },
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.6007362,
+      -93.6440436
+     ],
+     [
+      41.6007564,
+      -93.6399988
+     ],
+     [
+      41.5971934,
+      -93.644012
+     ]
+    ],
+    "k": [
+     [
+      0.985111,
+      0.941095
+     ],
+     [
+      0.985111,
+      0.069905
+     ],
+     [
+      0.100376,
+      0.069905
+     ],
+     [
+      0.095854,
+      0.906971
+     ],
+     [
+      0.077889,
+      0.906886
+     ],
+     [
+      0.077889,
+      0.941095
+     ]
+    ]
+   },
+   "before": {
+    "status": "candidate_pending_review",
+    "report": "docs/runs/20270101-batch-2/46.json",
+    "note": "Corrected position, at Sanborn's own scale. Remaining: One of twelve spots is 21 ft off, near the south edge. Nothing is shown east or south of it yet. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.6003544,
+      -93.6437745
+     ],
+     [
+      41.60036,
+      -93.6401827
+     ],
+     [
+      41.5974011,
+      -93.6437663
+     ]
+    ]
+   },
+   "change": "Corrected position, at Sanborn's own scale. Batch 2 had it 29 ft too far south. University now meets 60 across the street.",
+   "limitations": "Nothing is shown east or south of it yet.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0059:b",
+   "sheet": 59,
+   "part": "b",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "feet": {
+    "spots": 7,
+    "ftWas": 4.9,
+    "ftNow": 2.6,
+    "ftMedian": 2.5,
+    "ftWorst": 3.3,
+    "moved": 10.2
+   },
+   "anchorBefore": [
+    [
+     41.6064663,
+     -93.64526
+    ],
+    [
+     41.6064663,
+     -93.6438256
+    ],
+    [
+     41.6029737,
+     -93.64526
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6064668734,
+     -93.6452365389
+    ],
+    [
+     41.6064668734,
+     -93.6438490634
+    ],
+    [
+     41.603000126,
+     -93.6452365389
+    ]
+   ],
+   "displayBefore": {
+    "r": "full",
+    "a": [
+     [
+      41.606452700000006,
+      -93.64664238464479
+     ],
+     [
+      41.606452700000006,
+      -93.64259760460918
+     ],
+     [
+      41.60291657561308,
+      -93.64664238464479
+     ]
+    ],
+    "k": [
+     [
+      0.694111,
+      0.975095
+     ],
+     [
+      0.694111,
+      0.012905
+     ],
+     [
+      0.344384,
+      0.012905
+     ],
+     [
+      0.344384,
+      0.834347
+     ],
+     [
+      0.678689,
+      0.831834
+     ],
+     [
+      0.680142,
+      0.975095
+     ]
+    ]
+   },
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.60646687338029,
+      -93.6466425
+     ],
+     [
+      41.60646687338029,
+      -93.6425975
+     ],
+     [
+      41.602929374118965,
+      -93.6466425
+     ]
+    ],
+    "k": [
+     [
+      0.34639,
+      0.012905
+     ],
+     [
+      0.344394,
+      0.442748
+     ],
+     [
+      0.344394,
+      0.838029
+     ],
+     [
+      0.678681,
+      0.835517
+     ],
+     [
+      0.680097,
+      0.975095
+     ],
+     [
+      0.694111,
+      0.975095
+     ],
+     [
+      0.694111,
+      0.012905
+     ]
+    ]
+   },
+   "before": {
+    "status": "candidate_pending_review",
+    "report": "docs/runs/20270101-batch-1/59b.json",
+    "note": "Corrected position, at Sanborn's own scale. Remaining: One of seven spots is 19 ft off, north of Clark. Houses shared with 60e differ by about 5 ft. 20th and 21st St are labelled twice. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.6064527,
+      -93.6452365
+     ],
+     [
+      41.6064527,
+      -93.6438491
+     ],
+     [
+      41.6029873,
+      -93.6452365
+     ]
+    ]
+   },
+   "change": "Moved about 5 ft to fit the block edges better.",
+   "limitations": "Only seven clear spots. 20th and 21st St are labelled twice.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0059:c",
+   "sheet": 59,
+   "part": "c",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "feet": {
+    "spots": 9,
+    "ftWas": 2.9,
+    "ftNow": 1.6,
+    "ftMedian": 0.8,
+    "ftWorst": 4.9,
+    "moved": 8.2
+   },
+   "anchorBefore": [
+    [
+     41.6064712,
+     -93.6438223
+    ],
+    [
+     41.6064712,
+     -93.6425837
+    ],
+    [
+     41.6029786,
+     -93.6438223
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6064623,
+     -93.6437766
+    ],
+    [
+     41.6064534,
+     -93.6425697
+    ],
+    [
+     41.6029963,
+     -93.6438225
+    ]
+   ],
+   "displayBefore": {
+    "r": "full",
+    "a": [
+     [
+      41.606482482038494,
+      -93.64651342109387
+     ],
+     [
+      41.60645265430653,
+      -93.6424685789463
+     ],
+     [
+      41.60294574651229,
+      -93.64656025782855
+     ]
+    ],
+    "k": [
+     [
+      0.661362,
+      0.012905
+     ],
+     [
+      0.672504,
+      0.975095
+     ],
+     [
+      0.968111,
+      0.975095
+     ],
+     [
+      0.968111,
+      0.012905
+     ]
+    ]
+   },
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.606482482038494,
+      -93.64651342109387
+     ],
+     [
+      41.60645265430653,
+      -93.6424685789463
+     ],
+     [
+      41.60294574651229,
+      -93.64656025782855
+     ]
+    ],
+    "k": [
+     [
+      0.968111,
+      0.975095
+     ],
+     [
+      0.968111,
+      0.012905
+     ],
+     [
+      0.678889,
+      0.012905
+     ],
+     [
+      0.678889,
+      0.975095
+     ]
+    ]
+   },
+   "before": {
+    "status": "candidate_pending_review",
+    "report": "docs/runs/20270101-batch-1/59c.json",
+    "note": "Corrected position, at Sanborn's own scale. Remaining: 20th St is labelled twice. Nothing is shown south of it yet. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.6064623,
+      -93.6437766
+     ],
+     [
+      41.6064534,
+      -93.6425697
+     ],
+     [
+      41.6029963,
+      -93.6438225
+     ]
+    ]
+   },
+   "change": "Edge recut to meet the moved 59b.",
+   "limitations": "20th St is labelled twice.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0061:a",
+   "sheet": 61,
+   "part": "a",
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 17,
+    "ftWas": 5.7,
+    "ftNow": 1.5,
+    "ftMedian": 1.6,
+    "ftWorst": 4.1,
+    "moved": 32.5
+   },
+   "anchorBefore": [
+    [
+     41.6065386,
+     -93.6428348
+    ],
+    [
+     41.6065356,
+     -93.6402304
+    ],
+    [
+     41.6029894,
+     -93.642741
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6065409,
+     -93.6426796
+    ],
+    [
+     41.6065354,
+     -93.640224
+    ],
+    [
+     41.602992,
+     -93.6426937
+    ]
+   ],
+   "displayBefore": {
+    "r": "full",
+    "a": [
+     [
+      41.60654117178389,
+      -93.64280094409486
+     ],
+     [
+      41.606532112320664,
+      -93.63875614093233
+     ],
+     [
+      41.60299227179881,
+      -93.64281504409487
+     ]
+    ],
+    "k": [
+     [
+      0.048787,
+      0.947844
+     ],
+     [
+      0.646111,
+      0.946319
+     ],
+     [
+      0.646111,
+      0.012905
+     ],
+     [
+      0.059889,
+      0.012905
+     ],
+     [
+      0.059889,
+      0.069905
+     ],
+     [
+      0.048994,
+      0.069905
+     ],
+     [
+      0.041836,
+      0.950095
+     ],
+     [
+      0.048795,
+      0.950095
+     ]
+    ]
+   },
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.60654117178389,
+      -93.64280094409486
+     ],
+     [
+      41.606532112320664,
+      -93.63875614093233
+     ],
+     [
+      41.60299227179881,
+      -93.64281504409487
+     ]
+    ],
+    "k": [
+     [
+      0.041889,
+      0.943501
+     ],
+     [
+      0.646111,
+      0.941959
+     ],
+     [
+      0.646111,
+      0.012905
+     ],
+     [
+      0.059889,
+      0.012905
+     ],
+     [
+      0.059889,
+      0.069905
+     ],
+     [
+      0.048994,
+      0.069905
+     ]
+    ]
+   },
+   "before": {
+    "status": "candidate_pending_review",
+    "report": "docs/runs/20270101-batch-2/61a.json",
+    "note": "Corrected position, at Sanborn's own scale. The old one squeezed this strip. Remaining: 19th St is labelled by 59 only. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.6065409,
+      -93.6426796
+     ],
+     [
+      41.6065354,
+      -93.640224
+     ],
+     [
+      41.602992,
+      -93.6426937
+     ]
+    ]
+   },
+   "change": "Edge recut to meet the moved 62.",
+   "limitations": "19th St is labelled by 59 only.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0061:b",
+   "sheet": 61,
+   "part": "b",
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 15,
+    "ftWas": 6.4,
+    "ftNow": 1.4,
+    "ftMedian": 0.8,
+    "ftWorst": 9.0,
+    "moved": 13.2
+   },
+   "anchorBefore": [
+    [
+     41.6065202,
+     -93.6402806
+    ],
+    [
+     41.6065202,
+     -93.638947
+    ],
+    [
+     41.6029984,
+     -93.6402806
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6065373,
+     -93.6402104
+    ],
+    [
+     41.6065349,
+     -93.6389852
+    ],
+    [
+     41.6029874,
+     -93.640223
+    ]
+   ],
+   "displayBefore": {
+    "r": "full",
+    "a": [
+     [
+      41.60654234800232,
+      -93.64278740534837
+     ],
+     [
+      41.606534424595544,
+      -93.63874250604157
+     ],
+     [
+      41.60299244828008,
+      -93.64280000534838
+     ]
+    ],
+    "k": [
+     [
+      0.942111,
+      0.94593
+     ],
+     [
+      0.936139,
+      0.156785
+     ],
+     [
+      0.942111,
+      0.156758
+     ],
+     [
+      0.942111,
+      0.012905
+     ],
+     [
+      0.641842,
+      0.012905
+     ],
+     [
+      0.641842,
+      0.946601
+     ]
+    ]
+   },
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.60654234800232,
+      -93.64278740534837
+     ],
+     [
+      41.606534424595544,
+      -93.63874250604157
+     ],
+     [
+      41.60299244828008,
+      -93.64280000534838
+     ]
+    ],
+    "k": [
+     [
+      0.641396,
+      0.942242
+     ],
+     [
+      0.942111,
+      0.941571
+     ],
+     [
+      0.936139,
+      0.156785
+     ],
+     [
+      0.942111,
+      0.156758
+     ],
+     [
+      0.942111,
+      0.012905
+     ],
+     [
+      0.641742,
+      0.012905
+     ]
+    ]
+   },
+   "before": {
+    "status": "candidate_pending_review",
+    "report": "docs/runs/20270101-batch-2/61b.json",
+    "note": "Corrected position, at Sanborn's own scale. Remaining: One of fifteen spots is 9 ft off, near 16th St at the top. 16th St is labelled twice. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.6065373,
+      -93.6402104
+     ],
+     [
+      41.6065349,
+      -93.6389852
+     ],
+     [
+      41.6029874,
+      -93.640223
+     ]
+    ]
+   },
+   "change": "Edge recut to meet the moved 62.",
+   "limitations": "One of fifteen spots is 9 ft off, near 16th St at the top. 16th St is labelled twice.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0062:n",
+   "sheet": 62,
+   "part": "n",
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 13,
+    "ftWas": 32.7,
+    "ftNow": 3.7,
+    "ftMedian": 4.1,
+    "ftWorst": 9.8,
+    "moved": 54.4
+   },
+   "anchorBefore": [
+    [
+     41.6032005,
+     -93.6426732
+    ],
+    [
+     41.6032005,
+     -93.6388689
+    ],
+    [
+     41.6022243,
+     -93.6426732
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6032164069,
+     -93.6428703113
+    ],
+    [
+     41.6032164069,
+     -93.6390681053
+    ],
+    [
+     41.6022201008,
+     -93.6428703113
+    ]
+   ],
+   "displayBefore": {
+    "r": "full",
+    "a": [
+     [
+      41.603513571026944,
+      -93.64267319999999
+     ],
+     [
+      41.603513571026944,
+      -93.63862607234043
+     ],
+     [
+      41.60003491873636,
+      -93.64267319999999
+     ]
+    ],
+    "k": [
+     [
+      0.970111,
+      0.110036
+     ],
+     [
+      0.910793,
+      0.110174
+     ],
+     [
+      0.910725,
+      0.095903
+     ],
+     [
+      0.012889,
+      0.095903
+     ],
+     [
+      0.012889,
+      0.370097
+     ],
+     [
+      0.970111,
+      0.370097
+     ]
+    ]
+   },
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.603535926010494,
+      -93.64287031128691
+     ],
+     [
+      41.603535926010494,
+      -93.63882541128693
+     ],
+     [
+      41.59998562526916,
+      -93.64287031128691
+     ]
+    ],
+    "k": [
+     [
+      0.960025,
+      0.114248
+     ],
+     [
+      0.959936,
+      0.095905
+     ],
+     [
+      0.055648,
+      0.095905
+     ],
+     [
+      0.055035,
+      0.148601
+     ],
+     [
+      0.012889,
+      0.148247
+     ],
+     [
+      0.012889,
+      0.370095
+     ],
+     [
+      0.96845,
+      0.370095
+     ],
+     [
+      0.968512,
+      0.348734
+     ],
+     [
+      0.970111,
+      0.348733
+     ],
+     [
+      0.970111,
+      0.114225
+     ]
+    ]
+   },
+   "before": {
+    "status": "retained_original",
+    "report": "docs/runs/20270101-batch-2/decisions.json",
+    "note": "First display at the original position, Gillett to Carpenter only. Remaining: The south part of sheet 62, below Carpenter, stays hidden. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.6032005,
+      -93.6426732
+     ],
+     [
+      41.6032005,
+      -93.6388689
+     ],
+     [
+      41.6022243,
+      -93.6426732
+     ]
+    ]
+   },
+   "change": "Corrected position, at Sanborn's own scale. It was one street width (57 ft) too far east. 18th St now runs straight into 61. Gillett to Carpenter only.",
+   "limitations": "The south part of sheet 62, below Carpenter, stays hidden.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0073:",
+   "sheet": 73,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": true,
+   "feet": {
+    "spots": 20,
+    "ftWas": 32.1,
+    "ftNow": 0.8,
+    "ftMedian": 0.8,
+    "ftWorst": 2.5,
+    "moved": 53.4
+   },
+   "anchorBefore": [
+    [
+     41.6090399,
+     -93.6381415
+    ],
+    [
+     41.6090067,
+     -93.6341226
+    ],
+    [
+     41.6055956,
+     -93.6381701
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.609077083580665,
+     -93.63797458230466
+    ],
+    [
+     41.60905006707345,
+     -93.63393317083131
+    ],
+    [
+     41.60553379075321,
+     -93.63799453225143
+    ]
+   ],
+   "displayBefore": {
+    "k": null
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.033222,
+      0.989456
+     ],
+     [
+      0.983444,
+      0.989456
+     ],
+     [
+      0.983444,
+      0.017636
+     ],
+     [
+      0.033222,
+      0.017636
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "data/controls/sheet73-pending-20261218.json",
+    "note": "Tyler Johnston approved the reviewed geometry at cabcf23. See docs/sheets63-73-review.md.",
+    "currentAnchors": [
+     [
+      41.609077083580665,
+      -93.63797458230466
+     ],
+     [
+      41.60905006707345,
+      -93.63393317083131
+     ],
+     [
+      41.60553379075321,
+      -93.63799453225143
+     ]
+    ]
+   },
+   "change": "Removed the margin north of Washington that lay over 80.",
+   "limitations": "",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0074:",
+   "sheet": 74,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": true,
+   "feet": {
+    "spots": 36,
+    "ftWas": 3.1,
+    "ftNow": 3.1,
+    "ftMedian": 2.9,
+    "ftWorst": 10.7,
+    "moved": 0.0
+   },
+   "anchorBefore": [
+    [
+     41.60918,
+     -93.6344202
+    ],
+    [
+     41.6091641,
+     -93.6303838
+    ],
+    [
+     41.6056708,
+     -93.6344178
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.60918,
+     -93.6344202
+    ],
+    [
+     41.6091641,
+     -93.6303838
+    ],
+    [
+     41.6056708,
+     -93.6344178
+    ]
+   ],
+   "displayBefore": {
+    "k": null
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.008222,
+      0.989457
+     ],
+     [
+      0.983445,
+      0.989457
+     ],
+     [
+      0.983445,
+      0.014089
+     ],
+     [
+      0.911974,
+      0.014089
+     ],
+     [
+      0.912051,
+      0.053034
+     ],
+     [
+      0.105389,
+      0.054441
+     ],
+     [
+      0.105312,
+      0.014089
+     ],
+     [
+      0.008222,
+      0.014089
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "data/controls/north-screen-01.json",
+    "note": "Original Clark checks beat both models fitted to Washington and College. Preserve 13th seam until 73 is resolved. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md.",
+    "currentAnchors": [
+     [
+      41.60918,
+      -93.6344202
+     ],
+     [
+      41.6091641,
+      -93.6303838
+     ],
+     [
+      41.6056708,
+      -93.6344178
+     ]
+    ]
+   },
+   "change": "Removed the margin north of Washington, with its printed 80, that lay over 80.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0080:",
+   "sheet": 80,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 21,
+    "ftWas": 25.5,
+    "ftNow": 1.5,
+    "ftMedian": 1.6,
+    "ftWorst": 3.3,
+    "moved": 28.1
+   },
+   "anchorBefore": [
+    [
+     41.612354,
+     -93.6343619
+    ],
+    [
+     41.6123478,
+     -93.6305244
+    ],
+    [
+     41.6089457,
+     -93.6343445
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6123563,
+     -93.6344494
+    ],
+    [
+     41.6123465,
+     -93.6304045
+    ],
+    [
+     41.6087978,
+     -93.6344648
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.012889,
+      0.012906
+     ],
+     [
+      0.012889,
+      0.170839
+     ],
+     [
+      0.111862,
+      0.170828
+     ],
+     [
+      0.114488,
+      0.945548
+     ],
+     [
+      0.921012,
+      0.94866
+     ],
+     [
+      0.918057,
+      0.095287
+     ],
+     [
+      0.970111,
+      0.095419
+     ],
+     [
+      0.970111,
+      0.089906
+     ],
+     [
+      0.929111,
+      0.089906
+     ],
+     [
+      0.929111,
+      0.012906
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.929111,
+      0.012906
+     ],
+     [
+      0.012889,
+      0.012906
+     ],
+     [
+      0.012889,
+      0.133076
+     ],
+     [
+      0.110094,
+      0.132858
+     ],
+     [
+      0.115249,
+      0.947094
+     ],
+     [
+      0.92177,
+      0.947094
+     ],
+     [
+      0.91606,
+      0.055593
+     ],
+     [
+      0.929111,
+      0.055598
+     ]
+    ]
+   },
+   "before": {
+    "status": "candidate_pending_review",
+    "report": "docs/runs/20270101-batch-2/80.json",
+    "note": "Corrected position, at Sanborn's own scale. The old one squeezed the sheet. Remaining: Two spots near Franklin and 10th are about 10 ft off. No clear check along Spring Creek. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.6124906,
+      -93.634458
+     ],
+     [
+      41.6124884,
+      -93.6304131
+     ],
+     [
+      41.608932,
+      -93.6344615
+     ]
+    ]
+   },
+   "change": "Corrected position, at Sanborn's own scale. Batch 2 had it one street width (52 ft) too far north. Jefferson now runs straight into 81, and the alleys and streets meet 73 and 74.",
+   "limitations": "No clear check along Spring Creek.",
+   "status": "candidate_pending_review"
+  }
+ ]
+}
