@@ -86,7 +86,7 @@ function without1891(viewer) {
 const strip = h => h.trimEnd().replace(/const SHEETS=.*?;/,'').replace(/const REVIEWED1901=.*?;/,'');
 // Keep the reviewed Full Map comparison for 63/73 as well as pending sheets.
 // Sheet 27 already showed its approved position on the lab Full Map, so returning it to review must not move it there.
-const comparison = e=>(e.status==='candidate_pending_review'&&e.sheet!==27)||[63,73,165,172,176,182,183,228].includes(e.sheet)
+const comparison = e=>(e.status==='candidate_pending_review'&&e.sheet!==27)||[63,73,162,165,171,172,176,182,183,228].includes(e.sheet)
   ||(e.sheet===71&&e.part==='b')||(e.sheet===213&&['c','d'].includes(e.part))||(e.sheet===65&&["a","c"].includes(e.part));
 const rollback = Object.fromEntries(tracker.entries.filter(comparison)
   .sort((a,b)=>a.key.localeCompare(b.key)).map(e=>[e.key,e.originalAnchors]));

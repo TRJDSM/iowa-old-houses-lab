@@ -1,17 +1,30 @@
 # Current handoff — Des Moines 1901 lab
 
-Updated 2026-12-31. This is the single living entry point for ChatGPT, Codex, Claude and any successor. Read [AGENTS.md](../AGENTS.md) first. This file is context, not authorization to start a run, change billing, install software or publish. Follow Tyler's current instructions. Do not auto-resume. The authoritative current research checkpoint is the verified remote head of `research/second-run-preparation`, not a SHA in an old report.
+Updated 2027-01-01. This is the single living entry point for ChatGPT, Codex, Claude and any successor. Read [AGENTS.md](../AGENTS.md) first. This file is context, not authorization to start a run, change billing, install software or publish. Follow Tyler's current instructions. Do not auto-resume. The authoritative current research checkpoint is the verified remote head of `research/second-run-preparation`, not a SHA in an old report.
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 92 protected approvals, 20 pending placements, 143 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 112 protected approvals, no pending placements, 143 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
-## Next batch awaiting owner review · December 31, 2026
+## Two new batches in progress · January 1, 2027
+
+Tyler authorized two batches of 8 to 12 new sheets. Batch 1: 57a, 59 and 60e, then 153, 161, 163 and 169, then 48 (can 47's wide margin be trimmed?), then the next most likely. Batch 2: next most likely, beside approved sheets and in older neighborhoods. Publish each batch to both maps as pending, and do not wait for review between them. Rules are those of the seam cleanup below. Push a progress save here every two or three sheets; unfinished sheets stay off 1901 Revised.
+
+After each batch send one TYLER: CHECK THIS list by page number, new pages first and trimmed-only pages second: where to zoom, moved or trimmed only, feet off on the original map, feet off now, number of spots checked, what to see, confidence and known flaw. Short, plain English, feet not meters. Stop after batch 2.
+
+- **Done:** the 20 approvals below.
+- **In progress:** batch 1 measurement.
+
+## Owner approval of 20 more placements · January 1, 2027
+
+From research `5c1f7df`. Tyler approved all 20 pending sheets as live. [Record, ratings and known flaws](review-20270101-twenty.md). Revised is 112 approved and 0 pending, with positions and edges locked.
+
+## Next batch, since approved · December 31, 2026
 
 Tyler authorized the next 8 to 12 sheets plus 197a and 197b, favoring sheets beside approved ones and older areas near downtown. Publish to both maps in groups as pending, then send one TYLER: CHECK THIS table with sheet, confidence, where to zoom, what Tyler should see and what would make it wrong. Do not recommend approving everything before Tyler has looked. Same rules as the seam cleanup below.
 
