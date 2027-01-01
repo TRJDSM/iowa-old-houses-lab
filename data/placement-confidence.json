@@ -16,6 +16,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "This nominal crop is principally the Valley Junction sheet index diagram. Its separate geographic registration has no qualifying parcel-scale controls.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/clipping-neighbors.json"
+          ],
+          "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
+          "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -35,6 +46,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Des Moines Coal Mining Company. Resolve which company shaft is shown near the Saylor area, then match the tipple and approach on a mine map.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -46,7 +67,7 @@
       "key": "g02629190102:02629_02_1901-0235:c",
       "sheet": 235,
       "part": "c",
-      "confidence": "unassessed",
+      "confidence": "low",
       "history": [
         {
           "date": "2026-12-21",
@@ -54,6 +75,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "low",
+          "reason": "O. K. Coal Mining Company. A published relative location differs materially from the current Oak Park pair. Establish numbered shaft identity and registration before movement.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -65,7 +96,7 @@
       "key": "g02629190102:02629_02_1901-0235:d",
       "sheet": 235,
       "part": "d",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -73,6 +104,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "One E 18th frontage check is within 1.3 m. Along-road and track position remain undetermined, without a verified factory parcel.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -92,6 +134,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Gibson Coal Mine. Match the mine number and time period. A later Gibson hole or modern rail line cannot identify the 1901 hoist alone.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -111,6 +163,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Klondyke Coal Company. Verify the Klondyke or Klondike alias and locate the original operating entrance and shed footprint.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -130,6 +192,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Saylor Coal Company. Match the particular Saylor shaft and rail line to historic plans; the source includes disconnected siding and site features.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -141,7 +213,7 @@
       "key": "g02629190102:02629_02_1901-0236:b",
       "sheet": 236,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -149,6 +221,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Flint Brick Company. Archive assigns the Flint Valley district and 236c northward relative relation. Locate factory kiln frontage and match a dedicated brickworks plan.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -160,7 +242,7 @@
       "key": "g02629190102:02629_02_1901-0236:c",
       "sheet": 236,
       "part": "c",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -168,6 +250,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Oak Park Coal Mining Co.. Archive places this north of Flint Brick. IGS ties it to Polk Junction and disputes the O. K. relative configuration. Confirm the exact shaft geometries.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -187,6 +279,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Miners’ Cooperative Coal and Mining Association, Lake Park Mine. Use the mine number or shaft record to locate the site; the historic label and nominal crop do not establish the footprint.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -206,6 +308,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Procter Coal and Mining Company. Identify the main shaft and detached air shaft in a mine plan and separate the neighboring brick caption from this panel.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -225,6 +337,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Des Moines Co-operative Brick Company. Confirm the plant location rather than the Locust/3rd office, then identify adjacent slough and drying buildings in a dated aerial or industrial plan.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -244,6 +366,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Merrill Brick. Find a cadastral or plant plan with the works building axis and adjacent rail course.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -263,6 +395,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Clifton Heights Coal Company. Locate the named shaft and dump in catalogued mine geodata, then check the slope and siding orientation.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -282,6 +424,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Midway Coal Mining Company. Identify the mapped main or air shaft on a mine plan; the source's distance from the post office alone leaves multiple locations.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -293,7 +445,7 @@
       "key": "g02629190102:02629_02_1901-0232:g",
       "sheet": 232,
       "part": "g",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -301,6 +453,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "School location documented at SW 9th and Park. Two Park Avenue normals differ by 5.5–5.7 m while the side frontage differs by about 0.6 m. Need a dated second control group.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -358,6 +521,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Christy Coal Company. Use the geological survey's Youngstown district lead to find the numbered mine and its shaft location. District identification is too broad for a fit.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -415,6 +588,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Jones Coal Company. Confirm the specifically named shaft four miles east of the post office from the mine registry. Verify any 1957 atlas overlap before using it as a location.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -434,6 +617,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Star Brick Yard. Locate the yard as opposed to its business office and identify kiln rows or adjoining right-of-way in a dated industrial plan.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -453,6 +646,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Fred Regill brick yard as drawn. Resolve historical Fredregill versus Fred Regill spellings, then locate the exact works footprint with a deed or township map.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -472,6 +675,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Gutman rendering works. Identify rail-served plant lot and the rendering building in a dated parcel or railroad plan.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -491,6 +704,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Dale Brick Company. Find the brickworks parcel or clay pit perimeter before attempting to align buildings.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -510,6 +733,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "N. H. Brereton brick yard. Identify where this yard operated and use the source scale to evaluate a dated plan of the kilns or yard boundaries.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -521,7 +754,7 @@
       "key": "g02629190102:02629_02_1901-0234:a",
       "sheet": 234,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -529,6 +762,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Two Youngstown/Rising Sun frontage normals differ by 3.2–3.8 m. One avenue and the changed junction leave building position underdetermined.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -540,7 +784,7 @@
       "key": "g02629190102:02629_02_1901-0234:b",
       "sheet": 234,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -548,6 +792,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Carbondale Road normals are about 0.5 and 3.6 m. The stream and industrial lots lack independent points.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -559,7 +814,7 @@
       "key": "g02629190102:02629_02_1901-0234:c",
       "sheet": 234,
       "part": "c",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -567,6 +822,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Rising Sun Road normals are about 0.5 and 4.2 m. The former Youngstown school footprint is an unresolved landmark.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -586,6 +852,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Maple Grove Coal Mining Company. Find mine site and rail switch plan. A shaft and one siding are printed, without verified modern homologues.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -605,6 +881,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Carbondale coal mine by rail and a pond. Identify the particular Carbondale operation and stable railway curve. The shaft number remains unverified.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -624,6 +910,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Carbondale Coal Company Mine No. 2. Use the geology report's Township 78 Range 23 Section 9 lead, then establish the particular surface shaft and rail geometry.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -643,6 +939,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Hyde Park Sanitarium. Find a dated institutional parcel and locate the main building and carriage approach. Current anchor attribution has no independent confirmation.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -662,6 +968,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Great Western Coal Mine. Locate the named entrance and distinguish the carrier from the mine name using a dated site map.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -673,7 +989,7 @@
       "key": "g02629190102:02629_02_1901-0218:",
       "sheet": 218,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "low",
       "history": [
         {
           "date": "2026-12-21",
@@ -681,6 +997,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "low",
+          "reason": "The printed 200 ft bar maps to 91.31 m under current anchors versus 60.96 m nominal. This is an archive diagnostic. A distributed historic fairground plan and survivor identities are needed before scale fitting.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -700,6 +1027,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Polk County Poor Farm. Use a county acquisition plat and the historic Poor Farm Road approach to locate the separately drawn buildings and corroborate the farm boundary.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1354,6 +1691,17 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "The Sheet 15 scan owns the buildings south of Woodland. Rendered comparison confirms duplicated road and frontage in the overlapping margin. The mask trial reduced duplicate frontage but left a small band with lost ink-proxy pixels. The current mask was retained.",
+          "source": [
+            "docs/runs/20261231-owner-repairs/README.md",
+            "docs/runs/20261231-owner-repairs/measurements.json"
+          ],
+          "basis": "fresh same-era joins and bounded renderer replay",
+          "limitations": "Approved anchors held fixed; archive-derived Safari imagery; windowed checks do not establish full-sheet building coverage."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1393,6 +1741,29 @@
             "heldPointCount": 4
           },
           "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "The repaired Revised mask restores the sampled Filmore dwellings and rear shed. Prior held RMSE was 0.82 m at the original; the outline ties to 193 differ by 3–4 m.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/browser-observations.json"
+          ],
+          "basis": "Prior geographic checks plus a new bounded static-mask and SCV/PBX replay.",
+          "limitations": "Scoped Safari replay used verified archive derivatives. The geographic joins and live source equivalence remain limited."
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Sheets 199 and 200 show outline where sampled building coverage is missing. Neither viewer has another footprint at the sampled rear shed. The verified bounded mask trial remains unpublished.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/clipping-neighbors.json"
+          ],
+          "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
+          "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1432,6 +1803,29 @@
             "heldPointCount": 1
           },
           "limitations": "Common cadastral lineage, bounded static footprint observations, no exhaustive PBX or browser coverage validation."
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "The repaired Revised mask restores sampled Small Street and E 9th buildings at unchanged anchors. The prior Walker check was 2.86 m; east-margin joins to 192 still differ by 7–9 m.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/browser-observations.json"
+          ],
+          "basis": "Prior geographic checks plus a new bounded static-mask and SCV/PBX replay.",
+          "limitations": "Scoped Safari replay used verified archive derivatives. The geographic joins and live source equivalence remain limited."
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "Full Map Sheet 182 shows outline or opposite frontage at the two missing Small Street dwelling locations. No alternate footprint covers the sampled E 9th loss. The verified bounded mask trial remains unpublished.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/clipping-neighbors.json"
+          ],
+          "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
+          "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1482,6 +1876,16 @@
             "docs/runs/20261222T062644Z-east-residential/decisions.json"
           ],
           "basis": "owner visual approval; no change in measured confidence"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1533,6 +1937,16 @@
             "docs/runs/20261222T062644Z-east-residential/decisions.json"
           ],
           "basis": "owner visual approval; no change in measured confidence"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1544,7 +1958,7 @@
       "key": "g02629190102:02629_02_1901-0159:",
       "sheet": 159,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1554,6 +1968,47 @@
             "data/controls/source-159-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Four held checks give 1.74 m at baseline. Small model gains worsen all five E 16th joins to approved 158. The separately supported 160a conflict is documented.",
+          "source": [
+            "docs/runs/20261227T082126Z-outstanding-controls/README.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.7431381624425537,
+              "translation": 1.4768004005982927,
+              "rigid": 1.4919762673873822,
+              "similarity_diagnostic": 2.081644111366704
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -1627,6 +2082,47 @@
             "docs/review-20261221-owner-feedback.md"
           ],
           "basis": "owner feedback final confidence decision"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-low",
+          "reason": "E 17th joins differ by 11.8–14.8 m at baseline; preliminary status is preserved. Translation reduces them to 0.23–2.19 m but worsens four plausible interior parcel divisions to 11.2–12.8 m. The existing split needs historical adjudication.",
+          "source": [
+            "docs/runs/20261227T082126Z-outstanding-controls/README.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 10.545601116963754,
+              "translation": 9.13475444294506,
+              "rigid": 8.773233070075765,
+              "similarity_diagnostic": 9.399347994920449
+            },
+            "heldPointCount": 8
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open. Keep the reported coverage issue east of E 18th open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. 160b is deferred. East coverage remains unresolved.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "retained_original",
@@ -1659,6 +2155,17 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "The bounded clipped strip contains the Sheet 22 cross-reference and Park right-of-way lines. Broad extension duplicates roadway ink over as-owned Sheet 22 detail.",
+          "source": [
+            "docs/runs/20261231-owner-repairs/README.md",
+            "docs/runs/20261231-owner-repairs/measurements.json"
+          ],
+          "basis": "fresh same-era joins and bounded renderer replay",
+          "limitations": "Approved anchors held fixed; archive-derived Safari imagery; windowed checks do not establish full-sheet building coverage."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1734,7 +2241,7 @@
       "key": "g02629190102:02629_02_1901-0203:",
       "sheet": 203,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -1742,6 +2249,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Polk held RMSE is 2.74 m and both fitted alternatives worsen it. Two Polk joins to 201 agree within 0.96 m. Pennsylvania and the 197 ties remain unresolved.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 2.7359897230665937,
+              "translation": 3.462505545592915,
+              "rigid": 4.036527978113514
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1838,7 +2386,7 @@
       "key": "g02629190101:02629_01_1901-0071:b",
       "sheet": 71,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1848,6 +2396,84 @@
             "data/controls/north-screen-02.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "Removing the excessive north-to-south scale and westward skew brings the Indiana frontage into agreement with the 1930s street grid, the withheld parcel corners and the adjacent 67 and 68 returns.",
+          "source": [
+            "docs/runs/20261229T005225Z-sheet-71b-correction/placement.json",
+            "docs/runs/20261229T005225Z-sheet-71b-correction/model-comparison.json",
+            "docs/runs/20261229T005225Z-sheet-71b-correction/historical-and-seam-checks.json",
+            "docs/runs/20261229T005225Z-sheet-71b-correction/safari-checks.json",
+            "data/controls/north-screen-02.json"
+          ],
+          "basis": "Archive crop, separate fit and held streets using saved cadastral observations, independent 1930s travel-axis comparison, qualified joins to adjoining sheets and a bounded browser replay.",
+          "measurements": {
+            "held7thAnd4thRMSEGridMetres": [
+              14.207347408991312,
+              1.1078338140554804
+            ],
+            "heldCount": 4,
+            "historicalAerialRMSEGridMetres": [
+              15.831401387321446,
+              1.8966108638826418
+            ],
+            "aerialPointCount": 6,
+            "relativeNeighborRMSEGridMetres": {
+              "67": {
+                "original": 20.777322326040466,
+                "affine": 1.5846989083942218
+              },
+              "68": {
+                "original": 20.836273936474022,
+                "affine": 5.108437758793169
+              },
+              "72": {
+                "original": 29.381794052513,
+                "affine": 26.539668071771008
+              }
+            },
+            "sameSourceCutGridMetres": {
+              "original": [
+                5.558110388286181,
+                3.1914846131162,
+                2.8212428153677913
+              ],
+              "5th,6th": [
+                3.4972277334697677,
+                2.643143752965377,
+                1.8069512144282107
+              ],
+              "4th,6th,7th": [
+                3.4833659431790958,
+                2.6846810498273808,
+                1.8922312371128474
+              ]
+            }
+          },
+          "limitations": "The old cadastral observations had previously been exposed, and fit and checks share a cadastral source. The 1930s photo identifies approximate travel axes, without well-established absolute registration. Historic northern cut co-registration remains limited at 1.81–3.50 m. The rejected 72 east seam differs by 24–29 m after the correction. The original crop and browser playback use nominal archive derivatives."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261229T005225Z-sheet-71b-correction/placement.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -1880,6 +2506,17 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Same-era Sheet 20 supplies corresponding south buildings. Broad extension adds duplicated outlines; a tightened trial removes marked building detail. The transition remains unresolved.",
+          "source": [
+            "docs/runs/20261231-owner-repairs/README.md",
+            "docs/runs/20261231-owner-repairs/measurements.json"
+          ],
+          "basis": "fresh same-era joins and bounded renderer replay",
+          "limitations": "Approved anchors held fixed; archive-derived Safari imagery; windowed checks do not establish full-sheet building coverage."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1944,6 +2581,16 @@
             "data/controls/east-screen-01.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1987,7 +2634,7 @@
       "key": "g02629190102:02629_02_1901-0209:",
       "sheet": 209,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1995,6 +2642,67 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Original held RMSE is 1.32 m. The 0.08 m translation gain increases worst held error and worsens both Boston ties in the paired comparison.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.3222494810620917,
+              "translation": 1.2415358071018783,
+              "rigid": 1.3113772331099316,
+              "similarity_diagnostic": 1.0735145730852655
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner reports a small apparent alley mismatch between 209 and 207. The measured Ovid street corners differ by 1.62 m at 6th and 0.71 m at Yale. The alley edges still need direct comparison.",
+          "source": [
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Owner observation and prior street checks. No new fit or approval."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open. Compare the reported alley mismatch with 207.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Ovid alley offsets have opposing signs.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner reports no visible issue after trimming. Retain prior measurements for future neighboring comparisons.",
+          "source": [
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261231-revised-trims/README.md"
+          ],
+          "basis": "Owner visual follow-up. No new geographic measurement."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2238,7 +2946,7 @@
       "key": "g02629190102:02629_02_1901-0178:",
       "sheet": 178,
       "part": null,
-      "confidence": "low",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2249,6 +2957,49 @@
             "docs/review-20261220-screened-originals.md"
           ],
           "basis": "retrospective saved evidence review"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Eight held points give 1.78 m at the original and 13.65–16.14 m under one-lot shifts. Four Shaw ties to approved 174 and 175 agree within 2.12 m. Exact historic interior lot identities and full west composite remain open.",
+          "source": [
+            "docs/runs/20261227T082126Z-outstanding-controls/README.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.7848700168222105,
+              "translation": 1.2716209918743095,
+              "rigid": 1.2562015899122456,
+              "similarity_diagnostic": 1.67494837180568,
+              "one_lot_east": 13.653213096255287,
+              "one_lot_west": 16.141205370527533
+            },
+            "heldPointCount": 8
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "retained_original",
@@ -2332,7 +3083,7 @@
       "key": "g02629190102:02629_02_1901-0210:",
       "sheet": 210,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -2340,6 +3091,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "Original held RMSE is 2.52 m, with 3.41 m worst. Both fit trials increase held RMSE. Boston margin ties to 212 differ by 2.8–3.7 m.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 2.5168049630620257,
+              "translation": 2.56108420329044,
+              "rigid": 3.2545273393276264,
+              "similarity_diagnostic": 3.4724085059547196
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open. Owner reports major overlap along the south edge. Prioritize a Revised-only trim comparison before any crop change.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Four repeated building images retained on 212 at Boston.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2351,7 +3143,7 @@
       "key": "g02629190102:02629_02_1901-0212:",
       "sheet": 212,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2359,6 +3151,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Five original checks give 1.57 m RMSE with 3.16 m worst. The rigid trial improves only 0.28 m and worsens the paired Boston joins to 210.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.5715575920225597,
+              "translation": 1.4962170733213205,
+              "rigid": 1.2915799919412638,
+              "similarity_diagnostic": 1.6825418996189432
+            },
+            "heldPointCount": 5
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Kept the Boston buildings also drawn on 210.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2502,6 +3335,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2566,7 +3409,7 @@
       "key": "g02629190102:02629_02_1901-0207:",
       "sheet": 207,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -2574,6 +3417,67 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Four original Euclid and Ovid checks give 0.70 m RMSE. Sampled Vassar and Ovid joins agree within 1.64 m, and the original far-east trim excludes paper and outline margin.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.7010823943643969,
+              "translation": 0.7729478208845911,
+              "rigid": 0.824898997787383,
+              "similarity_diagnostic": 0.8290811097925419
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner reports a small apparent alley mismatch between 209 and 207. The measured Ovid street corners differ by 1.62 m at 6th and 0.71 m at Yale. The alley edges still need direct comparison.",
+          "source": [
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Owner observation and prior street checks. No new fit or approval."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open. Compare the reported alley mismatch with 209.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Ovid alley offsets have opposing signs.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner reports no visible issue after trimming. Retain prior measurements for future neighboring comparisons.",
+          "source": [
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261231-revised-trims/README.md"
+          ],
+          "basis": "Owner visual follow-up. No new geographic measurement."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2585,7 +3489,7 @@
       "key": "g02629190102:02629_02_1901-0208:a",
       "sheet": 208,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -2593,6 +3497,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "Four withheld checks give 1.16 m RMSE. The original Ovid ties to 210 agree within 2.2 m. Two dwelling envelopes cross the discontinuous split with 208b.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.1634007449980521,
+              "translation": 1.9475964780085515,
+              "rigid": 2.0358347135000203,
+              "similarity_diagnostic": 1.0208431855062954
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2604,7 +3528,7 @@
       "key": "g02629190102:02629_02_1901-0208:b",
       "sheet": 208,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -2612,6 +3536,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "Three checks give 0.59 m RMSE on a narrow block. The cut separates from 208a by 1.28–2.83 m, and neither crop includes the school inset building.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.591739122080692,
+              "translation": 0.7175008953953556,
+              "rigid": 0.6021147647532183,
+              "similarity_diagnostic": 0.5853230305903155
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2676,6 +3620,17 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "The Sheet 16 scan owns the structures south of Woodland. Rendered comparison confirms an offset duplicate frontage line and cross-reference. The Revised-only mask removes overlapping margin ink in the verified window.",
+          "source": [
+            "docs/runs/20261231-owner-repairs/README.md",
+            "docs/runs/20261231-owner-repairs/measurements.json"
+          ],
+          "basis": "fresh same-era joins and bounded renderer replay",
+          "limitations": "Approved anchors held fixed; archive-derived Safari imagery; windowed checks do not establish full-sheet building coverage."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2740,7 +3695,7 @@
       "key": "g02629190102:02629_02_1901-0229:p1",
       "sheet": 229,
       "part": "p1",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -2748,6 +3703,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "Five usable points place the Hillside panel. Original held RMSE of 2.34 m changes only to 2.08 m translated. School envelope is inside the crop and the Indianola join remains incomplete.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 2.3402116567115394,
+              "translation": 2.0813242551495317,
+              "rigid": 2.103954994130746,
+              "similarity_diagnostic": 2.2324390779461973
+            },
+            "heldPointCount": 2
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T083257Z-south-residential/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2759,7 +3755,7 @@
       "key": "g02629190102:02629_02_1901-0229:p2",
       "sheet": 229,
       "part": "p2",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -2767,6 +3763,45 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "Three held points give 3.13 m at the original. The translation gain uses common cadastral and periodic alley evidence. The original frame includes the tested strip and the separate p3 panel is unresolved.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 3.1313226928535443,
+              "translation": 2.5275000694854546
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T083257Z-south-residential/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2778,7 +3813,7 @@
       "key": "g02629190102:02629_02_1901-0229:p3",
       "sheet": 229,
       "part": "p3",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -2786,6 +3821,23 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-low",
+          "reason": "Only one ambiguous-lineage held frontage was identifiable at 9.54 m. Two ties were excluded, and Hartford lot repetition and the historic waterfront leave no reliable correction.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 9.536322193646965
+            },
+            "heldPointCount": 1
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2883,6 +3935,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2915,6 +3977,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -3092,7 +4164,7 @@
       "key": "g02629190102:02629_02_1901-0204:",
       "sheet": 204,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -3100,6 +4172,46 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Four Polk checks give 0.66 m original RMSE. The Polk returns agree with approved 202 within 1.11 m. Replatted railroad boundaries and the eastern inset remain locally uncertain.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.6620873311416727,
+              "translation": 0.9709424785354848
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3111,7 +4223,7 @@
       "key": "g02629190102:02629_02_1901-0213:a",
       "sheet": 213,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -3119,6 +4231,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Three Walnut checks give 0.50 m at baseline. A west dwelling envelope is only 56.7% retained and not replaced by approved 168 where sampled. Local crop trial restores the envelope and needs renderer and outward checks.",
+          "source": [
+            "docs/runs/20261227T082126Z-outstanding-controls/README.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.49613000211540575,
+              "translation": 0.7387441025929146,
+              "rigid": 0.646842886278923,
+              "similarity_diagnostic": 0.871025718925431
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3130,7 +4262,7 @@
       "key": "g02629190102:02629_02_1901-0213:b",
       "sheet": 213,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -3138,6 +4270,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "The Brooks overlap and its shared source differ by 3.49–4.99 m. Nominal crops cover a dwelling only jointly. The local common-plane trial remains unverified against historic ground controls.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/213-split-check.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3149,7 +4291,7 @@
       "key": "g02629190102:02629_02_1901-0213:c",
       "sheet": 213,
       "part": "c",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -3157,6 +4299,82 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate",
+          "reason": "Two Easton frontage errors decline from 6.28 and 4.06 m to 3.82 and 2.70 m under a joint translation. Keep local until historic right-of-way correspondence is verified.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/easton-joint-models.json"
+          ],
+          "basis": "Archived original and frozen property comparisons with trial rendering. Cadastral lineage and possible road widening remain open."
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate",
+          "reason": "The joint translation improves withheld Easton frontage comparisons and moves the drawn road axis toward both the 1930s and 1950s roadway traces. It preserves the shared 213c/d cut; the legal frontage and whole-crop coverage remain uncertain.",
+          "source": [
+            "docs/runs/20261229T005225Z-sheet-213-correction/213c.json",
+            "docs/runs/20261229T005225Z-sheet-213-correction/historical-aerial-checks.json",
+            "docs/runs/20261228T235511Z-final-insets/easton-joint-models.json",
+            "docs/runs/20261228T235511Z-final-insets/213-split-check.json",
+            "docs/runs/20261228T235511Z-final-insets/213-render-summary.json"
+          ],
+          "basis": "Separate archived interior lot lines and withheld street-front corners, a joint same-source cut, plus diagnostic travel-axis checks against independently acquired historic orthophotos.",
+          "measurements": {
+            "heldFrontageRMSEGridMetres": [
+              5.290126326183854,
+              3.3081127071328345
+            ],
+            "heldPointCount": 2,
+            "jointHeldRMSEGridMetres": [
+              4.828796476440934,
+              2.759586674246063
+            ],
+            "orthophotoNormalRMSEGridMetres": {
+              "easton-1930-dnr": [
+                3.6973259624254418,
+                2.235029098342191
+              ],
+              "easton-1950": [
+                2.71951246609606,
+                1.2643097037475228
+              ]
+            }
+          },
+          "limitations": "The same 2017 cadastral lineage provides fit and held corners. The 1930s and 1950s photos corroborate the corridor but cannot identify exact legal frontages. Their date within the collection and common registration remain unresolved. The archived replay used nominal unrotated crop derivatives, not exact live IIIF responses."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261229T005225Z-sheet-213-correction/213c.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Preserved the internal cut without automatic paper cropping.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner confirmed the Easton and Searle inset looks good after trimming. Existing approval preserved.",
+          "source": [
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261231-revised-trims/README.md"
+          ],
+          "basis": "Visual follow-up only. No new geographic measurement."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3168,7 +4386,7 @@
       "key": "g02629190102:02629_02_1901-0213:d",
       "sheet": 213,
       "part": "d",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -3176,6 +4394,82 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate",
+          "reason": "Two Easton frontage errors decline from 3.73 and 4.84 m to 1.26 and 2.64 m under the joint translation. The existing nominal shared cut already coincides. Independent historic frontage evidence is missing.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/easton-joint-models.json"
+          ],
+          "basis": "Archived original and frozen property comparisons with trial rendering. Cadastral lineage and possible road widening remain open."
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate",
+          "reason": "The joint translation improves withheld Easton frontage comparisons and moves the drawn road axis toward both the 1930s and 1950s roadway traces. It preserves the shared 213c/d cut; the legal frontage and whole-crop coverage remain uncertain.",
+          "source": [
+            "docs/runs/20261229T005225Z-sheet-213-correction/213d.json",
+            "docs/runs/20261229T005225Z-sheet-213-correction/historical-aerial-checks.json",
+            "docs/runs/20261228T235511Z-final-insets/easton-joint-models.json",
+            "docs/runs/20261228T235511Z-final-insets/213-split-check.json",
+            "docs/runs/20261228T235511Z-final-insets/213-render-summary.json"
+          ],
+          "basis": "Separate archived interior lot lines and withheld street-front corners, a joint same-source cut, plus diagnostic travel-axis checks against independently acquired historic orthophotos.",
+          "measurements": {
+            "heldFrontageRMSEGridMetres": [
+              4.318462026554511,
+              2.0705138353218415
+            ],
+            "heldPointCount": 2,
+            "jointHeldRMSEGridMetres": [
+              4.828796476440934,
+              2.759586674246063
+            ],
+            "orthophotoNormalRMSEGridMetres": {
+              "easton-1930-dnr": [
+                3.596535582266862,
+                2.130657756678781
+              ],
+              "easton-1950": [
+                2.5996258412841873,
+                1.1352961194047033
+              ]
+            }
+          },
+          "limitations": "The same 2017 cadastral lineage provides fit and held corners. The 1930s and 1950s photos corroborate the corridor but cannot identify exact legal frontages. Their date within the collection and common registration remain unresolved. The archived replay used nominal unrotated crop derivatives, not exact live IIIF responses."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261229T005225Z-sheet-213-correction/213d.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Preserved the internal cut without automatic paper cropping.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner confirmed the Easton and Searle inset looks good after trimming. Existing approval preserved.",
+          "source": [
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261231-revised-trims/README.md"
+          ],
+          "basis": "Visual follow-up only. No new geographic measurement."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3187,7 +4481,7 @@
       "key": "g02629190102:02629_02_1901-0197:a",
       "sheet": 197,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -3195,6 +4489,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "Washington held checks give 1.12 m original RMSE. A tentative cross-Pennsylvania comparison to 203 differs by 75 m; a historical stagger or misidentification remains possible.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.1209996057792286,
+              "translation": 1.0262169541495725,
+              "rigid": 1.011786188070528
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3206,7 +4520,7 @@
       "key": "g02629190102:02629_02_1901-0197:b",
       "sheet": 197,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -3214,6 +4528,25 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "The River View and southern checks give 0.53 m original RMSE, but the tentative Pennsylvania rail comparison to 203 differs by 78 m and common track identity is unresolved.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.5257363390216497,
+              "translation": 1.0224621577869513
+            },
+            "heldPointCount": 2
+          },
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3267,6 +4600,16 @@
             "docs/review-20261220-seven-originals.md"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -3299,6 +4642,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -3352,7 +4705,7 @@
       "key": "g02629190102:02629_02_1901-0182:",
       "sheet": 182,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -3362,6 +4715,47 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Original joins to 183 have 6.13 m RMSE on seven outline checks. A relative similarity trial against the 183 affine gives 0.67 m, but lacks a verified west control. Small NW is 8.74 m from the parcel lead. The Lyon hydrant identification is unresolved.",
+          "source": [
+            "docs/runs/20261231-west-pair/README.md",
+            "docs/runs/20261231-west-pair/pair.json"
+          ],
+          "basis": "Current deferred original. Trial ratings are separate. No change to coordinates or ownership."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Against the 1957 mosaic 21 corner discrepancies fall from 16.10 to 5.16 m RMSE in the paired trial. Small Street remains at 9.22 m versus 2.25 m on the southern group. Trial moderate-low.",
+          "source": [
+            "docs/runs/20261231-west-1957/README.md",
+            "docs/runs/20261231-west-1957/corners.csv"
+          ],
+          "basis": "Deferred original unchanged. Approximate historical comparison with uncertain registration. Reject a uniform shift."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Similarity from scan pixels. 21 comparisons to 1957 improve from 16.10 to 5.16 m RMSE. Pennsylvania lacks verified west control. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Pending owner review.",
+          "source": [
+            "docs/runs/20261231-west-review/182.json",
+            "docs/runs/20261231-west-pair/README.md",
+            "docs/runs/20261231-west-1957/README.md"
+          ],
+          "basis": "Paired Revised candidate. Model comparison reused the outline checks. No certification of absolute error."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Owner visually approved the corrected placement. Small Street, the Lyon hydrant and future outward joins remain open.",
+          "source": [
+            "docs/review-20261231-west-pair.md",
+            "docs/runs/20261231-west-review/182.json"
+          ],
+          "basis": "Visual acceptance at the published geometry. No new geographic measurement."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -3394,7 +4788,7 @@
       "key": "g02629190102:02629_02_1901-0205:",
       "sheet": 205,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -3402,6 +4796,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Original held RMSE is 0.62 m across four Hull and Morton corners. Translation and rigid worsen them. Former Grand View college interior and outward ties remain unverified.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.6218783766140434,
+              "translation": 1.079401422068904,
+              "rigid": 1.0961845710631328,
+              "similarity_diagnostic": 1.0882920399274867
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T083257Z-south-residential/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "No active overlap requiring a shared trim found. Position and mask unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3800,6 +5235,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -3811,7 +5256,7 @@
       "key": "g02629190102:02629_02_1901-0176:",
       "sheet": 176,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -3821,6 +5266,61 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "Affine placement improves the held Shaw cadastral grid, independently observed historic street axes, and all nine measured joins to approved Sheet 175. The former SE 14th corridor and rail-edge parcels remain less constrained.",
+          "source": [
+            "docs/runs/20261229T005225Z-sheet-176-correction/placement.json",
+            "docs/runs/20261229T005225Z-sheet-176-correction/README.md",
+            "docs/runs/20261229T005225Z-sheet-176-correction/observations.json",
+            "docs/runs/20261220T065623Z-sheets-175-176-8a/README.md",
+            "docs/runs/20261229T005225Z-sheet-176-correction/safari-checks.json"
+          ],
+          "basis": "Scott and Maury cadastral fit, withheld Shaw checks, two historical aerial epochs, printed scale and nine independent relative ink ties to locked 175.",
+          "measurements": {
+            "heldShawRMSEGridMetres": [
+              11.395897381853036,
+              2.8042598705126953
+            ],
+            "heldShawCount": 8,
+            "join175RMSEGridMetres": [
+              15.396081563808155,
+              0.5899836303207316
+            ],
+            "join175Count": 9,
+            "aerial1930RMSEGridMetres": [
+              16.456775166201584,
+              4.028567775141065
+            ],
+            "aerial1950RMSEGridMetres": [
+              14.273749362280526,
+              6.052584983255769
+            ]
+          },
+          "limitations": "Eastern corridor, viaduct take, rail geometry, and cadastral lineage leave locally weaker support. Aerial values compare travel axes, share unresolved registration lineage, and have about 5 m point-picking uncertainty. Renderer verification uses verified archive-derived JPEGs."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261229T005225Z-sheet-176-correction/placement.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -3832,7 +5332,7 @@
       "key": "g02629190102:02629_02_1901-0183:",
       "sheet": 183,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -3842,6 +5342,47 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Original held parcel RMSE 7.13 m. The moderate-confidence affine trial gives 0.87 m and recovers clipped detail with a paired trim. Small NW is 8.50 m from the parcel lead. Absolute west alignment and outer coverage remain open.",
+          "source": [
+            "docs/runs/20261231-west-pair/README.md",
+            "docs/runs/20261231-west-pair/pair.json"
+          ],
+          "basis": "Current deferred original. Trial ratings are separate. No change to coordinates or ownership."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Against the 1957 mosaic 19 corner discrepancies fall from 11.04 to 3.89 m RMSE in the paired trial. Small Street remains at 8.17 m versus 2.32 m on the southern group. Trial moderate.",
+          "source": [
+            "docs/runs/20261231-west-1957/README.md",
+            "docs/runs/20261231-west-1957/corners.csv"
+          ],
+          "basis": "Deferred original unchanged. Approximate historical comparison with uncertain registration. Reject a uniform shift."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Affine. 11 same-source parcel checks improve from 7.13 to 0.87 m RMSE. 19 comparisons to 1957 improve from 11.04 to 3.89 m. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Pending owner review.",
+          "source": [
+            "docs/runs/20261231-west-review/183.json",
+            "docs/runs/20261231-west-pair/README.md",
+            "docs/runs/20261231-west-1957/README.md"
+          ],
+          "basis": "Paired Revised candidate. Model comparison reused the outline checks. No certification of absolute error."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner visually approved the corrected placement. Small Street, the Lyon hydrant and future outward joins remain open.",
+          "source": [
+            "docs/review-20261231-west-pair.md",
+            "docs/runs/20261231-west-review/183.json"
+          ],
+          "basis": "Visual acceptance at the published geometry. No new geographic measurement."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -3853,7 +5394,7 @@
       "key": "g02629190102:02629_02_1901-0225:",
       "sheet": 225,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -3861,6 +5402,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Five original held corners give 0.50 m RMSE and both fitted models worsen them. S 7th ties to 228 agree within 0.25 m. 226 has a separately measured Garfield discrepancy.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.5030517741543574,
+              "translation": 0.7204108973372171,
+              "rigid": 0.7381928146385373,
+              "similarity_diagnostic": 0.9269248424935626
+            },
+            "heldPointCount": 5
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T083257Z-south-residential/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3872,7 +5454,7 @@
       "key": "g02629190102:02629_02_1901-0226:",
       "sheet": 226,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "low",
       "history": [
         {
           "date": "2026-12-21",
@@ -3880,6 +5462,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "low",
+          "reason": "At current anchors held RMSE is 19.34 m. A 3.51 degree rigid trial gives 7.90 m and substantially improves middle and south Garfield ties. The original mask clips two churches. A local corrected-geometry mask replay restores them, with far-east geographic and publication safeguards still open.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 19.339410806631978,
+              "translation": 14.53797239881082,
+              "rigid": 7.89824813757421,
+              "similarity_diagnostic": 6.761432363555173
+            },
+            "heldPointCount": 6
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3891,7 +5493,7 @@
       "key": "g02629190102:02629_02_1901-0228:",
       "sheet": 228,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -3899,6 +5501,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "S 7th checks give 0.69 m at original anchors with good ties to 225. The existing mask entirely excludes two sampled edge dwellings, and the projected east replacement is sheet frame.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.6931483149958082,
+              "translation": 1.6833812732746967,
+              "rigid": 2.1061112311505914,
+              "similarity_diagnostic": 2.1338962589317974
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3931,7 +5553,7 @@
       "key": "g02629190102:02629_02_1901-0211:",
       "sheet": 211,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -3939,6 +5561,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Five original held checks give 0.60 m RMSE. The translation gain is only 0.11 m, and Corning/Vassar ties already agree within 0.8 m.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.6006065592132798,
+              "translation": 0.48653438121496395,
+              "rigid": 0.5261814539096822,
+              "similarity_diagnostic": 0.6685122586495581
+            },
+            "heldPointCount": 5
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3950,7 +5613,7 @@
       "key": "g02629190102:02629_02_1901-0224:",
       "sheet": 224,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -3958,6 +5621,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Five S 4th and 7th checks give 1.31 m at the original. S 7th outline ties to 227 agree within 0.9 m. Clay and the old rail blocks limit continuity claims.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.3109075430159391,
+              "translation": 1.1750621315365135,
+              "rigid": 1.2038220473812336,
+              "similarity_diagnostic": 1.1527117244216938
+            },
+            "heldPointCount": 5
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T083257Z-south-residential/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4011,7 +5715,7 @@
       "key": "g02629190102:02629_02_1901-0206:",
       "sheet": 206,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4019,6 +5723,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Original holds 0.89 m RMSE across three Euclid checks. Bowman ties to 208b differ by 0.4 and 6.4 m, and campus redevelopment limits the interior checks.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.893388201699247,
+              "translation": 0.9369304307293665,
+              "rigid": 0.8955951269383648,
+              "similarity_diagnostic": 2.0625890938950966
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T080928Z-highland-park/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "No active overlap requiring a shared trim found. Position and mask unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4030,7 +5775,7 @@
       "key": "g02629190102:02629_02_1901-0223:",
       "sheet": 223,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -4038,6 +5783,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate",
+          "reason": "Five S 2nd and 4th checks give 1.48 m at the original. Minor gains do not establish northern coverage near the changed river and rail area.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.4779122885712415,
+              "translation": 1.385496858270815,
+              "rigid": 1.3351649895559279,
+              "similarity_diagnostic": 1.1833513692279218
+            },
+            "heldPointCount": 5
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open. Owner accepted placement and questioned the modern river overlap. Historical channel change remains unverified.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T083257Z-south-residential/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Modern river discrepancy remains historically unresolved.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4049,7 +5835,7 @@
       "key": "g02629190102:02629_02_1901-0240:",
       "sheet": 240,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4057,6 +5843,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "Six local checks give 1.32 m at the original. Fits improve that by under 0.4 m and worsen important Maple and Elm returns. The rail boundary remains limited.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.3158712581297587,
+              "translation": 0.991190023494991,
+              "rigid": 0.9523976610357741,
+              "similarity_diagnostic": 1.2306219511048986
+            },
+            "heldPointCount": 6
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261228T233753Z-valley-junction/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4068,7 +5895,7 @@
       "key": "g02629190102:02629_02_1901-0239:",
       "sheet": 239,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4076,6 +5903,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "Six local checks give 0.96 m with 1.84 m worst. Fits raise the worst error. Two Maple joins to 240 agree within 0.91 m; the depot footprint is not independently fixed.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.9608683245086871,
+              "translation": 0.9291924012606028,
+              "rigid": 0.9165224285471686,
+              "similarity_diagnostic": 0.9128333354183017
+            },
+            "heldPointCount": 6
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261228T233753Z-valley-junction/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4087,7 +5955,7 @@
       "key": "g02629190102:02629_02_1901-0237:a",
       "sheet": 237,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4095,6 +5963,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "Three held Elm checks give 1.39 m at the original and both fitted alternatives worsen them. Three ties to 239 are within 1.57 m. Its shared split with 237b cuts the Christian Church foundation.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.3882314333424441,
+              "translation": 1.815221562022419,
+              "rigid": 1.8142993097390578,
+              "similarity_diagnostic": 2.4718251698727056
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4106,7 +5994,7 @@
       "key": "g02629190102:02629_02_1901-0237:b",
       "sheet": 237,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4114,6 +6002,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "Three original Elm checks give 0.66 m. Two outward ties to 240 agree within 0.53 m. The same-source Christian Church seam to 237a requires a paired coverage decision.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.6641291667077968,
+              "translation": 0.4011636562130873,
+              "rigid": 0.5500614970341705,
+              "similarity_diagnostic": 0.6869406501022937
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4125,7 +6033,7 @@
       "key": "g02629190102:02629_02_1901-0238:c",
       "sheet": 238,
       "part": "c",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -4133,6 +6041,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate",
+          "reason": "Four Elm checks give 0.73 m and three outward ties to 240 agree within 0.94 m. The Sacred Heart and Longfellow School sample envelopes lie in this crop. The checked strip is narrow.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 0.7270212942795665,
+              "translation": 0.5474482898144589,
+              "rigid": 0.5273926234614662,
+              "similarity_diagnostic": 0.839386499562271
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261228T233753Z-valley-junction/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4144,7 +6093,7 @@
       "key": "g02629190102:02629_02_1901-0238:a",
       "sheet": 238,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -4152,6 +6101,24 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Two Bennett tract checks give 1.13 m at the original and 12.10 m after a translation fitted to High Street. Need independent history for the changed rail-edge frontage.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.1339587169086167,
+              "translation": 12.097930149160238
+            },
+            "heldPointCount": 2
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4163,7 +6130,7 @@
       "key": "g02629190102:02629_02_1901-0238:b",
       "sheet": 238,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -4171,6 +6138,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Original cut to 238b2 coincides in the sampled source reprojection. Des Moines turntable differs by 14.45 m from a database with uncertain lineage. Rail plan and complete companion crop remain required.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/clipping-neighbors.json"
+          ],
+          "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
+          "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4182,7 +6160,7 @@
       "key": "g02629190102:02629_02_1901-0238:b2",
       "sheet": 238,
       "part": "b2",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -4190,6 +6168,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "West Iowa turntable differs by 5.64 m from an exploratory coordinate. The original crop misses the southern end of the West Iowa roundhouse.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/clipping-neighbors.json"
+          ],
+          "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
+          "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4209,6 +6198,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Archival label identifies a separate Windsor and Brown elevator rail inset. Its exact track position could not be established independently.",
+          "source": [
+            "docs/runs/20261228T233753Z-valley-junction/README.md",
+            "docs/runs/20261228T233753Z-valley-junction/clipping-neighbors.json"
+          ],
+          "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
+          "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4220,7 +6220,7 @@
       "key": "g02629190102:02629_02_1901-0236:w",
       "sheet": 236,
       "part": "w",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -4228,6 +6228,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Lane agrees within 0.9 m but E Washington and Delaware are about 6.5 and 6.2 m from the modern proxies. Independent historic frontage or track control is needed.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4334,6 +6345,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4345,7 +6366,7 @@
       "key": "g02629190102:02629_02_1901-0227:",
       "sheet": 227,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -4353,6 +6374,24 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-low",
+          "reason": "Original held S 8th RMSE is 5.37 m and the translation worsens it. Good S 7th ties do not locate the altered Indianola and Bloomfield blocks.",
+          "source": [
+            "docs/runs/20261227T083257Z-south-residential/README.md",
+            "docs/runs/20261227T083257Z-south-residential/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 5.374097705565987,
+              "translation": 5.676388363671147
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4364,7 +6403,7 @@
       "key": "g02629190102:02629_02_1901-0230:a",
       "sheet": 230,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -4372,6 +6411,45 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate",
+          "reason": "Four held Main Street comparisons give 1.41 m at the original against 2.59 m translated. Historic brewery lot identity and the separate frame transition remain limited.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.4115213355660556,
+              "translation": 2.5935338856586494
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261228T234533Z-targeted-insets/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4383,7 +6461,7 @@
       "key": "g02629190102:02629_02_1901-0230:b",
       "sheet": 230,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4391,6 +6469,47 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "Five held Franklin checks give 2.01 m at the original. Translation gains only 0.16 m while rigid substantially worsens it. Full composite transition remains open.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 2.013875993220856,
+              "translation": 1.8543133587281917,
+              "rigid": 2.9613606545972604,
+              "similarity_diagnostic": 4.091777860592353
+            },
+            "heldPointCount": 5
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261228T234533Z-targeted-insets/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4402,7 +6521,7 @@
       "key": "g02629190102:02629_02_1901-0231:a",
       "sheet": 231,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -4410,6 +6529,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "S Jefferson and the historic rail frontage do not furnish distributed surviving controls. The separately drawn roundhouse has zero coverage in the only active source mask.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4429,6 +6559,16 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "unassessed",
+          "reason": "Capitol City Brick and Pipe Company. Match the 1902 South 12th/Chicago Great Western reference and independently locate the plant rail siding and river pump.",
+          "source": [
+            "docs/runs/20261228T235511Z-final-insets/README.md",
+            "docs/runs/20261228T235511Z-final-insets/remaining-inset-census.json"
+          ],
+          "basis": "Preserved archive and corresponding reference indicators. Site identity by itself does not establish positions."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4640,6 +6780,16 @@
             "data/controls/east-screen-01.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4756,7 +6906,7 @@
       "key": "g02629190102:02629_02_1901-0172:",
       "sheet": 172,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4766,6 +6916,68 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "The similarity fit improves withheld Elm and Raccoon corners, the historical street axes, and six property-edge ties to approved 173 and 174. The opposite-side Vine hydrant marks do not support treating that pair as the same point.",
+          "source": [
+            "docs/runs/20261229T005225Z-sheet-172-correction/placement.json",
+            "data/controls/east-screen-02.json",
+            "docs/runs/20261229T005225Z-sheet-172-correction/historical-aerial-checks.json",
+            "docs/runs/20261229T005225Z-sheet-172-correction/safari-checks.json"
+          ],
+          "basis": "Archived Market and Elm cadastral fit, separate Elm/Raccoon holdouts, measured relative joins to two locked neighbors, and bounded 1930s historical travel-axis corroboration.",
+          "measurements": {
+            "heldParcelRMSEGridMetres": [
+              8.518301618860631,
+              2.32524099322651
+            ],
+            "heldParcelCount": 8,
+            "heldNonhydrantApprovedJoinsRMSEGridMetres": [
+              7.568313066111012,
+              3.789684199683838
+            ],
+            "heldNonhydrantApprovedJoinCount": 6,
+            "historicalStreetAxisRMSEGridMetres": [
+              8.920400070526357,
+              3.805879751767537
+            ],
+            "historicalStreetAxisCount": 6
+          },
+          "limitations": "1930s travel axes and later cadastral corners have differing conventions. The rail corridor and sheet extents outside measured areas remain less constrained. The 163-owned shed remains absent in Revised until that sheet is eligible. Exact live IIIF bytes remain unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Fresh same-era ties on each side of Raccoon agree better with the current fit and fixed Sheets 173 and 174. The prior upper fit was retained.",
+          "source": [
+            "docs/runs/20261231-owner-repairs/README.md",
+            "docs/runs/20261231-owner-repairs/measurements.json"
+          ],
+          "basis": "fresh same-era joins and bounded renderer replay",
+          "limitations": "Shared historical drawing and neighbor registration; approximate street-frontage picks; Vine hydrant identity and the deferred 163 shed remain unresolved."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open. Preserve the earlier Raccoon Street observations.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261229T005225Z-sheet-172-correction/placement.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -4798,7 +7010,7 @@
       "key": "g02629190102:02629_02_1901-0194:",
       "sheet": 194,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -4806,6 +7018,37 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-high",
+          "reason": "Four Buchanan and Walker checks give 1.40 m held RMSE. Both fitted alternatives worsen it. The east mask removes sampled dwellings and an outbuilding, and the western fringe repeats part of 193.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.4042961929405398,
+              "translation": 1.6429023405954113,
+              "rigid": 1.7760732532193844
+            },
+            "heldPointCount": 4
+          },
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-high",
+          "reason": "Four prior held checks give 1.40 m at the original. No alternate footprint covers the three sampled losses. A local mask extension restored all three in 18 bounded SCV/PBX states, but the unapproved 186 edge and duplicate ink at approved 193 remain open.",
+          "source": [
+            "docs/runs/20261227T080928Z-highland-park/README.md",
+            "docs/runs/20261227T080928Z-highland-park/clipping-neighbors.json"
+          ],
+          "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
+          "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5060,7 +7303,7 @@
       "key": "g02629190102:02629_02_1901-0160:b",
       "sheet": 160,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -5070,6 +7313,24 @@
             "data/controls/east-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-low",
+          "reason": "Original held RMSE is 4.09 m against 6.45 m translated. Shared source cut differs from 160a by 13.48–22.49 m. Copying 160a anchors would displace the held east-side corners by 13.96–20.55 m.",
+          "source": [
+            "docs/runs/20261227T082126Z-outstanding-controls/README.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 4.086871284147903,
+              "translation": 6.453437115502595
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -5734,6 +7995,57 @@
             "docs/review-20261221-owner-feedback.md"
           ],
           "basis": "owner feedback final confidence decision"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-low",
+          "reason": "Original 1.85 m held RMSE and worst University diagnostic 3.85 m. Creighton agrees more closely, while the 67 joins differ by about 5 m and southern historical lot divisions remain unresolved.",
+          "source": [
+            "docs/runs/20261227T082126Z-outstanding-controls/README.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 1.8542974366379679,
+              "translation": 2.5409985834473128,
+              "rigid": 2.5593089043269277,
+              "similarity_diagnostic": 3.398890156851248
+            },
+            "heldPointCount": 6
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open. Keep the reported uneven local alignment open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. Prior local disagreement remains open.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Owner reports no visible issue after trimming. Retain prior measurements for future neighboring comparisons.",
+          "source": [
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261231-revised-trims/README.md"
+          ],
+          "basis": "Owner visual follow-up. No new geographic measurement."
         }
       ],
       "initialTrackerStatus": "retained_original",
@@ -5745,7 +8057,7 @@
       "key": "g02629190101:02629_01_1901-0072:",
       "sheet": 72,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -5755,6 +8067,26 @@
             "data/controls/north-screen-02.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-27",
+          "confidence": "moderate-low",
+          "reason": "Three Forest diagnostics differ by 16.4 m at baseline. Indiana-only fits worsen them. Historic frontage identity and highway or parcel changes need independent corroboration.",
+          "source": [
+            "docs/runs/20261227T082126Z-outstanding-controls/README.md",
+            "docs/runs/20261227T082126Z-outstanding-controls/highland-observations.json"
+          ],
+          "basis": "Bounded archive and geographically separated parcel checks plus same-side scan joins.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 16.4104334182106,
+              "translation": 16.632336655410626,
+              "rigid": 16.631341626149464,
+              "similarity_diagnostic": 19.138019689685958
+            },
+            "heldPointCount": 3
+          },
+          "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
         }
       ],
       "initialTrackerStatus": "rejected",
@@ -6092,7 +8424,7 @@
       "key": "g02629190102:02629_02_1901-0195:a",
       "sheet": 195,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -6100,6 +8432,18 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "Riverbank redevelopment and merged parcels leave no verified distributed historic point fits. The 25 local rings supply geographic context.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6111,7 +8455,7 @@
       "key": "g02629190102:02629_02_1901-0195:b",
       "sheet": 195,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -6119,6 +8463,17 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-low",
+          "reason": "Sixth Avenue and the two riverbank clubs are identified. The digital archive approach was measured but no 1901 abutment was verified in the bounded parcels or replacement bridge record.",
+          "source": [
+            "docs/runs/20261228T234533Z-targeted-insets/README.md",
+            "docs/runs/20261228T234533Z-targeted-insets/clipping-neighbors.json"
+          ],
+          "basis": "Archive panels, bounded cadastral diagnostics and available historical documentation.",
+          "limitations": "Approximate source geometry or frontage proxies do not establish a historic parcel fit."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6130,7 +8485,7 @@
       "key": "g02629190102:02629_02_1901-0198:a",
       "sheet": 198,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -6138,6 +8493,26 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate-low",
+          "reason": "Translation lowers held RMSE from 5.14 to 4.52 m. The Parnell discrepancy and altered river and railroad side remain unresolved.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 5.137499434671788,
+              "translation": 4.5165999222876,
+              "rigid": 7.291333824610472
+            },
+            "heldPointCount": 2
+          },
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6149,7 +8524,7 @@
       "key": "g02629190102:02629_02_1901-0198:b",
       "sheet": 198,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -6157,6 +8532,55 @@
           "reason": "Not yet investigated.",
           "source": [],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-21",
+          "confidence": "moderate",
+          "reason": "The two Washington/E 14th fit points agree within 2.03 m; two local checks give 3.75 m at the original. One parcel is shared across roles. The static mask contains the school envelope.",
+          "source": [
+            "docs/runs/20261222T070352Z-east-clipping/README.md",
+            "docs/runs/20261222T070352Z-east-clipping/decisions.json",
+            "docs/runs/20261222T070352Z-east-clipping/screen-observations.json"
+          ],
+          "basis": "Original scan and bounded cadastral checks with modeled comparisons where support permitted.",
+          "measurements": {
+            "heldRMSEGridMetres": {
+              "original": 3.7494639498410707,
+              "translation": 4.088813276410403
+            },
+            "heldPointCount": 2
+          },
+          "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner saw only a small area and withheld approval. Verify the complete Washington and E 14th school inset. 198a remains deferred.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged. School inset remains pending.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Owner approved the school inset after trimming. Only 198b was approved. Keep 198a deferred.",
+          "source": [
+            "docs/review-20261231-198b.md"
+          ],
+          "basis": "Visual acceptance. No new geographic measurement."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6294,7 +8718,7 @@
       "key": "g02629190102:02629_02_1901-0165:",
       "sheet": 165,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -6304,6 +8728,86 @@
             "data/controls/east-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-28",
+          "confidence": "moderate-high",
+          "reason": "The constrained affine fit improves the held Court and Vine corners and both archived historical aerial checks, while keeping the Walnut seam against approved 156 within paired picking uncertainty.",
+          "source": [
+            "docs/runs/20261229T005225Z-sheet-165-correction/placement.json",
+            "data/controls/east-screen-01.json",
+            "docs/runs/20261229T005225Z-sheet-165-correction/model-comparison.json",
+            "docs/runs/20261229T005225Z-sheet-165-correction/safari-checks.json",
+            "docs/runs/20261220T120248Z-sheets-156-165-166-8b/README.md"
+          ],
+          "basis": "Frozen cadastral controls with separate Court and Vine geography held out, the fixed approved 156 Walnut witness, the deferred 164 west Court witness, archived aerials, and actual SCV/PBX checks.",
+          "measurements": {
+            "heldCourtVineRMSEGridMetres": [
+              10.034979424579229,
+              1.8785258592200578
+            ],
+            "heldPointCount": 6,
+            "approved156WalnutRMSEGridMetres": [
+              1.4283334867868362,
+              1.4812215483860067
+            ],
+            "deferred164CourtRMSEGridMetres": [
+              7.0778452089709045,
+              3.04875385936417
+            ],
+            "deferred166CourtRMSEGridMetres": [
+              10.34836029173591,
+              3.6340831599253525
+            ],
+            "deferred166VineRMSEGridMetres": [
+              12.777022898631868,
+              1.366361495717233
+            ],
+            "aerialPointDistancesGridMetres": {
+              "Walnut E 13th": {
+                "1930": [
+                  5.799737314471725,
+                  2.999171665016386
+                ],
+                "1950": [
+                  5.384615637529703,
+                  2.496273897433941
+                ]
+              },
+              "Court E 13th": {
+                "1930": [
+                  9.417753364258616,
+                  3.267197549306562
+                ],
+                "1950": [
+                  5.880987889228977,
+                  1.5226358504216855
+                ]
+              }
+            }
+          },
+          "limitations": "The 156 and 164 joins entered the fit and are not held tests. The six cadastral checks share lineage, and the 1930s/1950s use travel centers and have unbounded local registration bias. The uncertain west and east joins involve deferred sheets. The bounded renderer found a pre-existing clipped Grand Avenue probe on locked 156 outside the 165 work area."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Owner approved displayed placement. Trimming and overlap checks remain open.",
+          "source": [
+            "docs/review-20261231-batch.md",
+            "docs/review-20261231-overlaps.md",
+            "docs/runs/20261229T005225Z-sheet-165-correction/placement.json"
+          ],
+          "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Revised mask adjusted along the review group boundary. Position unchanged.",
+          "source": [
+            "docs/runs/20261231-revised-trims/README.md",
+            "docs/runs/20261231-revised-trims/measurements.json"
+          ],
+          "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
         }
       ],
       "initialTrackerStatus": "deferred",

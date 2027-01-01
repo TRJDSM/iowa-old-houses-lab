@@ -1,0 +1,22 @@
+{
+  "schema": "highland-park-spatial-screen-v1",
+  "cornersSHA256": "1296f4585368db365238de89f5733ea09df292cfc27399f9fce74bae3d8c0d8f",
+  "sourceHashes": {
+    "206": "4f581efbae99b06745bd7a5a778880f6cd6ac27652ad9d2c602c1d5e0a2296a3",
+    "207": "75b1fcae3ac4662e85a847761d028d0daf58e5e726017c37710aef9de8c37bf2",
+    "208a": "b53b01cedd53f84a8db27e48bb9cca224628e30840565563a85f144ff1ab2002",
+    "208b": "b53b01cedd53f84a8db27e48bb9cca224628e30840565563a85f144ff1ab2002",
+    "209": "674fd6e1b21e9d0468ba69a2b1dfb71e07b1ef3939a1923a22413f9c89205aaf",
+    "210": "84f61db65aadd674264e2a88ae85df5d6fd21b085e0b43e5dc977ae3818160ff",
+    "211": "19c1bfd50d0aa5f29ed4600412b83872b1b10f23e6535dc26fceeca545affbc0",
+    "212": "c078b3e38b52905cd6ce5e0483c46b84e15044d89d6c10baa08892cb90b8c537"
+  },
+  "reference": {
+    "url": "https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query?f=json&geometry=-93.6295%2C41.6193%2C-93.6140%2C41.6320&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&returnIdsOnly=true",
+    "sha256": "682b4744e27b50a6ede243172da5113d7c6e54bbaed6cf912f31bbf026de1013"
+  },
+  "parcelExportSHA256": "7b6183cc6202fd9a0bc4899aceb4eee7655782edc9438c3ecc69b95cf8936d38",
+  "split": "Freeze named roads and block groups before reporting residuals. Every Ovid, Boston, New York and Euclid comparison is geographically withheld from fitting across the batch. Parts share source pixels and parcel lineage. All groups are exploratory because parcel overlays were visually inspected before selection.",
+  "comparison": "Use identity and translations first. Show rigid and similarity mathematically where supported. Require material gain beyond 2\u20133 px source pick uncertainty, consistent geographically withheld benefit and outward seam checks. Modern parcels share cadastral lineage and cannot distinguish shared bias. Right-of-way changes or resurfacing are not identified with one source.",
+  "scope": "Pixels in the measured full unrotated archival preview. Modern reference is the manually identified cadastral vertex near the target label; accept only an unambiguous target within 13 preview px. Preserve missing targets as failed ties and do not adapt the frozen group after scoring."
+}

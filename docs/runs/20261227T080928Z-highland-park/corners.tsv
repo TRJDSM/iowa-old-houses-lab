@@ -1,0 +1,65 @@
+label	role	group	feature	x	y	target_x	target_y
+206	fit	Douglas	Douglas/Hamilton NE	103	390	108	390
+206	fit	Douglas	Douglas/Bowman NW	425	391	425	391
+206	fit	Douglas	Douglas/Bowman NE	485	391	484	391
+206	fit	Douglas	Douglas/Oxford SW (old campus corner)	804	459	806	460
+206	check	Euclid	Euclid/Cambridge NW	1181	1151	1182	1150
+206	check	Euclid	Euclid/Oxford NE	864	1150	864	1152
+206	check	Euclid	Euclid/Bowman SW	420	1250	420	1250
+206	check	Euclid	Euclid/Bowman SE	483	1250	476	1249
+207	fit	Clinton	Clinton/6th NW	368	280	368	280
+207	fit	Clinton	Clinton/6th SW	368	339	368	339
+207	fit	Oak	Oak/6th NW	371	1080	371	1081
+207	fit	Oak	Oak/6th SW	371	1142	371	1141
+207	check	Euclid	Euclid/Yale NE	819	655	819	655
+207	check	Euclid	Euclid/6th SE	444	747	445	747
+207	check	Ovid	Ovid/Yale NW	763	1412	763	1412
+207	check	Ovid	Ovid/Yale NE	819	1411	819	1411
+208a	fit	Vassar-north	Vassar east side lot line south of top framing	106	140	105	130
+208a	fit	Harvard-south	Harvard east side eighth lot line north of Ovid	482	1175	482	1175
+208a	fit	Harvard-north	Harvard east side north of Euclid and below hydrant	478	369	478	366
+208a	check	Euclid	Euclid/Vassar NE	107	660	107	660
+208a	check	Euclid	Euclid/Harvard SW	423	755	422	755
+208a	check	Ovid	Ovid/Harvard NW	425	1417	425	1420
+208a	check	Ovid	Ovid/Harvard NE	482	1417	482	1421
+208b	fit	Bowman-block6	Bowman west side first lot line south of Euclid	1181	822	1180	822
+208b	fit	Bowman-block6	Bowman west side fourth lot line south of Euclid	1181	997	1180	996
+208b	fit	Alley-block6	East side alley at fourth lot line south of Euclid	1031	997	1031	996
+208b	check	Euclid	Euclid/Bowman SW	1181	753	1180	752
+208b	check	Ovid	Ovid/Bowman NW	1182	1415	1182	1415
+208b	check	Ovid	Ovid/Block 6 east alley return	1030	1415	1031	1415
+209	fit	Denver	Denver/6th NE	500	436	500	436
+209	fit	Denver	Denver/Yale NW	823	435	823	432
+209	fit	Baltimore	Baltimore/6th SE	501	867	501	867
+209	fit	Baltimore	Baltimore/Yale SW	826	863	826	863
+209	check	Ovid	Ovid/6th SE	499	140	499	135
+209	check	Ovid	Ovid/Yale SE	880	134	880	133
+209	check	Boston	Boston/6th NE	502	1331	502	1336
+209	check	Boston	Boston/Vassar NW	1209	1339	1210	1336
+210	fit	Tiffin	Tiffin/Hamilton NE	855	848	856	848
+210	fit	Tiffin	Tiffin/Bowman NW	1173	847	1173	846
+210	fit	Tiffin	Tiffin/Hamilton SE	855	904	855	903
+210	fit	Tiffin	Tiffin/Bowman SW	1175	903	1175	903
+210	check	Ovid	Ovid/Harvard SW	415	152	420	151
+210	check	Ovid	Ovid/Hamilton SE	855	152	856	151
+210	check	Boston	Boston/Harvard NW	415	1339	421	1348
+210	check	Boston	Boston/Hamilton NW	786	1339	787	1351
+211	fit	Corning	Corning/6th NE	453	737	454	737
+211	fit	Corning	Corning/6th SW	378	794	378	795
+211	fit	Corning	Corning/Yale SE	832	795	832	795
+211	fit	Corning	Corning/Vassar NW	1148	736	1148	737
+211	check	Boston	Boston/6th SE	453	170	453	170
+211	check	Boston	Boston/Vassar SW	1148	171	1148	169
+211	check	New-York	New York/7th NE	65	1318	65	1319
+211	check	New-York	New York/6th NE	453	1319	454	1319
+211	check	New-York	New York/Yale NE	832	1318	833	1319
+212	fit	Corning	Corning/Vassar NE	89	749	99	750
+212	fit	Corning	Corning/Harvard NW	411	748	413	749
+212	fit	Corning	Corning/Harvard SE	474	805	473	805
+212	fit	Corning	Corning/Hamilton SW	792	804	786	804
+212	fit	Hull	Hull/Hamilton SE	858	481	861	481
+212	check	Boston	Boston/Vassar SE	87	183	99	183
+212	check	Boston	Boston/Harvard SE	470	181	470	180
+212	check	New-York	New York/Harvard NE	470	1330	471	1330
+212	check	New-York	New York/Hamilton NW	790	1329	786	1330
+212	check	New-York	New York/Hamilton NE	859	1356	861	1355

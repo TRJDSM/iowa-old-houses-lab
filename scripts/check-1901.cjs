@@ -85,7 +85,8 @@ function without1891(viewer) {
 }
 const strip = h => h.trimEnd().replace(/const SHEETS=.*?;/,'').replace(/const REVIEWED1901=.*?;/,'');
 // Keep the reviewed Full Map comparison for 63/73 as well as pending sheets.
-const comparison = e=>e.status==='candidate_pending_review'||[63,73].includes(e.sheet)||(e.sheet===65&&["a","c"].includes(e.part));
+const comparison = e=>e.status==='candidate_pending_review'||[63,73,165,172,176,182,183].includes(e.sheet)
+  ||(e.sheet===71&&e.part==='b')||(e.sheet===213&&['c','d'].includes(e.part))||(e.sheet===65&&["a","c"].includes(e.part));
 const rollback = Object.fromEntries(tracker.entries.filter(comparison)
   .sort((a,b)=>a.key.localeCompare(b.key)).map(e=>[e.key,e.originalAnchors]));
 const full = 'window.SHEETS_=SHEETS.map(s=>{const a='+JSON.stringify(rollback)+'[s.id+":"+(s.part||"")];return a?{...s,a}:s});const san=new SCV(window.SHEETS_.filter';
@@ -98,10 +99,11 @@ assert.ok(unchanged.every(k=>tracker.entries.some(e=>e.key===k&&e.status==='reta
 const unchangedNames=tracker.entries.filter(e=>unchanged.includes(e.key)).sort((a,b)=>a.sheet-b.sheet||String(a.part||'').localeCompare(String(b.part||''))).map(e=>String(e.sheet)+(e.part||''));
 const names = tracker.entries.filter(e=>e.status==='candidate_pending_review')
   .sort((a,b)=>a.sheet-b.sheet).map(e=>String(e.sheet)+(e.part||''));
-const currentNote = tracker.approvedCount+' approved placements.'+(names.length
+const insetOnly = !names.length && unchangedNames.length===1 && unchangedNames[0]==='198b';
+const currentNote = insetOnly ? tracker.approvedCount+' approved placements. Only the 198b school inset near Washington and E 14th awaits review. The rest of Sheet 198 is separate. Trimming checks remain open. Small Street alignment remains uncertain near Pennsylvania and E 9th on Sheets 182 and 183.' : tracker.approvedCount+' approved placements.'+(names.length
   ? ' '+(names.length===1?'Sheet ':'Sheets ')+new Intl.ListFormat('en').format(names)
     +(names.length===1?' awaits human review. Choose 1901 Full Map to compare its original.':' await human review. Choose 1901 Full Map to compare their originals.')
-  : unchanged.length?'':' No pending candidates.')+(unchanged.length?' '+unchanged.length+' provisional unchanged placements await human review: '+new Intl.ListFormat('en').format(unchangedNames)+'. No coordinate changes; preliminary review is not certification.':'');
+  : unchanged.length?'':' No pending candidates.')+(unchanged.length?' '+unchanged.length+' provisional unchanged placements await human review: '+new Intl.ListFormat('en').format(unchangedNames)+'. No coordinate changes; preliminary review is not certification.':'')+" Small Street alignment remains uncertain near Pennsylvania and E 9th on Sheets 182 and 183.";
 assert.ok(html.includes(full) && html.includes(currentNote));
 // Pin the reviewed search block separately and still verify every other viewer byte.
 const search = h => h.slice(h.indexOf('var RX='),h.indexOf("M.on('click',function(ev){var b=document.querySelector('button[data-k="));
@@ -110,10 +112,52 @@ assert.equal(require('node:crypto').createHash('sha256').update(search(html)).di
 const margin=html.slice(html.indexOf('// Separate margin exception'),html.indexOf('const SHEETS84='));
 assert.equal(require('node:crypto').createHash('sha256').update(margin).digest('hex'),'b2378a0ab2bf197c4c9e7ed04e07629868c387cfc8517c1fc645da51895a36f9');
 assert.deepEqual(JSON.parse(html.match(/const margin47=(.*?);/)[1]),JSON.parse(read('data/controls/65-47-display.json')).masks);
-const block65=html.slice(html.indexOf('// Linked 65a/c'),html.indexOf('// Separate margin exception'));
+// Validate the independently recorded south masks and reverse only their exact viewer fragment.
+const southMasks = JSON.parse(read('data/controls/revised-south-edge-masks.json'));
+const southMaskLine = 'const revisedSouthMasks='+JSON.stringify(southMasks)+';\n';
+const approvedSouthKeys = ['0020:', '0022:'].map(n=>'g02629190101:02629_01_1901-'+n);
+const westKeys = ['0182:', '0183:'].map(n=>'g02629190102:02629_02_1901-'+n);
+for (const key of westKeys) {
+  const e=tracker.entries.find(e=>e.key===key);
+  assert.equal(e.status,'approved');
+  const trial=JSON.parse(read('docs/runs/20261231-west-review/'+e.sheet+'.json'));
+  assert.equal(trial.key,key);
+  assert.deepEqual(e.currentAnchors,trial.anchorAfter);
+  assert.deepEqual(southMasks[key],trial.maskAfter);
+  assert.deepEqual(base.sheets[tracker.entries.indexOf(e)].k,trial.maskBefore);
+}
+assert.ok(Object.keys(southMasks).some(k=>approvedSouthKeys.includes(k)));
+for (const [key, polygon] of Object.entries(southMasks)) {
+  assert.ok(approvedSouthKeys.includes(key)||westKeys.includes(key));
+  assert.ok(polygon.length >= 3 && polygon.every(p=>p.length===2 && p.every(n=>Number.isFinite(n)&&n>=0&&n<=1)));
+}
+const southMaskFragment = 'k:revisedSouthMasks[s.id+":"+(s.part||"")]||s.k';
+// Review-only seam cuts include the measured outer paper bounds. Prevent a second variable first-load crop.
+const batchFile = 'data/controls/revised-trims-20261231.json';
+const batchTrim = JSON.parse(read(batchFile));
+assert.equal(hash(batchFile),'25a542670a3d365d44387302af5cf304e63013e7');
+assert.equal(Object.keys(batchTrim).length,39);
+const batchLine = 'const reviewTrims='+JSON.stringify(batchTrim)+';\n';
+const batchUse = 'k:reviewTrims[s.id+":"+(s.part||"")]||revisedSouthMasks[s.id+":"+(s.part||"")]||s.k';
+const batchPaper = 'display1901.forEach((s,i)=>{if(reviewTrims[s.id+":"+(s.part||"")])sanReviewed._S[i].pb=null;});\n';
+for(const fragment of [batchLine,batchUse,batchPaper]) assert.equal(html.split(fragment).length,2);
+assert.ok(html.split('const sanReviewed=new SCV(')[1].split('\n')[0].includes(batchUse));
+assert.ok(html.indexOf(batchPaper)>html.indexOf('const sanReviewed=new SCV('));
+for(const [id,points] of Object.entries(batchTrim)){
+  const e=tracker.entries.find(x=>x.key===id);
+  assert.ok(e && (e.status==='approved'||unchanged.includes(id)));
+  assert.ok(!(id in southMasks));
+  assert.ok(points.length>=3&&points.every(p=>p.length===2&&p.every(v=>Number.isFinite(v)&&v>=0&&v<=1)));
+}
+const withoutBatch=html.replace(batchLine,'').replace(batchUse,southMaskFragment).replace(batchPaper,'');
+assert.equal(withoutBatch.split(southMaskLine).length,2);
+assert.equal(withoutBatch.split(southMaskFragment).length,2);
+assert.ok(withoutBatch.split('const sanReviewed=new SCV(')[1].split('\n')[0].includes(southMaskFragment));
+const withoutSouthMasks = withoutBatch.replace(southMaskLine,'').replace(southMaskFragment,'k:s.k');
+const block65=withoutSouthMasks.slice(withoutSouthMasks.indexOf('// Linked 65a/c'),withoutSouthMasks.indexOf('// Separate margin exception'));
 assert.equal(require('node:crypto').createHash('sha256').update(block65).digest('hex'),'b727c6d40dcaddfeec2bc75dfca03d1553018c685379b568aa61a8501ab90076');
 const legacyReviewed=original.slice(original.indexOf('window.REVIEWED1901_=REVIEWED1901;'),original.indexOf('const SHEETS84='));
-const comparable=without1891(without1957(withoutIndex1901(html))).replace(margin,'').replace('\n'+block65,()=>legacyReviewed);
+const comparable=without1891(without1957(withoutIndex1901(withoutSouthMasks))).replace(margin,'').replace('\n'+block65,()=>legacyReviewed);
 assert.equal(strip(comparable).replace(search(html),()=>search(original)),strip(original).replace(legacy,full).replace(priorNote,currentNote));
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).filter(s=>s.trim());
 assert.ok(scripts.length);
@@ -127,6 +171,21 @@ assert.equal(locked.size,lock.approvals.length);
 const key = s => s.id+':'+(s.part||'');
 const frozen = ['0011:','0019:','0020:','0021:','0022:','0024:','0026:a','0027:','0028:','0049:'].map(s=>'g02629190101:02629_01_1901-'+s);
 assert.equal(tracker.approvedCount,locked.size);
+const ownerBatch=JSON.parse(read('docs/review-20261231-batch.json'));
+assert.equal(new Set(ownerBatch.map(e=>e.key)).size,29);
+for (const entry of ownerBatch) {
+  const approved=locked.get(entry.key);
+  assert.ok(approved);
+  assert.deepEqual(approved.anchors,entry.anchors);
+  assert.equal(approved.report,entry.report);
+  assert.equal(approved.approvalRecord,'docs/review-20261231-batch.md');
+  if(entry.corrected) {
+    const r=JSON.parse(read(approved.report));
+    assert.equal(r.key,entry.key);
+    assert.deepEqual(r.anchorAfter,approved.anchors);
+    assert.deepEqual(r.anchorBefore,tracker.entries.find(e=>e.key===entry.key).originalAnchors);
+  }
+}
 for (const k of frozen) {
   assert.ok(locked.has(k));
   assert.deepEqual(locked.get(k).anchors,lockedViewer.find(s=>key(s)===k).a);

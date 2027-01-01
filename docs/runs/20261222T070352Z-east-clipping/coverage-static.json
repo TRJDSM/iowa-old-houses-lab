@@ -1,0 +1,684 @@
+{
+  "191": {
+    "source": {
+      "key": "g02629190102:02629_02_1901-0191:",
+      "sha256": "a6621c926bf957f956714aecaf6f04ac0397fd344756b392a4dce870dde8cb5b",
+      "originalSize": [
+        6718,
+        7914
+      ],
+      "previewSize": [
+        1358,
+        1600
+      ],
+      "anchors": [
+        [
+          41.5988655,
+          -93.6096843
+        ],
+        [
+          41.5987941,
+          -93.6056525
+        ],
+        [
+          41.5953282,
+          -93.6096191
+        ]
+      ]
+    },
+    "maskBefore": [
+      [
+        0.133,
+        0
+      ],
+      [
+        0.713,
+        0
+      ],
+      [
+        0.838,
+        0.845
+      ],
+      [
+        0.143,
+        0.94
+      ]
+    ],
+    "maskAfter": [
+      [
+        0.18188512518409425,
+        0.059375
+      ],
+      [
+        0.7908689248895434,
+        0.059375
+      ],
+      [
+        0.7967599410898379,
+        0.9725
+      ],
+      [
+        0.18188512518409425,
+        0.9725
+      ]
+    ],
+    "features": [
+      {
+        "feature": "Small Street east-end dwelling",
+        "original": {
+          "status": "completely excluded",
+          "units": "full-source UV squared",
+          "retained": 0.0,
+          "excluded": 0.0017304860088365238,
+          "fraction_retained": 0.0
+        },
+        "trial": {
+          "status": "fully retained",
+          "units": "full-source UV squared",
+          "retained": 0.0017304860088365238,
+          "excluded": 0.0,
+          "fraction_retained": 1.0
+        },
+        "spec": {
+          "key": "g02629190102:02629_02_1901-0191:",
+          "owner": "191",
+          "feature": "Small Street east-end dwelling",
+          "region": "full",
+          "frame": "full-source-uv",
+          "provenance": "Unrotated archival scan preview; same physical feature through both masks",
+          "uncertainty": "Approximate ink envelope. Partial pixels and ink attribution vary with resampling.",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  0.7488954344624448,
+                  0.875
+                ],
+                [
+                  0.7488954344624448,
+                  0.93375
+                ],
+                [
+                  0.719440353460972,
+                  0.93375
+                ],
+                [
+                  0.719440353460972,
+                  0.875
+                ],
+                [
+                  0.7488954344624448,
+                  0.875
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "feature": "Fremont corner drugstore",
+        "original": {
+          "status": "fully retained",
+          "units": "full-source UV squared",
+          "retained": 0.0005716126656848315,
+          "excluded": 0.0,
+          "fraction_retained": 1.0
+        },
+        "trial": {
+          "status": "fully retained",
+          "units": "full-source UV squared",
+          "retained": 0.0005716126656848315,
+          "excluded": 0.0,
+          "fraction_retained": 1.0
+        },
+        "spec": {
+          "key": "g02629190102:02629_02_1901-0191:",
+          "owner": "191",
+          "feature": "Fremont corner drugstore",
+          "region": "full",
+          "frame": "full-source-uv",
+          "provenance": "Unrotated archival scan preview; same physical feature through both masks",
+          "uncertainty": "Approximate ink envelope. Partial pixels and ink attribution vary with resampling.",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  0.6752577319587629,
+                  0.096875
+                ],
+                [
+                  0.6752577319587629,
+                  0.125625
+                ],
+                [
+                  0.6553755522827688,
+                  0.125625
+                ],
+                [
+                  0.6553755522827688,
+                  0.096875
+                ],
+                [
+                  0.6752577319587629,
+                  0.096875
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "feature": "E 9th dwelling with rear addition",
+        "original": {
+          "status": "partially clipped",
+          "units": "full-source UV squared",
+          "retained": 0.0005774771243823563,
+          "excluded": 0.0005712710346750804,
+          "fraction_retained": 0.5027012403277181
+        },
+        "trial": {
+          "status": "fully retained",
+          "units": "full-source UV squared",
+          "retained": 0.0011487481590574367,
+          "excluded": 0.0,
+          "fraction_retained": 1.0
+        },
+        "spec": {
+          "key": "g02629190102:02629_02_1901-0191:",
+          "owner": "191",
+          "feature": "E 9th dwelling with rear addition",
+          "region": "full",
+          "frame": "full-source-uv",
+          "provenance": "Unrotated archival scan preview; same physical feature through both masks",
+          "uncertainty": "Approximate ink envelope. Partial pixels and ink attribution vary with resampling.",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  0.7547864506627393,
+                  0.13875
+                ],
+                [
+                  0.7547864506627393,
+                  0.16875
+                ],
+                [
+                  0.7164948453608248,
+                  0.16875
+                ],
+                [
+                  0.7164948453608248,
+                  0.13875
+                ],
+                [
+                  0.7547864506627393,
+                  0.13875
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "feature": "Small Street interior dwelling",
+        "original": {
+          "status": "partially clipped",
+          "units": "full-source UV squared",
+          "retained": 0.0006302416139147314,
+          "excluded": 0.0007905058087656781,
+          "fraction_retained": 0.4435986325603924
+        },
+        "trial": {
+          "status": "fully retained",
+          "units": "full-source UV squared",
+          "retained": 0.0014207474226804095,
+          "excluded": 0.0,
+          "fraction_retained": 1.0
+        },
+        "spec": {
+          "key": "g02629190102:02629_02_1901-0191:",
+          "owner": "191",
+          "feature": "Small Street interior dwelling",
+          "region": "full",
+          "frame": "full-source-uv",
+          "provenance": "Unrotated archival scan preview; same physical feature through both masks",
+          "uncertainty": "Approximate ink envelope. Partial pixels and ink attribution vary with resampling.",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  0.44477172312223856,
+                  0.88375
+                ],
+                [
+                  0.44477172312223856,
+                  0.923125
+                ],
+                [
+                  0.40868924889543445,
+                  0.923125
+                ],
+                [
+                  0.40868924889543445,
+                  0.88375
+                ],
+                [
+                  0.44477172312223856,
+                  0.88375
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "feature": "E 9th rear court outbuilding",
+        "original": {
+          "status": "fully retained",
+          "units": "full-source UV squared",
+          "retained": 0.001143225331369666,
+          "excluded": 0.0,
+          "fraction_retained": 1.0
+        },
+        "trial": {
+          "status": "fully retained",
+          "units": "full-source UV squared",
+          "retained": 0.001143225331369666,
+          "excluded": 0.0,
+          "fraction_retained": 1.0
+        },
+        "spec": {
+          "key": "g02629190102:02629_02_1901-0191:",
+          "owner": "191",
+          "feature": "E 9th rear court outbuilding",
+          "region": "full",
+          "frame": "full-source-uv",
+          "provenance": "Unrotated archival scan preview; same physical feature through both masks",
+          "uncertainty": "Approximate ink envelope. Partial pixels and ink attribution vary with resampling.",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  0.7503681885125184,
+                  0.584375
+                ],
+                [
+                  0.7503681885125184,
+                  0.606875
+                ],
+                [
+                  0.6995581737849779,
+                  0.606875
+                ],
+                [
+                  0.6995581737849779,
+                  0.584375
+                ],
+                [
+                  0.7503681885125184,
+                  0.584375
+                ]
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "192": {
+    "source": {
+      "key": "g02629190102:02629_02_1901-0192:",
+      "sha256": "721022f5996a512529bbd85533481942e768b0d9aed67cc0e569815016e74afc",
+      "originalSize": [
+        6718,
+        7914
+      ],
+      "previewSize": [
+        1358,
+        1600
+      ],
+      "anchors": [
+        [
+          41.5994599,
+          -93.6082103
+        ],
+        [
+          41.6002347,
+          -93.604315
+        ],
+        [
+          41.595985,
+          -93.6070065
+        ]
+      ]
+    },
+    "maskBefore": [
+      [
+        0.913,
+        0.968
+      ],
+      [
+        0.147,
+        0.968
+      ],
+      [
+        0.396,
+        0.053
+      ],
+      [
+        0.913,
+        0.115
+      ]
+    ],
+    "maskAfter": [
+      [
+        0.14580265095729014,
+        0.0275
+      ],
+      [
+        0.4050073637702504,
+        0.0825
+      ],
+      [
+        0.4477172312223859,
+        0.03
+      ],
+      [
+        0.5898379970544919,
+        0.053125
+      ],
+      [
+        0.9138438880706922,
+        0.054375
+      ],
+      [
+        0.9138438880706922,
+        0.97
+      ],
+      [
+        0.14580265095729014,
+        0.97
+      ],
+      [
+        0.3490427098674521,
+        0.3175
+      ],
+      [
+        0.08247422680412371,
+        0.256875
+      ]
+    ],
+    "features": [
+      {
+        "feature": "Filmore/E Center west dwelling",
+        "original": {
+          "status": "completely excluded",
+          "units": "full-source UV squared",
+          "retained": 0.0,
+          "excluded": 0.001227908689248895,
+          "fraction_retained": 0.0
+        },
+        "trial": {
+          "status": "fully retained",
+          "units": "full-source UV squared",
+          "retained": 0.001227908689248895,
+          "excluded": 0.0,
+          "fraction_retained": 1.0
+        },
+        "spec": {
+          "key": "g02629190102:02629_02_1901-0192:",
+          "owner": "192",
+          "feature": "Filmore/E Center west dwelling",
+          "region": "full",
+          "frame": "full-source-uv",
+          "provenance": "Unrotated archival scan preview; same physical feature through both masks",
+          "uncertainty": "Approximate ink envelope. Partial pixels and ink attribution vary with resampling.",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  0.20618556701030927,
+                  0.04625
+                ],
+                [
+                  0.20618556701030927,
+                  0.075
+                ],
+                [
+                  0.1634756995581738,
+                  0.075
+                ],
+                [
+                  0.1634756995581738,
+                  0.04625
+                ],
+                [
+                  0.20618556701030927,
+                  0.04625
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "feature": "Filmore near E 12th dwelling",
+        "original": {
+          "status": "partially clipped",
+          "units": "full-source UV squared",
+          "retained": 0.0006079931121479329,
+          "excluded": 0.0005849376684117144,
+          "fraction_retained": 0.509663361911662
+        },
+        "trial": {
+          "status": "fully retained",
+          "units": "full-source UV squared",
+          "retained": 0.0011929307805596473,
+          "excluded": 0.0,
+          "fraction_retained": 1.0
+        },
+        "spec": {
+          "key": "g02629190102:02629_02_1901-0192:",
+          "owner": "192",
+          "feature": "Filmore near E 12th dwelling",
+          "region": "full",
+          "frame": "full-source-uv",
+          "provenance": "Unrotated archival scan preview; same physical feature through both masks",
+          "uncertainty": "Approximate ink envelope. Partial pixels and ink attribution vary with resampling.",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  0.8600883652430045,
+                  0.085
+                ],
+                [
+                  0.8600883652430045,
+                  0.13
+                ],
+                [
+                  0.833578792341679,
+                  0.13
+                ],
+                [
+                  0.833578792341679,
+                  0.085
+                ],
+                [
+                  0.8600883652430045,
+                  0.085
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "feature": "Filmore public corner row",
+        "original": {
+          "status": "partially clipped",
+          "units": "full-source UV squared",
+          "retained": 0.0010353815889537028,
+          "excluded": 0.00015202636391816612,
+          "fraction_retained": 0.8719678746041116
+        },
+        "trial": {
+          "status": "fully retained",
+          "units": "full-source UV squared",
+          "retained": 0.001187407952871869,
+          "excluded": 0.0,
+          "fraction_retained": 1.0
+        },
+        "spec": {
+          "key": "g02629190102:02629_02_1901-0192:",
+          "owner": "192",
+          "feature": "Filmore public corner row",
+          "region": "full",
+          "frame": "full-source-uv",
+          "provenance": "Unrotated archival scan preview; same physical feature through both masks",
+          "uncertainty": "Approximate ink envelope. Partial pixels and ink attribution vary with resampling.",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  0.5051546391752577,
+                  0.06
+                ],
+                [
+                  0.5051546391752577,
+                  0.086875
+                ],
+                [
+                  0.46097201767304863,
+                  0.086875
+                ],
+                [
+                  0.46097201767304863,
+                  0.06
+                ],
+                [
+                  0.5051546391752577,
+                  0.06
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "feature": "E 9th western rear shed",
+        "original": {
+          "status": "completely excluded",
+          "units": "full-source UV squared",
+          "retained": 0.0,
+          "excluded": 0.0006296023564064801,
+          "fraction_retained": 0.0
+        },
+        "trial": {
+          "status": "fully retained",
+          "units": "full-source UV squared",
+          "retained": 0.0006296023564064801,
+          "excluded": 0.0,
+          "fraction_retained": 1.0
+        },
+        "spec": {
+          "key": "g02629190102:02629_02_1901-0192:",
+          "owner": "192",
+          "feature": "E 9th western rear shed",
+          "region": "full",
+          "frame": "full-source-uv",
+          "provenance": "Unrotated archival scan preview; same physical feature through both masks",
+          "uncertainty": "Approximate ink envelope. Partial pixels and ink attribution vary with resampling.",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  0.3394698085419735,
+                  0.155625
+                ],
+                [
+                  0.3394698085419735,
+                  0.178125
+                ],
+                [
+                  0.3114874815905744,
+                  0.178125
+                ],
+                [
+                  0.3114874815905744,
+                  0.155625
+                ],
+                [
+                  0.3394698085419735,
+                  0.155625
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "feature": "Interior E 11th dwelling",
+        "original": {
+          "status": "fully retained",
+          "units": "full-source UV squared",
+          "retained": 0.0009706369661266539,
+          "excluded": 0.0,
+          "fraction_retained": 1.0
+        },
+        "trial": {
+          "status": "fully retained",
+          "units": "full-source UV squared",
+          "retained": 0.0009706369661266539,
+          "excluded": 0.0,
+          "fraction_retained": 1.0
+        },
+        "spec": {
+          "key": "g02629190102:02629_02_1901-0192:",
+          "owner": "192",
+          "feature": "Interior E 11th dwelling",
+          "region": "full",
+          "frame": "full-source-uv",
+          "provenance": "Unrotated archival scan preview; same physical feature through both masks",
+          "uncertainty": "Approximate ink envelope. Partial pixels and ink attribution vary with resampling.",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  0.6391752577319587,
+                  0.70875
+                ],
+                [
+                  0.6391752577319587,
+                  0.744375
+                ],
+                [
+                  0.6119293078055965,
+                  0.744375
+                ],
+                [
+                  0.6119293078055965,
+                  0.70875
+                ],
+                [
+                  0.6391752577319587,
+                  0.70875
+                ]
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

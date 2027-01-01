@@ -150,6 +150,11 @@ def print_clipping(result):
 
 
 def print_report(command, result):
+    if command == "fast-check":
+        from lab_fast_check import print_fast_check
+
+        print_fast_check(result)
+        return
     if command == "reference":
         from lab_reference import print_reference
 
@@ -287,12 +292,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     for name in ("audit", "status", "inspect", "clip", "screen", "evidence", "translate", "align", "geo", "seam",
-                 "evaluate", "joint", "joint-fit", "batch", "reference"):
+                 "evaluate", "joint", "joint-fit", "batch", "reference", "fast-check"):
         command = commands.add_parser(name)
         command.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
         if name in ("inspect", "clip"):
             command.add_argument("source_id", help="Exact source ID")
             command.add_argument("part", help="Exact part, or '' for an unsplit scan")
+        if name == "fast-check":
+            command.add_argument("sheets", nargs="+", type=int, help="Unsplit East Screen sheet numbers")
         if name == "batch":
             command.add_argument("--output", required=True, type=Path, help="Batch directory outside Git")
             command.add_argument("--key", action="append", help="Exact placement key for subset runs")
@@ -338,6 +345,10 @@ def main():
     try:
         if args.command == "audit":
             result = audit()
+        elif args.command == "fast-check":
+            from lab_fast_check import fast_check
+
+            result = fast_check(read_json, args.sheets)
         elif args.command == "joint-fit":
             from lab_joint_fit import run_manifest
 

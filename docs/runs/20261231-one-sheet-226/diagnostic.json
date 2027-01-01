@@ -1,0 +1,315 @@
+{
+  "sheet": "226",
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.2.4",
+    "pyproj": "3.7.1",
+    "proj": "9.6.0",
+    "epsg_db": "v12.004"
+  },
+  "code_sha256": {
+    "offline_trials.py": "ccdab7c0b8892e298d1fcdc723cad2a724430f6703c93706d6ca000c6a430857",
+    "lab_fast_check.py": "008abc60ce44f57a1696c56b5f093371965865a7c7fceea0c3dad1ad31fe106f",
+    "lab_coordinates.py": "5d7a23a223d7fc571f63cd51503471ee1ac4c8d737c2044dff07ba231833ab01",
+    "lab_transform.py": "fb61b420d1063755eb402291388ebd0ba563e2f2e9f6b806da5442d43fcbf391"
+  },
+  "input_sha256": {
+    "data/placement-tracker.json": "b4edf6b4e0fee8f3aab80d5d690caa7f08efb36bd72495032a124c2dddc1ed91",
+    "data/placement-confidence.json": "d4eb186d3c4522976495f0471824e9aaed185a2bbae7d53f50286f9d73df7285",
+    "data/baseline-1901.json": "ccd7534e7646c56079d3f12977b5f87f822001263dcd5034f3e4cb988966b9ea",
+    "data/approved-anchors.json": "dbff0be6e9370acd982bc6b7bded99a73da05203629236aed86f2a05ea76c005",
+    "data/controls/east-screen-01.json": "95d9ba43114827208afbf3b425966decbcab3ce8049751641094f34493b8d3a9",
+    "data/controls/east-screen-02.json": "f8e000dbb4ffbc02348f72d6268dfb4b6666d752d40026c625dd3f08d38ea8a8",
+    "data/controls/north-screen-01.json": "12d7d58f1c10f8e3d01aa0609825f7cc2647766223685139023315a6a8a75e7f",
+    "data/controls/west-screen-01.json": "7365be63296cd5d868e549f788e45a985cddf1fb67b46a4f920bbde2bdd5065f",
+    "docs/runs/20261222T062644Z-east-residential/observations.json": "2034d31935d10937574e829eb1260d8443494cf146314aba6f9b912651564f8e",
+    "docs/runs/20261227T080928Z-highland-park/highland-observations.json": "7fa1753f206e0baf532d57176b1366131c4b27de85e84285d2a8913dc370c34a",
+    "docs/runs/20261227T082126Z-outstanding-controls/outstanding-observations.json": "4759c835507f3b388afc67d9678d00518e7de28632af152c001fb0780fbc112d",
+    "docs/runs/20261227T082126Z-outstanding-controls/outstanding-joins.json": "727f85a36f48a168d6f3a119f756bd3bbc5c222470fe561a9afc21f76f4dfe48",
+    "docs/runs/20261227T083257Z-south-residential/south-observations.json": "b376a215bec0f895e130940ac4d439f029318271f82c851cdafaf15a5882750c",
+    "docs/runs/20261227T083257Z-south-residential/south-joins.json": "1b25951280d385e9826f26c1c4bec390269dfe3ad3d34933c11c1d9943ea24b6",
+    "docs/runs/20261228T233753Z-valley-junction/valley-observations.json": "f6c80ab3db3a4c819ecb67b3e8f762e0f6276c0962ed84592e773d6dba1db3e8",
+    "docs/runs/20261228T233753Z-valley-junction/valley-joins.json": "96fb303b311c3650223e1753bf1193b56dd0890a0cb7556a77fa67e2d6546498"
+  },
+  "diagnostic": {
+    "key": "g02629190102:02629_02_1901-0226:",
+    "source": "docs/runs/20261227T083257Z-south-residential/south-observations.json",
+    "confidence": "low",
+    "prior_note": "At current anchors held RMSE is 19.34 m. A 3.51 degree rigid trial gives 7.90 m and substantially improves middle and south Garfield ties. The original mask clips two churches. A local corrected-geometry mask replay restores them, with far-east geographic and publication safeguards still open.",
+    "original_anchors_lat_lon": [
+      [
+        41.576455,
+        -93.6101339
+      ],
+      [
+        41.5755394,
+        -93.6063282
+      ],
+      [
+        41.5729703,
+        -93.6117661
+      ]
+    ],
+    "fit_count": 5,
+    "trials": {
+      "shift": {
+        "trial_anchors_lat_lon": [
+          [
+            41.576471969045286,
+            -93.60994837534496
+          ],
+          [
+            41.575556362896066,
+            -93.60614267689289
+          ],
+          [
+            41.57298727161875,
+            -93.61158058576471
+          ]
+        ],
+        "held": {
+          "count": 6,
+          "before_m": 19.339410806777735,
+          "after_m": 14.65827499465443,
+          "worst_after_m": 17.830786579924037,
+          "regressions": [
+            {
+              "feature": "S 4th/Garfield NE",
+              "before_m": 2.6186770293801294,
+              "after_m": 17.830786579924037
+            },
+            {
+              "feature": "S 4th/Jackson NW",
+              "before_m": 0.44618078612632733,
+              "after_m": 16.027150857936324
+            },
+            {
+              "feature": "S 4th/Jackson NE",
+              "before_m": 1.7357126016298439,
+              "after_m": 15.951655616423125
+            }
+          ]
+        },
+        "joins": {
+          "count": 6,
+          "before_m": 10.909612803573706,
+          "after_m": 11.611151849704658,
+          "worst_after_m": 17.137083663581578,
+          "regressions": [
+            {
+              "feature": "g02629190102:02629_02_1901-0225: S 4th/Garfield NE",
+              "before_m": 1.9932380340480713,
+              "after_m": 17.137083663581578
+            },
+            {
+              "feature": "g02629190102:02629_02_1901-0225: S 4th/Garfield SE",
+              "before_m": 2.378466804269229,
+              "after_m": 16.28478410932228
+            },
+            {
+              "feature": "g02629190102:02629_02_1901-0225: S 5th/Garfield NE",
+              "before_m": 7.4109765942618875,
+              "after_m": 11.258766073259187
+            },
+            {
+              "feature": "g02629190102:02629_02_1901-0225: S 5th/Garfield SE",
+              "before_m": 9.052527694663704,
+              "after_m": 9.547247426914184
+            }
+          ]
+        },
+        "flags": [
+          "local regression",
+          "join regression"
+        ],
+        "witnesses": {}
+      },
+      "rigid": {
+        "trial_anchors_lat_lon": [
+          [
+            41.57642545179438,
+            -93.61016357418195
+          ],
+          [
+            41.57568661463529,
+            -93.60629032796554
+          ],
+          [
+            41.57287222173099,
+            -93.61150845990338
+          ]
+        ],
+        "held": {
+          "count": 6,
+          "before_m": 19.339410806777735,
+          "after_m": 7.898248137379145,
+          "worst_after_m": 8.75281292386796,
+          "regressions": [
+            {
+              "feature": "S 4th/Garfield NE",
+              "before_m": 2.6186770293801294,
+              "after_m": 4.109675742221834
+            },
+            {
+              "feature": "S 4th/Jackson NW",
+              "before_m": 0.44618078612632733,
+              "after_m": 8.406192009840625
+            },
+            {
+              "feature": "S 4th/Jackson NE",
+              "before_m": 1.7357126016298439,
+              "after_m": 7.997220234845541
+            }
+          ]
+        },
+        "joins": {
+          "count": 6,
+          "before_m": 10.909612803573706,
+          "after_m": 3.753893589888907,
+          "worst_after_m": 6.284191893082818,
+          "regressions": [
+            {
+              "feature": "g02629190102:02629_02_1901-0225: S 4th/Garfield NE",
+              "before_m": 1.9932380340480713,
+              "after_m": 3.436600753094754
+            },
+            {
+              "feature": "g02629190102:02629_02_1901-0225: S 4th/Garfield SE",
+              "before_m": 2.378466804269229,
+              "after_m": 3.2461777840333905
+            }
+          ]
+        },
+        "flags": [
+          "local regression",
+          "join regression"
+        ],
+        "witnesses": {}
+      },
+      "similarity": {
+        "trial_anchors_lat_lon": [
+          [
+            41.576403463053225,
+            -93.6101555257715
+          ],
+          [
+            41.575671901807794,
+            -93.60632042155993
+          ],
+          [
+            41.572885222892275,
+            -93.61148716870184
+          ]
+        ],
+        "held": {
+          "count": 6,
+          "before_m": 19.339410806777735,
+          "after_m": 6.761432363855089,
+          "worst_after_m": 7.835073961717894,
+          "regressions": [
+            {
+              "feature": "S 4th/Garfield NE",
+              "before_m": 2.6186770293801294,
+              "after_m": 4.6868865274240035
+            },
+            {
+              "feature": "S 4th/Jackson NW",
+              "before_m": 0.44618078612632733,
+              "after_m": 6.7248596924959445
+            },
+            {
+              "feature": "S 4th/Jackson NE",
+              "before_m": 1.7357126016298439,
+              "after_m": 6.26148858809823
+            }
+          ]
+        },
+        "joins": {
+          "count": 6,
+          "before_m": 10.909612803573706,
+          "after_m": 3.760590262704322,
+          "worst_after_m": 5.506023972343951,
+          "regressions": [
+            {
+              "feature": "g02629190102:02629_02_1901-0225: S 4th/Garfield NE",
+              "before_m": 1.9932380340480713,
+              "after_m": 4.139708724306878
+            },
+            {
+              "feature": "g02629190102:02629_02_1901-0225: S 4th/Garfield SE",
+              "before_m": 2.378466804269229,
+              "after_m": 3.7545564215779574
+            }
+          ]
+        },
+        "flags": [
+          "local regression",
+          "join regression"
+        ],
+        "witnesses": {}
+      },
+      "affine": {
+        "trial_anchors_lat_lon": [
+          [
+            41.57637343877857,
+            -93.61025040181832
+          ],
+          [
+            41.575592501209265,
+            -93.60639180323204
+          ],
+          [
+            41.572946504680004,
+            -93.61142518772269
+          ]
+        ],
+        "held": {
+          "count": 6,
+          "before_m": 19.339410806777735,
+          "after_m": 2.5600615192799494,
+          "worst_after_m": 4.226105049480858,
+          "regressions": [
+            {
+              "feature": "S 4th/Garfield NE",
+              "before_m": 2.6186770293801294,
+              "after_m": 4.226105049480858
+            },
+            {
+              "feature": "S 4th/Jackson NW",
+              "before_m": 0.44618078612632733,
+              "after_m": 0.951882386972957
+            }
+          ]
+        },
+        "joins": {
+          "count": 6,
+          "before_m": 10.909612803573706,
+          "after_m": 2.572201338663847,
+          "worst_after_m": 4.642758621744664,
+          "regressions": [
+            {
+              "feature": "g02629190102:02629_02_1901-0225: S 4th/Garfield NE",
+              "before_m": 1.9932380340480713,
+              "after_m": 4.642758621744664
+            },
+            {
+              "feature": "g02629190102:02629_02_1901-0225: S 4th/Garfield SE",
+              "before_m": 2.378466804269229,
+              "after_m": 3.5745342806290226
+            }
+          ]
+        },
+        "flags": [
+          "local regression",
+          "join regression"
+        ],
+        "witnesses": {}
+      }
+    },
+    "skipped_models": {},
+    "excluded_seams": 0,
+    "shared_parcel_ids": []
+  },
+  "elapsed_seconds": 0.0294,
+  "release_authorized": false
+}

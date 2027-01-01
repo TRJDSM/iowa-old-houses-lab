@@ -1,0 +1,57 @@
+label	role	group	feature	x	y	target_x	target_y
+68	fit	Indiana	Indiana/5th NE	116	169	99	169
+68	fit	Indiana	Indiana/4th NW	424	169	411	169
+68	fit	Indiana	Indiana/4th SE	482	227	482	228
+68	fit	Indiana	Indiana/3rd SW	1007	229	1010	229
+68	check	Creighton	Creighton/4th NE	481	560	481	560
+68	check	Creighton	Creighton/4th SE	480	618	480	619
+68	check	Creighton	Creighton/3rd NW	1007	562	1010	562
+68	check	Creighton	Creighton/3rd SE	1074	620	1081	621
+68	check	University	University/4th NW traffic-side lot return	423	933	410	932
+68	check	University	University/3rd NW parcel return at north margin	1006	938	1008	938
+72	fit	Indiana	Indiana/4th NE	112	1457	109	1455
+72	fit	Indiana	Indiana/3rd NW	634	1457	642	1456
+72	fit	Indiana	Indiana/3rd NE	705	1458	713	1455
+72	check	Forest	Forest/4th SE historic frontage in former reservation	113	989	108	1051
+72	check	Forest	Forest/3rd SW historic frontage in former reservation	634	991	642	1051
+72	check	Forest	Forest/3rd SE historic frontage in former reservation	705	993	712	1051
+159	fit	Grand	Grand/16th NE	235	466	234	465
+159	fit	Grand	Grand/17th NW	1045	470	1054	470
+159	fit	Capitol	Capitol/16th NE	230	885	231	885
+159	fit	Capitol	Capitol/17th NW	1044	888	1051	889
+159	check	Des-Moines	Des Moines/16th SE	235	98	234	98
+159	check	Des-Moines	Des Moines/17th SW	1045	101	1054	101
+159	check	Walnut	Walnut/16th NE	229	1399	227	1397
+159	check	Walnut	Walnut/17th NW	1041	1401	1049	1400
+160a	fit	Grand	Grand/17th NE	112	475	79	475
+160a	fit	Grand	Grand/17th SE	112	568	74	569
+160a	fit	Capitol	Capitol/17th NE	114	895	71	895
+160a	fit	Capitol	Capitol/17th SE	114	986	69	987
+160a	check	Des-Moines	Des Moines/17th SE	112	105	83	105
+160a	check	Walnut	Walnut/17th NE	114	1403	63	1404
+160a	check	Des-Moines	Des Moines/18th SW	1078	99	1034	98
+160a	check	Walnut	Walnut/18th NW	745	1400	674	1400
+160b	fit	Capitol	Capitol/18th NE	921	953	921	942
+160b	fit	Capitol	Capitol/18th SE	899	1041	902	1026
+160b	fit	E18-alley	South Capitol alley east of 18th north return	858	1190	858	1174
+160b	check	Des-Moines	Des Moines/18th SE	1106	200	1109	198
+160b	check	Walnut	Walnut/18th NE	804	1397	805	1388
+160b	check	Grand	Grand/18th SE	999	590	1003	615
+178	fit	Maury	Maury/8th NW	262	452	262	453
+178	fit	Maury	Maury/9th NE	796	450	800	450
+178	fit	Vale	Vale/8th NE	354	871	355	870
+178	fit	Vale	Vale/10th NW	1140	865	1151	867
+178	check	Shaw	Shaw/8th SW	263	126	262	126
+178	check	Shaw	Shaw/8th SE	354	126	355	126
+178	check	Shaw	Shaw/9th SW	704	125	706	125
+178	check	Shaw	Shaw/9th SE	796	124	800	124
+178	check	Shaw	Shaw/10th SW	1139	121	1151	123
+178	check	Railroad	Railroad/8th NE	355	1289	355	1289
+178	check	Railroad	Railroad/9th NW	703	1288	706	1288
+178	check	Railroad	Railroad/10th NW	1139	1287	1151	1287
+213a	fit	Hewitt	Hewitt/17th NE	771	617	772	619
+213a	fit	Hewitt	Hewitt/18th NW	1189	501	1190	500
+213a	fit	Alley-17-18	17th east alley south return	715	426	716	425
+213a	check	Walnut	Walnut/17th SE	654	212	655	211
+213a	check	Walnut	Walnut/17th SW	588	233	588	231
+213a	check	Walnut	Walnut/18th SW	1182	64	1183	63

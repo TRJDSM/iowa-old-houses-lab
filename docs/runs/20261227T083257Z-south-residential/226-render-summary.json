@@ -1,0 +1,730 @@
+{
+  "case": "226 rigid anchors with original and locally extended west masks",
+  "completed": 18,
+  "errors": [],
+  "responseHashes": {
+    "224/2400,/0/default.jpg": {
+      "sha256": "251f238223906844bb878cc6c4f1d8c951808841ddbc94daa75e2cbcd706cf52",
+      "bytes": 1096683,
+      "pixels": [
+        2400,
+        2846
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0224:",
+      "source_sha256": "3bcbce195f5acbf0a5380c66c78344eedd7e1adeefce7aa8988df529f50a5bbf"
+    },
+    "225/2400,/0/default.jpg": {
+      "sha256": "5d33d39207b269acef71be4114fc3004aca7a194b552b17e39e9624602c4a27d",
+      "bytes": 1040053,
+      "pixels": [
+        2400,
+        2846
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0225:",
+      "source_sha256": "647baf98b2125c5e13655d79899ed36d3a508cd4826308199555feb8d28b5d18"
+    },
+    "226/2400,/0/default.jpg": {
+      "sha256": "62b5fcb9aaf96c48f301fd9ad50b7288c50cc4158220b2671f4cf03965eb26b9",
+      "bytes": 993687,
+      "pixels": [
+        2400,
+        2846
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0226:",
+      "source_sha256": "f68b76db632a5293ad910bbd00e418a13f9c3a300339bdc42d5c9785a51cfe85"
+    },
+    "227/2400,/0/default.jpg": {
+      "sha256": "92ec889c43dc30bd75a3f6fdc9abd7bb80605d14ce1f46595ab164eadaabd7fa",
+      "bytes": 1130058,
+      "pixels": [
+        2400,
+        2846
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0227:",
+      "source_sha256": "09b813d38e2c43c342d566c2b084e0f299c621152e9e2c229e1dc574192fc237"
+    },
+    "228/2400,/0/default.jpg": {
+      "sha256": "a05ff39594c90131932d8a9128eeae2e8bc604a4e098443cf5ee20d4e23453f9",
+      "bytes": 1060365,
+      "pixels": [
+        2400,
+        2846
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0228:",
+      "source_sha256": "b4fe38bd43b63d172c3d6489946cc10204154a7b4363824e4e6df5100e712519"
+    },
+    "224/500,/0/default.jpg": {
+      "sha256": "2cc2bb600877c3debe0d385701668918648fd324dfe86ef4481a3f1653ab1cf4",
+      "bytes": 76460,
+      "pixels": [
+        500,
+        593
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0224:",
+      "source_sha256": "3bcbce195f5acbf0a5380c66c78344eedd7e1adeefce7aa8988df529f50a5bbf"
+    },
+    "225/500,/0/default.jpg": {
+      "sha256": "61c8efd50921ecfc681e050d8d0846f061abee0fa2b2c10d42b44f4fafb6b484",
+      "bytes": 76860,
+      "pixels": [
+        500,
+        593
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0225:",
+      "source_sha256": "647baf98b2125c5e13655d79899ed36d3a508cd4826308199555feb8d28b5d18"
+    },
+    "226/500,/0/default.jpg": {
+      "sha256": "0c2d78f04c40ce552d9278d5365dd12bdf60b4de9ac8a7a453d3e69bc7d55856",
+      "bytes": 74644,
+      "pixels": [
+        500,
+        593
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0226:",
+      "source_sha256": "f68b76db632a5293ad910bbd00e418a13f9c3a300339bdc42d5c9785a51cfe85"
+    },
+    "227/500,/0/default.jpg": {
+      "sha256": "ff49d8c8fdced590f3f6787bc807350d74da6ca05351f6d1b4cc12df04e60853",
+      "bytes": 80660,
+      "pixels": [
+        500,
+        593
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0227:",
+      "source_sha256": "09b813d38e2c43c342d566c2b084e0f299c621152e9e2c229e1dc574192fc237"
+    },
+    "228/500,/0/default.jpg": {
+      "sha256": "f53597b17cb335285c85f7e16b3fc8a9fccb1e19276f929907bb7a1d2b59b7de",
+      "bytes": 74608,
+      "pixels": [
+        500,
+        593
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0228:",
+      "source_sha256": "b4fe38bd43b63d172c3d6489946cc10204154a7b4363824e4e6df5100e712519"
+    },
+    "224/900,/0/default.jpg": {
+      "sha256": "d061ca1c53368ff18f551024c769a04161a5a4aac8de3247f33764cbfeefee21",
+      "bytes": 202916,
+      "pixels": [
+        900,
+        1067
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0224:",
+      "source_sha256": "3bcbce195f5acbf0a5380c66c78344eedd7e1adeefce7aa8988df529f50a5bbf"
+    },
+    "225/900,/0/default.jpg": {
+      "sha256": "845b4d131f4c109145c274a7b1c8cf29a65d85a417f42ae5f5b3f0805d92ef57",
+      "bytes": 197495,
+      "pixels": [
+        900,
+        1067
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0225:",
+      "source_sha256": "647baf98b2125c5e13655d79899ed36d3a508cd4826308199555feb8d28b5d18"
+    },
+    "226/900,/0/default.jpg": {
+      "sha256": "1ca29ff92cf2b6ae9cf213d46e18838105c2095828bdfeb177ddafb7435f2540",
+      "bytes": 190201,
+      "pixels": [
+        900,
+        1067
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0226:",
+      "source_sha256": "f68b76db632a5293ad910bbd00e418a13f9c3a300339bdc42d5c9785a51cfe85"
+    },
+    "227/900,/0/default.jpg": {
+      "sha256": "82a606ddf3442670ce73f699e218d9323b06a102d54fada15e1b10a4462c6d5c",
+      "bytes": 210723,
+      "pixels": [
+        900,
+        1067
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0227:",
+      "source_sha256": "09b813d38e2c43c342d566c2b084e0f299c621152e9e2c229e1dc574192fc237"
+    },
+    "228/900,/0/default.jpg": {
+      "sha256": "b1456dc906df401e0a89b1c86695c4e23c56954728320c8e97d3f17f2bfb6d98",
+      "bytes": 195103,
+      "pixels": [
+        900,
+        1067
+      ],
+      "basis": "Verified archived JP2 derivative",
+      "source": "g02629190102:02629_02_1901-0228:",
+      "source_sha256": "b4fe38bd43b63d172c3d6489946cc10204154a7b4363824e4e6df5100e712519"
+    }
+  },
+  "rendererSha256": "92cd050b6f749f2fc4a51b517aa0d2a26779a64bc4fda9d4f3c04b707162fb15",
+  "features": [
+    {
+      "feature": "Garfield east dwelling south of S 5th",
+      "states": [
+        {
+          "state": "state-0-0.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 210,
+          "retainedOriginal": 210,
+          "retainedTrial": 210,
+          "compositeOriginal": 210,
+          "compositeTrial": 210
+        },
+        {
+          "state": "state-0-1.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 0,
+          "retainedOriginal": 0,
+          "retainedTrial": 0,
+          "compositeOriginal": 0,
+          "compositeTrial": 0
+        },
+        {
+          "state": "state-0-2.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 210,
+          "retainedOriginal": 210,
+          "retainedTrial": 210,
+          "compositeOriginal": 210,
+          "compositeTrial": 210
+        },
+        {
+          "state": "state-1-0.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 0,
+          "retainedOriginal": 0,
+          "retainedTrial": 0,
+          "compositeOriginal": 0,
+          "compositeTrial": 0
+        },
+        {
+          "state": "state-1-1.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 210,
+          "retainedOriginal": 210,
+          "retainedTrial": 210,
+          "compositeOriginal": 210,
+          "compositeTrial": 210
+        },
+        {
+          "state": "state-1-2.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 0,
+          "retainedOriginal": 0,
+          "retainedTrial": 0,
+          "compositeOriginal": 0,
+          "compositeTrial": 0
+        },
+        {
+          "state": "state-2-0.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 832,
+          "retainedOriginal": 832,
+          "retainedTrial": 832,
+          "compositeOriginal": 832,
+          "compositeTrial": 832
+        },
+        {
+          "state": "state-2-1.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 0,
+          "retainedOriginal": 0,
+          "retainedTrial": 0,
+          "compositeOriginal": 0,
+          "compositeTrial": 0
+        },
+        {
+          "state": "state-2-2.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 832,
+          "retainedOriginal": 832,
+          "retainedTrial": 832,
+          "compositeOriginal": 832,
+          "compositeTrial": 832
+        },
+        {
+          "state": "state-3-0.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 0,
+          "retainedOriginal": 0,
+          "retainedTrial": 0,
+          "compositeOriginal": 0,
+          "compositeTrial": 0
+        },
+        {
+          "state": "state-3-1.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 832,
+          "retainedOriginal": 832,
+          "retainedTrial": 832,
+          "compositeOriginal": 832,
+          "compositeTrial": 832
+        },
+        {
+          "state": "state-3-2.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 0,
+          "retainedOriginal": 0,
+          "retainedTrial": 0,
+          "compositeOriginal": 0,
+          "compositeTrial": 0
+        },
+        {
+          "state": "state-4-0.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 832,
+          "retainedOriginal": 832,
+          "retainedTrial": 832,
+          "compositeOriginal": 832,
+          "compositeTrial": 832
+        },
+        {
+          "state": "state-4-1.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "retainedOriginal": 0,
+          "retainedTrial": 0,
+          "compositeOriginal": 0,
+          "compositeTrial": 0
+        },
+        {
+          "state": "state-4-2.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 832,
+          "retainedOriginal": 832,
+          "retainedTrial": 832,
+          "compositeOriginal": 832,
+          "compositeTrial": 832
+        },
+        {
+          "state": "state-5-0.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "retainedOriginal": 0,
+          "retainedTrial": 0,
+          "compositeOriginal": 0,
+          "compositeTrial": 0
+        },
+        {
+          "state": "state-5-1.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 832,
+          "retainedOriginal": 832,
+          "retainedTrial": 832,
+          "compositeOriginal": 832,
+          "compositeTrial": 832
+        },
+        {
+          "state": "state-5-2.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 0,
+          "retainedOriginal": 0,
+          "retainedTrial": 0,
+          "compositeOriginal": 0,
+          "compositeTrial": 0
+        }
+      ]
+    },
+    {
+      "feature": "Garfield worship building north of S 6th",
+      "states": [
+        {
+          "state": "state-0-0.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 197,
+          "retainedOriginal": 160,
+          "retainedTrial": 197,
+          "compositeOriginal": 160,
+          "compositeTrial": 197
+        },
+        {
+          "state": "state-0-1.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 12618,
+          "retainedOriginal": 9739,
+          "retainedTrial": 12618,
+          "compositeOriginal": 9739,
+          "compositeTrial": 12618
+        },
+        {
+          "state": "state-0-2.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 197,
+          "retainedOriginal": 160,
+          "retainedTrial": 197,
+          "compositeOriginal": 160,
+          "compositeTrial": 197
+        },
+        {
+          "state": "state-1-0.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 12618,
+          "retainedOriginal": 9739,
+          "retainedTrial": 12618,
+          "compositeOriginal": 9739,
+          "compositeTrial": 12618
+        },
+        {
+          "state": "state-1-1.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 197,
+          "retainedOriginal": 160,
+          "retainedTrial": 197,
+          "compositeOriginal": 160,
+          "compositeTrial": 197
+        },
+        {
+          "state": "state-1-2.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 12618,
+          "retainedOriginal": 9739,
+          "retainedTrial": 12618,
+          "compositeOriginal": 9739,
+          "compositeTrial": 12618
+        },
+        {
+          "state": "state-2-0.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 790,
+          "retainedOriginal": 627,
+          "retainedTrial": 790,
+          "compositeOriginal": 626,
+          "compositeTrial": 790
+        },
+        {
+          "state": "state-2-1.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 50456,
+          "retainedOriginal": 38780,
+          "retainedTrial": 50456,
+          "compositeOriginal": 38782,
+          "compositeTrial": 50456
+        },
+        {
+          "state": "state-2-2.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 790,
+          "retainedOriginal": 627,
+          "retainedTrial": 790,
+          "compositeOriginal": 626,
+          "compositeTrial": 790
+        },
+        {
+          "state": "state-3-0.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 50456,
+          "retainedOriginal": 38780,
+          "retainedTrial": 50456,
+          "compositeOriginal": 38782,
+          "compositeTrial": 50456
+        },
+        {
+          "state": "state-3-1.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 790,
+          "retainedOriginal": 627,
+          "retainedTrial": 790,
+          "compositeOriginal": 626,
+          "compositeTrial": 790
+        },
+        {
+          "state": "state-3-2.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 50456,
+          "retainedOriginal": 38780,
+          "retainedTrial": 50456,
+          "compositeOriginal": 38782,
+          "compositeTrial": 50456
+        },
+        {
+          "state": "state-4-0.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 790,
+          "retainedOriginal": 627,
+          "retainedTrial": 790,
+          "compositeOriginal": 626,
+          "compositeTrial": 790
+        },
+        {
+          "state": "state-4-1.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 50456,
+          "retainedOriginal": 38780,
+          "retainedTrial": 50456,
+          "compositeOriginal": 38782,
+          "compositeTrial": 50456
+        },
+        {
+          "state": "state-4-2.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 790,
+          "retainedOriginal": 627,
+          "retainedTrial": 790,
+          "compositeOriginal": 626,
+          "compositeTrial": 790
+        },
+        {
+          "state": "state-5-0.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 50456,
+          "retainedOriginal": 38780,
+          "retainedTrial": 50456,
+          "compositeOriginal": 38782,
+          "compositeTrial": 50456
+        },
+        {
+          "state": "state-5-1.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 790,
+          "retainedOriginal": 627,
+          "retainedTrial": 790,
+          "compositeOriginal": 626,
+          "compositeTrial": 790
+        },
+        {
+          "state": "state-5-2.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 50456,
+          "retainedOriginal": 38780,
+          "retainedTrial": 50456,
+          "compositeOriginal": 38782,
+          "compositeTrial": 50456
+        }
+      ]
+    },
+    {
+      "feature": "Garfield worship building south of S 6th",
+      "states": [
+        {
+          "state": "state-0-0.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 259,
+          "retainedOriginal": 106,
+          "retainedTrial": 259,
+          "compositeOriginal": 106,
+          "compositeTrial": 259
+        },
+        {
+          "state": "state-0-1.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 16565,
+          "retainedOriginal": 6119,
+          "retainedTrial": 16565,
+          "compositeOriginal": 6119,
+          "compositeTrial": 16565
+        },
+        {
+          "state": "state-0-2.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 259,
+          "retainedOriginal": 106,
+          "retainedTrial": 259,
+          "compositeOriginal": 106,
+          "compositeTrial": 259
+        },
+        {
+          "state": "state-1-0.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 16565,
+          "retainedOriginal": 6119,
+          "retainedTrial": 16565,
+          "compositeOriginal": 6119,
+          "compositeTrial": 16565
+        },
+        {
+          "state": "state-1-1.json",
+          "zoom": 17,
+          "DPR": 1,
+          "tested": 259,
+          "retainedOriginal": 106,
+          "retainedTrial": 259,
+          "compositeOriginal": 106,
+          "compositeTrial": 259
+        },
+        {
+          "state": "state-1-2.json",
+          "zoom": 20,
+          "DPR": 1,
+          "tested": 16565,
+          "retainedOriginal": 6119,
+          "retainedTrial": 16565,
+          "compositeOriginal": 6119,
+          "compositeTrial": 16565
+        },
+        {
+          "state": "state-2-0.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 1038,
+          "retainedOriginal": 400,
+          "retainedTrial": 1038,
+          "compositeOriginal": 400,
+          "compositeTrial": 1038
+        },
+        {
+          "state": "state-2-1.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 66266,
+          "retainedOriginal": 24302,
+          "retainedTrial": 66266,
+          "compositeOriginal": 24303,
+          "compositeTrial": 66266
+        },
+        {
+          "state": "state-2-2.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 1038,
+          "retainedOriginal": 400,
+          "retainedTrial": 1038,
+          "compositeOriginal": 400,
+          "compositeTrial": 1038
+        },
+        {
+          "state": "state-3-0.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 66266,
+          "retainedOriginal": 24302,
+          "retainedTrial": 66266,
+          "compositeOriginal": 24303,
+          "compositeTrial": 66266
+        },
+        {
+          "state": "state-3-1.json",
+          "zoom": 17,
+          "DPR": 2,
+          "tested": 1038,
+          "retainedOriginal": 400,
+          "retainedTrial": 1038,
+          "compositeOriginal": 400,
+          "compositeTrial": 1038
+        },
+        {
+          "state": "state-3-2.json",
+          "zoom": 20,
+          "DPR": 2,
+          "tested": 66266,
+          "retainedOriginal": 24302,
+          "retainedTrial": 66266,
+          "compositeOriginal": 24303,
+          "compositeTrial": 66266
+        },
+        {
+          "state": "state-4-0.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 1038,
+          "retainedOriginal": 400,
+          "retainedTrial": 1038,
+          "compositeOriginal": 400,
+          "compositeTrial": 1038
+        },
+        {
+          "state": "state-4-1.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 66266,
+          "retainedOriginal": 24302,
+          "retainedTrial": 66266,
+          "compositeOriginal": 24303,
+          "compositeTrial": 66266
+        },
+        {
+          "state": "state-4-2.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 1038,
+          "retainedOriginal": 400,
+          "retainedTrial": 1038,
+          "compositeOriginal": 400,
+          "compositeTrial": 1038
+        },
+        {
+          "state": "state-5-0.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 66266,
+          "retainedOriginal": 24302,
+          "retainedTrial": 66266,
+          "compositeOriginal": 24303,
+          "compositeTrial": 66266
+        },
+        {
+          "state": "state-5-1.json",
+          "zoom": 17,
+          "DPR": 3,
+          "tested": 1038,
+          "retainedOriginal": 400,
+          "retainedTrial": 1038,
+          "compositeOriginal": 400,
+          "compositeTrial": 1038
+        },
+        {
+          "state": "state-5-2.json",
+          "zoom": 20,
+          "DPR": 3,
+          "tested": 66266,
+          "retainedOriginal": 24302,
+          "retainedTrial": 66266,
+          "compositeOriginal": 24303,
+          "compositeTrial": 66266
+        }
+      ]
+    }
+  ]
+}

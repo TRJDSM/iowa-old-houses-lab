@@ -1,0 +1,39 @@
+{
+  "source": "b53b01cedd53f84a8db27e48bb9cca224628e30840565563a85f144ff1ab2002",
+  "scope": "Envelope retention in nominal source pixels, before live IIIF rounding, PBX and split geographic discontinuity.",
+  "assets": [
+    {
+      "feature": "Lake Park High School inset building envelope",
+      "sourcePreviewPx": [
+        1003,
+        210,
+        1089,
+        336
+      ],
+      "retained208a": 0.0,
+      "retained208b": 0.0
+    },
+    {
+      "feature": "E side Hamilton dwelling south of Euclid, north",
+      "sourcePreviewPx": [
+        885,
+        767,
+        960,
+        824
+      ],
+      "retained208a": 0.8550666666666666,
+      "retained208b": 0.1449333333333334
+    },
+    {
+      "feature": "E side Hamilton dwelling south of Euclid, south",
+      "sourcePreviewPx": [
+        885,
+        1242,
+        966,
+        1287
+      ],
+      "retained208a": 0.7917283950617283,
+      "retained208b": 0.20827160493827165
+    }
+  ]
+}

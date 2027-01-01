@@ -1,0 +1,3038 @@
+{
+  "source": "Verified original Volume II JP2s, recorded exact crop geometry and OCR reviewed against printed panels.",
+  "geometryUnits": "NAD83 UTM zone 15N grid metres",
+  "entries": [
+    {
+      "part": "232a",
+      "key": "g02629190102:02629_02_1901-0232:a",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Capitol City Brick and Pipe Company",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Match the 1902 South 12th/Chicago Great Western reference and independently locate the plant rail siding and river pump.",
+      "archiveSHA256": "755f8f9820a244cb2b8d09ff6852afa91810d171e7a880f7822edf2a2d35eb31",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.5702155,
+          -93.6306457
+        ],
+        [
+          41.5702155,
+          -93.6266499
+        ],
+        [
+          41.5666677,
+          -93.6306457
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.5702155,
+          -93.6306457
+        ],
+        [
+          41.5702155,
+          -93.6266499
+        ],
+        [
+          41.5666677,
+          -93.6306457
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.01,
+          0.01
+        ],
+        [
+          0.615,
+          0.01
+        ],
+        [
+          0.615,
+          0.405
+        ],
+        [
+          0.01,
+          0.405
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.238975,
+      "approximateBoundsGridM": [
+        447423.493620748,
+        4602090.529906616,
+        447626.1811778109,
+        4602247.5797350155
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": [
+          "1957:1:76925"
+        ]
+      },
+      "sourcePanelPreview": "panels/0232a.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0232:a",
+        "sheet": 232,
+        "part": "a",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5702155,
+            -93.6306457
+          ],
+          [
+            41.5702155,
+            -93.6266499
+          ],
+          [
+            41.5666677,
+            -93.6306457
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5702155,
+            -93.6306457
+          ],
+          [
+            41.5702155,
+            -93.6266499
+          ],
+          [
+            41.5666677,
+            -93.6306457
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "232b",
+      "key": "g02629190102:02629_02_1901-0232:b",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Procter Coal and Mining Company",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Identify the main shaft and detached air shaft in a mine plan and separate the neighboring brick caption from this panel.",
+      "archiveSHA256": "755f8f9820a244cb2b8d09ff6852afa91810d171e7a880f7822edf2a2d35eb31",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.5579218,
+          -93.6267784
+        ],
+        [
+          41.5579218,
+          -93.6228013
+        ],
+        [
+          41.5543866,
+          -93.6267784
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.5579218,
+          -93.6267784
+        ],
+        [
+          41.5579218,
+          -93.6228013
+        ],
+        [
+          41.5543866,
+          -93.6267784
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.648,
+          0.016
+        ],
+        [
+          0.99,
+          0.016
+        ],
+        [
+          0.99,
+          0.365
+        ],
+        [
+          0.648,
+          0.365
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.11935799999999998,
+      "approximateBoundsGridM": [
+        447947.721411064,
+        4600738.705020361,
+        448062.13447018125,
+        4600876.497663479
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0232b.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0232:b",
+        "sheet": 232,
+        "part": "b",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5579218,
+            -93.6267784
+          ],
+          [
+            41.5579218,
+            -93.6228013
+          ],
+          [
+            41.5543866,
+            -93.6267784
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5579218,
+            -93.6267784
+          ],
+          [
+            41.5579218,
+            -93.6228013
+          ],
+          [
+            41.5543866,
+            -93.6267784
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "232c",
+      "key": "g02629190102:02629_02_1901-0232:c",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Des Moines Co-operative Brick Company",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Confirm the plant location rather than the Locust/3rd office, then identify adjacent slough and drying buildings in a dated aerial or industrial plan.",
+      "archiveSHA256": "755f8f9820a244cb2b8d09ff6852afa91810d171e7a880f7822edf2a2d35eb31",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.5617782,
+          -93.6229921
+        ],
+        [
+          41.5617782,
+          -93.6190148
+        ],
+        [
+          41.558243,
+          -93.6229921
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.5617782,
+          -93.6229921
+        ],
+        [
+          41.5617782,
+          -93.6190148
+        ],
+        [
+          41.558243,
+          -93.6229921
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.648,
+          0.372
+        ],
+        [
+          0.99,
+          0.372
+        ],
+        [
+          0.99,
+          0.67
+        ],
+        [
+          0.648,
+          0.67
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.101916,
+      "approximateBoundsGridM": [
+        448265.6897667685,
+        4601044.869509456,
+        448379.95424624975,
+        4601162.643160855
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0232c.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0232:c",
+        "sheet": 232,
+        "part": "c",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5617782,
+            -93.6229921
+          ],
+          [
+            41.5617782,
+            -93.6190148
+          ],
+          [
+            41.558243,
+            -93.6229921
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5617782,
+            -93.6229921
+          ],
+          [
+            41.5617782,
+            -93.6190148
+          ],
+          [
+            41.558243,
+            -93.6229921
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "232d",
+      "key": "g02629190102:02629_02_1901-0232:d",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Merrill Brick",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Find a cadastral or plant plan with the works building axis and adjacent rail course.",
+      "archiveSHA256": "755f8f9820a244cb2b8d09ff6852afa91810d171e7a880f7822edf2a2d35eb31",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.5684444,
+          -93.6358127
+        ],
+        [
+          41.5684444,
+          -93.6318349
+        ],
+        [
+          41.5649091,
+          -93.6358127
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.5684444,
+          -93.6358127
+        ],
+        [
+          41.5684444,
+          -93.6318349
+        ],
+        [
+          41.5649091,
+          -93.6358127
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.02,
+          0.45
+        ],
+        [
+          0.636,
+          0.45
+        ],
+        [
+          0.636,
+          0.644
+        ],
+        [
+          0.02,
+          0.644
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.119504,
+      "approximateBoundsGridM": [
+        446993.86223452195,
+        4601803.758709104,
+        447198.7247727149,
+        4601881.403855133
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0232d.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0232:d",
+        "sheet": 232,
+        "part": "d",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5684444,
+            -93.6358127
+          ],
+          [
+            41.5684444,
+            -93.6318349
+          ],
+          [
+            41.5649091,
+            -93.6358127
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5684444,
+            -93.6358127
+          ],
+          [
+            41.5684444,
+            -93.6318349
+          ],
+          [
+            41.5649091,
+            -93.6358127
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "232e",
+      "key": "g02629190102:02629_02_1901-0232:e",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Clifton Heights Coal Company",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Locate the named shaft and dump in catalogued mine geodata, then check the slope and siding orientation.",
+      "archiveSHA256": "755f8f9820a244cb2b8d09ff6852afa91810d171e7a880f7822edf2a2d35eb31",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.5700956,
+          -93.6350196
+        ],
+        [
+          41.5700956,
+          -93.6310419
+        ],
+        [
+          41.5665603,
+          -93.6350196
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.5700956,
+          -93.6350196
+        ],
+        [
+          41.5700956,
+          -93.6310419
+        ],
+        [
+          41.5665603,
+          -93.6350196
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.02,
+          0.655
+        ],
+        [
+          0.362,
+          0.655
+        ],
+        [
+          0.362,
+          0.985
+        ],
+        [
+          0.02,
+          0.985
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.11285999999999997,
+      "approximateBoundsGridM": [
+        447060.3532555874,
+        4601853.416005628,
+        447174.72857253696,
+        4601983.7742670635
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0232e.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0232:e",
+        "sheet": 232,
+        "part": "e",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5700956,
+            -93.6350196
+          ],
+          [
+            41.5700956,
+            -93.6310419
+          ],
+          [
+            41.5665603,
+            -93.6350196
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5700956,
+            -93.6350196
+          ],
+          [
+            41.5700956,
+            -93.6310419
+          ],
+          [
+            41.5665603,
+            -93.6350196
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "232f",
+      "key": "g02629190102:02629_02_1901-0232:f",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Midway Coal Mining Company",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Identify the mapped main or air shaft on a mine plan; the source's distance from the post office alone leaves multiple locations.",
+      "archiveSHA256": "755f8f9820a244cb2b8d09ff6852afa91810d171e7a880f7822edf2a2d35eb31",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.5569065,
+          -93.658905
+        ],
+        [
+          41.5569065,
+          -93.654928
+        ],
+        [
+          41.5533712,
+          -93.658905
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.5569065,
+          -93.658905
+        ],
+        [
+          41.5569065,
+          -93.654928
+        ],
+        [
+          41.5533712,
+          -93.658905
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.368,
+          0.655
+        ],
+        [
+          0.585,
+          0.655
+        ],
+        [
+          0.585,
+          0.985
+        ],
+        [
+          0.368,
+          0.985
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.07160999999999998,
+      "approximateBoundsGridM": [
+        445173.0869326062,
+        4600403.471299806,
+        445246.0420124345,
+        4600533.54366965
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0232f.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0232:f",
+        "sheet": 232,
+        "part": "f",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5569065,
+            -93.658905
+          ],
+          [
+            41.5569065,
+            -93.654928
+          ],
+          [
+            41.5533712,
+            -93.658905
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5569065,
+            -93.658905
+          ],
+          [
+            41.5569065,
+            -93.654928
+          ],
+          [
+            41.5533712,
+            -93.658905
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "233b",
+      "key": "g02629190102:02629_02_1901-0233:b",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Christy Coal Company",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Use the geological survey's Youngstown district lead to find the numbered mine and its shaft location. District identification is too broad for a fit.",
+      "archiveSHA256": "f776e821615c658fdb2cb3c710ee66eefc155d62acfcb817b5debd868e2fdc97",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.5958969,
+          -93.5257085
+        ],
+        [
+          41.5939993,
+          -93.5226378
+        ],
+        [
+          41.593169,
+          -93.528708
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.5958969,
+          -93.5257085
+        ],
+        [
+          41.5939993,
+          -93.5226378
+        ],
+        [
+          41.593169,
+          -93.528708
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.305,
+          0.02
+        ],
+        [
+          0.607,
+          0.02
+        ],
+        [
+          0.607,
+          0.325
+        ],
+        [
+          0.305,
+          0.325
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.09211,
+      "approximateBoundsGridM": [
+        456183.4466564853,
+        4604817.384637486,
+        456337.15339764,
+        4604973.386001699
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0233b.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0233:b",
+        "sheet": 233,
+        "part": "b",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5958969,
+            -93.5257085
+          ],
+          [
+            41.5939993,
+            -93.5226378
+          ],
+          [
+            41.593169,
+            -93.528708
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5958969,
+            -93.5257085
+          ],
+          [
+            41.5939993,
+            -93.5226378
+          ],
+          [
+            41.593169,
+            -93.528708
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "233d",
+      "key": "g02629190102:02629_02_1901-0233:d",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Jones Coal Company",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Confirm the specifically named shaft four miles east of the post office from the mine registry. Verify any 1957 atlas overlap before using it as a location.",
+      "archiveSHA256": "f776e821615c658fdb2cb3c710ee66eefc155d62acfcb817b5debd868e2fdc97",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.6049908,
+          -93.5551874
+        ],
+        [
+          41.6049908,
+          -93.5512075
+        ],
+        [
+          41.6014556,
+          -93.5551874
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.6049908,
+          -93.5551874
+        ],
+        [
+          41.6049908,
+          -93.5512075
+        ],
+        [
+          41.6014556,
+          -93.5551874
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.012,
+          0.685
+        ],
+        [
+          0.378,
+          0.685
+        ],
+        [
+          0.378,
+          0.99
+        ],
+        [
+          0.012,
+          0.99
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.11162999999999998,
+      "approximateBoundsGridM": [
+        453738.8320291187,
+        4605679.783403303,
+        453860.986307364,
+        4605800.273153622
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": [
+          "1957:4:36881"
+        ]
+      },
+      "sourcePanelPreview": "panels/0233d.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0233:d",
+        "sheet": 233,
+        "part": "d",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6049908,
+            -93.5551874
+          ],
+          [
+            41.6049908,
+            -93.5512075
+          ],
+          [
+            41.6014556,
+            -93.5551874
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6049908,
+            -93.5551874
+          ],
+          [
+            41.6049908,
+            -93.5512075
+          ],
+          [
+            41.6014556,
+            -93.5551874
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "233e",
+      "key": "g02629190102:02629_02_1901-0233:e",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Star Brick Yard",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Locate the yard as opposed to its business office and identify kiln rows or adjoining right-of-way in a dated industrial plan.",
+      "archiveSHA256": "f776e821615c658fdb2cb3c710ee66eefc155d62acfcb817b5debd868e2fdc97",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.5617257,
+          -93.6588353
+        ],
+        [
+          41.5612744,
+          -93.6549038
+        ],
+        [
+          41.5582311,
+          -93.6595483
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.5617257,
+          -93.6588353
+        ],
+        [
+          41.5612744,
+          -93.6549038
+        ],
+        [
+          41.5582311,
+          -93.6595483
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.39,
+          0.34
+        ],
+        [
+          0.61,
+          0.34
+        ],
+        [
+          0.61,
+          0.578
+        ],
+        [
+          0.39,
+          0.578
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.052359999999999976,
+      "approximateBoundsGridM": [
+        445155.510060529,
+        4601070.470598252,
+        445242.40251014277,
+        4601174.272985522
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0233e.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0233:e",
+        "sheet": 233,
+        "part": "e",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5617257,
+            -93.6588353
+          ],
+          [
+            41.5612744,
+            -93.6549038
+          ],
+          [
+            41.5582311,
+            -93.6595483
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5617257,
+            -93.6588353
+          ],
+          [
+            41.5612744,
+            -93.6549038
+          ],
+          [
+            41.5582311,
+            -93.6595483
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "233f",
+      "key": "g02629190102:02629_02_1901-0233:f",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Fred Regill brick yard as drawn",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Resolve historical Fredregill versus Fred Regill spellings, then locate the exact works footprint with a deed or township map.",
+      "archiveSHA256": "f776e821615c658fdb2cb3c710ee66eefc155d62acfcb817b5debd868e2fdc97",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.5521747,
+          -93.577256
+        ],
+        [
+          41.5521747,
+          -93.5732792
+        ],
+        [
+          41.5486394,
+          -93.577256
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.5521747,
+          -93.577256
+        ],
+        [
+          41.5521747,
+          -93.5732792
+        ],
+        [
+          41.5486394,
+          -93.577256
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.392,
+          0.585
+        ],
+        [
+          0.642,
+          0.585
+        ],
+        [
+          0.642,
+          0.812
+        ],
+        [
+          0.392,
+          0.812
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.05675000000000002,
+      "approximateBoundsGridM": [
+        451987.0880101375,
+        4599897.37829907,
+        452070.59701125167,
+        4599987.027042901
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0233f.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0233:f",
+        "sheet": 233,
+        "part": "f",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5521747,
+            -93.577256
+          ],
+          [
+            41.5521747,
+            -93.5732792
+          ],
+          [
+            41.5486394,
+            -93.577256
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5521747,
+            -93.577256
+          ],
+          [
+            41.5521747,
+            -93.5732792
+          ],
+          [
+            41.5486394,
+            -93.577256
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "233g",
+      "key": "g02629190102:02629_02_1901-0233:g",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Gutman rendering works",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Identify rail-served plant lot and the rendering building in a dated parcel or railroad plan.",
+      "archiveSHA256": "f776e821615c658fdb2cb3c710ee66eefc155d62acfcb817b5debd868e2fdc97",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.5630923,
+          -93.5908563
+        ],
+        [
+          41.5630923,
+          -93.5868789
+        ],
+        [
+          41.5595571,
+          -93.5908563
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.5630923,
+          -93.5908563
+        ],
+        [
+          41.5630923,
+          -93.5868789
+        ],
+        [
+          41.5595571,
+          -93.5908563
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.392,
+          0.822
+        ],
+        [
+          0.642,
+          0.822
+        ],
+        [
+          0.642,
+          0.985
+        ],
+        [
+          0.392,
+          0.985
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.04075000000000001,
+      "approximateBoundsGridM": [
+        450860.6495999027,
+        4601049.204097378,
+        450944.00099151174,
+        4601113.745294691
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0233g.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0233:g",
+        "sheet": 233,
+        "part": "g",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5630923,
+            -93.5908563
+          ],
+          [
+            41.5630923,
+            -93.5868789
+          ],
+          [
+            41.5595571,
+            -93.5908563
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5630923,
+            -93.5908563
+          ],
+          [
+            41.5630923,
+            -93.5868789
+          ],
+          [
+            41.5595571,
+            -93.5908563
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "233h",
+      "key": "g02629190102:02629_02_1901-0233:h",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Dale Brick Company",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Find the brickworks parcel or clay pit perimeter before attempting to align buildings.",
+      "archiveSHA256": "f776e821615c658fdb2cb3c710ee66eefc155d62acfcb817b5debd868e2fdc97",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.5395548,
+          -93.5650141
+        ],
+        [
+          41.5406724,
+          -93.5613275
+        ],
+        [
+          41.536277,
+          -93.563249
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.5395548,
+          -93.5650141
+        ],
+        [
+          41.5406724,
+          -93.5613275
+        ],
+        [
+          41.536277,
+          -93.563249
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.625,
+          0.03
+        ],
+        [
+          0.985,
+          0.03
+        ],
+        [
+          0.985,
+          0.6
+        ],
+        [
+          0.625,
+          0.6
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.20519999999999997,
+      "approximateBoundsGridM": [
+        453068.01374042226,
+        4598667.060784341,
+        453261.58130496653,
+        4598918.974809413
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0233h.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0233:h",
+        "sheet": 233,
+        "part": "h",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5395548,
+            -93.5650141
+          ],
+          [
+            41.5406724,
+            -93.5613275
+          ],
+          [
+            41.536277,
+            -93.563249
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5395548,
+            -93.5650141
+          ],
+          [
+            41.5406724,
+            -93.5613275
+          ],
+          [
+            41.536277,
+            -93.563249
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "233i",
+      "key": "g02629190102:02629_02_1901-0233:i",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "N. H. Brereton brick yard",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Identify where this yard operated and use the source scale to evaluate a dated plan of the kilns or yard boundaries.",
+      "archiveSHA256": "f776e821615c658fdb2cb3c710ee66eefc155d62acfcb817b5debd868e2fdc97",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.5527822,
+          -93.5620507
+        ],
+        [
+          41.5527822,
+          -93.5580739
+        ],
+        [
+          41.549247,
+          -93.5620507
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.5527822,
+          -93.5620507
+        ],
+        [
+          41.5527822,
+          -93.5580739
+        ],
+        [
+          41.549247,
+          -93.5620507
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.652,
+          0.612
+        ],
+        [
+          0.978,
+          0.612
+        ],
+        [
+          0.978,
+          0.985
+        ],
+        [
+          0.652,
+          0.985
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.12159799999999998,
+      "approximateBoundsGridM": [
+        453341.4390417601,
+        4599887.885590025,
+        453450.5077455852,
+        4600034.982711673
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0233i.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0233:i",
+        "sheet": 233,
+        "part": "i",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5527822,
+            -93.5620507
+          ],
+          [
+            41.5527822,
+            -93.5580739
+          ],
+          [
+            41.549247,
+            -93.5620507
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5527822,
+            -93.5620507
+          ],
+          [
+            41.5527822,
+            -93.5580739
+          ],
+          [
+            41.549247,
+            -93.5620507
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "234d",
+      "key": "g02629190102:02629_02_1901-0234:d",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Maple Grove Coal Mining Company",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Find mine site and rail switch plan. A shaft and one siding are printed, without verified modern homologues.",
+      "archiveSHA256": "87eb584cebb67d6b22123a94dd259fa7e214ef1b30ac192ee02a7aa5dab6db48",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.6230934,
+          -93.5814508
+        ],
+        [
+          41.624283,
+          -93.5777999
+        ],
+        [
+          41.6198514,
+          -93.5795697
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.6230934,
+          -93.5814508
+        ],
+        [
+          41.624283,
+          -93.5777999
+        ],
+        [
+          41.6198514,
+          -93.5795697
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.012,
+          0.775
+        ],
+        [
+          0.425,
+          0.775
+        ],
+        [
+          0.425,
+          0.985
+        ],
+        [
+          0.012,
+          0.985
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.08672999999999999,
+      "approximateBoundsGridM": [
+        451685.64388751274,
+        4607739.3369674375,
+        451844.0262482166,
+        4607868.850393821
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0234d.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0234:d",
+        "sheet": 234,
+        "part": "d",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6230934,
+            -93.5814508
+          ],
+          [
+            41.624283,
+            -93.5777999
+          ],
+          [
+            41.6198514,
+            -93.5795697
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6230934,
+            -93.5814508
+          ],
+          [
+            41.624283,
+            -93.5777999
+          ],
+          [
+            41.6198514,
+            -93.5795697
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "234e",
+      "key": "g02629190102:02629_02_1901-0234:e",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Carbondale coal mine by rail and a pond",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Identify the particular Carbondale operation and stable railway curve. The shaft number remains unverified.",
+      "archiveSHA256": "87eb584cebb67d6b22123a94dd259fa7e214ef1b30ac192ee02a7aa5dab6db48",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.5821411,
+          -93.5164952
+        ],
+        [
+          41.5815718,
+          -93.5125897
+        ],
+        [
+          41.5786707,
+          -93.5173948
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.5821411,
+          -93.5164952
+        ],
+        [
+          41.5815718,
+          -93.5125897
+        ],
+        [
+          41.5786707,
+          -93.5173948
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.435,
+          0.015
+        ],
+        [
+          0.972,
+          0.015
+        ],
+        [
+          0.972,
+          0.285
+        ],
+        [
+          0.435,
+          0.285
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.14498999999999995,
+      "approximateBoundsGridM": [
+        457065.74961837457,
+        4603339.317943472,
+        457261.23856219935,
+        4603478.2057062285
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0234e.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0234:e",
+        "sheet": 234,
+        "part": "e",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5821411,
+            -93.5164952
+          ],
+          [
+            41.5815718,
+            -93.5125897
+          ],
+          [
+            41.5786707,
+            -93.5173948
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5821411,
+            -93.5164952
+          ],
+          [
+            41.5815718,
+            -93.5125897
+          ],
+          [
+            41.5786707,
+            -93.5173948
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "234f",
+      "key": "g02629190102:02629_02_1901-0234:f",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Carbondale Coal Company Mine No. 2",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Use the geology report's Township 78 Range 23 Section 9 lead, then establish the particular surface shaft and rail geometry.",
+      "archiveSHA256": "87eb584cebb67d6b22123a94dd259fa7e214ef1b30ac192ee02a7aa5dab6db48",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.5716155,
+          -93.518644
+        ],
+        [
+          41.5707932,
+          -93.5148201
+        ],
+        [
+          41.5682172,
+          -93.5199433
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.5716155,
+          -93.518644
+        ],
+        [
+          41.5707932,
+          -93.5148201
+        ],
+        [
+          41.5682172,
+          -93.5199433
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.435,
+          0.297
+        ],
+        [
+          0.972,
+          0.297
+        ],
+        [
+          0.972,
+          0.508
+        ],
+        [
+          0.435,
+          0.508
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.11330699999999999,
+      "approximateBoundsGridM": [
+        456842.4496145946,
+        4602062.904807038,
+        457036.69197176816,
+        4602192.424402326
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0234f.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0234:f",
+        "sheet": 234,
+        "part": "f",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.5716155,
+            -93.518644
+          ],
+          [
+            41.5707932,
+            -93.5148201
+          ],
+          [
+            41.5682172,
+            -93.5199433
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.5716155,
+            -93.518644
+          ],
+          [
+            41.5707932,
+            -93.5148201
+          ],
+          [
+            41.5682172,
+            -93.5199433
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "234g",
+      "key": "g02629190102:02629_02_1901-0234:g",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Hyde Park Sanitarium",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Find a dated institutional parcel and locate the main building and carriage approach. Current anchor attribution has no independent confirmation.",
+      "archiveSHA256": "87eb584cebb67d6b22123a94dd259fa7e214ef1b30ac192ee02a7aa5dab6db48",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.6059688,
+          -93.5504797
+        ],
+        [
+          41.6038228,
+          -93.5477149
+        ],
+        [
+          41.603513,
+          -93.5538723
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.6059688,
+          -93.5504797
+        ],
+        [
+          41.6038228,
+          -93.5477149
+        ],
+        [
+          41.603513,
+          -93.5538723
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.437,
+          0.52
+        ],
+        [
+          0.975,
+          0.52
+        ],
+        [
+          0.975,
+          0.733
+        ],
+        [
+          0.437,
+          0.733
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.11459399999999999,
+      "approximateBoundsGridM": [
+        454021.84729607124,
+        4605742.950839582,
+        454205.56851979095,
+        4605929.616962229
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0234g.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0234:g",
+        "sheet": 234,
+        "part": "g",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6059688,
+            -93.5504797
+          ],
+          [
+            41.6038228,
+            -93.5477149
+          ],
+          [
+            41.603513,
+            -93.5538723
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6059688,
+            -93.5504797
+          ],
+          [
+            41.6038228,
+            -93.5477149
+          ],
+          [
+            41.603513,
+            -93.5538723
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "234h",
+      "key": "g02629190102:02629_02_1901-0234:h",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Great Western Coal Mine",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Locate the named entrance and distinguish the carrier from the mine name using a dated site map.",
+      "archiveSHA256": "87eb584cebb67d6b22123a94dd259fa7e214ef1b30ac192ee02a7aa5dab6db48",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.6200588,
+          -93.5763664
+        ],
+        [
+          41.6200588,
+          -93.5723855
+        ],
+        [
+          41.6165235,
+          -93.5763664
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.6200588,
+          -93.5763664
+        ],
+        [
+          41.6200588,
+          -93.5723855
+        ],
+        [
+          41.6165235,
+          -93.5763664
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.435,
+          0.745
+        ],
+        [
+          0.975,
+          0.745
+        ],
+        [
+          0.975,
+          0.985
+        ],
+        [
+          0.435,
+          0.985
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.1296,
+      "approximateBoundsGridM": [
+        452125.4076394333,
+        4607364.837429509,
+        452305.1304744808,
+        4607460.229207556
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0234h.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0234:h",
+        "sheet": 234,
+        "part": "h",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6200588,
+            -93.5763664
+          ],
+          [
+            41.6200588,
+            -93.5723855
+          ],
+          [
+            41.6165235,
+            -93.5763664
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6200588,
+            -93.5763664
+          ],
+          [
+            41.6200588,
+            -93.5723855
+          ],
+          [
+            41.6165235,
+            -93.5763664
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "235",
+      "key": "g02629190102:02629_02_1901-0235:",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Polk County Poor Farm",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Use a county acquisition plat and the historic Poor Farm Road approach to locate the separately drawn buildings and corroborate the farm boundary.",
+      "archiveSHA256": "c2f56f2245224c91905ed05033319cffbe9fa69174262147b2ce70f96ec609d6",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.6703776,
+          -93.6029224
+        ],
+        [
+          41.6703776,
+          -93.5989383
+        ],
+        [
+          41.6668424,
+          -93.6029224
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.6703776,
+          -93.6029224
+        ],
+        [
+          41.6703776,
+          -93.5989383
+        ],
+        [
+          41.6668424,
+          -93.6029224
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.524,
+          0.012
+        ],
+        [
+          0.988,
+          0.012
+        ],
+        [
+          0.988,
+          0.988
+        ],
+        [
+          0.574,
+          0.988
+        ],
+        [
+          0.574,
+          0.691
+        ],
+        [
+          0.318,
+          0.691
+        ],
+        [
+          0.318,
+          0.306
+        ],
+        [
+          0.524,
+          0.306
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.5173239999999999,
+      "approximateBoundsGridM": [
+        449914.003205937,
+        4612965.187384482,
+        450138.0715353603,
+        4613349.327939207
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0235.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0235:",
+        "sheet": 235,
+        "part": null,
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6703776,
+            -93.6029224
+          ],
+          [
+            41.6703776,
+            -93.5989383
+          ],
+          [
+            41.6668424,
+            -93.6029224
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6703776,
+            -93.6029224
+          ],
+          [
+            41.6703776,
+            -93.5989383
+          ],
+          [
+            41.6668424,
+            -93.6029224
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "235b",
+      "key": "g02629190102:02629_02_1901-0235:b",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Des Moines Coal Mining Company",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Resolve which company shaft is shown near the Saylor area, then match the tipple and approach on a mine map.",
+      "archiveSHA256": "c2f56f2245224c91905ed05033319cffbe9fa69174262147b2ce70f96ec609d6",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.6570059,
+          -93.5990579
+        ],
+        [
+          41.6570059,
+          -93.5950746
+        ],
+        [
+          41.6534707,
+          -93.5990579
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.6570059,
+          -93.5990579
+        ],
+        [
+          41.6570059,
+          -93.5950746
+        ],
+        [
+          41.6534707,
+          -93.5990579
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.012,
+          0.013
+        ],
+        [
+          0.52,
+          0.013
+        ],
+        [
+          0.52,
+          0.256
+        ],
+        [
+          0.318,
+          0.31
+        ],
+        [
+          0.318,
+          0.341
+        ],
+        [
+          0.217,
+          0.341
+        ],
+        [
+          0.137,
+          0.279
+        ],
+        [
+          0.012,
+          0.184
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.1387405,
+      "approximateBoundsGridM": [
+        450125.287430451,
+        4611733.87281032,
+        450294.2347608109,
+        4611863.311179423
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0235b.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0235:b",
+        "sheet": 235,
+        "part": "b",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6570059,
+            -93.5990579
+          ],
+          [
+            41.6570059,
+            -93.5950746
+          ],
+          [
+            41.6534707,
+            -93.5990579
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6570059,
+            -93.5990579
+          ],
+          [
+            41.6570059,
+            -93.5950746
+          ],
+          [
+            41.6534707,
+            -93.5990579
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "235c",
+      "key": "g02629190102:02629_02_1901-0235:c",
+      "confidence": "low",
+      "status": "deferred",
+      "identity": "O. K. Coal Mining Company",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "A published relative location differs materially from the current Oak Park pair. Establish numbered shaft identity and registration before movement.",
+      "archiveSHA256": "c2f56f2245224c91905ed05033319cffbe9fa69174262147b2ce70f96ec609d6",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.643985,
+          -93.6422594
+        ],
+        [
+          41.643985,
+          -93.638277
+        ],
+        [
+          41.6404497,
+          -93.6422594
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.643985,
+          -93.6422594
+        ],
+        [
+          41.643985,
+          -93.638277
+        ],
+        [
+          41.6404497,
+          -93.6422594
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.012,
+          0.349
+        ],
+        [
+          0.314,
+          0.349
+        ],
+        [
+          0.314,
+          0.56
+        ],
+        [
+          0.012,
+          0.56
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.06372200000000001,
+      "approximateBoundsGridM": [
+        446516.3626247071,
+        4610228.151090191,
+        446617.1388769904,
+        4610311.713431887
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0235c.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0235:c",
+        "sheet": 235,
+        "part": "c",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.643985,
+            -93.6422594
+          ],
+          [
+            41.643985,
+            -93.638277
+          ],
+          [
+            41.6404497,
+            -93.6422594
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.643985,
+            -93.6422594
+          ],
+          [
+            41.643985,
+            -93.638277
+          ],
+          [
+            41.6404497,
+            -93.6422594
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "235e",
+      "key": "g02629190102:02629_02_1901-0235:e",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Gibson Coal Mine",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Match the mine number and time period. A later Gibson hole or modern rail line cannot identify the 1901 hoist alone.",
+      "archiveSHA256": "c2f56f2245224c91905ed05033319cffbe9fa69174262147b2ce70f96ec609d6",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.6002242,
+          -93.5243115
+        ],
+        [
+          41.6002242,
+          -93.5203319
+        ],
+        [
+          41.5966889,
+          -93.5243115
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.6002242,
+          -93.5243115
+        ],
+        [
+          41.6002242,
+          -93.5203319
+        ],
+        [
+          41.5966889,
+          -93.5243115
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.012,
+          0.792
+        ],
+        [
+          0.233,
+          0.792
+        ],
+        [
+          0.233,
+          0.986
+        ],
+        [
+          0.012,
+          0.986
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.04287399999999999,
+      "approximateBoundsGridM": [
+        456308.6007922876,
+        4605136.389602219,
+        456382.3584203663,
+        4605212.980072998
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0235e.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0235:e",
+        "sheet": 235,
+        "part": "e",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6002242,
+            -93.5243115
+          ],
+          [
+            41.6002242,
+            -93.5203319
+          ],
+          [
+            41.5966889,
+            -93.5243115
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6002242,
+            -93.5243115
+          ],
+          [
+            41.6002242,
+            -93.5203319
+          ],
+          [
+            41.5966889,
+            -93.5243115
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "235f",
+      "key": "g02629190102:02629_02_1901-0235:f",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Klondyke Coal Company",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Verify the Klondyke or Klondike alias and locate the original operating entrance and shed footprint.",
+      "archiveSHA256": "c2f56f2245224c91905ed05033319cffbe9fa69174262147b2ce70f96ec609d6",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.6523181,
+          -93.5685919
+        ],
+        [
+          41.6540292,
+          -93.5653293
+        ],
+        [
+          41.6494221,
+          -93.5658848
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.6523181,
+          -93.5685919
+        ],
+        [
+          41.6540292,
+          -93.5653293
+        ],
+        [
+          41.6494221,
+          -93.5658848
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.27,
+          0.695
+        ],
+        [
+          0.572,
+          0.695
+        ],
+        [
+          0.572,
+          0.986
+        ],
+        [
+          0.241,
+          0.986
+        ],
+        [
+          0.241,
+          0.733
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.09577,
+      "approximateBoundsGridM": [
+        452883.90041484043,
+        4611057.6807563165,
+        453031.3061910366,
+        4611213.9675084995
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0235f.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0235:f",
+        "sheet": 235,
+        "part": "f",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6523181,
+            -93.5685919
+          ],
+          [
+            41.6540292,
+            -93.5653293
+          ],
+          [
+            41.6494221,
+            -93.5658848
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6523181,
+            -93.5685919
+          ],
+          [
+            41.6540292,
+            -93.5653293
+          ],
+          [
+            41.6494221,
+            -93.5658848
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "236a",
+      "key": "g02629190102:02629_02_1901-0236:a",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Saylor Coal Company",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Match the particular Saylor shaft and rail line to historic plans; the source includes disconnected siding and site features.",
+      "archiveSHA256": "cbc6dcf127d7bee249513a12e09100c81c5e7dabcc6a7ea99f56b130e27b179f",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.664669,
+          -93.6168208
+        ],
+        [
+          41.6616856,
+          -93.6168208
+        ],
+        [
+          41.664669,
+          -93.6215415
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.664669,
+          -93.6168208
+        ],
+        [
+          41.6616856,
+          -93.6168208
+        ],
+        [
+          41.664669,
+          -93.6215415
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.012,
+          0.01
+        ],
+        [
+          0.476,
+          0.01
+        ],
+        [
+          0.476,
+          0.72
+        ],
+        [
+          0.61,
+          0.72
+        ],
+        [
+          0.61,
+          0.985
+        ],
+        [
+          0.43,
+          0.985
+        ],
+        [
+          0.319,
+          0.841
+        ],
+        [
+          0.319,
+          0.442
+        ],
+        [
+          0.012,
+          0.442
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.31321699999999997,
+      "approximateBoundsGridM": [
+        448260.36596662906,
+        4612529.636978965,
+        448644.9749897098,
+        4612726.923176153
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0236a.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0236:a",
+        "sheet": 236,
+        "part": "a",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.664669,
+            -93.6168208
+          ],
+          [
+            41.6616856,
+            -93.6168208
+          ],
+          [
+            41.664669,
+            -93.6215415
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.664669,
+            -93.6168208
+          ],
+          [
+            41.6616856,
+            -93.6168208
+          ],
+          [
+            41.664669,
+            -93.6215415
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "236b",
+      "key": "g02629190102:02629_02_1901-0236:b",
+      "confidence": "moderate-low",
+      "status": "deferred",
+      "identity": "Flint Brick Company",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Archive assigns the Flint Valley district and 236c northward relative relation. Locate factory kiln frontage and match a dedicated brickworks plan.",
+      "archiveSHA256": "cbc6dcf127d7bee249513a12e09100c81c5e7dabcc6a7ea99f56b130e27b179f",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.6338885,
+          -93.6417274
+        ],
+        [
+          41.6334733,
+          -93.6377844
+        ],
+        [
+          41.6303877,
+          -93.6423841
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.6338885,
+          -93.6417274
+        ],
+        [
+          41.6334733,
+          -93.6377844
+        ],
+        [
+          41.6303877,
+          -93.6423841
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.029,
+          0.442
+        ],
+        [
+          0.318,
+          0.442
+        ],
+        [
+          0.318,
+          0.841
+        ],
+        [
+          0.233,
+          0.988
+        ],
+        [
+          0.029,
+          0.988
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.1515465,
+      "approximateBoundsGridM": [
+        446502.59514722414,
+        4608932.540423654,
+        446628.8569934483,
+        4609154.435974109
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0236b.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0236:b",
+        "sheet": 236,
+        "part": "b",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6338885,
+            -93.6417274
+          ],
+          [
+            41.6334733,
+            -93.6377844
+          ],
+          [
+            41.6303877,
+            -93.6423841
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6338885,
+            -93.6417274
+          ],
+          [
+            41.6334733,
+            -93.6377844
+          ],
+          [
+            41.6303877,
+            -93.6423841
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "236c",
+      "key": "g02629190102:02629_02_1901-0236:c",
+      "confidence": "moderate-low",
+      "status": "deferred",
+      "identity": "Oak Park Coal Mining Co.",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Archive places this north of Flint Brick. IGS ties it to Polk Junction and disputes the O. K. relative configuration. Confirm the exact shaft geometries.",
+      "archiveSHA256": "cbc6dcf127d7bee249513a12e09100c81c5e7dabcc6a7ea99f56b130e27b179f",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.6357999,
+          -93.6427886
+        ],
+        [
+          41.6357999,
+          -93.6388067
+        ],
+        [
+          41.6322647,
+          -93.6427886
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.6357999,
+          -93.6427886
+        ],
+        [
+          41.6357999,
+          -93.6388067
+        ],
+        [
+          41.6322647,
+          -93.6427886
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.482,
+          0.476
+        ],
+        [
+          0.994,
+          0.476
+        ],
+        [
+          0.994,
+          0.72
+        ],
+        [
+          0.482,
+          0.72
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.124928,
+      "approximateBoundsGridM": [
+        446620.9290046402,
+        4609255.281000467,
+        446791.4487123957,
+        4609352.308262452
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0236c.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0236:c",
+        "sheet": 236,
+        "part": "c",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6357999,
+            -93.6427886
+          ],
+          [
+            41.6357999,
+            -93.6388067
+          ],
+          [
+            41.6322647,
+            -93.6427886
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6357999,
+            -93.6427886
+          ],
+          [
+            41.6357999,
+            -93.6388067
+          ],
+          [
+            41.6322647,
+            -93.6427886
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    },
+    {
+      "part": "236d",
+      "key": "g02629190102:02629_02_1901-0236:d",
+      "confidence": "unassessed",
+      "status": "deferred",
+      "identity": "Miners\u2019 Cooperative Coal and Mining Association, Lake Park Mine",
+      "issue": "No verified historical feature correspondence sufficient to fit the presented source geometry.",
+      "nextEvidence": "Use the mine number or shaft record to locate the site; the historic label and nominal crop do not establish the footprint.",
+      "archiveSHA256": "cbc6dcf127d7bee249513a12e09100c81c5e7dabcc6a7ea99f56b130e27b179f",
+      "archivePixels": [
+        6672,
+        7913
+      ],
+      "originalAnchors": [
+        [
+          41.6234874,
+          -93.6400465
+        ],
+        [
+          41.6234874,
+          -93.6360654
+        ],
+        [
+          41.6199521,
+          -93.6400465
+        ]
+      ],
+      "proposedAnchors": [
+        [
+          41.6234874,
+          -93.6400465
+        ],
+        [
+          41.6234874,
+          -93.6360654
+        ],
+        [
+          41.6199521,
+          -93.6400465
+        ]
+      ],
+      "region": "full",
+      "mask": [
+        [
+          0.612,
+          0.724
+        ],
+        [
+          0.994,
+          0.724
+        ],
+        [
+          0.994,
+          0.984
+        ],
+        [
+          0.612,
+          0.984
+        ]
+      ],
+      "nominalCropRetainedFraction": 0.09932,
+      "approximateBoundsGridM": [
+        446881.52779272915,
+        4607783.000194956,
+        447008.97518790734,
+        4607885.986813025
+      ],
+      "historicalStaticReferenceCandidates": {
+        "1891": [],
+        "1957": []
+      },
+      "sourcePanelPreview": "panels/0236d.jpg",
+      "previousTrackerEntry": {
+        "key": "g02629190102:02629_02_1901-0236:d",
+        "sheet": 236,
+        "part": "d",
+        "status": "unexamined",
+        "originalAnchors": [
+          [
+            41.6234874,
+            -93.6400465
+          ],
+          [
+            41.6234874,
+            -93.6360654
+          ],
+          [
+            41.6199521,
+            -93.6400465
+          ]
+        ],
+        "currentAnchors": [
+          [
+            41.6234874,
+            -93.6400465
+          ],
+          [
+            41.6234874,
+            -93.6360654
+          ],
+          [
+            41.6199521,
+            -93.6400465
+          ]
+        ],
+        "report": null,
+        "note": null
+      }
+    }
+  ],
+  "coarseHistoricalRelationships": [
+    {
+      "left": "g02629190102:02629_02_1901-0236:b",
+      "right": "g02629190102:02629_02_1901-0236:c",
+      "eastNorthCentroidDeltaGridM": [
+        141.50214563502232,
+        258.5517549691722
+      ],
+      "minimumSeparationGridM": 113.72212720313269,
+      "sourceDescription": "The archived Oak Park caption places it about one-quarter mile north of Flint Brick; this is a relative site description."
+    },
+    {
+      "left": "g02629190102:02629_02_1901-0236:c",
+      "right": "g02629190102:02629_02_1901-0235:c",
+      "eastNorthCentroidDeltaGridM": [
+        -139.4383826572448,
+        966.1376569280401
+      ],
+      "minimumSeparationGridM": 875.8577782648708,
+      "sourceDescription": "The 1908 Iowa Geological Survey places a recently abandoned O. K. mine around one-half mile east of Oak Park; confirm it describes the same shafts."
+    }
+  ],
+  "blocker": "The published Iowa DNR Coal Mines and Entrances service is not on the lab cache allowlist. Bounded named REST query retrieval also failed via the public browser. No downloaded DNR points were used.",
+  "rollback": "Retain the prior tracker entries, all stored anchors and masks. This checkpoint does not modify Revised membership.",
+  "uncertainty": "An archive label or a static historic overlay lead does not establish property location, complete drawing coverage, or exact historical correspondence."
+}

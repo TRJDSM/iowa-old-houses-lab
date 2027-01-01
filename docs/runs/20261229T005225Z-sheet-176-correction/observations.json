@@ -1,0 +1,2006 @@
+{
+  "scaleRatios": [
+    1.0443282565101981,
+    1.1356342905201018
+  ],
+  "models": {
+    "original": {
+      "anchors": [
+        [
+          41.584285,
+          -93.6004802
+        ],
+        [
+          41.5849183,
+          -93.5967459
+        ],
+        [
+          41.5812325,
+          -93.5994768
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "SE 12th / Scott NW",
+          "role": "fit",
+          "uv": [
+            0.36645833333333333,
+            0.40067043048694423
+          ],
+          "parcelOID": 1732469,
+          "lonLat": [
+            -93.59882621138959,
+            41.5833295857656
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 10.482631676484905
+        },
+        {
+          "feature": "SE 12th / Scott NE",
+          "role": "fit",
+          "uv": [
+            0.439375,
+            0.39996471418489765
+          ],
+          "parcelOID": 1779182,
+          "lonLat": [
+            -93.59854383945479,
+            41.5833866556091
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 10.090657822209968
+        },
+        {
+          "feature": "SE 11th / Scott SE",
+          "role": "fit",
+          "uv": [
+            0.09354166666666666,
+            0.46312632321806635
+          ],
+          "parcelOID": 1730971,
+          "lonLat": [
+            -93.5998093698574,
+            41.582903511635394
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 12.30775772501522
+        },
+        {
+          "feature": "SE 12th / Scott SW",
+          "role": "fit",
+          "uv": [
+            0.366875,
+            0.46277346506704303
+          ],
+          "parcelOID": 1730715,
+          "lonLat": [
+            -93.5987508696868,
+            41.5831174457481
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 8.86853990182945
+        },
+        {
+          "feature": "SE 12th / Scott SE",
+          "role": "fit",
+          "uv": [
+            0.439375,
+            0.46277346506704303
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.5984684959553,
+            41.58317451510711
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 8.223721387672976
+        },
+        {
+          "feature": "SE 13th / Scott SW",
+          "role": "fit",
+          "uv": [
+            0.7135416666666666,
+            0.46206774876499646
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59741425110418,
+            41.5833875748112
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 8.543574323784442
+        },
+        {
+          "feature": "SE 11th / Shaw NE",
+          "role": "holdout",
+          "uv": [
+            0.095625,
+            0.6811926605504587
+          ],
+          "parcelOID": 1730375,
+          "lonLat": [
+            -93.5995462578022,
+            41.5821624502422
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 14.55423255039371
+        },
+        {
+          "feature": "SE 12th / Shaw NW",
+          "role": "holdout",
+          "uv": [
+            0.36854166666666666,
+            0.6797812279463655
+          ],
+          "parcelOID": 1738411,
+          "lonLat": [
+            -93.59848768486809,
+            41.58237639890499
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 9.242473609342172
+        },
+        {
+          "feature": "SE 12th / Shaw NE",
+          "role": "holdout",
+          "uv": [
+            0.440625,
+            0.6801340860973889
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59818647885498,
+            41.58238043391591
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 12.27316583341554
+        },
+        {
+          "feature": "SE 13th / Shaw NW",
+          "role": "holdout",
+          "uv": [
+            0.714375,
+            0.6794283697953423
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59713224568189,
+            41.5825934881767
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 7.7728056994173915
+        },
+        {
+          "feature": "SE 11th / Shaw SE",
+          "role": "holdout",
+          "uv": [
+            0.096875,
+            0.7418842625264643
+          ],
+          "parcelOID": 1730547,
+          "lonLat": [
+            -93.5994709331674,
+            41.581950307734196
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 16.681158257396515
+        },
+        {
+          "feature": "SE 12th / Shaw SW",
+          "role": "holdout",
+          "uv": [
+            0.3697916666666667,
+            0.7404728299223712
+          ],
+          "parcelOID": 1730440,
+          "lonLat": [
+            -93.59841234855509,
+            41.5821642591157
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 11.501359084877057
+        },
+        {
+          "feature": "SE 12th / Shaw SE",
+          "role": "holdout",
+          "uv": [
+            0.44145833333333334,
+            0.7404728299223712
+          ],
+          "parcelOID": 1730554,
+          "lonLat": [
+            -93.59812997482359,
+            41.5822213266294
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 9.835130648647588
+        },
+        {
+          "feature": "SE 13th / Shaw SW",
+          "role": "holdout",
+          "uv": [
+            0.714375,
+            0.7401199717713479
+          ],
+          "parcelOID": 1730444,
+          "lonLat": [
+            -93.597073745594,
+            41.5824347886116
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 4.83359173415585
+        },
+        {
+          "feature": "SE 11th / Maury NE",
+          "role": "fit",
+          "uv": [
+            0.101875,
+            0.9571277346506705
+          ],
+          "parcelOID": 1778333,
+          "lonLat": [
+            -93.5992078247055,
+            41.5812092454811
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 24.936346641912944
+        },
+        {
+          "feature": "SE 12th / Maury NW",
+          "role": "fit",
+          "uv": [
+            0.3727083333333333,
+            0.9567748764996471
+          ],
+          "parcelOID": 1730405,
+          "lonLat": [
+            -93.5981491673297,
+            41.58142321074111
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 19.75908430516703
+        },
+        {
+          "feature": "SE 12th / Maury NE",
+          "role": "fit",
+          "uv": [
+            0.443125,
+            0.9564220183486238
+          ],
+          "parcelOID": 1730371,
+          "lonLat": [
+            -93.597866804378,
+            41.5814802782376
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 18.418117009594052
+        }
+      ],
+      "fitRmseM": 14.65882718004306,
+      "heldRmseM": 11.395897381853036,
+      "joins": [
+        {
+          "feature": "Allen NE, east ROW",
+          "gridMetres": 20.72598143159577
+        },
+        {
+          "feature": "Allen SE, east ROW",
+          "gridMetres": 18.60001821287004
+        },
+        {
+          "feature": "CGW rail pair midpoint, east ROW crossing",
+          "gridMetres": 14.984400307511981
+        },
+        {
+          "feature": "Scott NE, east ROW",
+          "gridMetres": 12.550881558094032
+        },
+        {
+          "feature": "Scott SE, east ROW",
+          "gridMetres": 12.320544518247885
+        },
+        {
+          "feature": "Alley north of Shaw, north edge",
+          "gridMetres": 12.389328053333386
+        },
+        {
+          "feature": "Alley north of Shaw, south edge",
+          "gridMetres": 12.557864002861159
+        },
+        {
+          "feature": "Shaw NE, east ROW",
+          "gridMetres": 15.126303126229676
+        },
+        {
+          "feature": "Shaw SE, east ROW",
+          "gridMetres": 16.851522838357866
+        }
+      ],
+      "archivedAerialChecks": {
+        "1930": {
+          "rmseM": 16.456775166201584,
+          "pointM": [
+            7.450088979280351,
+            7.37173374083116,
+            13.485418043116558,
+            9.65381906433507,
+            25.485242590255684,
+            24.301359979882548
+          ]
+        },
+        "1950": {
+          "rmseM": 14.273749362280526,
+          "pointM": [
+            8.85041064523317,
+            11.161500635313708,
+            9.532777139449532,
+            5.363989816117439,
+            21.983318545248597,
+            20.411225811355948
+          ]
+        }
+      }
+    },
+    "translation": {
+      "anchors": [
+        [
+          41.584297755701186,
+          -93.6005735005151
+        ],
+        [
+          41.58493105872906,
+          -93.59683920072888
+        ],
+        [
+          41.581245256552734,
+          -93.59957009592601
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "SE 12th / Scott NW",
+          "role": "fit",
+          "uv": [
+            0.36645833333333333,
+            0.40067043048694423
+          ],
+          "parcelOID": 1732469,
+          "lonLat": [
+            -93.59882621138959,
+            41.5833295857656
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 3.1838552048991295
+        },
+        {
+          "feature": "SE 12th / Scott NE",
+          "role": "fit",
+          "uv": [
+            0.439375,
+            0.39996471418489765
+          ],
+          "parcelOID": 1779182,
+          "lonLat": [
+            -93.59854383945479,
+            41.5833866556091
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 3.648536819496447
+        },
+        {
+          "feature": "SE 11th / Scott SE",
+          "role": "fit",
+          "uv": [
+            0.09354166666666666,
+            0.46312632321806635
+          ],
+          "parcelOID": 1730971,
+          "lonLat": [
+            -93.5998093698574,
+            41.582903511635394
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 6.0686294002348316
+        },
+        {
+          "feature": "SE 12th / Scott SW",
+          "role": "fit",
+          "uv": [
+            0.366875,
+            0.46277346506704303
+          ],
+          "parcelOID": 1730715,
+          "lonLat": [
+            -93.5987508696868,
+            41.5831174457481
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.97860459407093
+        },
+        {
+          "feature": "SE 12th / Scott SE",
+          "role": "fit",
+          "uv": [
+            0.439375,
+            0.46277346506704303
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.5984684959553,
+            41.58317451510711
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 1.2315881308168173
+        },
+        {
+          "feature": "SE 13th / Scott SW",
+          "role": "fit",
+          "uv": [
+            0.7135416666666666,
+            0.46206774876499646
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59741425110418,
+            41.5833875748112
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 5.960102471953845
+        },
+        {
+          "feature": "SE 11th / Shaw NE",
+          "role": "holdout",
+          "uv": [
+            0.095625,
+            0.6811926605504587
+          ],
+          "parcelOID": 1730375,
+          "lonLat": [
+            -93.5995462578022,
+            41.5821624502422
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 12.98693265232836
+        },
+        {
+          "feature": "SE 12th / Shaw NW",
+          "role": "holdout",
+          "uv": [
+            0.36854166666666666,
+            0.6797812279463655
+          ],
+          "parcelOID": 1738411,
+          "lonLat": [
+            -93.59848768486809,
+            41.58237639890499
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 9.145343351515336
+        },
+        {
+          "feature": "SE 12th / Shaw NE",
+          "role": "holdout",
+          "uv": [
+            0.440625,
+            0.6801340860973889
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59818647885498,
+            41.58238043391591
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 14.23588134642287
+        },
+        {
+          "feature": "SE 13th / Shaw NW",
+          "role": "holdout",
+          "uv": [
+            0.714375,
+            0.6794283697953423
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59713224568189,
+            41.5825934881767
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 11.958817517682151
+        },
+        {
+          "feature": "SE 11th / Shaw SE",
+          "role": "holdout",
+          "uv": [
+            0.096875,
+            0.7418842625264643
+          ],
+          "parcelOID": 1730547,
+          "lonLat": [
+            -93.5994709331674,
+            41.581950307734196
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 16.014094836349656
+        },
+        {
+          "feature": "SE 12th / Shaw SW",
+          "role": "holdout",
+          "uv": [
+            0.3697916666666667,
+            0.7404728299223712
+          ],
+          "parcelOID": 1730440,
+          "lonLat": [
+            -93.59841234855509,
+            41.5821642591157
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 12.323382558797839
+        },
+        {
+          "feature": "SE 12th / Shaw SE",
+          "role": "holdout",
+          "uv": [
+            0.44145833333333334,
+            0.7404728299223712
+          ],
+          "parcelOID": 1730554,
+          "lonLat": [
+            -93.59812997482359,
+            41.5822213266294
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 11.478902076720022
+        },
+        {
+          "feature": "SE 13th / Shaw SW",
+          "role": "holdout",
+          "uv": [
+            0.714375,
+            0.7401199717713479
+          ],
+          "parcelOID": 1730444,
+          "lonLat": [
+            -93.597073745594,
+            41.5824347886116
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 9.72094516894386
+        },
+        {
+          "feature": "SE 11th / Maury NE",
+          "role": "fit",
+          "uv": [
+            0.101875,
+            0.9571277346506705
+          ],
+          "parcelOID": 1778333,
+          "lonLat": [
+            -93.5992078247055,
+            41.5812092454811
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 25.774698940915776
+        },
+        {
+          "feature": "SE 12th / Maury NW",
+          "role": "fit",
+          "uv": [
+            0.3727083333333333,
+            0.9567748764996471
+          ],
+          "parcelOID": 1730405,
+          "lonLat": [
+            -93.5981491673297,
+            41.58142321074111
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 21.94768543344213
+        },
+        {
+          "feature": "SE 12th / Maury NE",
+          "role": "fit",
+          "uv": [
+            0.443125,
+            0.9564220183486238
+          ],
+          "parcelOID": 1730371,
+          "lonLat": [
+            -93.597866804378,
+            41.5814802782376
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 21.27311569127637
+        }
+      ],
+      "fitRmseM": 13.730969732011227,
+      "heldRmseM": 12.412444953787782,
+      "joins": [
+        {
+          "feature": "Allen NE, east ROW",
+          "gridMetres": 13.700133454231247
+        },
+        {
+          "feature": "Allen SE, east ROW",
+          "gridMetres": 11.348886099286833
+        },
+        {
+          "feature": "CGW rail pair midpoint, east ROW crossing",
+          "gridMetres": 7.115116801267343
+        },
+        {
+          "feature": "Scott NE, east ROW",
+          "gridMetres": 5.2011484226807125
+        },
+        {
+          "feature": "Scott SE, east ROW",
+          "gridMetres": 6.104188003885713
+        },
+        {
+          "feature": "Alley north of Shaw, north edge",
+          "gridMetres": 8.24552335352299
+        },
+        {
+          "feature": "Alley north of Shaw, south edge",
+          "gridMetres": 8.78918491184562
+        },
+        {
+          "feature": "Shaw NE, east ROW",
+          "gridMetres": 13.230335222215679
+        },
+        {
+          "feature": "Shaw SE, east ROW",
+          "gridMetres": 15.950880416698997
+        }
+      ]
+    },
+    "rigid": {
+      "anchors": [
+        [
+          41.58419902954707,
+          -93.6006167520789
+        ],
+        [
+          41.584906203622424,
+          -93.59690605107322
+        ],
+        [
+          41.58116750489693,
+          -93.5995062635235
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "SE 12th / Scott NW",
+          "role": "fit",
+          "uv": [
+            0.36645833333333333,
+            0.40067043048694423
+          ],
+          "parcelOID": 1732469,
+          "lonLat": [
+            -93.59882621138959,
+            41.5833295857656
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 9.624184707711038
+        },
+        {
+          "feature": "SE 12th / Scott NE",
+          "role": "fit",
+          "uv": [
+            0.439375,
+            0.39996471418489765
+          ],
+          "parcelOID": 1779182,
+          "lonLat": [
+            -93.59854383945479,
+            41.5833866556091
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 9.925437308693306
+        },
+        {
+          "feature": "SE 11th / Scott SE",
+          "role": "fit",
+          "uv": [
+            0.09354166666666666,
+            0.46312632321806635
+          ],
+          "parcelOID": 1730971,
+          "lonLat": [
+            -93.5998093698574,
+            41.582903511635394
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 6.505635634361767
+        },
+        {
+          "feature": "SE 12th / Scott SW",
+          "role": "fit",
+          "uv": [
+            0.366875,
+            0.46277346506704303
+          ],
+          "parcelOID": 1730715,
+          "lonLat": [
+            -93.5987508696868,
+            41.5831174457481
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 6.912005248401155
+        },
+        {
+          "feature": "SE 12th / Scott SE",
+          "role": "fit",
+          "uv": [
+            0.439375,
+            0.46277346506704303
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.5984684959553,
+            41.58317451510711
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 7.51856746815769
+        },
+        {
+          "feature": "SE 13th / Scott SW",
+          "role": "fit",
+          "uv": [
+            0.7135416666666666,
+            0.46206774876499646
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59741425110418,
+            41.5833875748112
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 10.02259759572357
+        },
+        {
+          "feature": "SE 11th / Shaw NE",
+          "role": "holdout",
+          "uv": [
+            0.095625,
+            0.6811926605504587
+          ],
+          "parcelOID": 1730375,
+          "lonLat": [
+            -93.5995462578022,
+            41.5821624502422
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 5.520595653801057
+        },
+        {
+          "feature": "SE 12th / Shaw NW",
+          "role": "holdout",
+          "uv": [
+            0.36854166666666666,
+            0.6797812279463655
+          ],
+          "parcelOID": 1738411,
+          "lonLat": [
+            -93.59848768486809,
+            41.58237639890499
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 2.5589833381995923
+        },
+        {
+          "feature": "SE 12th / Shaw NE",
+          "role": "holdout",
+          "uv": [
+            0.440625,
+            0.6801340860973889
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59818647885498,
+            41.58238043391591
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 8.290341560996977
+        },
+        {
+          "feature": "SE 13th / Shaw NW",
+          "role": "holdout",
+          "uv": [
+            0.714375,
+            0.6794283697953423
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59713224568189,
+            41.5825934881767
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 8.7002695550955
+        },
+        {
+          "feature": "SE 11th / Shaw SE",
+          "role": "holdout",
+          "uv": [
+            0.096875,
+            0.7418842625264643
+          ],
+          "parcelOID": 1730547,
+          "lonLat": [
+            -93.5994709331674,
+            41.581950307734196
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 8.192578652745558
+        },
+        {
+          "feature": "SE 12th / Shaw SW",
+          "role": "holdout",
+          "uv": [
+            0.3697916666666667,
+            0.7404728299223712
+          ],
+          "parcelOID": 1730440,
+          "lonLat": [
+            -93.59841234855509,
+            41.5821642591157
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 5.781703293103872
+        },
+        {
+          "feature": "SE 12th / Shaw SE",
+          "role": "holdout",
+          "uv": [
+            0.44145833333333334,
+            0.7404728299223712
+          ],
+          "parcelOID": 1730554,
+          "lonLat": [
+            -93.59812997482359,
+            41.5822213266294
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 5.474037187358283
+        },
+        {
+          "feature": "SE 13th / Shaw SW",
+          "role": "holdout",
+          "uv": [
+            0.714375,
+            0.7401199717713479
+          ],
+          "parcelOID": 1730444,
+          "lonLat": [
+            -93.597073745594,
+            41.5824347886116
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 6.519707369161341
+        },
+        {
+          "feature": "SE 11th / Maury NE",
+          "role": "fit",
+          "uv": [
+            0.101875,
+            0.9571277346506705
+          ],
+          "parcelOID": 1778333,
+          "lonLat": [
+            -93.5992078247055,
+            41.5812092454811
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 17.993265322363975
+        },
+        {
+          "feature": "SE 12th / Maury NW",
+          "role": "fit",
+          "uv": [
+            0.3727083333333333,
+            0.9567748764996471
+          ],
+          "parcelOID": 1730405,
+          "lonLat": [
+            -93.5981491673297,
+            41.58142321074111
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 15.532719507432784
+        },
+        {
+          "feature": "SE 12th / Maury NE",
+          "role": "fit",
+          "uv": [
+            0.443125,
+            0.9564220183486238
+          ],
+          "parcelOID": 1730371,
+          "lonLat": [
+            -93.597866804378,
+            41.5814802782376
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 15.175579828124
+        }
+      ],
+      "fitRmseM": 11.707266799985188,
+      "heldRmseM": 6.6564623758255985,
+      "joins": [
+        {
+          "feature": "Allen NE, east ROW",
+          "gridMetres": 20.755867384370156
+        },
+        {
+          "feature": "Allen SE, east ROW",
+          "gridMetres": 18.35822443452868
+        },
+        {
+          "feature": "CGW rail pair midpoint, east ROW crossing",
+          "gridMetres": 12.999134508667304
+        },
+        {
+          "feature": "Scott NE, east ROW",
+          "gridMetres": 8.480952912273564
+        },
+        {
+          "feature": "Scott SE, east ROW",
+          "gridMetres": 6.472325855214273
+        },
+        {
+          "feature": "Alley north of Shaw, north edge",
+          "gridMetres": 4.166939927118013
+        },
+        {
+          "feature": "Alley north of Shaw, south edge",
+          "gridMetres": 3.8946070413657057
+        },
+        {
+          "feature": "Shaw NE, east ROW",
+          "gridMetres": 6.1024836646242955
+        },
+        {
+          "feature": "Shaw SE, east ROW",
+          "gridMetres": 8.3153097253732
+        }
+      ]
+    },
+    "similarity": {
+      "anchors": [
+        [
+          41.58437194606529,
+          -93.60083939934259
+        ],
+        [
+          41.58515565870884,
+          -93.59672707460818
+        ],
+        [
+          41.58101232011045,
+          -93.5996087135942
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "SE 12th / Scott NW",
+          "role": "fit",
+          "uv": [
+            0.36645833333333333,
+            0.40067043048694423
+          ],
+          "parcelOID": 1732469,
+          "lonLat": [
+            -93.59882621138959,
+            41.5833295857656
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 2.133933496923602
+        },
+        {
+          "feature": "SE 12th / Scott NE",
+          "role": "fit",
+          "uv": [
+            0.439375,
+            0.39996471418489765
+          ],
+          "parcelOID": 1779182,
+          "lonLat": [
+            -93.59854383945479,
+            41.5833866556091
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 1.589302325250611
+        },
+        {
+          "feature": "SE 11th / Scott SE",
+          "role": "fit",
+          "uv": [
+            0.09354166666666666,
+            0.46312632321806635
+          ],
+          "parcelOID": 1730971,
+          "lonLat": [
+            -93.5998093698574,
+            41.582903511635394
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 6.47838561512299
+        },
+        {
+          "feature": "SE 12th / Scott SW",
+          "role": "fit",
+          "uv": [
+            0.366875,
+            0.46277346506704303
+          ],
+          "parcelOID": 1730715,
+          "lonLat": [
+            -93.5987508696868,
+            41.5831174457481
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 1.6496492329532009
+        },
+        {
+          "feature": "SE 12th / Scott SE",
+          "role": "fit",
+          "uv": [
+            0.439375,
+            0.46277346506704303
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.5984684959553,
+            41.58317451510711
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 1.5074621482553476
+        },
+        {
+          "feature": "SE 13th / Scott SW",
+          "role": "fit",
+          "uv": [
+            0.7135416666666666,
+            0.46206774876499646
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59741425110418,
+            41.5833875748112
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 6.559942846605912
+        },
+        {
+          "feature": "SE 11th / Shaw NE",
+          "role": "holdout",
+          "uv": [
+            0.095625,
+            0.6811926605504587
+          ],
+          "parcelOID": 1730375,
+          "lonLat": [
+            -93.5995462578022,
+            41.5821624502422
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 5.15222989815193
+        },
+        {
+          "feature": "SE 12th / Shaw NW",
+          "role": "holdout",
+          "uv": [
+            0.36854166666666666,
+            0.6797812279463655
+          ],
+          "parcelOID": 1738411,
+          "lonLat": [
+            -93.59848768486809,
+            41.58237639890499
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.07603986288040396
+        },
+        {
+          "feature": "SE 12th / Shaw NE",
+          "role": "holdout",
+          "uv": [
+            0.440625,
+            0.6801340860973889
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59818647885498,
+            41.58238043391591
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 5.768174269282616
+        },
+        {
+          "feature": "SE 13th / Shaw NW",
+          "role": "holdout",
+          "uv": [
+            0.714375,
+            0.6794283697953423
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59713224568189,
+            41.5825934881767
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 8.321968909578702
+        },
+        {
+          "feature": "SE 11th / Shaw SE",
+          "role": "holdout",
+          "uv": [
+            0.096875,
+            0.7418842625264643
+          ],
+          "parcelOID": 1730547,
+          "lonLat": [
+            -93.5994709331674,
+            41.581950307734196
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 4.790322737101308
+        },
+        {
+          "feature": "SE 12th / Shaw SW",
+          "role": "holdout",
+          "uv": [
+            0.3697916666666667,
+            0.7404728299223712
+          ],
+          "parcelOID": 1730440,
+          "lonLat": [
+            -93.59841234855509,
+            41.5821642591157
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 1.1649411340144014
+        },
+        {
+          "feature": "SE 12th / Shaw SE",
+          "role": "holdout",
+          "uv": [
+            0.44145833333333334,
+            0.7404728299223712
+          ],
+          "parcelOID": 1730554,
+          "lonLat": [
+            -93.59812997482359,
+            41.5822213266294
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 1.7480982629084107
+        },
+        {
+          "feature": "SE 13th / Shaw SW",
+          "role": "holdout",
+          "uv": [
+            0.714375,
+            0.7401199717713479
+          ],
+          "parcelOID": 1730444,
+          "lonLat": [
+            -93.597073745594,
+            41.5824347886116
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 7.012343809902049
+        },
+        {
+          "feature": "SE 11th / Maury NE",
+          "role": "fit",
+          "uv": [
+            0.101875,
+            0.9571277346506705
+          ],
+          "parcelOID": 1778333,
+          "lonLat": [
+            -93.5992078247055,
+            41.5812092454811
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 4.162841811393988
+        },
+        {
+          "feature": "SE 12th / Maury NW",
+          "role": "fit",
+          "uv": [
+            0.3727083333333333,
+            0.9567748764996471
+          ],
+          "parcelOID": 1730405,
+          "lonLat": [
+            -93.5981491673297,
+            41.58142321074111
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 3.374528657721358
+        },
+        {
+          "feature": "SE 12th / Maury NE",
+          "role": "fit",
+          "uv": [
+            0.443125,
+            0.9564220183486238
+          ],
+          "parcelOID": 1730371,
+          "lonLat": [
+            -93.597866804378,
+            41.5814802782376
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 3.6250636132855663
+        }
+      ],
+      "fitRmseM": 3.929001158173432,
+      "heldRmseM": 5.069656656684573,
+      "joins": [
+        {
+          "feature": "Allen NE, east ROW",
+          "gridMetres": 8.187685069599153
+        },
+        {
+          "feature": "Allen SE, east ROW",
+          "gridMetres": 8.173930541510014
+        },
+        {
+          "feature": "CGW rail pair midpoint, east ROW crossing",
+          "gridMetres": 7.4165347788469544
+        },
+        {
+          "feature": "Scott NE, east ROW",
+          "gridMetres": 7.1446037997105645
+        },
+        {
+          "feature": "Scott SE, east ROW",
+          "gridMetres": 6.4838857315929435
+        },
+        {
+          "feature": "Alley north of Shaw, north edge",
+          "gridMetres": 6.031568782584387
+        },
+        {
+          "feature": "Alley north of Shaw, south edge",
+          "gridMetres": 6.023027411673108
+        },
+        {
+          "feature": "Shaw NE, east ROW",
+          "gridMetres": 4.427945152547416
+        },
+        {
+          "feature": "Shaw SE, east ROW",
+          "gridMetres": 4.306912797033259
+        }
+      ],
+      "archivedAerialChecks": {
+        "1930": {
+          "rmseM": 7.738260156939021,
+          "pointM": [
+            13.465562095461237,
+            2.348319507905784,
+            10.525582901294186,
+            1.4909081082452702,
+            2.861463141923972,
+            7.158867282541897
+          ]
+        },
+        "1950": {
+          "rmseM": 8.975460697181854,
+          "pointM": [
+            16.115302127277413,
+            5.050176055454586,
+            11.80133473268919,
+            4.523044115541964,
+            5.3120592251196825,
+            3.1935442317469422
+          ]
+        }
+      }
+    },
+    "separable_axis_scale": {
+      "anchors": [
+        [
+          41.5844829034404,
+          -93.60070464173522
+        ],
+        [
+          41.58514428138143,
+          -93.596804795501
+        ],
+        [
+          41.58101638136771,
+          -93.59956513810755
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "SE 12th / Scott NW",
+          "role": "fit",
+          "uv": [
+            0.36645833333333333,
+            0.40067043048694423
+          ],
+          "parcelOID": 1732469,
+          "lonLat": [
+            -93.59882621138959,
+            41.5833295857656
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.9662258759043599
+        },
+        {
+          "feature": "SE 12th / Scott NE",
+          "role": "fit",
+          "uv": [
+            0.439375,
+            0.39996471418489765
+          ],
+          "parcelOID": 1779182,
+          "lonLat": [
+            -93.59854383945479,
+            41.5833866556091
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.7059879450731651
+        },
+        {
+          "feature": "SE 11th / Scott SE",
+          "role": "fit",
+          "uv": [
+            0.09354166666666666,
+            0.46312632321806635
+          ],
+          "parcelOID": 1730971,
+          "lonLat": [
+            -93.5998093698574,
+            41.582903511635394
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 3.986268744588258
+        },
+        {
+          "feature": "SE 12th / Scott SW",
+          "role": "fit",
+          "uv": [
+            0.366875,
+            0.46277346506704303
+          ],
+          "parcelOID": 1730715,
+          "lonLat": [
+            -93.5987508696868,
+            41.5831174457481
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.5643509535991251
+        },
+        {
+          "feature": "SE 12th / Scott SE",
+          "role": "fit",
+          "uv": [
+            0.439375,
+            0.46277346506704303
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.5984684959553,
+            41.58317451510711
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.6970139452364086
+        },
+        {
+          "feature": "SE 13th / Scott SW",
+          "role": "fit",
+          "uv": [
+            0.7135416666666666,
+            0.46206774876499646
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59741425110418,
+            41.5833875748112
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 4.1380583633971435
+        },
+        {
+          "feature": "SE 11th / Shaw NE",
+          "role": "holdout",
+          "uv": [
+            0.095625,
+            0.6811926605504587
+          ],
+          "parcelOID": 1730375,
+          "lonLat": [
+            -93.5995462578022,
+            41.5821624502422
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 2.5982708879498646
+        },
+        {
+          "feature": "SE 12th / Shaw NW",
+          "role": "holdout",
+          "uv": [
+            0.36854166666666666,
+            0.6797812279463655
+          ],
+          "parcelOID": 1738411,
+          "lonLat": [
+            -93.59848768486809,
+            41.58237639890499
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.8082201617773165
+        },
+        {
+          "feature": "SE 12th / Shaw NE",
+          "role": "holdout",
+          "uv": [
+            0.440625,
+            0.6801340860973889
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59818647885498,
+            41.58238043391591
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 4.520833866870553
+        },
+        {
+          "feature": "SE 13th / Shaw NW",
+          "role": "holdout",
+          "uv": [
+            0.714375,
+            0.6794283697953423
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59713224568189,
+            41.5825934881767
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 1.260330458064826
+        },
+        {
+          "feature": "SE 11th / Shaw SE",
+          "role": "holdout",
+          "uv": [
+            0.096875,
+            0.7418842625264643
+          ],
+          "parcelOID": 1730547,
+          "lonLat": [
+            -93.5994709331674,
+            41.581950307734196
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 2.90362974462886
+        },
+        {
+          "feature": "SE 12th / Shaw SW",
+          "role": "holdout",
+          "uv": [
+            0.3697916666666667,
+            0.7404728299223712
+          ],
+          "parcelOID": 1730440,
+          "lonLat": [
+            -93.59841234855509,
+            41.5821642591157
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.6673959756682544
+        },
+        {
+          "feature": "SE 12th / Shaw SE",
+          "role": "holdout",
+          "uv": [
+            0.44145833333333334,
+            0.7404728299223712
+          ],
+          "parcelOID": 1730554,
+          "lonLat": [
+            -93.59812997482359,
+            41.5822213266294
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 1.6655892181591647
+        },
+        {
+          "feature": "SE 13th / Shaw SW",
+          "role": "holdout",
+          "uv": [
+            0.714375,
+            0.7401199717713479
+          ],
+          "parcelOID": 1730444,
+          "lonLat": [
+            -93.597073745594,
+            41.5824347886116
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 4.999824869064508
+        },
+        {
+          "feature": "SE 11th / Maury NE",
+          "role": "fit",
+          "uv": [
+            0.101875,
+            0.9571277346506705
+          ],
+          "parcelOID": 1778333,
+          "lonLat": [
+            -93.5992078247055,
+            41.5812092454811
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 2.673273530262368
+        },
+        {
+          "feature": "SE 12th / Maury NW",
+          "role": "fit",
+          "uv": [
+            0.3727083333333333,
+            0.9567748764996471
+          ],
+          "parcelOID": 1730405,
+          "lonLat": [
+            -93.5981491673297,
+            41.58142321074111
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 1.5185181311476668
+        },
+        {
+          "feature": "SE 12th / Maury NE",
+          "role": "fit",
+          "uv": [
+            0.443125,
+            0.9564220183486238
+          ],
+          "parcelOID": 1730371,
+          "lonLat": [
+            -93.597866804378,
+            41.5814802782376
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 2.747216976461362
+        }
+      ],
+      "fitRmseM": 2.4094648364196165,
+      "heldRmseM": 2.8740111864699744,
+      "joins": [
+        {
+          "feature": "Allen NE, east ROW",
+          "gridMetres": 5.849205717113337
+        },
+        {
+          "feature": "Allen SE, east ROW",
+          "gridMetres": 5.089020785149027
+        },
+        {
+          "feature": "CGW rail pair midpoint, east ROW crossing",
+          "gridMetres": 5.471685352517469
+        },
+        {
+          "feature": "Scott NE, east ROW",
+          "gridMetres": 4.580633069488844
+        },
+        {
+          "feature": "Scott SE, east ROW",
+          "gridMetres": 4.05738408666778
+        },
+        {
+          "feature": "Alley north of Shaw, north edge",
+          "gridMetres": 3.388470555691247
+        },
+        {
+          "feature": "Alley north of Shaw, south edge",
+          "gridMetres": 3.6769523382954294
+        },
+        {
+          "feature": "Shaw NE, east ROW",
+          "gridMetres": 2.6806947509242662
+        },
+        {
+          "feature": "Shaw SE, east ROW",
+          "gridMetres": 2.737000696195207
+        }
+      ],
+      "archivedAerialChecks": {
+        "1930": {
+          "rmseM": 3.912474900580085,
+          "pointM": [
+            5.858406141797897,
+            1.6261634382456043,
+            6.174815566768414,
+            1.9671247895267814,
+            1.356095997459272,
+            3.323026551258869
+          ]
+        },
+        "1950": {
+          "rmseM": 5.096106977335007,
+          "pointM": [
+            6.775843918077221,
+            3.3557836328606623,
+            6.241840363055854,
+            6.158702262519199,
+            2.9807678383573646,
+            3.5879425540994587
+          ]
+        }
+      }
+    },
+    "affine_diagnostic": {
+      "anchors": [
+        [
+          41.58442185185634,
+          -93.60071950871448
+        ],
+        [
+          41.58519962670457,
+          -93.59683874903655
+        ],
+        [
+          41.580984499214125,
+          -93.59954423845655
+        ]
+      ],
+      "observations": [
+        {
+          "feature": "SE 12th / Scott NW",
+          "role": "fit",
+          "uv": [
+            0.36645833333333333,
+            0.40067043048694423
+          ],
+          "parcelOID": 1732469,
+          "lonLat": [
+            -93.59882621138959,
+            41.5833295857656
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.023447542856087487
+        },
+        {
+          "feature": "SE 12th / Scott NE",
+          "role": "fit",
+          "uv": [
+            0.439375,
+            0.39996471418489765
+          ],
+          "parcelOID": 1779182,
+          "lonLat": [
+            -93.59854383945479,
+            41.5833866556091
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.2413165905071339
+        },
+        {
+          "feature": "SE 11th / Scott SE",
+          "role": "fit",
+          "uv": [
+            0.09354166666666666,
+            0.46312632321806635
+          ],
+          "parcelOID": 1730971,
+          "lonLat": [
+            -93.5998093698574,
+            41.582903511635394
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.2522327711969345
+        },
+        {
+          "feature": "SE 12th / Scott SW",
+          "role": "fit",
+          "uv": [
+            0.366875,
+            0.46277346506704303
+          ],
+          "parcelOID": 1730715,
+          "lonLat": [
+            -93.5987508696868,
+            41.5831174457481
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.1329903113185971
+        },
+        {
+          "feature": "SE 12th / Scott SE",
+          "role": "fit",
+          "uv": [
+            0.439375,
+            0.46277346506704303
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.5984684959553,
+            41.58317451510711
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.2457119486324165
+        },
+        {
+          "feature": "SE 13th / Scott SW",
+          "role": "fit",
+          "uv": [
+            0.7135416666666666,
+            0.46206774876499646
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59741425110418,
+            41.5833875748112
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.5841874630024205
+        },
+        {
+          "feature": "SE 11th / Shaw NE",
+          "role": "holdout",
+          "uv": [
+            0.095625,
+            0.6811926605504587
+          ],
+          "parcelOID": 1730375,
+          "lonLat": [
+            -93.5995462578022,
+            41.5821624502422
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.8648276256639459
+        },
+        {
+          "feature": "SE 12th / Shaw NW",
+          "role": "holdout",
+          "uv": [
+            0.36854166666666666,
+            0.6797812279463655
+          ],
+          "parcelOID": 1738411,
+          "lonLat": [
+            -93.59848768486809,
+            41.58237639890499
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.5492639566550253
+        },
+        {
+          "feature": "SE 12th / Shaw NE",
+          "role": "holdout",
+          "uv": [
+            0.440625,
+            0.6801340860973889
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59818647885498,
+            41.58238043391591
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 5.507620394049002
+        },
+        {
+          "feature": "SE 13th / Shaw NW",
+          "role": "holdout",
+          "uv": [
+            0.714375,
+            0.6794283697953423
+          ],
+          "parcelOID": 1779258,
+          "lonLat": [
+            -93.59713224568189,
+            41.5825934881767
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 5.566159678389568
+        },
+        {
+          "feature": "SE 11th / Shaw SE",
+          "role": "holdout",
+          "uv": [
+            0.096875,
+            0.7418842625264643
+          ],
+          "parcelOID": 1730547,
+          "lonLat": [
+            -93.5994709331674,
+            41.581950307734196
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.36084919812245536
+        },
+        {
+          "feature": "SE 12th / Shaw SW",
+          "role": "holdout",
+          "uv": [
+            0.3697916666666667,
+            0.7404728299223712
+          ],
+          "parcelOID": 1730440,
+          "lonLat": [
+            -93.59841234855509,
+            41.5821642591157
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.1527382851440054
+        },
+        {
+          "feature": "SE 12th / Shaw SE",
+          "role": "holdout",
+          "uv": [
+            0.44145833333333334,
+            0.7404728299223712
+          ],
+          "parcelOID": 1730554,
+          "lonLat": [
+            -93.59812997482359,
+            41.5822213266294
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.5289959768556174
+        },
+        {
+          "feature": "SE 13th / Shaw SW",
+          "role": "holdout",
+          "uv": [
+            0.714375,
+            0.7401199717713479
+          ],
+          "parcelOID": 1730444,
+          "lonLat": [
+            -93.597073745594,
+            41.5824347886116
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.3346278730366503
+        },
+        {
+          "feature": "SE 11th / Maury NE",
+          "role": "fit",
+          "uv": [
+            0.101875,
+            0.9571277346506705
+          ],
+          "parcelOID": 1778333,
+          "lonLat": [
+            -93.5992078247055,
+            41.5812092454811
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.7423713437265446
+        },
+        {
+          "feature": "SE 12th / Maury NW",
+          "role": "fit",
+          "uv": [
+            0.3727083333333333,
+            0.9567748764996471
+          ],
+          "parcelOID": 1730405,
+          "lonLat": [
+            -93.5981491673297,
+            41.58142321074111
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.05017637268252078
+        },
+        {
+          "feature": "SE 12th / Maury NE",
+          "role": "fit",
+          "uv": [
+            0.443125,
+            0.9564220183486238
+          ],
+          "parcelOID": 1730371,
+          "lonLat": [
+            -93.597866804378,
+            41.5814802782376
+          ],
+          "uncertainty_m": 1.5,
+          "gridDistanceM": 0.7633051490609688
+        }
+      ],
+      "fitRmseM": 0.43179319412900286,
+      "heldRmseM": 2.8042598705126953,
+      "joins": [
+        {
+          "feature": "Allen NE, east ROW",
+          "gridMetres": 0.6705460901762851
+        },
+        {
+          "feature": "Allen SE, east ROW",
+          "gridMetres": 0.18154194545849042
+        },
+        {
+          "feature": "CGW rail pair midpoint, east ROW crossing",
+          "gridMetres": 0.822898251070212
+        },
+        {
+          "feature": "Scott NE, east ROW",
+          "gridMetres": 0.6238598430934362
+        },
+        {
+          "feature": "Scott SE, east ROW",
+          "gridMetres": 0.24785585931493012
+        },
+        {
+          "feature": "Alley north of Shaw, north edge",
+          "gridMetres": 0.5147634928445757
+        },
+        {
+          "feature": "Alley north of Shaw, south edge",
+          "gridMetres": 0.38891880914056187
+        },
+        {
+          "feature": "Shaw NE, east ROW",
+          "gridMetres": 0.8706821368461894
+        },
+        {
+          "feature": "Shaw SE, east ROW",
+          "gridMetres": 0.5899277751375012
+        }
+      ],
+      "archivedAerialChecks": {
+        "1930": {
+          "rmseM": 4.028567775141065,
+          "pointM": [
+            6.411338062360146,
+            2.0687577560688237,
+            5.133406137437705,
+            1.7931962200401044,
+            2.3382688648832257,
+            4.117793458921393
+          ]
+        },
+        "1950": {
+          "rmseM": 6.052584983255769,
+          "pointM": [
+            9.847089399443828,
+            3.4884446070682427,
+            7.575183232693668,
+            5.376875282666851,
+            4.479131185843001,
+            2.076412643418586
+          ]
+        }
+      }
+    }
+  },
+  "reference": {
+    "archived": [
+      "data/controls/east-screen-02.json",
+      "docs/runs/20261220T065623Z-sheets-175-176-8a/picks.json"
+    ],
+    "newDNRPreview": {
+      "href": "https://programs.iowadnr.gov/geospatial/rest/directories/arcgisoutput/reference/imagery1930x_MapServer/_ags_map909357c00ed542c9bff5ff39fcc4fd76.jpg",
+      "width": 1600,
+      "height": 1540,
+      "extent": {
+        "xmin": -10419730,
+        "ymin": 5098320,
+        "xmax": -10418930,
+        "ymax": 5099090,
+        "spatialReference": {
+          "wkid": 102100,
+          "latestWkid": 3857
+        }
+      },
+      "scale": 1889.7599999999995,
+      "sha256": "862721c6f91622bf04aa3201d2a617b4d46f2c4b6edb588cf9cad93c14c6c92e"
+    }
+  },
+  "modelDefinition": "Solve unweighted linear least squares from the frozen Scott and Maury source u,v grid to NAD83 UTM zone 15N Easting/Northing. Re-encode the intercept and two axis corners through EPSG:3857 and rescore the continuous viewer transform. Shaw and nine approved-175 seam points are excluded from fitting."
+}

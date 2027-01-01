@@ -1,0 +1,174 @@
+{
+  "residential237": {
+    "parts": [
+      "237a",
+      "237b"
+    ],
+    "samples": [
+      {
+        "sourceUV": [
+          0.49,
+          0.5
+        ],
+        "differenceGridM": 0.49759015448624083,
+        "signedEastNorthGridM": [
+          -0.3304367254022509,
+          0.3720316281542182
+        ]
+      },
+      {
+        "sourceUV": [
+          0.49,
+          0.65
+        ],
+        "differenceGridM": 0.4931511092371382,
+        "signedEastNorthGridM": [
+          -0.3389453258132562,
+          -0.35820955131202936
+        ]
+      },
+      {
+        "sourceUV": [
+          0.49,
+          0.8
+        ],
+        "differenceGridM": 1.142573886722305,
+        "signedEastNorthGridM": [
+          -0.3474539945018478,
+          -1.0884625893086195
+        ]
+      },
+      {
+        "sourceUV": [
+          0.49,
+          1
+        ],
+        "differenceGridM": 2.093133191901748,
+        "signedEastNorthGridM": [
+          -0.35879898676648736,
+          -2.0621517514809966
+        ]
+      }
+    ]
+  },
+  "yard238": {
+    "parts": [
+      "238b",
+      "238b2"
+    ],
+    "samples": [
+      {
+        "sourceUV": [
+          0,
+          0.67
+        ],
+        "differenceGridM": 0.0,
+        "signedEastNorthGridM": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sourceUV": [
+          0.17,
+          0.67
+        ],
+        "differenceGridM": 5.348829786710336e-05,
+        "signedEastNorthGridM": [
+          5.3486437536776066e-05,
+          -4.461035132408142e-07
+        ]
+      },
+      {
+        "sourceUV": [
+          0.35,
+          0.67
+        ],
+        "differenceGridM": 0.00011012489227429908,
+        "signedEastNorthGridM": [
+          0.00011012109462171793,
+          -9.145587682723999e-07
+        ]
+      },
+      {
+        "sourceUV": [
+          0.53,
+          0.67
+        ],
+        "differenceGridM": 0.0001667571640695621,
+        "signedEastNorthGridM": [
+          0.0001667514443397522,
+          -1.3811513781547546e-06
+        ]
+      }
+    ]
+  },
+  "featureWindows": [
+    {
+      "name": "Valley Junction Christian Church envelope on 237 split",
+      "fullSourcePreviewPx": [
+        617,
+        1323,
+        655,
+        1381
+      ],
+      "nominalFractions": {
+        "237a": 0.0749999999999992,
+        "237b": 0.9250000000000008,
+        "237c": 0.0
+      },
+      "combinedFraction": 1.0
+    },
+    {
+      "name": "West Iowa roundhouse lower tip on 238",
+      "fullSourcePreviewPx": [
+        340,
+        1217,
+        373,
+        1246
+      ],
+      "nominalFractions": {
+        "238a": 0.0,
+        "238b": 0.0,
+        "238b2": 0.0,
+        "238c": 0.0,
+        "238d": 0.0
+      },
+      "combinedFraction": 0.0
+    },
+    {
+      "name": "Sacred Heart Church envelope on 238c",
+      "fullSourcePreviewPx": [
+        609,
+        1311,
+        666,
+        1379
+      ],
+      "nominalFractions": {
+        "238a": 0.0,
+        "238b": 0.0,
+        "238b2": 0.0,
+        "238c": 1.0,
+        "238d": 0.0
+      },
+      "combinedFraction": 1.0
+    },
+    {
+      "name": "Longfellow School envelope on 238c",
+      "fullSourcePreviewPx": [
+        1081,
+        1291,
+        1141,
+        1362
+      ],
+      "nominalFractions": {
+        "238a": 0.0,
+        "238b": 0.0,
+        "238b2": 0.0,
+        "238c": 1.0,
+        "238d": 0.0
+      },
+      "combinedFraction": 1.0
+    }
+  ]
+}

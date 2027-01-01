@@ -1,0 +1,6436 @@
+{
+  "frozenManifestSHA256": "8017af689b279b63024bfda6f4baca8bec180bb6793e444cc25ffbb08a3ddefb",
+  "grid": "NAD83 / UTM zone 15N, EPSG:26915",
+  "units": "grid metres",
+  "measurements": {
+    "206": {
+      "scanSHA256": "4f581efbae99b06745bd7a5a778880f6cd6ac27652ad9d2c602c1d5e0a2296a3",
+      "region": "full",
+      "previewSize": [
+        1274,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Douglas/Bowman NW",
+            "group": "Douglas",
+            "fullPreviewPx": [
+              425.0,
+              391.0
+            ],
+            "cropUV": [
+              0.33359497645211933,
+              0.26066666666666666
+            ],
+            "currentGridM": [
+              448455.706352618,
+              4608839.7431418765
+            ],
+            "parcelObjectID": 1693967,
+            "parcelVertexLonLat": [
+              -93.61880521133068,
+              41.6296225624267
+            ],
+            "targetGridM": [
+              448455.8010008615,
+              4608839.8838250125
+            ],
+            "targetPickDistancePx": 0.6459809374525523,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Douglas/Bowman NE",
+            "group": "Douglas",
+            "fullPreviewPx": [
+              485.0,
+              391.0
+            ],
+            "cropUV": [
+              0.38069073783359497,
+              0.26066666666666666
+            ],
+            "currentGridM": [
+              448471.443939041,
+              4608839.63024199
+            ],
+            "parcelObjectID": 1699557,
+            "parcelVertexLonLat": [
+              -93.61862232242369,
+              41.629622749761296
+            ],
+            "targetGridM": [
+              448471.03519430774,
+              4608839.795335495
+            ],
+            "targetPickDistancePx": 0.8315441951124073,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Douglas/Oxford SW (old campus corner)",
+            "group": "Douglas",
+            "fullPreviewPx": [
+              804.0,
+              459.0
+            ],
+            "cropUV": [
+              0.631083202511774,
+              0.306
+            ],
+            "currentGridM": [
+              448555.0867985914,
+              4608821.1095092
+            ],
+            "parcelObjectID": 1786843,
+            "parcelVertexLonLat": [
+              -93.6176036706208,
+              41.629459401881896
+            ],
+            "targetGridM": [
+              448555.7556693559,
+              4608821.051936702
+            ],
+            "targetPickDistancePx": 0.9708253110320243,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Euclid/Cambridge NW",
+            "group": "Euclid",
+            "fullPreviewPx": [
+              1181.0,
+              1151.0
+            ],
+            "cropUV": [
+              0.9270015698587127,
+              0.7673333333333333
+            ],
+            "currentGridM": [
+              448653.6826277009,
+              4608638.026412846
+            ],
+            "parcelObjectID": 1785905,
+            "parcelVertexLonLat": [
+              -93.61640682091318,
+              41.6278193958062
+            ],
+            "targetGridM": [
+              448654.14824631286,
+              4608638.26127567
+            ],
+            "targetPickDistancePx": 0.7796591848141934,
+            "alternatePickDistancesPx": [
+              4.857650128739872,
+              4.857650128739872
+            ]
+          },
+          {
+            "name": "Euclid/Bowman SW",
+            "group": "Euclid",
+            "fullPreviewPx": [
+              420.0,
+              1250.0
+            ],
+            "cropUV": [
+              0.32967032967032966,
+              0.8333333333333334
+            ],
+            "currentGridM": [
+              448454.02995951066,
+              4608613.364104406
+            ],
+            "parcelObjectID": 1786843,
+            "parcelVertexLonLat": [
+              -93.6188087264384,
+              41.6275831894394
+            ],
+            "targetGridM": [
+              448453.8836952289,
+              4608613.469792232
+            ],
+            "targetPickDistancePx": 0.6850443615661548,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Euclid/Bowman SE",
+            "group": "Euclid",
+            "fullPreviewPx": [
+              483.0,
+              1250.0
+            ],
+            "cropUV": [
+              0.3791208791208791,
+              0.8333333333333334
+            ],
+            "currentGridM": [
+              448470.5549460094,
+              4608613.245561322
+            ],
+            "parcelObjectID": 1786843,
+            "parcelVertexLonLat": [
+              -93.618625807887,
+              41.6275838212938
+            ],
+            "targetGridM": [
+              448469.121192178,
+              4608613.430636964
+            ],
+            "targetPickDistancePx": 1.5694350952283453,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [
+        {
+          "pick": {
+            "label": "206",
+            "role": "fit",
+            "group": "Douglas",
+            "feature": "Douglas/Hamilton NE",
+            "x": "103",
+            "y": "390",
+            "target_x": "108",
+            "target_y": "390"
+          },
+          "distancePx": 6.16657597140048,
+          "alternativePx": [
+            6.736981352507409,
+            6.736981352507409,
+            6.736981352507409
+          ]
+        },
+        {
+          "pick": {
+            "label": "206",
+            "role": "check",
+            "group": "Euclid",
+            "feature": "Euclid/Oxford NE",
+            "x": "864",
+            "y": "1150",
+            "target_x": "864",
+            "target_y": "1152"
+          },
+          "distancePx": 4.561834509676667,
+          "alternativePx": [
+            5.8491516214551655,
+            8.942737397524995,
+            8.942737397524995,
+            5.8491516214551655,
+            10.34793022822059,
+            8.942737397524995,
+            5.8491516214551655,
+            8.942737397524995,
+            10.34793022822059,
+            8.942737397524995,
+            10.34793022822059,
+            10.34793022822059
+          ]
+        }
+      ],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6305494,
+              -93.6201515
+            ],
+            [
+              41.6305494,
+              -93.6161398
+            ],
+            [
+              41.6269888,
+              -93.6201251
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 0.47391308948604105,
+            "max": 0.6713439447246585,
+            "individual": [
+              {
+                "name": "Douglas/Bowman NW",
+                "signedEastNorthGridM": [
+                  -0.09464824351016432,
+                  -0.14068313594907522
+                ],
+                "errorGridM": 0.16955835202084663
+              },
+              {
+                "name": "Douglas/Bowman NE",
+                "signedEastNorthGridM": [
+                  0.40874473325675353,
+                  -0.1650935048237443
+                ],
+                "errorGridM": 0.44082663519814935
+              },
+              {
+                "name": "Douglas/Oxford SW (old campus corner)",
+                "signedEastNorthGridM": [
+                  -0.6688707644934766,
+                  0.057572497986257076
+                ],
+                "errorGridM": 0.6713439447246585
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.893388201699247,
+            "max": 1.4456496955532094,
+            "individual": [
+              {
+                "name": "Euclid/Cambridge NW",
+                "signedEastNorthGridM": [
+                  -0.4656186119536869,
+                  -0.23486282397061586
+                ],
+                "errorGridM": 0.5214990296070843
+              },
+              {
+                "name": "Euclid/Bowman SW",
+                "signedEastNorthGridM": [
+                  0.14626428176416084,
+                  -0.10568782594054937
+                ],
+                "errorGridM": 0.18045264384881063
+              },
+              {
+                "name": "Euclid/Bowman SE",
+                "signedEastNorthGridM": [
+                  1.4337538314284757,
+                  -0.18507564160972834
+                ],
+                "errorGridM": 1.4456496955532094
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.6305501528274,
+              -93.62015008747399
+            ],
+            [
+              41.63055015277842,
+              -93.61613838742672
+            ],
+            [
+              41.62698955282699,
+              -93.6201236875509
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.1182580915822958,
+              0.08273471426218747
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.1182580915822958,
+              0.08273471426218747
+            ]
+          },
+          "fit": {
+            "rmse": 0.45140182483885516,
+            "max": 0.5682080852889546,
+            "individual": [
+              {
+                "name": "Douglas/Bowman NW",
+                "signedEastNorthGridM": [
+                  0.023609849682543427,
+                  -0.057948422618210316
+                ],
+                "errorGridM": 0.06257351425300488
+              },
+              {
+                "name": "Douglas/Bowman NE",
+                "signedEastNorthGridM": [
+                  0.5270028265076689,
+                  -0.08235879056155682
+                ],
+                "errorGridM": 0.5333994277554435
+              },
+              {
+                "name": "Douglas/Oxford SW (old campus corner)",
+                "signedEastNorthGridM": [
+                  -0.5506126715918072,
+                  0.14030721317976713
+                ],
+                "errorGridM": 0.5682080852889546
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.9369304307293665,
+            "max": 1.5553824842008994,
+            "individual": [
+              {
+                "name": "Euclid/Cambridge NW",
+                "signedEastNorthGridM": [
+                  -0.34736051957588643,
+                  -0.15212811063975096
+                ],
+                "errorGridM": 0.3792127273798311
+              },
+              {
+                "name": "Euclid/Bowman SW",
+                "signedEastNorthGridM": [
+                  0.26452237338526174,
+                  -0.022953110747039318
+                ],
+                "errorGridM": 0.2655163484878807
+              },
+              {
+                "name": "Euclid/Bowman SE",
+                "signedEastNorthGridM": [
+                  1.552011922292877,
+                  -0.10234092641621828
+                ],
+                "errorGridM": 1.5553824842008994
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.6305507068233,
+              -93.62014955225753
+            ],
+            [
+              41.63054947623166,
+              -93.61613785254913
+            ],
+            [
+              41.62699009902309,
+              -93.62012509253304
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.02342467074614201,
+            "rotation_row_vector": [
+              [
+                0.999999916425897,
+                -0.00040883761932636206
+              ],
+              [
+                0.00040883761932636206,
+                0.999999916425897
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -1884.1087730983272,
+              183.82916539162397
+            ],
+            "source_pivot": [
+              448494.0790300835,
+              4608833.494297689
+            ],
+            "target_pivot": [
+              448494.19728817506,
+              4608833.577032403
+            ]
+          },
+          "fit": {
+            "rmse": 0.4510321544076102,
+            "max": 0.5675299623690356,
+            "individual": [
+              {
+                "name": "Douglas/Bowman NW",
+                "signedEastNorthGridM": [
+                  0.026167980686295778,
+                  -0.04226139094680548
+                ],
+                "errorGridM": 0.049707025438634735
+              },
+              {
+                "name": "Douglas/Bowman NE",
+                "signedEastNorthGridM": [
+                  0.529513441841118,
+                  -0.0731059592217207
+                ],
+                "errorGridM": 0.5345362161389581
+              },
+              {
+                "name": "Douglas/Oxford SW (old campus corner)",
+                "signedEastNorthGridM": [
+                  -0.5556809157715179,
+                  0.11536454409360886
+                ],
+                "errorGridM": 0.5675299623690356
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.8955951269383648,
+            "max": 1.4649042744888696,
+            "individual": [
+              {
+                "name": "Euclid/Cambridge NW",
+                "signedEastNorthGridM": [
+                  -0.4272878590854816,
+                  -0.21736902929842472
+                ],
+                "errorGridM": 0.47939984294948806
+              },
+              {
+                "name": "Euclid/Bowman SW",
+                "signedEastNorthGridM": [
+                  0.17452815198339522,
+                  -0.006563194096088409
+                ],
+                "errorGridM": 0.1746515140257365
+              },
+              {
+                "name": "Euclid/Bowman SE",
+                "signedEastNorthGridM": [
+                  1.4619678115705028,
+                  -0.09270734246820211
+                ],
+                "errorGridM": 1.4649042744888696
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.6305588208476,
+              -93.62016446663542
+            ],
+            [
+              41.6305575800379,
+              -93.6161196340164
+            ],
+            [
+              41.62696880619183,
+              -93.6201398040846
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.02342467074614201,
+            "rotation_row_vector": [
+              [
+                0.999999916425897,
+                -0.00040883761932636206
+              ],
+              [
+                0.00040883761932636206,
+                0.999999916425897
+              ]
+            ],
+            "scale_ratio": 1.00825894394765,
+            "translation": [
+              -5603.757958095928,
+              -37878.75077659264
+            ],
+            "source_pivot": [
+              448494.0790300835,
+              4608833.494297689
+            ],
+            "target_pivot": [
+              448494.19728817506,
+              4608833.577032403
+            ]
+          },
+          "fit": {
+            "rmse": 0.26162138649189787,
+            "max": 0.3433355161932641,
+            "individual": [
+              {
+                "name": "Douglas/Bowman NW",
+                "signedEastNorthGridM": [
+                  -0.2907155675929971,
+                  0.00948004424571991
+                ],
+                "errorGridM": 0.290870095540637
+              },
+              {
+                "name": "Douglas/Bowman NE",
+                "signedEastNorthGridM": [
+                  0.34260722633916885,
+                  -0.02235095389187336
+                ],
+                "errorGridM": 0.3433355161932641
+              },
+              {
+                "name": "Douglas/Oxford SW (old campus corner)",
+                "signedEastNorthGridM": [
+                  -0.05183368345024064,
+                  0.012877488508820534
+                ],
+                "errorGridM": 0.053409366690820775
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.0625890938950966,
+            "max": 2.2933977765873452,
+            "individual": [
+              {
+                "name": "Euclid/Cambridge NW",
+                "signedEastNorthGridM": [
+                  0.8903179197805002,
+                  -1.8322537560015917
+                ],
+                "errorGridM": 2.037110655969434
+              },
+              {
+                "name": "Euclid/Bowman SW",
+                "signedEastNorthGridM": [
+                  -0.15693620417732745,
+                  -1.824472294189036
+                ],
+                "errorGridM": 1.8312094703897182
+              },
+              {
+                "name": "Euclid/Bowman SE",
+                "signedEastNorthGridM": [
+                  1.2669882917543873,
+                  -1.9116521729156375
+                ],
+                "errorGridM": 2.2933977765873452
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "207": {
+      "scanSHA256": "75b1fcae3ac4662e85a847761d028d0daf58e5e726017c37710aef9de8c37bf2",
+      "region": "full",
+      "previewSize": [
+        1274,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Clinton/6th NW",
+            "group": "Clinton",
+            "fullPreviewPx": [
+              368.0,
+              280.0
+            ],
+            "cropUV": [
+              0.28885400313971743,
+              0.18666666666666668
+            ],
+            "currentGridM": [
+              447948.79873967747,
+              4608738.065882189
+            ],
+            "parcelObjectID": 1794020,
+            "parcelVertexLonLat": [
+              -93.62488322601779,
+              41.6286702647005
+            ],
+            "targetGridM": [
+              447948.7563080871,
+              4608737.807780316
+            ],
+            "targetPickDistancePx": 0.9992206754025031,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Clinton/6th SW",
+            "group": "Clinton",
+            "fullPreviewPx": [
+              368.0,
+              339.0
+            ],
+            "cropUV": [
+              0.28885400313971743,
+              0.226
+            ],
+            "currentGridM": [
+              447948.6450373707,
+              4608722.640422116
+            ],
+            "parcelObjectID": 1716007,
+            "parcelVertexLonLat": [
+              -93.6248831137284,
+              41.6285330483606
+            ],
+            "targetGridM": [
+              447948.6552857368,
+              4608722.573619714
+            ],
+            "targetPickDistancePx": 0.2586813165068681,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Oak/6th NW",
+            "group": "Oak",
+            "fullPreviewPx": [
+              371.0,
+              1080.0
+            ],
+            "cropUV": [
+              0.29120879120879123,
+              0.72
+            ],
+            "currentGridM": [
+              447947.50676376815,
+              4608528.9014392
+            ],
+            "parcelObjectID": 1715584,
+            "parcelVertexLonLat": [
+              -93.6248816620509,
+              41.626788371405695
+            ],
+            "targetGridM": [
+              447947.37283173844,
+              4608528.874482877
+            ],
+            "targetPickDistancePx": 1.0282768546341547,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Oak/6th SW",
+            "group": "Oak",
+            "fullPreviewPx": [
+              371.0,
+              1142.0
+            ],
+            "cropUV": [
+              0.29120879120879123,
+              0.7613333333333333
+            ],
+            "currentGridM": [
+              447947.34524626005,
+              4608512.691164388
+            ],
+            "parcelObjectID": 1715573,
+            "parcelVertexLonLat": [
+              -93.62488153988,
+              41.6266401777176
+            ],
+            "targetGridM": [
+              447947.2638074535,
+              4608512.421589689
+            ],
+            "targetPickDistancePx": 2.053908288938924,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Euclid/Yale NE",
+            "group": "Euclid",
+            "fullPreviewPx": [
+              819.0,
+              655.0
+            ],
+            "cropUV": [
+              0.6428571428571429,
+              0.43666666666666665
+            ],
+            "currentGridM": [
+              448066.90393208654,
+              4608639.592711477
+            ],
+            "parcelObjectID": 1715993,
+            "parcelVertexLonLat": [
+              -93.6234506152606,
+              41.6277949402367
+            ],
+            "targetGridM": [
+              448067.3873568314,
+              4608639.763512733
+            ],
+            "targetPickDistancePx": 1.940058567790762,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Euclid/6th SE",
+            "group": "Euclid",
+            "fullPreviewPx": [
+              444.0,
+              747.0
+            ],
+            "cropUV": [
+              0.34850863422291994,
+              0.498
+            ],
+            "currentGridM": [
+              447967.6492649772,
+              4608615.896040543
+            ],
+            "parcelObjectID": 1794020,
+            "parcelVertexLonLat": [
+              -93.62464090457159,
+              41.6275736485037
+            ],
+            "targetGridM": [
+              447968.059427424,
+              4608615.912567685
+            ],
+            "targetPickDistancePx": 0.5569994974721592,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Ovid/Yale NW",
+            "group": "Ovid",
+            "fullPreviewPx": [
+              763.0,
+              1412.0
+            ],
+            "cropUV": [
+              0.5989010989010989,
+              0.9413333333333334
+            ],
+            "currentGridM": [
+              448050.1484605363,
+              4608441.7242620075
+            ],
+            "parcelObjectID": 1710624,
+            "parcelVertexLonLat": [
+              -93.62363307836608,
+              41.626010493266406
+            ],
+            "targetGridM": [
+              448050.7558732173,
+              4608441.759803608
+            ],
+            "targetPickDistancePx": 2.303494579488653,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Ovid/Yale NE",
+            "group": "Ovid",
+            "fullPreviewPx": [
+              819.0,
+              1411.0
+            ],
+            "cropUV": [
+              0.6428571428571429,
+              0.9406666666666667
+            ],
+            "currentGridM": [
+              448064.9377171589,
+              4608441.932507344
+            ],
+            "parcelObjectID": 1710559,
+            "parcelVertexLonLat": [
+              -93.62345019574728,
+              41.6260109102602
+            ],
+            "targetGridM": [
+              448065.9905804122,
+              4608441.6959639825
+            ],
+            "targetPickDistancePx": 4.094118911461717,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6293288,
+              -93.6260468
+            ],
+            [
+              41.6293398,
+              -93.6220086
+            ],
+            [
+              41.6257963,
+              -93.6260596
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 0.20673161114963853,
+            "max": 0.2816075239560729,
+            "individual": [
+              {
+                "name": "Clinton/6th NW",
+                "signedEastNorthGridM": [
+                  0.0424315903801471,
+                  0.2581018730998039
+                ],
+                "errorGridM": 0.2615664671929792
+              },
+              {
+                "name": "Clinton/6th SW",
+                "signedEastNorthGridM": [
+                  -0.010248366103041917,
+                  0.06680240202695131
+                ],
+                "errorGridM": 0.06758394723861878
+              },
+              {
+                "name": "Oak/6th NW",
+                "signedEastNorthGridM": [
+                  0.1339320297120139,
+                  0.02695632353425026
+                ],
+                "errorGridM": 0.13661783178363998
+              },
+              {
+                "name": "Oak/6th SW",
+                "signedEastNorthGridM": [
+                  0.08143880654824898,
+                  0.26957469899207354
+                ],
+                "errorGridM": 0.2816075239560729
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.7010823943643969,
+            "max": 1.079107868523971,
+            "individual": [
+              {
+                "name": "Euclid/Yale NE",
+                "signedEastNorthGridM": [
+                  -0.48342474485980347,
+                  -0.1708012567833066
+                ],
+                "errorGridM": 0.5127109841436236
+              },
+              {
+                "name": "Euclid/6th SE",
+                "signedEastNorthGridM": [
+                  -0.41016244678758085,
+                  -0.016527142375707626
+                ],
+                "errorGridM": 0.4104952852224761
+              },
+              {
+                "name": "Ovid/Yale NW",
+                "signedEastNorthGridM": [
+                  -0.6074126809835434,
+                  -0.03554160054773092
+                ],
+                "errorGridM": 0.6084516171308203
+              },
+              {
+                "name": "Ovid/Yale NE",
+                "signedEastNorthGridM": [
+                  -1.052863253338728,
+                  0.23654336109757423
+                ],
+                "errorGridM": 1.079107868523971
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.62932739668155,
+              -93.62604752940803
+            ],
+            [
+              41.62933839670658,
+              -93.62200932949604
+            ],
+            [
+              41.62579489668091,
+              -93.62606032936887
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -0.061888515134342015,
+              -0.15535882441326976
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              -0.061888515134342015,
+              -0.15535882441326976
+            ]
+          },
+          "fit": {
+            "rmse": 0.12153767506646192,
+            "max": 0.1472327088738612,
+            "individual": [
+              {
+                "name": "Clinton/6th NW",
+                "signedEastNorthGridM": [
+                  -0.019456922949757427,
+                  0.10274304822087288
+                ],
+                "errorGridM": 0.1045691436724496
+              },
+              {
+                "name": "Clinton/6th SW",
+                "signedEastNorthGridM": [
+                  -0.07213687954936177,
+                  -0.08855642378330231
+                ],
+                "errorGridM": 0.11421895457588008
+              },
+              {
+                "name": "Oak/6th NW",
+                "signedEastNorthGridM": [
+                  0.07204351609107107,
+                  -0.1284025013446808
+                ],
+                "errorGridM": 0.1472327088738612
+              },
+              {
+                "name": "Oak/6th SW",
+                "signedEastNorthGridM": [
+                  0.01955029380042106,
+                  0.11421587411314249
+                ],
+                "errorGridM": 0.11587700327119266
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.7729478208845911,
+            "max": 1.117704088985879,
+            "individual": [
+              {
+                "name": "Euclid/Yale NE",
+                "signedEastNorthGridM": [
+                  -0.5453132588299923,
+                  -0.3261600835248828
+                ],
+                "errorGridM": 0.6354108516076387
+              },
+              {
+                "name": "Euclid/6th SE",
+                "signedEastNorthGridM": [
+                  -0.47205095971003175,
+                  -0.1718859700486064
+                ],
+                "errorGridM": 0.5023712723302483
+              },
+              {
+                "name": "Ovid/Yale NW",
+                "signedEastNorthGridM": [
+                  -0.6693011933239177,
+                  -0.19090042356401682
+                ],
+                "errorGridM": 0.6959935769112681
+              },
+              {
+                "name": "Ovid/Yale NE",
+                "signedEastNorthGridM": [
+                  -1.114751766610425,
+                  0.08118453901261091
+                ],
+                "errorGridM": 1.117704088985879
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.62932776027686,
+              -93.62604660348279
+            ],
+            [
+              41.62933749963801,
+              -93.6220083978361
+            ],
+            [
+              41.62579526457816,
+              -93.62606136242829
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.023839848764151367,
+            "rotation_row_vector": [
+              [
+                0.9999999134371145,
+                -0.00041608384210613605
+              ],
+              [
+                0.00041608384210613605,
+                0.9999999134371145
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -1917.59774879826,
+              186.6275327745825
+            ],
+            "source_pivot": [
+              447948.0739467691,
+              4608625.574726974
+            ],
+            "target_pivot": [
+              447948.012058254,
+              4608625.419368149
+            ]
+          },
+          "fit": {
+            "rmse": 0.11340168205735329,
+            "max": 0.13205076757417247,
+            "individual": [
+              {
+                "name": "Clinton/6th NW",
+                "signedEastNorthGridM": [
+                  0.02734877384500578,
+                  0.10243131872266531
+                ],
+                "errorGridM": 0.1060194816346954
+              },
+              {
+                "name": "Clinton/6th SW",
+                "signedEastNorthGridM": [
+                  -0.031749350717291236,
+                  -0.08880295231938362
+                ],
+                "errorGridM": 0.09430792973874616
+              },
+              {
+                "name": "Oak/6th NW",
+                "signedEastNorthGridM": [
+                  0.0318196042208001,
+                  -0.1281597362831235
+                ],
+                "errorGridM": 0.13205076757417247
+              },
+              {
+                "name": "Oak/6th SW",
+                "signedEastNorthGridM": [
+                  -0.027418528508860618,
+                  0.11452715378254652
+                ],
+                "errorGridM": 0.11776351157774746
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.824898997787383,
+            "max": 1.191618148271329,
+            "individual": [
+              {
+                "name": "Euclid/Yale NE",
+                "signedEastNorthGridM": [
+                  -0.5394905311404727,
+                  -0.37560667283833027
+                ],
+                "errorGridM": 0.6573662646279544
+              },
+              {
+                "name": "Euclid/6th SE",
+                "signedEastNorthGridM": [
+                  -0.4760794200701639,
+                  -0.18003143183887005
+                ],
+                "errorGridM": 0.5089822498518954
+              },
+              {
+                "name": "Ovid/Yale NW",
+                "signedEastNorthGridM": [
+                  -0.7458077667397447,
+                  -0.2333603510633111
+                ],
+                "errorGridM": 0.78146418880056
+              },
+              {
+                "name": "Ovid/Yale NE",
+                "signedEastNorthGridM": [
+                  -1.1911729345447384,
+                  0.03257071226835251
+                ],
+                "errorGridM": 1.191618148271329
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.62932767076275,
+              -93.62604654106968
+            ],
+            [
+              41.629337409603366,
+              -93.62200855190899
+            ],
+            [
+              41.62579536443427,
+              -93.62606129922742
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.023839848764151367,
+            "rotation_row_vector": [
+              [
+                0.9999999134371145,
+                -0.00041608384210613605
+              ],
+              [
+                0.00041608384210613605,
+                0.9999999134371145
+              ]
+            ],
+            "scale_ratio": 0.9999463919471123,
+            "translation": [
+              -1893.4813293953775,
+              433.676963256672
+            ],
+            "source_pivot": [
+              447948.0739467691,
+              4608625.574726974
+            ],
+            "target_pivot": [
+              447948.012058254,
+              4608625.419368149
+            ]
+          },
+          "fit": {
+            "rmse": 0.11326166479023662,
+            "max": 0.12703529596435426,
+            "individual": [
+              {
+                "name": "Clinton/6th NW",
+                "signedEastNorthGridM": [
+                  0.027307356882374734,
+                  0.09640090260654688
+                ],
+                "errorGridM": 0.10019394075121667
+              },
+              {
+                "name": "Clinton/6th SW",
+                "signedEastNorthGridM": [
+                  -0.031782194739207625,
+                  -0.09400645550340414
+                ],
+                "errorGridM": 0.099233671597671
+              },
+              {
+                "name": "Oak/6th NW",
+                "signedEastNorthGridM": [
+                  0.031851957901380956,
+                  -0.12297731172293425
+                ],
+                "errorGridM": 0.12703529596435426
+              },
+              {
+                "name": "Oak/6th SW",
+                "signedEastNorthGridM": [
+                  -0.02737716567935422,
+                  0.12057858798652887
+                ],
+                "errorGridM": 0.12364750333694528
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.8290811097925419,
+            "max": 1.1981853521665082,
+            "individual": [
+              {
+                "name": "Euclid/Yale NE",
+                "signedEastNorthGridM": [
+                  -0.5458613663213328,
+                  -0.376355541869998
+                ],
+                "errorGridM": 0.6630295054810548
+              },
+              {
+                "name": "Euclid/6th SE",
+                "signedEastNorthGridM": [
+                  -0.477128769736737,
+                  -0.17951218876987696
+                ],
+                "errorGridM": 0.5097808243033904
+              },
+              {
+                "name": "Ovid/Yale NW",
+                "signedEastNorthGridM": [
+                  -0.7512762391706929,
+                  -0.22350214049220085
+                ],
+                "errorGridM": 0.7838170668893704
+              },
+              {
+                "name": "Ovid/Yale NE",
+                "signedEastNorthGridM": [
+                  -1.1974342755274847,
+                  0.04241808503866196
+                ],
+                "errorGridM": 1.1981853521665082
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "208a": {
+      "scanSHA256": "b53b01cedd53f84a8db27e48bb9cca224628e30840565563a85f144ff1ab2002",
+      "region": "pct:0,0,74.5,100",
+      "previewSize": [
+        1274,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Vassar east side lot line south of top framing",
+            "group": "Vassar-north",
+            "fullPreviewPx": [
+              106.0,
+              140.0
+            ],
+            "cropUV": [
+              0.11168122385763805,
+              0.09333333333333334
+            ],
+            "currentGridM": [
+              448172.78927667264,
+              4608773.668737635
+            ],
+            "parcelObjectID": 1794020,
+            "parcelVertexLonLat": [
+              -93.62219935998608,
+              41.629033377121594
+            ],
+            "targetGridM": [
+              448172.60766545637,
+              4608776.505115989
+            ],
+            "targetPickDistancePx": 0.9449511548918061,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Harvard east side eighth lot line north of Ovid",
+            "group": "Harvard-south",
+            "fullPreviewPx": [
+              482.0,
+              1175.0
+            ],
+            "cropUV": [
+              0.507833489616807,
+              0.7833333333333333
+            ],
+            "currentGridM": [
+              448267.7136239961,
+              4608505.118251228
+            ],
+            "parcelObjectID": 1710364,
+            "parcelVertexLonLat": [
+              -93.6210323675837,
+              41.6265916390185
+            ],
+            "targetGridM": [
+              448267.8632036771,
+              4608504.716832634
+            ],
+            "targetPickDistancePx": 1.6561646580615481,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Harvard east side north of Euclid and below hydrant",
+            "group": "Harvard-north",
+            "fullPreviewPx": [
+              478.0,
+              369.0
+            ],
+            "cropUV": [
+              0.5036191038108584,
+              0.246
+            ],
+            "currentGridM": [
+              448269.7914443791,
+              4608714.213564301
+            ],
+            "parcelObjectID": 1715999,
+            "parcelVertexLonLat": [
+              -93.6210305664616,
+              41.6284862394294
+            ],
+            "targetGridM": [
+              448269.5278124389,
+              4608715.0588554265
+            ],
+            "targetPickDistancePx": 1.081115884863575,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Euclid/Vassar NE",
+            "group": "Euclid",
+            "fullPreviewPx": [
+              107.0,
+              660.0
+            ],
+            "cropUV": [
+              0.1127348203091252,
+              0.44
+            ],
+            "currentGridM": [
+              448171.0309673532,
+              4608638.7705322
+            ],
+            "parcelObjectID": 1718615,
+            "parcelVertexLonLat": [
+              -93.62219982711008,
+              41.6277967538746
+            ],
+            "targetGridM": [
+              448171.5782999696,
+              4608639.212479503
+            ],
+            "targetPickDistancePx": 2.669757052755641,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Euclid/Harvard SW",
+            "group": "Euclid",
+            "fullPreviewPx": [
+              423.0,
+              755.0
+            ],
+            "cropUV": [
+              0.44567129897906504,
+              0.5033333333333333
+            ],
+            "currentGridM": [
+              448253.81871610886,
+              4608614.084185084
+            ],
+            "parcelObjectID": 1794020,
+            "parcelVertexLonLat": [
+              -93.62121430966639,
+              41.6275786267921
+            ],
+            "targetGridM": [
+              448253.4965563594,
+              4608614.403729658
+            ],
+            "targetPickDistancePx": 1.2547699541046293,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Ovid/Harvard NW",
+            "group": "Ovid",
+            "fullPreviewPx": [
+              425.0,
+              1417.0
+            ],
+            "cropUV": [
+              0.4477784918820394,
+              0.9446666666666667
+            ],
+            "currentGridM": [
+              448251.7734971781,
+              4608442.344081839
+            ],
+            "parcelObjectID": 1710480,
+            "parcelVertexLonLat": [
+              -93.62121579547988,
+              41.626015971933796
+            ],
+            "targetGridM": [
+              448252.12322325795,
+              4608440.914934632
+            ],
+            "targetPickDistancePx": 2.877405426648364,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Ovid/Harvard NE",
+            "group": "Ovid",
+            "fullPreviewPx": [
+              482.0,
+              1417.0
+            ],
+            "cropUV": [
+              0.507833489616807,
+              0.9446666666666667
+            ],
+            "currentGridM": [
+              448266.77370316425,
+              4608442.336747714
+            ],
+            "parcelObjectID": 1710364,
+            "parcelVertexLonLat": [
+              -93.62103291375938,
+              41.6260163848986
+            ],
+            "targetGridM": [
+              448267.3578489823,
+              4608440.851075234
+            ],
+            "targetPickDistancePx": 2.8787207056206117,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6293333,
+              -93.6225284
+            ],
+            [
+              41.6293484,
+              -93.6195301
+            ],
+            [
+              41.6258281,
+              -93.6225647
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 1.7364287732914974,
+            "max": 2.842186622817054,
+            "individual": [
+              {
+                "name": "Vassar east side lot line south of top framing",
+                "signedEastNorthGridM": [
+                  0.1816112162778154,
+                  -2.8363783536478877
+                ],
+                "errorGridM": 2.842186622817054
+              },
+              {
+                "name": "Harvard east side eighth lot line north of Ovid",
+                "signedEastNorthGridM": [
+                  -0.14957968099042773,
+                  0.40141859371215105
+                ],
+                "errorGridM": 0.428381802068014
+              },
+              {
+                "name": "Harvard east side north of Euclid and below hydrant",
+                "signedEastNorthGridM": [
+                  0.2636319401790388,
+                  -0.845291125588119
+                ],
+                "errorGridM": 0.8854484100615877
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.1634007449980521,
+            "max": 1.5963862489629497,
+            "individual": [
+              {
+                "name": "Euclid/Vassar NE",
+                "signedEastNorthGridM": [
+                  -0.5473326164064929,
+                  -0.44194730278104544
+                ],
+                "errorGridM": 0.7034844784484006
+              },
+              {
+                "name": "Euclid/Harvard SW",
+                "signedEastNorthGridM": [
+                  0.32215974945575,
+                  -0.31954457331448793
+                ],
+                "errorGridM": 0.4537572462276826
+              },
+              {
+                "name": "Ovid/Harvard NW",
+                "signedEastNorthGridM": [
+                  -0.3497260798467323,
+                  1.4291472062468529
+                ],
+                "errorGridM": 1.4713157608236742
+              },
+              {
+                "name": "Ovid/Harvard NE",
+                "signedEastNorthGridM": [
+                  -0.5841458180802874,
+                  1.4856724804267287
+                ],
+                "errorGridM": 1.5963862489629497
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.62934314169125,
+              -93.62252967785221
+            ],
+            [
+              41.62935824172769,
+              -93.61953137739692
+            ],
+            [
+              41.62583794169726,
+              -93.62256597778203
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -0.09855449182214215,
+              1.0934169618412852
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              -0.09855449182214215,
+              1.0934169618412852
+            ]
+          },
+          "fit": {
+            "rmse": 1.345329418217426,
+            "max": 1.744939206176104,
+            "individual": [
+              {
+                "name": "Vassar east side lot line south of top framing",
+                "signedEastNorthGridM": [
+                  0.08305672713322565,
+                  -1.7429613918066025
+                ],
+                "errorGridM": 1.744939206176104
+              },
+              {
+                "name": "Harvard east side eighth lot line north of Ovid",
+                "signedEastNorthGridM": [
+                  -0.2481341693783179,
+                  1.4948355546221137
+                ],
+                "errorGridM": 1.5152900386973676
+              },
+              {
+                "name": "Harvard east side north of Euclid and below hydrant",
+                "signedEastNorthGridM": [
+                  0.1650774510926567,
+                  0.24812583718448877
+                ],
+                "errorGridM": 0.298021804466975
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.9475964780085515,
+            "max": 2.6679171754283577,
+            "individual": [
+              {
+                "name": "Euclid/Vassar NE",
+                "signedEastNorthGridM": [
+                  -0.6458871076465584,
+                  0.6514696590602398
+                ],
+                "errorGridM": 0.9173782603158318
+              },
+              {
+                "name": "Euclid/Harvard SW",
+                "signedEastNorthGridM": [
+                  0.2236052603693679,
+                  0.7738723885267973
+                ],
+                "errorGridM": 0.8055295067153178
+              },
+              {
+                "name": "Ovid/Harvard NW",
+                "signedEastNorthGridM": [
+                  -0.44828056934056804,
+                  2.522564168088138
+                ],
+                "errorGridM": 2.5620861521366733
+              },
+              {
+                "name": "Ovid/Harvard NE",
+                "signedEastNorthGridM": [
+                  -0.6827003065263852,
+                  2.5790894413366914
+                ],
+                "errorGridM": 2.6679171754283577
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.62934509695542,
+              -93.62252557630914
+            ],
+            [
+              41.6293549005113,
+              -93.61952723680923
+            ],
+            [
+              41.62583997080124,
+              -93.62257287531092
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.13489755860518096,
+            "rotation_row_vector": [
+              [
+                0.9999972283861777,
+                -0.0023544043753934356
+              ],
+              [
+                0.0023544043753934356,
+                0.9999972283861777
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -10849.51568683266,
+              1069.1974549451843
+            ],
+            "source_pivot": [
+              448236.76478168264,
+              4608664.333517721
+            ],
+            "target_pivot": [
+              448236.6662271908,
+              4608665.426934683
+            ]
+          },
+          "fit": {
+            "rmse": 1.3131044381886676,
+            "max": 1.6286649530403525,
+            "individual": [
+              {
+                "name": "Vassar east side lot line south of top framing",
+                "signedEastNorthGridM": [
+                  0.34065446245949715,
+                  -1.592640595510602
+                ],
+                "errorGridM": 1.6286649530403525
+              },
+              {
+                "name": "Harvard east side eighth lot line north of Ovid",
+                "signedEastNorthGridM": [
+                  -0.6230754108401015,
+                  1.4223980717360973
+                ],
+                "errorGridM": 1.552880949098201
+              },
+              {
+                "name": "Harvard east side north of Euclid and below hydrant",
+                "signedEastNorthGridM": [
+                  0.28242578473873436,
+                  0.1702254433184862
+                ],
+                "errorGridM": 0.3297590414806925
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.0358347135000203,
+            "max": 2.783592129462425,
+            "individual": [
+              {
+                "name": "Euclid/Vassar NE",
+                "signedEastNorthGridM": [
+                  -0.7058853902271949,
+                  0.8063028063625097
+                ],
+                "errorGridM": 1.071633519298579
+              },
+              {
+                "name": "Euclid/Harvard SW",
+                "signedEastNorthGridM": [
+                  0.10525445139501244,
+                  0.733852575533092
+                ],
+                "errorGridM": 0.7413623285243307
+              },
+              {
+                "name": "Ovid/Harvard NW",
+                "signedEastNorthGridM": [
+                  -0.9709763200371526,
+                  2.487829428166151
+                ],
+                "errorGridM": 2.6705973634605438
+              },
+              {
+                "name": "Ovid/Harvard NE",
+                "signedEastNorthGridM": [
+                  -1.2054549317108467,
+                  2.5090363789349794
+                ],
+                "errorGridM": 2.783592129462425
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.62935716692342,
+              -93.62253577152332
+            ],
+            [
+              41.62936706085234,
+              -93.61950976346344
+            ],
+            [
+              41.62581969626316,
+              -93.6225835064199
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.13489755860518096,
+            "rotation_row_vector": [
+              [
+                0.9999972283861777,
+                -0.0023544043753934356
+              ],
+              [
+                0.0023544043753934356,
+                0.9999972283861777
+              ]
+            ],
+            "scale_ratio": 1.009227771475502,
+            "translation": [
+              -15085.85806109599,
+              -41448.647602078505
+            ],
+            "source_pivot": [
+              448236.76478168264,
+              4608664.333517721
+            ],
+            "target_pivot": [
+              448236.6662271908,
+              4608665.426934683
+            ]
+          },
+          "fit": {
+            "rmse": 0.6484497664356388,
+            "max": 0.8618149671044485,
+            "individual": [
+              {
+                "name": "Vassar east side lot line south of top framing",
+                "signedEastNorthGridM": [
+                  -0.24731831718236208,
+                  -0.5823288187384605
+                ],
+                "errorGridM": 0.632671481218528
+              },
+              {
+                "name": "Harvard east side eighth lot line north of Ovid",
+                "signedEastNorthGridM": [
+                  -0.34089590125950053,
+                  -0.0474662259221077
+                ],
+                "errorGridM": 0.34418462792346743
+              },
+              {
+                "name": "Harvard east side north of Euclid and below hydrant",
+                "signedEastNorthGridM": [
+                  0.5882871955982409,
+                  0.6297961678355932
+                ],
+                "errorGridM": 0.8618149671044485
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.0208431855062954,
+            "max": 1.432137811175804,
+            "individual": [
+              {
+                "name": "Euclid/Vassar NE",
+                "signedEastNorthGridM": [
+                  -1.3130089226760902,
+                  0.5718621155247092
+                ],
+                "errorGridM": 1.432137811175804
+              },
+              {
+                "name": "Euclid/Harvard SW",
+                "signedEastNorthGridM": [
+                  0.261560965271201,
+                  0.26980817783623934
+                ],
+                "errorGridM": 0.3757799773549865
+              },
+              {
+                "name": "Ovid/Harvard NW",
+                "signedEastNorthGridM": [
+                  -0.8372491398476996,
+                  0.43903600703924894
+                ],
+                "errorGridM": 0.9453775635441536
+              },
+              {
+                "name": "Ovid/Harvard NE",
+                "signedEastNorthGridM": [
+                  -0.9333026726962999,
+                  0.4598492356017232
+                ],
+                "errorGridM": 1.0404399061673604
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "208b": {
+      "scanSHA256": "b53b01cedd53f84a8db27e48bb9cca224628e30840565563a85f144ff1ab2002",
+      "region": "pct:74.5,40.5,25.5,59.5",
+      "previewSize": [
+        1274,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Bowman west side first lot line south of Euclid",
+            "group": "Bowman-block6",
+            "fullPreviewPx": [
+              1181.0,
+              822.0
+            ],
+            "cropUV": [
+              0.7137316465047558,
+              0.24033613445378155
+            ],
+            "currentGridM": [
+              448454.1555333765,
+              4608595.16129604
+            ],
+            "parcelObjectID": 1786843,
+            "parcelVertexLonLat": [
+              -93.6188090552218,
+              41.6274176635057
+            ],
+            "targetGridM": [
+              448453.72445716965,
+              4608595.092901741
+            ],
+            "targetPickDistancePx": 0.680962786728079,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Bowman west side fourth lot line south of Euclid",
+            "group": "Bowman-block6",
+            "fullPreviewPx": [
+              1181.0,
+              997.0
+            ],
+            "cropUV": [
+              0.7137316465047558,
+              0.4364145658263304
+            ],
+            "currentGridM": [
+              448453.4409702773,
+              4608549.294639172
+            ],
+            "parcelObjectID": 1786843,
+            "parcelVertexLonLat": [
+              -93.6188098655022,
+              41.6270065978546
+            ],
+            "targetGridM": [
+              448453.32952594734,
+              4608549.455891722
+            ],
+            "targetPickDistancePx": 0.6882765718286319,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "East side alley at fourth lot line south of Euclid",
+            "group": "Alley-block6",
+            "fullPreviewPx": [
+              1031.0,
+              997.0
+            ],
+            "cropUV": [
+              0.25200849570597483,
+              0.4364145658263304
+            ],
+            "currentGridM": [
+              448413.7633832276,
+              4608549.492271189
+            ],
+            "parcelObjectID": 1786843,
+            "parcelVertexLonLat": [
+              -93.6192892289957,
+              41.6270057732805
+            ],
+            "targetGridM": [
+              448413.3978520126,
+              4608549.650948328
+            ],
+            "targetPickDistancePx": 1.4479245870648632,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Euclid/Bowman SW",
+            "group": "Euclid",
+            "fullPreviewPx": [
+              1181.0,
+              753.0
+            ],
+            "cropUV": [
+              0.7137316465047558,
+              0.1630252100840336
+            ],
+            "currentGridM": [
+              448454.4372742062,
+              4608613.245783707
+            ],
+            "parcelObjectID": 1786843,
+            "parcelVertexLonLat": [
+              -93.6188087264384,
+              41.6275831894394
+            ],
+            "targetGridM": [
+              448453.8836952289,
+              4608613.469792232
+            ],
+            "targetPickDistancePx": 1.116772631142789,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Ovid/Bowman NW",
+            "group": "Ovid",
+            "fullPreviewPx": [
+              1182.0,
+              1415.0
+            ],
+            "cropUV": [
+              0.7168098008434142,
+              0.9047619047619048
+            ],
+            "currentGridM": [
+              448451.99868899566,
+              4608439.736359939
+            ],
+            "parcelObjectID": 1710556,
+            "parcelVertexLonLat": [
+              -93.618811813948,
+              41.6260200357764
+            ],
+            "targetGridM": [
+              448452.38138051284,
+              4608439.926581808
+            ],
+            "targetPickDistancePx": 1.611729914994814,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Ovid/Block 6 east alley return",
+            "group": "Ovid",
+            "fullPreviewPx": [
+              1030.0,
+              1415.0
+            ],
+            "cropUV": [
+              0.24893034136731604,
+              0.9047619047619048
+            ],
+            "currentGridM": [
+              448411.7914542501,
+              4608439.936629673
+            ],
+            "parcelObjectID": 1710556,
+            "parcelVertexLonLat": [
+              -93.6192909528627,
+              41.6260196254976
+            ],
+            "targetGridM": [
+              448412.4681357529,
+              4608440.167499873
+            ],
+            "targetPickDistancePx": 1.7842582544190724,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6279235,
+              -93.6195345
+            ],
+            [
+              41.6279252,
+              -93.6185029
+            ],
+            [
+              41.6258164,
+              -93.6195581
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 0.35949881936780353,
+            "max": 0.43646818463800147,
+            "individual": [
+              {
+                "name": "Bowman west side first lot line south of Euclid",
+                "signedEastNorthGridM": [
+                  0.43107620684895664,
+                  0.0683942986652255
+                ],
+                "errorGridM": 0.43646818463800147
+              },
+              {
+                "name": "Bowman west side fourth lot line south of Euclid",
+                "signedEastNorthGridM": [
+                  0.1114443299593404,
+                  -0.1612525498494506
+                ],
+                "errorGridM": 0.19601587566581408
+              },
+              {
+                "name": "East side alley at fourth lot line south of Euclid",
+                "signedEastNorthGridM": [
+                  0.3655312149785459,
+                  -0.15867713931947947
+                ],
+                "errorGridM": 0.3984865162917128
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.591739122080692,
+            "max": 0.7149817519359852,
+            "individual": [
+              {
+                "name": "Euclid/Bowman SW",
+                "signedEastNorthGridM": [
+                  0.5535789772984572,
+                  -0.22400852479040623
+                ],
+                "errorGridM": 0.597184647563532
+              },
+              {
+                "name": "Ovid/Bowman NW",
+                "signedEastNorthGridM": [
+                  -0.38269151718122885,
+                  -0.19022186938673258
+                ],
+                "errorGridM": 0.42736068714313663
+              },
+              {
+                "name": "Ovid/Block 6 east alley return",
+                "signedEastNorthGridM": [
+                  -0.6766815027804114,
+                  -0.2308702003210783
+                ],
+                "errorGridM": 0.7149817519359852
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.62792423558724,
+              -93.61953814075098
+            ],
+            [
+              41.62792593561998,
+              -93.61850654073974
+            ],
+            [
+              41.625817135587575,
+              -93.6195617406324
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -0.302683917262281,
+              0.08384513016790152
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              -0.302683917262281,
+              0.08384513016790152
+            ]
+          },
+          "fit": {
+            "rmse": 0.1749052352131582,
+            "max": 0.2063116297772487,
+            "individual": [
+              {
+                "name": "Bowman west side first lot line south of Euclid",
+                "signedEastNorthGridM": [
+                  0.12839228857774287,
+                  0.15223942697048187
+                ],
+                "errorGridM": 0.19915175844197583
+              },
+              {
+                "name": "Bowman west side fourth lot line south of Euclid",
+                "signedEastNorthGridM": [
+                  -0.1912395878462121,
+                  -0.07740741968154907
+                ],
+                "errorGridM": 0.2063116297772487
+              },
+              {
+                "name": "East side alley at fourth lot line south of Euclid",
+                "signedEastNorthGridM": [
+                  0.06284729897743091,
+                  -0.07483200822025537
+                ],
+                "errorGridM": 0.09772211849440718
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.7175008953953556,
+            "max": 0.9903398393497648,
+            "individual": [
+              {
+                "name": "Euclid/Bowman SW",
+                "signedEastNorthGridM": [
+                  0.25089505960932,
+                  -0.14016339555382729
+                ],
+                "errorGridM": 0.2873919073139376
+              },
+              {
+                "name": "Ovid/Bowman NW",
+                "signedEastNorthGridM": [
+                  -0.6853754359763116,
+                  -0.10637673921883106
+                ],
+                "errorGridM": 0.6935816454366064
+              },
+              {
+                "name": "Ovid/Block 6 east alley return",
+                "signedEastNorthGridM": [
+                  -0.9793654204113409,
+                  -0.14702506829053164
+                ],
+                "errorGridM": 0.9903398393497648
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.62792374543483,
+              -93.61953933457202
+            ],
+            [
+              41.62792633356237,
+              -93.61850773784057
+            ],
+            [
+              41.62581662650492,
+              -93.61955971216531
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.06574117109407389,
+            "rotation_row_vector": [
+              [
+                0.9999993417368188,
+                0.0011473996379448006
+              ],
+              [
+                -0.0011473996379448006,
+                0.9999993417368188
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              5287.857918091293,
+              -511.4229201944545
+            ],
+            "source_pivot": [
+              448440.45329562714,
+              4608564.649402133
+            ],
+            "target_pivot": [
+              448440.15061170986,
+              4608564.733247263
+            ]
+          },
+          "fit": {
+            "rmse": 0.17179055196978787,
+            "max": 0.19215365445446864,
+            "individual": [
+              {
+                "name": "Bowman west side first lot line south of Euclid",
+                "signedEastNorthGridM": [
+                  0.09337325225351378,
+                  0.16794184315949678
+                ],
+                "errorGridM": 0.19215365445446864
+              },
+              {
+                "name": "Bowman west side fourth lot line south of Euclid",
+                "signedEastNorthGridM": [
+                  -0.17363104672404006,
+                  -0.06249425280839205
+                ],
+                "errorGridM": 0.1845352866542467
+              },
+              {
+                "name": "East side alley at fourth lot line south of Euclid",
+                "signedEastNorthGridM": [
+                  0.08025518397334963,
+                  -0.10544566251337528
+                ],
+                "errorGridM": 0.13251295143298572
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.6021147647532183,
+            "max": 0.8553682637578589,
+            "individual": [
+              {
+                "name": "Euclid/Bowman SW",
+                "signedEastNorthGridM": [
+                  0.19512590550584719,
+                  -0.12414979096502066
+                ],
+                "errorGridM": 0.23127319255835754
+              },
+              {
+                "name": "Ovid/Bowman NW",
+                "signedEastNorthGridM": [
+                  -0.5420581081998535,
+                  -0.09304526261985302
+                ],
+                "errorGridM": 0.5499858303276562
+              },
+              {
+                "name": "Ovid/Block 6 east alley return",
+                "signedEastNorthGridM": [
+                  -0.836251430795528,
+                  -0.17982883844524622
+                ],
+                "errorGridM": 0.8553682637578589
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.627922300532454,
+              -93.61953827929939
+            ],
+            [
+              41.62792488386704,
+              -93.61850859258432
+            ],
+            [
+              41.625819082917076,
+              -93.61955861919861
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.06574117109407389,
+            "rotation_row_vector": [
+              [
+                0.9999993417368188,
+                0.0011473996379448006
+              ],
+              [
+                -0.0011473996379448006,
+                0.9999993417368188
+              ]
+            ],
+            "scale_ratio": 0.9981485077463679,
+            "translation": [
+              6108.350955192873,
+              8022.24587935023
+            ],
+            "source_pivot": [
+              448440.45329562714,
+              4608564.649402133
+            ],
+            "target_pivot": [
+              448440.15061170986,
+              4608564.733247263
+            ]
+          },
+          "fit": {
+            "rmse": 0.16338651827472087,
+            "max": 0.20062998814702035,
+            "individual": [
+              {
+                "name": "Bowman west side first lot line south of Euclid",
+                "signedEastNorthGridM": [
+                  0.0680675987387076,
+                  0.11141915433108807
+                ],
+                "errorGridM": 0.13056579165274695
+              },
+              {
+                "name": "Bowman west side fourth lot line south of Euclid",
+                "signedEastNorthGridM": [
+                  -0.1977118619834073,
+                  -0.03409416042268276
+                ],
+                "errorGridM": 0.20062998814702035
+              },
+              {
+                "name": "East side alley at fourth lot line south of Euclid",
+                "signedEastNorthGridM": [
+                  0.12963852792745456,
+                  -0.07732720766216516
+                ],
+                "errorGridM": 0.15094914696024297
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.5853230305903155,
+            "max": 0.7851174714025413,
+            "individual": [
+              {
+                "name": "Euclid/Bowman SW",
+                "signedEastNorthGridM": [
+                  0.16933731810422614,
+                  -0.2141560222953558
+                ],
+                "errorGridM": 0.2730163533345591
+              },
+              {
+                "name": "Ovid/Bowman NW",
+                "signedEastNorthGridM": [
+                  -0.5637030293582939,
+                  0.138205180875957
+                ],
+                "errorGridM": 0.5803979473849589
+              },
+              {
+                "name": "Ovid/Block 6 east alley return",
+                "signedEastNorthGridM": [
+                  -0.7834504019701853,
+                  0.05113620590418577
+                ],
+                "errorGridM": 0.7851174714025413
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "209": {
+      "scanSHA256": "674fd6e1b21e9d0468ba69a2b1dfb71e07b1ef3939a1923a22413f9c89205aaf",
+      "region": "full",
+      "previewSize": [
+        1274,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Denver/6th NE",
+            "group": "Denver",
+            "fullPreviewPx": [
+              500.0,
+              436.0
+            ],
+            "cropUV": [
+              0.3924646781789639,
+              0.2906666666666667
+            ],
+            "currentGridM": [
+              447965.8461912459,
+              4608348.387743769
+            ],
+            "parcelObjectID": 1710532,
+            "parcelVertexLonLat": [
+              -93.6246438573339,
+              41.6251607469292
+            ],
+            "targetGridM": [
+              447965.8733728658,
+              4608348.0282339975
+            ],
+            "targetPickDistancePx": 1.3827575052571215,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Denver/Yale NW",
+            "group": "Denver",
+            "fullPreviewPx": [
+              823.0,
+              435.0
+            ],
+            "cropUV": [
+              0.6459968602825745,
+              0.29
+            ],
+            "currentGridM": [
+              448050.9949113246,
+              4608347.7199670095
+            ],
+            "parcelObjectID": 1710533,
+            "parcelVertexLonLat": [
+              -93.62361792917719,
+              41.6251790062589
+            ],
+            "targetGridM": [
+              448051.3503733827,
+              4608349.437013576
+            ],
+            "targetPickDistancePx": 3.806449638840817,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Baltimore/6th SE",
+            "group": "Baltimore",
+            "fullPreviewPx": [
+              501.0,
+              867.0
+            ],
+            "cropUV": [
+              0.39324960753532184,
+              0.578
+            ],
+            "currentGridM": [
+              447964.30954267096,
+              4608235.9784943545
+            ],
+            "parcelObjectID": 1794020,
+            "parcelVertexLonLat": [
+              -93.6246499667762,
+              41.624145308669796
+            ],
+            "targetGridM": [
+              447964.54799878073,
+              4608235.295564101
+            ],
+            "targetPickDistancePx": 2.774340837930674,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Baltimore/Yale SW",
+            "group": "Baltimore",
+            "fullPreviewPx": [
+              826.0,
+              863.0
+            ],
+            "cropUV": [
+              0.6483516483516484,
+              0.5753333333333334
+            ],
+            "currentGridM": [
+              448049.9993356793,
+              4608236.0873812605
+            ],
+            "parcelObjectID": 1794020,
+            "parcelVertexLonLat": [
+              -93.6236221296994,
+              41.6241635306828
+            ],
+            "targetGridM": [
+              448050.1853304542,
+              4608236.699047185
+            ],
+            "targetPickDistancePx": 2.4457399628119822,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Ovid/6th SE",
+            "group": "Ovid",
+            "fullPreviewPx": [
+              499.0,
+              140.0
+            ],
+            "cropUV": [
+              0.391679748822606,
+              0.09333333333333334
+            ],
+            "currentGridM": [
+              447966.8189450123,
+              4608425.587489357
+            ],
+            "parcelObjectID": 1794020,
+            "parcelVertexLonLat": [
+              -93.62463958045488,
+              41.6258709801448
+            ],
+            "targetGridM": [
+              447966.80069626996,
+              4608426.87743585
+            ],
+            "targetPickDistancePx": 0.15766372324580247,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Ovid/Yale SE",
+            "group": "Ovid",
+            "fullPreviewPx": [
+              880.0,
+              134.0
+            ],
+            "cropUV": [
+              0.6907378335949764,
+              0.08933333333333333
+            ],
+            "currentGridM": [
+              448067.2765654604,
+              4608426.057076899
+            ],
+            "parcelObjectID": 1794020,
+            "parcelVertexLonLat": [
+              -93.6234321710511,
+              41.62587373190699
+            ],
+            "targetGridM": [
+              448067.38197904074,
+              4608426.455242957
+            ],
+            "targetPickDistancePx": 0.6503290305235728,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Boston/6th NE",
+            "group": "Boston",
+            "fullPreviewPx": [
+              502.0,
+              1331.0
+            ],
+            "cropUV": [
+              0.3940345368916798,
+              0.8873333333333333
+            ],
+            "currentGridM": [
+              447962.6350336588,
+              4608114.960773252
+            ],
+            "parcelObjectID": 1701555,
+            "parcelVertexLonLat": [
+              -93.6246565801733,
+              41.6230475726394
+            ],
+            "targetGridM": [
+              447963.1144746575,
+              4608113.426327398
+            ],
+            "targetPickDistancePx": 2.0970995570064974,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Boston/Vassar NW",
+            "group": "Boston",
+            "fullPreviewPx": [
+              1209.0,
+              1339.0
+            ],
+            "cropUV": [
+              0.9489795918367347,
+              0.8926666666666667
+            ],
+            "currentGridM": [
+              448148.9767566758,
+              4608110.843032448
+            ],
+            "parcelObjectID": 1703993,
+            "parcelVertexLonLat": [
+              -93.62240875817719,
+              41.6230437214807
+            ],
+            "targetGridM": [
+              448150.3666129179,
+              4608111.645119372
+            ],
+            "targetPickDistancePx": 4.224843561177363,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6261926,
+              -93.6262145
+            ],
+            [
+              41.6261815,
+              -93.6221829
+            ],
+            [
+              41.6226687,
+              -93.6262557
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 1.0169282925006071,
+            "max": 1.7534543580075972,
+            "individual": [
+              {
+                "name": "Denver/6th NE",
+                "signedEastNorthGridM": [
+                  -0.02718161989469081,
+                  0.3595097716897726
+                ],
+                "errorGridM": 0.36053587394395564
+              },
+              {
+                "name": "Denver/Yale NW",
+                "signedEastNorthGridM": [
+                  -0.3554620580980554,
+                  -1.7170465663075447
+                ],
+                "errorGridM": 1.7534543580075972
+              },
+              {
+                "name": "Baltimore/6th SE",
+                "signedEastNorthGridM": [
+                  -0.238456109771505,
+                  0.6829302534461021
+                ],
+                "errorGridM": 0.7233637033742552
+              },
+              {
+                "name": "Baltimore/Yale SW",
+                "signedEastNorthGridM": [
+                  -0.18599477491807193,
+                  -0.6116659240797162
+                ],
+                "errorGridM": 0.639319371657951
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.3222494810620917,
+            "max": 1.6076031070481986,
+            "individual": [
+              {
+                "name": "Ovid/6th SE",
+                "signedEastNorthGridM": [
+                  0.018248742329888046,
+                  -1.2899464927613735
+                ],
+                "errorGridM": 1.2900755678579419
+              },
+              {
+                "name": "Ovid/Yale SE",
+                "signedEastNorthGridM": [
+                  -0.10541358037153259,
+                  -0.39816605765372515
+                ],
+                "errorGridM": 0.41188376077997435
+              },
+              {
+                "name": "Boston/6th NE",
+                "signedEastNorthGridM": [
+                  -0.47944099869346246,
+                  1.5344458539038897
+                ],
+                "errorGridM": 1.6076031070481986
+              },
+              {
+                "name": "Boston/Vassar NW",
+                "signedEastNorthGridM": [
+                  -1.38985624210909,
+                  -0.8020869242027402
+                ],
+                "errorGridM": 1.6046943035066255
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.62619550946741,
+              -93.62621210593407
+            ],
+            [
+              41.62618440938469,
+              -93.62218050575218
+            ],
+            [
+              41.62267160946912,
+              -93.62625330606434
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.2017736406705808,
+              0.32156811631284654
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.2017736406705808,
+              0.32156811631284654
+            ]
+          },
+          "fit": {
+            "rmse": 0.9434110959032759,
+            "max": 1.403916035079458,
+            "individual": [
+              {
+                "name": "Denver/6th NE",
+                "signedEastNorthGridM": [
+                  0.17459202167810872,
+                  0.6810778863728046
+                ],
+                "errorGridM": 0.7030998942822394
+              },
+              {
+                "name": "Denver/Yale NW",
+                "signedEastNorthGridM": [
+                  -0.15368841792223975,
+                  -1.3954784497618675
+                ],
+                "errorGridM": 1.403916035079458
+              },
+              {
+                "name": "Baltimore/6th SE",
+                "signedEastNorthGridM": [
+                  -0.03668246907182038,
+                  1.0044983690604568
+                ],
+                "errorGridM": 1.005167934716544
+              },
+              {
+                "name": "Baltimore/Yale SW",
+                "signedEastNorthGridM": [
+                  0.015778865665197372,
+                  -0.29009780939668417
+                ],
+                "errorGridM": 0.29052661086109693
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.2415358071018783,
+            "max": 1.8766691272367102,
+            "individual": [
+              {
+                "name": "Ovid/6th SE",
+                "signedEastNorthGridM": [
+                  0.22002238425193354,
+                  -0.9683783780783415
+                ],
+                "errorGridM": 0.9930591788516658
+              },
+              {
+                "name": "Ovid/Yale SE",
+                "signedEastNorthGridM": [
+                  0.09636006015352905,
+                  -0.07659794297069311
+                ],
+                "errorGridM": 0.12309551600335931
+              },
+              {
+                "name": "Boston/6th NE",
+                "signedEastNorthGridM": [
+                  -0.27766735770273954,
+                  1.8560139685869217
+                ],
+                "errorGridM": 1.8766691272367102
+              },
+              {
+                "name": "Boston/Vassar NW",
+                "signedEastNorthGridM": [
+                  -1.1880826001870446,
+                  -0.480518807657063
+                ],
+                "errorGridM": 1.2815766030087217
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.626183950673195,
+              -93.62622713992315
+            ],
+            [
+              41.626195188574684,
+              -93.6221955404502
+            ],
+            [
+              41.62265991846776,
+              -93.62623365888396
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.42309374827272994,
+            "rotation_row_vector": [
+              [
+                0.9999727355976391,
+                0.007384311841614917
+              ],
+              [
+                -0.007384311841614917,
+                0.9999727355976391
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              34041.48194389301,
+              -3182.265313753858
+            ],
+            "source_pivot": [
+              448007.7874952302,
+              4608292.043396599
+            ],
+            "target_pivot": [
+              448007.98926887085,
+              4608292.364964714
+            ]
+          },
+          "fit": {
+            "rmse": 0.7862667290394945,
+            "max": 1.2174801596133993,
+            "individual": [
+              {
+                "name": "Denver/6th NE",
+                "signedEastNorthGridM": [
+                  -0.2403312324313447,
+                  0.36984946578741074
+                ],
+                "errorGridM": 0.44107564954914724
+              },
+              {
+                "name": "Denver/Yale NW",
+                "signedEastNorthGridM": [
+                  -0.5660026778932661,
+                  -1.077914146706462
+                ],
+                "errorGridM": 1.2174801596133993
+              },
+              {
+                "name": "Baltimore/6th SE",
+                "signedEastNorthGridM": [
+                  0.378498132689856,
+                  0.6850028177723289
+                ],
+                "errorGridM": 0.7826172096278858
+              },
+              {
+                "name": "Baltimore/Yale SW",
+                "signedEastNorthGridM": [
+                  0.4278184714494273,
+                  0.023183351382613182
+                ],
+                "errorGridM": 0.42844616032198746
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.3113772331099316,
+            "max": 1.8429708083954677,
+            "individual": [
+              {
+                "name": "Ovid/6th SE",
+                "signedEastNorthGridM": [
+                  -0.7649847565335222,
+                  -1.2745389202609658
+                ],
+                "errorGridM": 1.4864895347726605
+              },
+              {
+                "name": "Ovid/Yale SE",
+                "signedEastNorthGridM": [
+                  -0.8948547477484681,
+                  0.3590424694120884
+                ],
+                "errorGridM": 0.9641973420464842
+              },
+              {
+                "name": "Boston/6th NE",
+                "signedEastNorthGridM": [
+                  1.0312028966727667,
+                  1.5274691442027688
+                ],
+                "errorGridM": 1.8429708083954677
+              },
+              {
+                "name": "Boston/Vassar NW",
+                "signedEastNorthGridM": [
+                  0.14610309369163588,
+                  0.5671206433326006
+                ],
+                "errorGridM": 0.5856380606485969
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.62619097803836,
+              -93.62623680840913
+            ],
+            [
+              41.626202267850545,
+              -93.6221865911583
+            ],
+            [
+              41.622650672370085,
+              -93.62624335694444
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.42309374827272994,
+            "rotation_row_vector": [
+              [
+                0.9999727355976391,
+                0.007384311841614917
+              ],
+              [
+                -0.007384311841614917,
+                0.9999727355976391
+              ]
+            ],
+            "scale_ratio": 1.0046178537349344,
+            "translation": [
+              32129.84516190464,
+              -24477.380658740178
+            ],
+            "source_pivot": [
+              448007.7874952302,
+              4608292.043396599
+            ],
+            "target_pivot": [
+              448007.98926887085,
+              4608292.364964714
+            ]
+          },
+          "fit": {
+            "rmse": 0.7158276296366575,
+            "max": 0.8983374948643335,
+            "individual": [
+              {
+                "name": "Denver/6th NE",
+                "signedEastNorthGridM": [
+                  -0.43591632490279153,
+                  0.6286036847159266
+                ],
+                "errorGridM": 0.7649611982023639
+              },
+              {
+                "name": "Denver/Yale NW",
+                "signedEastNorthGridM": [
+                  -0.36836517602205276,
+                  -0.819339582696557
+                ],
+                "errorGridM": 0.8983374948643335
+              },
+              {
+                "name": "Baltimore/6th SE",
+                "signedEastNorthGridM": [
+                  0.17965992743847892,
+                  0.4246312724426389
+                ],
+                "errorGridM": 0.4610741882424716
+              },
+              {
+                "name": "Baltimore/Yale SW",
+                "signedEastNorthGridM": [
+                  0.624681054672692,
+                  -0.23376283887773752
+                ],
+                "errorGridM": 0.666986870116021
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.0735145730852655,
+            "max": 1.1635185178950795,
+            "individual": [
+              {
+                "name": "Ovid/6th SE",
+                "signedEastNorthGridM": [
+                  -0.958716960332822,
+                  -0.6592701505869627
+                ],
+                "errorGridM": 1.1635185178950795
+              },
+              {
+                "name": "Ovid/Yale SE",
+                "signedEastNorthGridM": [
+                  -0.6247148958500475,
+                  0.9799060011282563
+                ],
+                "errorGridM": 1.1621034687772454
+              },
+              {
+                "name": "Boston/6th NE",
+                "signedEastNorthGridM": [
+                  0.8287693608435802,
+                  0.7082066535949707
+                ],
+                "errorGridM": 1.0901446315371477
+              },
+              {
+                "name": "Boston/Vassar NW",
+                "signedEastNorthGridM": [
+                  0.8043274259543978,
+                  -0.26479504350572824
+                ],
+                "errorGridM": 0.8467933769271154
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "210": {
+      "scanSHA256": "84f61db65aadd674264e2a88ae85df5d6fd21b085e0b43e5dc977ae3818160ff",
+      "region": "full",
+      "previewSize": [
+        1274,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Tiffin/Hamilton NE",
+            "group": "Tiffin",
+            "fullPreviewPx": [
+              855.0,
+              848.0
+            ],
+            "cropUV": [
+              0.6711145996860283,
+              0.5653333333333334
+            ],
+            "currentGridM": [
+              448365.2011671749,
+              4608242.241725125
+            ],
+            "parcelObjectID": 1786843,
+            "parcelVertexLonLat": [
+              -93.61983144042308,
+              41.6242417826734
+            ],
+            "targetGridM": [
+              448366.026368201,
+              4608243.110606308
+            ],
+            "targetPickDistancePx": 3.9016172723161553,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Tiffin/Bowman NW",
+            "group": "Tiffin",
+            "fullPreviewPx": [
+              1173.0,
+              847.0
+            ],
+            "cropUV": [
+              0.9207221350078493,
+              0.5646666666666667
+            ],
+            "currentGridM": [
+              448450.156824642,
+              4608242.263268462
+            ],
+            "parcelObjectID": 1786843,
+            "parcelVertexLonLat": [
+              -93.6188138046147,
+              41.62424229839001
+            ],
+            "targetGridM": [
+              448450.79954410775,
+              4608242.559174888
+            ],
+            "targetPickDistancePx": 2.3996661200737015,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Tiffin/Hamilton SE",
+            "group": "Tiffin",
+            "fullPreviewPx": [
+              855.0,
+              904.0
+            ],
+            "cropUV": [
+              0.6711145996860283,
+              0.6026666666666667
+            ],
+            "currentGridM": [
+              448365.0710948529,
+              4608227.517310172
+            ],
+            "parcelObjectID": 1786843,
+            "parcelVertexLonLat": [
+              -93.61983164973059,
+              41.6241045656378
+            ],
+            "targetGridM": [
+              448365.89945769514,
+              4608227.876574916
+            ],
+            "targetPickDistancePx": 3.111505732213135,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Tiffin/Bowman SW",
+            "group": "Tiffin",
+            "fullPreviewPx": [
+              1175.0,
+              903.0
+            ],
+            "cropUV": [
+              0.9222919937205651,
+              0.602
+            ],
+            "currentGridM": [
+              448450.56122518843,
+              4608227.53733984
+            ],
+            "parcelObjectID": 1704106,
+            "parcelVertexLonLat": [
+              -93.61881395732829,
+              41.6241050920997
+            ],
+            "targetGridM": [
+              448450.67753640073,
+              4608227.326302784
+            ],
+            "targetPickDistancePx": 0.9153205557748533,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Ovid/Harvard SW",
+            "group": "Ovid",
+            "fullPreviewPx": [
+              415.0,
+              152.0
+            ],
+            "cropUV": [
+              0.32574568288854006,
+              0.10133333333333333
+            ],
+            "currentGridM": [
+              448249.2752545621,
+              4608425.578340933
+            ],
+            "parcelObjectID": 1794020,
+            "parcelVertexLonLat": [
+              -93.62122705586198,
+              41.625878726442494
+            ],
+            "targetGridM": [
+              448251.07547062205,
+              4608425.684369553
+            ],
+            "targetPickDistancePx": 1.8285809448181256,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Ovid/Hamilton SE",
+            "group": "Ovid",
+            "fullPreviewPx": [
+              855.0,
+              152.0
+            ],
+            "cropUV": [
+              0.6711145996860283,
+              0.10133333333333333
+            ],
+            "currentGridM": [
+              448366.81777705275,
+              4608425.242668776
+            ],
+            "parcelObjectID": 1786843,
+            "parcelVertexLonLat": [
+              -93.6198289583779,
+              41.6258817964901
+            ],
+            "targetGridM": [
+              448367.54158398067,
+              4608425.18732365
+            ],
+            "targetPickDistancePx": 2.09155442523372,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Boston/Harvard NW",
+            "group": "Boston",
+            "fullPreviewPx": [
+              415.0,
+              1339.0
+            ],
+            "cropUV": [
+              0.32574568288854006,
+              0.8926666666666667
+            ],
+            "currentGridM": [
+              448246.51308163995,
+              4608113.474787016
+            ],
+            "parcelObjectID": 1704072,
+            "parcelVertexLonLat": [
+              -93.6212361755587,
+              41.6230416995384
+            ],
+            "targetGridM": [
+              448248.04720818385,
+              4608110.716443711
+            ],
+            "targetPickDistancePx": 1.4827532201876599,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Boston/Hamilton NW",
+            "group": "Boston",
+            "fullPreviewPx": [
+              786.0,
+              1339.0
+            ],
+            "cropUV": [
+              0.6169544740973313,
+              0.8926666666666667
+            ],
+            "currentGridM": [
+              448345.6271062614,
+              4608113.191647068
+            ],
+            "parcelObjectID": 1704158,
+            "parcelVertexLonLat": [
+              -93.6200637672134,
+              41.6230396614795
+            ],
+            "targetGridM": [
+              448345.7132762401,
+              4608109.787411163
+            ],
+            "targetPickDistancePx": 1.1014115373712077,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6262333,
+              -93.6225787
+            ],
+            [
+              41.6262466,
+              -93.6184932
+            ],
+            [
+              41.6226808,
+              -93.6225865
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 0.8381350218243137,
+            "max": 1.1982951402782902,
+            "individual": [
+              {
+                "name": "Tiffin/Hamilton NE",
+                "signedEastNorthGridM": [
+                  -0.8252010261057876,
+                  -0.8688811827450991
+                ],
+                "errorGridM": 1.1982951402782902
+              },
+              {
+                "name": "Tiffin/Bowman NW",
+                "signedEastNorthGridM": [
+                  -0.6427194657735527,
+                  -0.2959064254537225
+                ],
+                "errorGridM": 0.7075654911801736
+              },
+              {
+                "name": "Tiffin/Hamilton SE",
+                "signedEastNorthGridM": [
+                  -0.8283628422650509,
+                  -0.359264743514359
+                ],
+                "errorGridM": 0.9029153639062034
+              },
+              {
+                "name": "Tiffin/Bowman SW",
+                "signedEastNorthGridM": [
+                  -0.11631121230311692,
+                  0.21103705652058125
+                ],
+                "errorGridM": 0.2409666726588798
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.5168049630620257,
+            "max": 3.4053263224500454,
+            "individual": [
+              {
+                "name": "Ovid/Harvard SW",
+                "signedEastNorthGridM": [
+                  -1.8002160599571653,
+                  -0.10602862015366554
+                ],
+                "errorGridM": 1.803335778722141
+              },
+              {
+                "name": "Ovid/Hamilton SE",
+                "signedEastNorthGridM": [
+                  -0.7238069279119372,
+                  0.05534512549638748
+                ],
+                "errorGridM": 0.725919797091612
+              },
+              {
+                "name": "Boston/Harvard NW",
+                "signedEastNorthGridM": [
+                  -1.534126543905586,
+                  2.758343305438757
+                ],
+                "errorGridM": 3.156263937533505
+              },
+              {
+                "name": "Boston/Hamilton NW",
+                "signedEastNorthGridM": [
+                  -0.08616997872013599,
+                  3.4042359050363302
+                ],
+                "errorGridM": 3.4053263224500454
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.62623629570345,
+              -93.62257148823348
+            ],
+            [
+              41.626249595448435,
+              -93.61848598803978
+            ],
+            [
+              41.622683795703054,
+              -93.62257928862772
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.603148636611877,
+              0.3282538237981498
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.603148636611877,
+              0.3282538237981498
+            ]
+          },
+          "fit": {
+            "rmse": 0.48055329009926256,
+            "max": 0.726529649651961,
+            "individual": [
+              {
+                "name": "Tiffin/Hamilton NE",
+                "signedEastNorthGridM": [
+                  -0.2220523886498995,
+                  -0.5406273622065783
+                ],
+                "errorGridM": 0.5844529134768418
+              },
+              {
+                "name": "Tiffin/Bowman NW",
+                "signedEastNorthGridM": [
+                  -0.03957082610577345,
+                  0.032347395084798336
+                ],
+                "errorGridM": 0.05110972752290308
+              },
+              {
+                "name": "Tiffin/Hamilton SE",
+                "signedEastNorthGridM": [
+                  -0.22521420277189463,
+                  -0.031010921113193035
+                ],
+                "errorGridM": 0.22733920550241385
+              },
+              {
+                "name": "Tiffin/Bowman SW",
+                "signedEastNorthGridM": [
+                  0.48683742742286995,
+                  0.5392908779904246
+                ],
+                "errorGridM": 0.726529649651961
+              }
+            ]
+          },
+          "check": {
+            "rmse": 2.56108420329044,
+            "max": 3.7681224076295545,
+            "individual": [
+              {
+                "name": "Ovid/Harvard SW",
+                "signedEastNorthGridM": [
+                  -1.1970674224430695,
+                  0.22222520224750042
+                ],
+                "errorGridM": 1.2175197963024817
+              },
+              {
+                "name": "Ovid/Hamilton SE",
+                "signedEastNorthGridM": [
+                  -0.12065828911727294,
+                  0.383598948828876
+                ],
+                "errorGridM": 0.40212756219305096
+              },
+              {
+                "name": "Boston/Harvard NW",
+                "signedEastNorthGridM": [
+                  -0.9309779070899822,
+                  3.086597125045955
+                ],
+                "errorGridM": 3.2239419467216837
+              },
+              {
+                "name": "Boston/Hamilton NW",
+                "signedEastNorthGridM": [
+                  0.516978659434244,
+                  3.7324897246435285
+                ],
+                "errorGridM": 3.7681224076295545
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.62625346633299,
+              -93.62255198341079
+            ],
+            [
+              41.62624510806175,
+              -93.6184664595424
+            ],
+            [
+              41.62270109635524,
+              -93.62259323366901
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.4047987577407207,
+            "rotation_row_vector": [
+              [
+                0.9999750424887737,
+                -0.00706501235492998
+              ],
+              [
+                0.00706501235492998,
+                0.9999750424887737
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -32545.44214160921,
+              3283.3446045070887
+            ],
+            "source_pivot": [
+              448407.74757796456,
+              4608234.8899109
+            ],
+            "target_pivot": [
+              448408.35072660114,
+              4608235.218164723
+            ]
+          },
+          "fit": {
+            "rmse": 0.3714493513626353,
+            "max": 0.4943143502844654,
+            "individual": [
+              {
+                "name": "Tiffin/Hamilton NE",
+                "signedEastNorthGridM": [
+                  -0.169043802365195,
+                  -0.24026985466480255
+                ],
+                "errorGridM": 0.2937778245183398
+              },
+              {
+                "name": "Tiffin/Bowman NW",
+                "signedEastNorthGridM": [
+                  0.011477993917651474,
+                  -0.2675268119201064
+                ],
+                "errorGridM": 0.2677729251446263
+              },
+              {
+                "name": "Tiffin/Hamilton SE",
+                "signedEastNorthGridM": [
+                  -0.27623104746453464,
+                  0.2706297552213073
+                ],
+                "errorGridM": 0.38670926546243845
+              },
+              {
+                "name": "Tiffin/Bowman SW",
+                "signedEastNorthGridM": [
+                  0.433836855343543,
+                  0.2369224764406681
+                ],
+                "errorGridM": 0.4943143502844654
+              }
+            ]
+          },
+          "check": {
+            "rmse": 3.2545273393276264,
+            "max": 4.589921108450544,
+            "individual": [
+              {
+                "name": "Ovid/Harvard SW",
+                "signedEastNorthGridM": [
+                  0.15409824822563678,
+                  1.3370706085115671
+                ],
+                "errorGridM": 1.3459212763946122
+              },
+              {
+                "name": "Ovid/Hamilton SE",
+                "signedEastNorthGridM": [
+                  1.2252021963940933,
+                  0.6680087735876441
+                ],
+                "errorGridM": 1.3954770308532416
+              },
+              {
+                "name": "Boston/Harvard NW",
+                "signedEastNorthGridM": [
+                  -1.7847585917334072,
+                  4.228712871670723
+                ],
+                "errorGridM": 4.589921108450544
+              },
+              {
+                "name": "Boston/Hamilton NW",
+                "signedEastNorthGridM": [
+                  -0.3412772024748847,
+                  4.174336674623191
+                ],
+                "errorGridM": 4.18826417529187
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.62624496675635,
+              -93.62253878700875
+            ],
+            [
+              41.626236642464775,
+              -93.61846995861754
+            ],
+            [
+              41.622707113061026,
+              -93.62257986942942
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.4047987577407207,
+            "rotation_row_vector": [
+              [
+                0.9999750424887737,
+                -0.00706501235492998
+              ],
+              [
+                0.00706501235492998,
+                0.9999750424887737
+              ]
+            ],
+            "scale_ratio": 0.9959136341328079,
+            "translation": [
+              -30580.088978735963,
+              22100.862760686316
+            ],
+            "source_pivot": [
+              448407.74757796456,
+              4608234.8899109
+            ],
+            "target_pivot": [
+              448408.35072660114,
+              4608235.218164723
+            ]
+          },
+          "fit": {
+            "rmse": 0.3267215836770572,
+            "max": 0.3728811872840004,
+            "individual": [
+              {
+                "name": "Tiffin/Hamilton NE",
+                "signedEastNorthGridM": [
+                  0.004570796503685415,
+                  -0.2715426590293646
+                ],
+                "errorGridM": 0.2715811257311816
+              },
+              {
+                "name": "Tiffin/Bowman NW",
+                "signedEastNorthGridM": [
+                  -0.16206999780843034,
+                  -0.2964396309107542
+                ],
+                "errorGridM": 0.3378507643385298
+              },
+              {
+                "name": "Tiffin/Hamilton SE",
+                "signedEastNorthGridM": [
+                  -0.10166173940524459,
+                  0.29952134657651186
+                ],
+                "errorGridM": 0.31630388286252004
+              },
+              {
+                "name": "Tiffin/Bowman SW",
+                "signedEastNorthGridM": [
+                  0.25905883859377354,
+                  0.2681956337764859
+                ],
+                "errorGridM": 0.3728811872840004
+              }
+            ]
+          },
+          "check": {
+            "rmse": 3.4724085059547196,
+            "max": 4.851813361187119,
+            "individual": [
+              {
+                "name": "Ovid/Harvard SW",
+                "signedEastNorthGridM": [
+                  0.7961502366233617,
+                  0.5532954977825284
+                ],
+                "errorGridM": 0.9695313853310014
+              },
+              {
+                "name": "Ovid/Hamilton SE",
+                "signedEastNorthGridM": [
+                  1.3869514522957616,
+                  -0.11100113205611706
+                ],
+                "errorGridM": 1.3913862089093243
+              },
+              {
+                "name": "Boston/Harvard NW",
+                "signedEastNorthGridM": [
+                  -1.122428740200121,
+                  4.720195611938834
+                ],
+                "errorGridM": 4.851813361187119
+              },
+              {
+                "name": "Boston/Hamilton NW",
+                "signedEastNorthGridM": [
+                  -0.08396499446826056,
+                  4.669838715344667
+                ],
+                "errorGridM": 4.670593511281836
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "211": {
+      "scanSHA256": "19c1bfd50d0aa5f29ed4600412b83872b1b10f23e6535dc26fceeca545affbc0",
+      "region": "full",
+      "previewSize": [
+        1274,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Corning/6th NE",
+            "group": "Corning",
+            "fullPreviewPx": [
+              453.0,
+              737.0
+            ],
+            "cropUV": [
+              0.3555729984301413,
+              0.49133333333333334
+            ],
+            "currentGridM": [
+              447961.6396884877,
+              4607954.666261953
+            ],
+            "parcelObjectID": 1801176,
+            "parcelVertexLonLat": [
+              -93.6246565972413,
+              41.621616311796295
+            ],
+            "targetGridM": [
+              447961.96231734095,
+              4607954.524439596
+            ],
+            "targetPickDistancePx": 0.5728225146171146,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Corning/6th SW",
+            "group": "Corning",
+            "fullPreviewPx": [
+              378.0,
+              794.0
+            ],
+            "cropUV": [
+              0.2967032967032967,
+              0.5293333333333333
+            ],
+            "currentGridM": [
+              447941.5374504795,
+              4607939.939892332
+            ],
+            "parcelObjectID": 1789724,
+            "parcelVertexLonLat": [
+              -93.62489792964229,
+              41.621479579394
+            ],
+            "targetGridM": [
+              447941.74765845365,
+              4607939.489713309
+            ],
+            "targetPickDistancePx": 1.0745005686109994,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Corning/Yale SE",
+            "group": "Corning",
+            "fullPreviewPx": [
+              832.0,
+              795.0
+            ],
+            "cropUV": [
+              0.6530612244897959,
+              0.53
+            ],
+            "currentGridM": [
+              448062.446324959,
+              4607938.554078767
+            ],
+            "parcelObjectID": 1801176,
+            "parcelVertexLonLat": [
+              -93.6234442471035,
+              41.6214770255471
+            ],
+            "targetGridM": [
+              448062.84783540526,
+              4607938.329877846
+            ],
+            "targetPickDistancePx": 1.7333073514378867,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Corning/Vassar NW",
+            "group": "Corning",
+            "fullPreviewPx": [
+              1148.0,
+              736.0
+            ],
+            "cropUV": [
+              0.9010989010989011,
+              0.49066666666666664
+            ],
+            "currentGridM": [
+              448146.73675448203,
+              4607953.208261736
+            ],
+            "parcelObjectID": 1801176,
+            "parcelVertexLonLat": [
+              -93.62243998900638,
+              41.6216125189756
+            ],
+            "targetGridM": [
+              448146.618318029,
+              4607952.768480048
+            ],
+            "targetPickDistancePx": 0.8091363160538296,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Boston/6th SE",
+            "group": "Boston",
+            "fullPreviewPx": [
+              453.0,
+              170.0
+            ],
+            "cropUV": [
+              0.3555729984301413,
+              0.11333333333333333
+            ],
+            "currentGridM": [
+              447962.91230521275,
+              4608103.00198559
+            ],
+            "parcelObjectID": 1801947,
+            "parcelVertexLonLat": [
+              -93.6246568514645,
+              41.6229542657494
+            ],
+            "targetGridM": [
+              447963.0168548154,
+              4608103.067342548
+            ],
+            "targetPickDistancePx": 0.4655262840388182,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Boston/Vassar SW",
+            "group": "Boston",
+            "fullPreviewPx": [
+              1148.0,
+              171.0
+            ],
+            "cropUV": [
+              0.9010989010989011,
+              0.114
+            ],
+            "currentGridM": [
+              448148.0010743948,
+              4608101.020760723
+            ],
+            "parcelObjectID": 1703956,
+            "parcelVertexLonLat": [
+              -93.6224391841158,
+              41.62295046494919
+            ],
+            "targetGridM": [
+              448147.7572612695,
+              4608101.309852286
+            ],
+            "targetPickDistancePx": 1.2929619596418547,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "New York/7th NE",
+            "group": "New-York",
+            "fullPreviewPx": [
+              65.0,
+              1318.0
+            ],
+            "cropUV": [
+              0.05102040816326531,
+              0.8786666666666667
+            ],
+            "currentGridM": [
+              447856.99994987046,
+              4607803.626869056
+            ],
+            "parcelObjectID": 1702878,
+            "parcelVertexLonLat": [
+              -93.62589984044169,
+              41.6202448910459
+            ],
+            "targetGridM": [
+              447857.2866319628,
+              4607803.0169352805
+            ],
+            "targetPickDistancePx": 1.7164349270268022,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "New York/6th NE",
+            "group": "New-York",
+            "fullPreviewPx": [
+              453.0,
+              1319.0
+            ],
+            "cropUV": [
+              0.3555729984301413,
+              0.8793333333333333
+            ],
+            "currentGridM": [
+              447960.3334025635,
+              4607802.403151768
+            ],
+            "parcelObjectID": 1801176,
+            "parcelVertexLonLat": [
+              -93.62465633583149,
+              41.6202427770138
+            ],
+            "targetGridM": [
+              447960.87980212446,
+              4607802.031301803
+            ],
+            "targetPickDistancePx": 1.7594933629295824,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "New York/Yale NE",
+            "group": "New-York",
+            "fullPreviewPx": [
+              832.0,
+              1318.0
+            ],
+            "cropUV": [
+              0.6530612244897959,
+              0.8786666666666667
+            ],
+            "currentGridM": [
+              448061.2743852635,
+              4607801.7264323225
+            ],
+            "parcelObjectID": 1801176,
+            "parcelVertexLonLat": [
+              -93.6234443809525,
+              41.6202407093184
+            ],
+            "targetGridM": [
+              448061.8446431704,
+              4607801.071302197
+            ],
+            "targetPickDistancePx": 1.884579837854531,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6233565,
+              -93.6261056
+            ],
+            [
+              41.6233502,
+              -93.6220327
+            ],
+            [
+              41.6198218,
+              -93.6261119
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 0.44439940401060957,
+            "max": 0.4968385501352109,
+            "individual": [
+              {
+                "name": "Corning/6th NE",
+                "signedEastNorthGridM": [
+                  -0.32262885326053947,
+                  0.1418223576620221
+                ],
+                "errorGridM": 0.3524244005301353
+              },
+              {
+                "name": "Corning/6th SW",
+                "signedEastNorthGridM": [
+                  -0.21020797413075343,
+                  0.4501790227368474
+                ],
+                "errorGridM": 0.4968385501352109
+              },
+              {
+                "name": "Corning/Yale SE",
+                "signedEastNorthGridM": [
+                  -0.4015104462741874,
+                  0.2242009211331606
+                ],
+                "errorGridM": 0.4598659494942573
+              },
+              {
+                "name": "Corning/Vassar NW",
+                "signedEastNorthGridM": [
+                  0.11843645304907113,
+                  0.43978168815374374
+                ],
+                "errorGridM": 0.45545046563397157
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.6006065592132798,
+            "max": 0.8685560211341254,
+            "individual": [
+              {
+                "name": "Boston/6th SE",
+                "signedEastNorthGridM": [
+                  -0.10454960266361013,
+                  -0.06535695772618055
+                ],
+                "errorGridM": 0.12329700458786705
+              },
+              {
+                "name": "Boston/Vassar SW",
+                "signedEastNorthGridM": [
+                  0.24381312530022115,
+                  -0.28909156285226345
+                ],
+                "errorGridM": 0.3781782275343539
+              },
+              {
+                "name": "New York/7th NE",
+                "signedEastNorthGridM": [
+                  -0.28668209235183895,
+                  0.6099337758496404
+                ],
+                "errorGridM": 0.6739479453173128
+              },
+              {
+                "name": "New York/6th NE",
+                "signedEastNorthGridM": [
+                  -0.5463995609316044,
+                  0.3718499653041363
+                ],
+                "errorGridM": 0.6609272856244758
+              },
+              {
+                "name": "New York/Yale NE",
+                "signedEastNorthGridM": [
+                  -0.5702579069184139,
+                  0.6551301255822182
+                ],
+                "errorGridM": 0.8685560211341254
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.62335368526104,
+              -93.62610312419943
+            ],
+            [
+              41.623347385172075,
+              -93.62203022437575
+            ],
+            [
+              41.6198189852585,
+              -93.62610942433626
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.2039777051541023,
+              -0.31399599742144346
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.2039777051541023,
+              -0.31399599742144346
+            ]
+          },
+          "fit": {
+            "rmse": 0.23935421453838018,
+            "max": 0.34608225872853676,
+            "individual": [
+              {
+                "name": "Corning/6th NE",
+                "signedEastNorthGridM": [
+                  -0.11865114764077589,
+                  -0.1721736416220665
+                ],
+                "errorGridM": 0.20909772286152947
+              },
+              {
+                "name": "Corning/6th SW",
+                "signedEastNorthGridM": [
+                  -0.006230268569197506,
+                  0.13618302438408136
+                ],
+                "errorGridM": 0.13632546488767103
+              },
+              {
+                "name": "Corning/Yale SE",
+                "signedEastNorthGridM": [
+                  -0.19753274146933109,
+                  -0.0897950790822506
+                ],
+                "errorGridM": 0.216984654249505
+              },
+              {
+                "name": "Corning/Vassar NW",
+                "signedEastNorthGridM": [
+                  0.32241415919270366,
+                  0.1257856898009777
+                ],
+                "errorGridM": 0.34608225872853676
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.48653438121496395,
+            "max": 0.751153271121926,
+            "individual": [
+              {
+                "name": "Boston/6th SE",
+                "signedEastNorthGridM": [
+                  0.09942810493521392,
+                  -0.3793529560789466
+                ],
+                "errorGridM": 0.3921665632570465
+              },
+              {
+                "name": "Boston/Vassar SW",
+                "signedEastNorthGridM": [
+                  0.44779083313187584,
+                  -0.6030875612050295
+                ],
+                "errorGridM": 0.751153271121926
+              },
+              {
+                "name": "New York/7th NE",
+                "signedEastNorthGridM": [
+                  -0.08270438748877496,
+                  0.29593777656555176
+                ],
+                "errorGridM": 0.3072770465043816
+              },
+              {
+                "name": "New York/6th NE",
+                "signedEastNorthGridM": [
+                  -0.3424218547879718,
+                  0.057853967882692814
+                ],
+                "errorGridM": 0.34727483098578643
+              },
+              {
+                "name": "New York/Yale NE",
+                "signedEastNorthGridM": [
+                  -0.366280201706104,
+                  0.34113412722945213
+                ],
+                "errorGridM": 0.5005333944128646
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.62335422009317,
+              -93.62610235870595
+            ],
+            [
+              41.623346948863805,
+              -93.62202946175262
+            ],
+            [
+              41.61981952177163,
+              -93.62611015572546
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.01820662106632722,
+            "rotation_row_vector": [
+              [
+                0.9999999495125492,
+                -0.0003177654779226478
+              ],
+              [
+                0.0003177654779226478,
+                0.9999999495125492
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -1464.0197535869083,
+              142.28650763910264
+            ],
+            "source_pivot": [
+              448028.0900546021,
+              4607946.592123697
+            ],
+            "target_pivot": [
+              448028.2940323072,
+              4607946.2781277
+            ]
+          },
+          "fit": {
+            "rmse": 0.2379080607224424,
+            "max": 0.33625251579571197,
+            "individual": [
+              {
+                "name": "Corning/6th NE",
+                "signedEastNorthGridM": [
+                  -0.11608183843782172,
+                  -0.1510594356805086
+                ],
+                "errorGridM": 0.19050970138871737
+              },
+              {
+                "name": "Corning/6th SW",
+                "signedEastNorthGridM": [
+                  -0.008339426247403026,
+                  0.1636858731508255
+                ],
+                "errorGridM": 0.16389817295895648
+              },
+              {
+                "name": "Corning/Yale SE",
+                "signedEastNorthGridM": [
+                  -0.20008841570233926,
+                  -0.1007139291614294
+                ],
+                "errorGridM": 0.22400595890602004
+              },
+              {
+                "name": "Corning/Vassar NW",
+                "signedEastNorthGridM": [
+                  0.3245111725409515,
+                  0.0880809472873807
+                ],
+                "errorGridM": 0.33625251579571197
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.5261814539096822,
+            "max": 0.8111742792533535,
+            "individual": [
+              {
+                "name": "Boston/6th SE",
+                "signedEastNorthGridM": [
+                  0.1491328099509701,
+                  -0.35864984896034
+                ],
+                "errorGridM": 0.3884202738827453
+              },
+              {
+                "name": "Boston/Vassar SW",
+                "signedEastNorthGridM": [
+                  0.4968569846241735,
+                  -0.6411995384842157
+                ],
+                "errorGridM": 0.8111742792533535
+              },
+              {
+                "name": "New York/7th NE",
+                "signedEastNorthGridM": [
+                  -0.12812492839293554,
+                  0.35031126346439123
+                ],
+                "errorGridM": 0.37300667364768825
+              },
+              {
+                "name": "New York/6th NE",
+                "signedEastNorthGridM": [
+                  -0.3882369344937615,
+                  0.07939014676958323
+                ],
+                "errorGridM": 0.3962710091707558
+              },
+              {
+                "name": "New York/Yale NE",
+                "signedEastNorthGridM": [
+                  -0.41231541166780517,
+                  0.33059325721114874
+                ],
+                "errorGridM": 0.5284845318571475
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.623351635517125,
+              -93.62609915237971
+            ],
+            [
+              41.623344374671504,
+              -93.62203207841826
+            ],
+            [
+              41.61982199058708,
+              -93.62610693842737
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.01820662106632722,
+            "rotation_row_vector": [
+              [
+                0.9999999495125492,
+                -0.0003177654779226478
+              ],
+              [
+                0.0003177654779226478,
+                0.9999999495125492
+              ]
+            ],
+            "scale_ratio": 0.9985703468696071,
+            "translation": [
+              -821.4016600953764,
+              6729.847908495925
+            ],
+            "source_pivot": [
+              448028.0900546021,
+              4607946.592123697
+            ],
+            "target_pivot": [
+              448028.2940323072,
+              4607946.2781277
+            ]
+          },
+          "fit": {
+            "rmse": 0.2064182543776461,
+            "max": 0.26469680785567273,
+            "individual": [
+              {
+                "name": "Corning/6th NE",
+                "signedEastNorthGridM": [
+                  -0.021089158253744245,
+                  -0.1626340039074421
+                ],
+                "errorGridM": 0.16399564574346892
+              },
+              {
+                "name": "Corning/6th SW",
+                "signedEastNorthGridM": [
+                  0.11539963632822037,
+                  0.1731555499136448
+                ],
+                "errorGridM": 0.20808632951393574
+              },
+              {
+                "name": "Corning/Yale SE",
+                "signedEastNorthGridM": [
+                  -0.2492114658234641,
+                  -0.08920787740498781
+                ],
+                "errorGridM": 0.26469680785567273
+              },
+              {
+                "name": "Corning/Vassar NW",
+                "signedEastNorthGridM": [
+                  0.15487285103881732,
+                  0.07867331523448229
+                ],
+                "errorGridM": 0.17370978820687083
+              }
+            ]
+          },
+          "check": {
+            "rmse": 0.6685122586495581,
+            "max": 0.9212866873065297,
+            "individual": [
+              {
+                "name": "Boston/6th SE",
+                "signedEastNorthGridM": [
+                  0.24224226135993376,
+                  -0.5822901986539364
+                ],
+                "errorGridM": 0.630668842291432
+              },
+              {
+                "name": "Boston/Vassar SW",
+                "signedEastNorthGridM": [
+                  0.3253529553185217,
+                  -0.8619249472394586
+                ],
+                "errorGridM": 0.9212866873065297
+              },
+              {
+                "name": "New York/7th NE",
+                "signedEastNorthGridM": [
+                  0.11653832474257797,
+                  0.5546231921762228
+                ],
+                "errorGridM": 0.566734564354028
+              },
+              {
+                "name": "New York/6th NE",
+                "signedEastNorthGridM": [
+                  -0.29131119226804003,
+                  0.2855005981400609
+                ],
+                "errorGridM": 0.40788822277550446
+              },
+              {
+                "name": "New York/Yale NE",
+                "signedEastNorthGridM": [
+                  -0.4597068539005704,
+                  0.5377170173451304
+                ],
+                "errorGridM": 0.707439030776295
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    },
+    "212": {
+      "scanSHA256": "c078b3e38b52905cd6ce5e0483c46b84e15044d89d6c10baa08892cb90b8c537",
+      "region": "full",
+      "previewSize": [
+        1274,
+        1500
+      ],
+      "groups": {
+        "fit": [
+          {
+            "name": "Corning/Vassar NE",
+            "group": "Corning",
+            "fullPreviewPx": [
+              89.0,
+              749.0
+            ],
+            "cropUV": [
+              0.06985871271585557,
+              0.49933333333333335
+            ],
+            "currentGridM": [
+              448159.43144538894,
+              4607953.197126709
+            ],
+            "parcelObjectID": 1801176,
+            "parcelVertexLonLat": [
+              -93.62225712076058,
+              41.62161220402639
+            ],
+            "targetGridM": [
+              448161.8522759211,
+              4607952.623599805
+            ],
+            "targetPickDistancePx": 1.3462200513962412,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Corning/Harvard NW",
+            "group": "Corning",
+            "fullPreviewPx": [
+              411.0,
+              748.0
+            ],
+            "cropUV": [
+              0.3226059654631083,
+              0.49866666666666665
+            ],
+            "currentGridM": [
+              448244.8371225494,
+              4607952.012422655
+            ],
+            "parcelObjectID": 1801176,
+            "parcelVertexLonLat": [
+              -93.62125299561409,
+              41.6216104681124
+            ],
+            "targetGridM": [
+              448245.501569187,
+              4607951.8279159125
+            ],
+            "targetPickDistancePx": 0.6110542959254712,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Corning/Harvard SE",
+            "group": "Corning",
+            "fullPreviewPx": [
+              474.0,
+              805.0
+            ],
+            "cropUV": [
+              0.37205651491365777,
+              0.5366666666666666
+            ],
+            "currentGridM": [
+              448261.45319088607,
+              4607936.82005137
+            ],
+            "parcelObjectID": 1801176,
+            "parcelVertexLonLat": [
+              -93.62107026840378,
+              41.621472933885094
+            ],
+            "targetGridM": [
+              448260.61408909725,
+              4607936.448930758
+            ],
+            "targetPickDistancePx": 2.609935888055152,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Corning/Hamilton SW",
+            "group": "Corning",
+            "fullPreviewPx": [
+              792.0,
+              804.0
+            ],
+            "cropUV": [
+              0.6216640502354788,
+              0.536
+            ],
+            "currentGridM": [
+              448345.7981374676,
+              4607935.654505366
+            ],
+            "parcelObjectID": 1801176,
+            "parcelVertexLonLat": [
+              -93.6200661666135,
+              41.6214711878944
+            ],
+            "targetGridM": [
+              448344.2616089965,
+              4607935.653293554
+            ],
+            "targetPickDistancePx": 0.23206088674549982,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Hull/Hamilton SE",
+            "group": "Hull",
+            "fullPreviewPx": [
+              858.0,
+              481.0
+            ],
+            "cropUV": [
+              0.673469387755102,
+              0.32066666666666666
+            ],
+            "currentGridM": [
+              448363.83153130685,
+              4608019.845333195
+            ],
+            "parcelObjectID": 1813686,
+            "parcelVertexLonLat": [
+              -93.61982358735088,
+              41.62222544342969
+            ],
+            "targetGridM": [
+              448365.07193377014,
+              4608019.247235957
+            ],
+            "targetPickDistancePx": 2.7792797498144797,
+            "alternatePickDistancesPx": []
+          }
+        ],
+        "check": [
+          {
+            "name": "Boston/Vassar SE",
+            "group": "Boston",
+            "fullPreviewPx": [
+              87.0,
+              183.0
+            ],
+            "cropUV": [
+              0.06828885400313972,
+              0.122
+            ],
+            "currentGridM": [
+              448159.8307390638,
+              4608101.253388564
+            ],
+            "parcelObjectID": 1701656,
+            "parcelVertexLonLat": [
+              -93.6222563176667,
+              41.622950153364094
+            ],
+            "targetGridM": [
+              448162.99075723195,
+              4608101.165346136
+            ],
+            "targetPickDistancePx": 0.1567605938393408,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "Boston/Harvard SE",
+            "group": "Boston",
+            "fullPreviewPx": [
+              470.0,
+              181.0
+            ],
+            "cropUV": [
+              0.36891679748822603,
+              0.12066666666666667
+            ],
+            "currentGridM": [
+              448261.4149890284,
+              4608100.056381504
+            ],
+            "parcelObjectID": 1701075,
+            "parcelVertexLonLat": [
+              -93.62106878438699,
+              41.622948100529
+            ],
+            "targetGridM": [
+              448261.9169385161,
+              4608100.2244457705
+            ],
+            "targetPickDistancePx": 1.916147466269131,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "New York/Harvard NE",
+            "group": "New-York",
+            "fullPreviewPx": [
+              470.0,
+              1330.0
+            ],
+            "cropUV": [
+              0.36891679748822603,
+              0.8866666666666667
+            ],
+            "currentGridM": [
+              448259.53181828826,
+              4607799.512008433
+            ],
+            "parcelObjectID": 1695725,
+            "parcelVertexLonLat": [
+              -93.62107151257048,
+              41.6202366222789
+            ],
+            "targetGridM": [
+              448259.522179297,
+              4607799.191541484
+            ],
+            "targetPickDistancePx": 1.6001689896785123,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "New York/Hamilton NW",
+            "group": "New-York",
+            "fullPreviewPx": [
+              790.0,
+              1329.0
+            ],
+            "cropUV": [
+              0.6200941915227629,
+              0.886
+            ],
+            "currentGridM": [
+              448344.4088480221,
+              4607798.337471438
+            ],
+            "parcelObjectID": 1701155,
+            "parcelVertexLonLat": [
+              -93.6200680548723,
+              41.6202348782693
+            ],
+            "targetGridM": [
+              448343.11764016666,
+              4607798.396511894
+            ],
+            "targetPickDistancePx": 1.4352139898831084,
+            "alternatePickDistancesPx": []
+          },
+          {
+            "name": "New York/Hamilton NE",
+            "group": "New-York",
+            "fullPreviewPx": [
+              859.0,
+              1356.0
+            ],
+            "cropUV": [
+              0.67425431711146,
+              0.904
+            ],
+            "currentGridM": [
+              448362.66595640953,
+              4607790.965390144
+            ],
+            "parcelObjectID": 1750704,
+            "parcelVertexLonLat": [
+              -93.61982674313239,
+              41.6201672177804
+            ],
+            "targetGridM": [
+              448363.1670547617,
+              4607790.740209969
+            ],
+            "targetPickDistancePx": 1.8314231101405785,
+            "alternatePickDistancesPx": []
+          }
+        ]
+      },
+      "unresolved": [],
+      "models": {
+        "original": {
+          "anchors": [
+            [
+              41.6233839,
+              -93.6225718
+            ],
+            [
+              41.6233543,
+              -93.6185154
+            ],
+            [
+              41.6198499,
+              -93.6225674
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0,
+              0
+            ]
+          },
+          "fit": {
+            "rmse": 1.5338805531554012,
+            "max": 2.487841147459964,
+            "individual": [
+              {
+                "name": "Corning/Vassar NE",
+                "signedEastNorthGridM": [
+                  -2.42083053215174,
+                  0.5735269039869308
+                ],
+                "errorGridM": 2.487841147459964
+              },
+              {
+                "name": "Corning/Harvard NW",
+                "signedEastNorthGridM": [
+                  -0.6644466375582851,
+                  0.1845067422837019
+                ],
+                "errorGridM": 0.6895883352483969
+              },
+              {
+                "name": "Corning/Harvard SE",
+                "signedEastNorthGridM": [
+                  0.8391017888206989,
+                  0.37112061213701963
+                ],
+                "errorGridM": 0.9175087578628625
+              },
+              {
+                "name": "Corning/Hamilton SW",
+                "signedEastNorthGridM": [
+                  1.5365284711006097,
+                  0.0012118127197027206
+                ],
+                "errorGridM": 1.5365289489602352
+              },
+              {
+                "name": "Hull/Hamilton SE",
+                "signedEastNorthGridM": [
+                  -1.240402463299688,
+                  0.598097238689661
+                ],
+                "errorGridM": 1.3770688355663747
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.5715575920225597,
+            "max": 3.161244421453759,
+            "individual": [
+              {
+                "name": "Boston/Vassar SE",
+                "signedEastNorthGridM": [
+                  -3.1600181681569666,
+                  0.0880424277856946
+                ],
+                "errorGridM": 3.161244421453759
+              },
+              {
+                "name": "Boston/Harvard SE",
+                "signedEastNorthGridM": [
+                  -0.5019494876614772,
+                  -0.16806426644325256
+                ],
+                "errorGridM": 0.5293381582870519
+              },
+              {
+                "name": "New York/Harvard NE",
+                "signedEastNorthGridM": [
+                  0.009638991265092045,
+                  0.32046694960445166
+                ],
+                "errorGridM": 0.32061187741783786
+              },
+              {
+                "name": "New York/Hamilton NW",
+                "signedEastNorthGridM": [
+                  1.2912078554509208,
+                  -0.05904045607894659
+                ],
+                "errorGridM": 1.2925569625483342
+              },
+              {
+                "name": "New York/Hamilton NE",
+                "signedEastNorthGridM": [
+                  -0.5010983521933667,
+                  0.22518017515540123
+                ],
+                "errorGridM": 0.5493684281553907
+              }
+            ]
+          }
+        },
+        "translation": {
+          "anchors": [
+            [
+              41.62338081179427,
+              -93.62256708856938
+            ],
+            [
+              41.62335121162666,
+              -93.6185106887631
+            ],
+            [
+              41.61984681179042,
+              -93.62256268882892
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": 0.0,
+            "rotation_row_vector": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              0.3900098746176809,
+              -0.3456926619634032
+            ],
+            "source_pivot": [
+              0,
+              0
+            ],
+            "target_pivot": [
+              0.3900098746176809,
+              -0.3456926619634032
+            ]
+          },
+          "fit": {
+            "rmse": 1.4426289993908956,
+            "max": 2.0435608582656855,
+            "individual": [
+              {
+                "name": "Corning/Vassar NE",
+                "signedEastNorthGridM": [
+                  -2.030820656742435,
+                  0.22783424146473408
+                ],
+                "errorGridM": 2.0435608582656855
+              },
+              {
+                "name": "Corning/Harvard NW",
+                "signedEastNorthGridM": [
+                  -0.2744367617415264,
+                  -0.16118592116981745
+                ],
+                "errorGridM": 0.31827101246977857
+              },
+              {
+                "name": "Corning/Harvard SE",
+                "signedEastNorthGridM": [
+                  1.2291116624837741,
+                  0.025427947752177715
+                ],
+                "errorGridM": 1.2293746619239045
+              },
+              {
+                "name": "Corning/Hamilton SW",
+                "signedEastNorthGridM": [
+                  1.9265383444726467,
+                  -0.34448084980249405
+                ],
+                "errorGridM": 1.957094031620365
+              },
+              {
+                "name": "Hull/Hamilton SE",
+                "signedEastNorthGridM": [
+                  -0.8503925873083062,
+                  0.25240457616746426
+                ],
+                "errorGridM": 0.8870601009059039
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.4962170733213205,
+            "max": 2.781965058456961,
+            "individual": [
+              {
+                "name": "Boston/Vassar SE",
+                "signedEastNorthGridM": [
+                  -2.770008292864077,
+                  -0.25765023566782475
+                ],
+                "errorGridM": 2.781965058456961
+              },
+              {
+                "name": "Boston/Harvard SE",
+                "signedEastNorthGridM": [
+                  -0.11193961126264185,
+                  -0.5137569289654493
+                ],
+                "errorGridM": 0.5258104778621676
+              },
+              {
+                "name": "New York/Harvard NE",
+                "signedEastNorthGridM": [
+                  0.3996488652192056,
+                  -0.025225712917745113
+                ],
+                "errorGridM": 0.4004441934442392
+              },
+              {
+                "name": "New York/Hamilton NW",
+                "signedEastNorthGridM": [
+                  1.6812177277170122,
+                  -0.40473311860114336
+                ],
+                "errorGridM": 1.729248954107696
+              },
+              {
+                "name": "New York/Hamilton NE",
+                "signedEastNorthGridM": [
+                  -0.11108847917057574,
+                  -0.12051248829811811
+                ],
+                "errorGridM": 0.16390213555727542
+              }
+            ]
+          }
+        },
+        "rigid": {
+          "anchors": [
+            [
+              41.6233842134739,
+              -93.62256092354411
+            ],
+            [
+              41.62334635069642,
+              -93.61850464582011
+            ],
+            [
+              41.61985021753158,
+              -93.62256930897512
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.1555372896905056,
+            "rotation_row_vector": [
+              [
+                0.9999963153730301,
+                -0.002714634480584167
+              ],
+              [
+                0.002714634480584167,
+                0.9999963153730301
+              ]
+            ],
+            "scale_ratio": 1.0,
+            "translation": [
+              -12506.884023530234,
+              1233.5358817921951
+            ],
+            "source_pivot": [
+              448275.07028551976,
+              4607959.5058878595
+            ],
+            "target_pivot": [
+              448275.4602953944,
+              4607959.160195197
+            ]
+          },
+          "fit": {
+            "rmse": 1.4262596411736952,
+            "max": 2.117978793468006,
+            "individual": [
+              {
+                "name": "Corning/Vassar NE",
+                "signedEastNorthGridM": [
+                  -2.047514646255877,
+                  0.5417729625478387
+                ],
+                "errorGridM": 2.117978793468006
+              },
+              {
+                "name": "Corning/Harvard NW",
+                "signedEastNorthGridM": [
+                  -0.29466485930606723,
+                  -0.07909422367811203
+                ],
+                "errorGridM": 0.3050955186971903
+              },
+              {
+                "name": "Corning/Harvard SE",
+                "signedEastNorthGridM": [
+                  1.1675802214303985,
+                  0.06246715132147074
+                ],
+                "errorGridM": 1.1692500666964607
+              },
+              {
+                "name": "Corning/Hamilton SW",
+                "signedEastNorthGridM": [
+                  1.8615319867385551,
+                  -0.536409692838788
+                ],
+                "errorGridM": 1.937275586028533
+              },
+              {
+                "name": "Hull/Hamilton SE",
+                "signedEastNorthGridM": [
+                  -0.6869185782852583,
+                  0.011217272840440273
+                ],
+                "errorGridM": 0.6870101603349236
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.2915799919412638,
+            "max": 2.3854155986126515,
+            "individual": [
+              {
+                "name": "Boston/Vassar SE",
+                "signedEastNorthGridM": [
+                  -2.3847892623161897,
+                  0.054660337045788765
+                ],
+                "errorGridM": 2.3854155986126515
+              },
+              {
+                "name": "Boston/Harvard SE",
+                "signedEastNorthGridM": [
+                  0.26965198339894414,
+                  -0.47720777429640293
+                ],
+                "errorGridM": 0.5481235736582682
+              },
+              {
+                "name": "New York/Harvard NE",
+                "signedEastNorthGridM": [
+                  -0.034621037426404655,
+                  0.017528907395899296
+                ],
+                "errorGridM": 0.03880565457474625
+              },
+              {
+                "name": "New York/Hamilton NW",
+                "signedEastNorthGridM": [
+                  1.2434464804828167,
+                  -0.5923953326418996
+                ],
+                "errorGridM": 1.3773494037320417
+              },
+              {
+                "name": "New York/Hamilton NE",
+                "signedEastNorthGridM": [
+                  -0.5689396092202514,
+                  -0.3577119093388319
+                ],
+                "errorGridM": 0.6720491715808636
+              }
+            ]
+          }
+        },
+        "similarity_diagnostic": {
+          "anchors": [
+            [
+              41.62336779371911,
+              -93.622544877403
+            ],
+            [
+              41.62333029552778,
+              -93.61852764690076
+            ],
+            [
+              41.61986781643974,
+              -93.62255318298442
+            ]
+          ],
+          "model": {
+            "rotation_degrees_x_toward_y": -0.1555372896905056,
+            "rotation_row_vector": [
+              [
+                0.9999963153730301,
+                -0.002714634480584167
+              ],
+              [
+                0.002714634480584167,
+                0.9999963153730301
+              ]
+            ],
+            "scale_ratio": 0.9903738804503684,
+            "translation": [
+              -8071.338090756792,
+              45578.427473784424
+            ],
+            "source_pivot": [
+              448275.07028551976,
+              4607959.5058878595
+            ],
+            "target_pivot": [
+              448275.4602953944,
+              4607959.160195197
+            ]
+          },
+          "fit": {
+            "rmse": 1.19914470028851,
+            "max": 1.643941587129575,
+            "individual": [
+              {
+                "name": "Corning/Vassar NE",
+                "signedEastNorthGridM": [
+                  -0.9342067107791081,
+                  0.5994594963267446
+                ],
+                "errorGridM": 1.1099972370240543
+              },
+              {
+                "name": "Corning/Harvard NW",
+                "signedEastNorthGridM": [
+                  -0.003470059542451054,
+                  -0.007759897969663143
+                ],
+                "errorGridM": 0.008500431149520463
+              },
+              {
+                "name": "Corning/Harvard SE",
+                "signedEastNorthGridM": [
+                  1.2992175517138094,
+                  0.2804801035672426
+                ],
+                "errorGridM": 1.329148349575139
+              },
+              {
+                "name": "Corning/Hamilton SW",
+                "signedEastNorthGridM": [
+                  1.1812647393671796,
+                  -0.30497258249670267
+                ],
+                "errorGridM": 1.2199978116975945
+              },
+              {
+                "name": "Hull/Hamilton SE",
+                "signedEastNorthGridM": [
+                  -1.5429562057252042,
+                  -0.5673007043078542
+                ],
+                "errorGridM": 1.643941587129575
+              }
+            ]
+          },
+          "check": {
+            "rmse": 1.6825418996189432,
+            "max": 1.8940026127201492,
+            "individual": [
+              {
+                "name": "Boston/Vassar SE",
+                "signedEastNorthGridM": [
+                  -1.2791891486849636,
+                  -1.3128304090350866
+                ],
+                "errorGridM": 1.8329889691431847
+              },
+              {
+                "name": "Boston/Harvard SE",
+                "signedEastNorthGridM": [
+                  0.39741880947258323,
+                  -1.830508477985859
+                ],
+                "errorGridM": 1.8731532233377788
+              },
+              {
+                "name": "New York/Harvard NE",
+                "signedEastNorthGridM": [
+                  0.11907728435471654,
+                  1.5572457071393728
+                ],
+                "errorGridM": 1.5617917889569337
+              },
+              {
+                "name": "New York/Hamilton NW",
+                "signedEastNorthGridM": [
+                  0.5801029710564762,
+                  0.9608463533222675
+                ],
+                "errorGridM": 1.1223837007553392
+              },
+              {
+                "name": "New York/Hamilton NE",
+                "signedEastNorthGridM": [
+                  -1.4078455373528413,
+                  1.2669715229421854
+                ],
+                "errorGridM": 1.8940026127201492
+              }
+            ]
+          }
+        }
+      },
+      "unavailable": {}
+    }
+  },
+  "sameSideRelativeSeams": [
+    {
+      "feature": "Euclid/Vassar NW",
+      "left": "207",
+      "right": "208a",
+      "leftFullPreviewPx": [
+        1158,
+        655
+      ],
+      "rightFullPreviewPx": [
+        49,
+        660
+      ],
+      "leftCropUV": [
+        0.9089481946624803,
+        0.43666666666666665
+      ],
+      "rightCropUV": [
+        0.05162622612287042,
+        0.44
+      ],
+      "models": {
+        "original": {
+          "signedEastNorthGridM": [
+            -0.6455231676227413,
+            -0.49301699455827475
+          ],
+          "gridM": 0.8122597594741301
+        },
+        "translation": {
+          "signedEastNorthGridM": [
+            -0.6821891447179951,
+            0.7557587902992964
+          ],
+          "gridM": 1.0181126550071586
+        },
+        "rigid": {
+          "signedEastNorthGridM": [
+            -0.7478082291781902,
+            1.033218877390027
+          ],
+          "gridM": 1.2754443916618743
+        }
+      },
+      "oneMoving": {
+        "207": {
+          "translation": 0.6742717923860889,
+          "rigid": 0.6405297098964974
+        },
+        "208a": {
+          "translation": 0.9561023379471001,
+          "rigid": 1.1280021108983522
+        }
+      },
+      "limitation": "Same named curb/parcel-side return by visual map correspondence; some returns lie in printed margins and outside crop or mask."
+    },
+    {
+      "feature": "Euclid/Vassar SW",
+      "left": "207",
+      "right": "208a",
+      "leftFullPreviewPx": [
+        1158,
+        747
+      ],
+      "rightFullPreviewPx": [
+        51,
+        754
+      ],
+      "leftCropUV": [
+        0.9089481946624803,
+        0.498
+      ],
+      "rightCropUV": [
+        0.05373341902584472,
+        0.5026666666666667
+      ],
+      "models": {
+        "original": {
+          "signedEastNorthGridM": [
+            -0.24571152194403112,
+            -0.8253735098987818
+          ],
+          "gridM": 0.8611710531936652
+        },
+        "translation": {
+          "signedEastNorthGridM": [
+            -0.28237749950494617,
+            0.4234022768214345
+          ],
+          "gridM": 0.5089268515653703
+        },
+        "rigid": {
+          "signedEastNorthGridM": [
+            -0.39540308353025466,
+            0.7004500459879637
+          ],
+          "gridM": 0.8043468563932937
+        }
+      },
+      "oneMoving": {
+        "207": {
+          "translation": 0.694773759395962,
+          "rigid": 0.6104125738676028
+        },
+        "208a": {
+          "translation": 0.4363099580826337,
+          "rigid": 0.6506265058143098
+        }
+      },
+      "limitation": "Same named curb/parcel-side return by visual map correspondence; some returns lie in printed margins and outside crop or mask."
+    },
+    {
+      "feature": "Euclid/Bowman SW",
+      "left": "206",
+      "right": "208b",
+      "leftFullPreviewPx": [
+        420,
+        1250
+      ],
+      "rightFullPreviewPx": [
+        1181,
+        753
+      ],
+      "leftCropUV": [
+        0.32967032967032966,
+        0.8333333333333334
+      ],
+      "rightCropUV": [
+        0.7137316465047558,
+        0.1630252100840336
+      ],
+      "models": {
+        "original": {
+          "signedEastNorthGridM": [
+            0.40731469553429633,
+            -0.11832069884985685
+          ],
+          "gridM": 0.4241521530942818
+        },
+        "translation": {
+          "signedEastNorthGridM": [
+            -0.01362731377594173,
+            -0.11721028480678797
+          ],
+          "gridM": 0.11799980739491196
+        },
+        "rigid": {
+          "signedEastNorthGridM": [
+            0.020597753522451967,
+            -0.11758659686893225
+          ],
+          "gridM": 0.11937702967233046
+        }
+      },
+      "oneMoving": {
+        "206": {
+          "translation": 0.3521036776035997,
+          "rigid": 0.43699199078792145
+        },
+        "208b": {
+          "translation": 0.11016426177596356,
+          "rigid": 0.05223315448294242
+        }
+      },
+      "limitation": "Same named curb/parcel-side return by visual map correspondence; some returns lie in printed margins and outside crop or mask."
+    },
+    {
+      "feature": "Euclid/Bowman SE",
+      "left": "206",
+      "right": "208b",
+      "leftFullPreviewPx": [
+        483,
+        1250
+      ],
+      "rightFullPreviewPx": [
+        1266,
+        754
+      ],
+      "leftCropUV": [
+        0.3791208791208791,
+        0.8333333333333334
+      ],
+      "rightCropUV": [
+        0.9753747652907315,
+        0.16414565826330535
+      ],
+      "models": {
+        "original": {
+          "signedEastNorthGridM": [
+            6.362011029617861,
+            -0.37376466672867537
+          ],
+          "gridM": 6.3729808070536444
+        },
+        "translation": {
+          "signedEastNorthGridM": [
+            5.941069022694137,
+            -0.3726542526856065
+          ],
+          "gridM": 5.952744940316236
+        },
+        "rigid": {
+          "signedEastNorthGridM": [
+            5.975758184271399,
+            -0.34048066940158606
+          ],
+          "gridM": 5.985450105307266
+        }
+      },
+      "oneMoving": {
+        "206": {
+          "translation": 6.260418711706734,
+          "rigid": 6.350926310847869
+        },
+        "208b": {
+          "translation": 6.066259012548449,
+          "rigid": 6.0090965626562625
+        }
+      },
+      "limitation": "Same named curb/parcel-side return by visual map correspondence; some returns lie in printed margins and outside crop or mask."
+    },
+    {
+      "feature": "Ovid/6th SE",
+      "left": "207",
+      "right": "209",
+      "leftFullPreviewPx": [
+        446,
+        1469
+      ],
+      "rightFullPreviewPx": [
+        499,
+        140
+      ],
+      "leftCropUV": [
+        0.3500784929356358,
+        0.9793333333333333
+      ],
+      "rightCropUV": [
+        0.391679748822606,
+        0.09333333333333334
+      ],
+      "models": {
+        "original": {
+          "signedEastNorthGridM": [
+            0.5219749063835479,
+            -1.5354011291638017
+          ],
+          "gridM": 1.6217010915491148
+        },
+        "translation": {
+          "signedEastNorthGridM": [
+            0.7856370608205907,
+            -1.058474188670516
+          ],
+          "gridM": 1.3181779847260853
+        },
+        "rigid": {
+          "signedEastNorthGridM": [
+            -0.11679525073850527,
+            -1.3570669954642653
+          ],
+          "gridM": 1.362083683469367
+        }
+      },
+      "oneMoving": {
+        "207": {
+          "translation": 1.498470303667465,
+          "rigid": 1.5257215926484125
+        },
+        "209": {
+          "translation": 1.413224167716476,
+          "rigid": 1.5422828743271426
+        }
+      },
+      "limitation": "Same named curb/parcel-side return by visual map correspondence; some returns lie in printed margins and outside crop or mask."
+    },
+    {
+      "feature": "Ovid/Yale SE",
+      "left": "207",
+      "right": "209",
+      "leftFullPreviewPx": [
+        828,
+        1469
+      ],
+      "rightFullPreviewPx": [
+        880,
+        134
+      ],
+      "leftCropUV": [
+        0.6499215070643642,
+        0.9793333333333333
+      ],
+      "rightCropUV": [
+        0.6907378335949764,
+        0.08933333333333333
+      ],
+      "models": {
+        "original": {
+          "signedEastNorthGridM": [
+            0.11326452024513856,
+            -0.7022509854286909
+          ],
+          "gridM": 0.7113264356692565
+        },
+        "translation": {
+          "signedEastNorthGridM": [
+            0.3769266731105745,
+            -0.22532404866069555
+          ],
+          "gridM": 0.4391408018017153
+        },
+        "rigid": {
+          "signedEastNorthGridM": [
+            -0.5315533080720343,
+            0.25985514651983976
+          ],
+          "gridM": 0.5916701923328319
+        }
+      },
+      "oneMoving": {
+        "207": {
+          "translation": 0.574255712336137,
+          "rigid": 0.5602379254543312
+        },
+        "209": {
+          "translation": 0.49413408182458585,
+          "rigid": 0.6784063601626938
+        }
+      },
+      "limitation": "Same named curb/parcel-side return by visual map correspondence; some returns lie in printed margins and outside crop or mask."
+    },
+    {
+      "feature": "Ovid/Harvard NW",
+      "left": "208a",
+      "right": "210",
+      "leftFullPreviewPx": [
+        426,
+        1418
+      ],
+      "rightFullPreviewPx": [
+        418,
+        94
+      ],
+      "leftCropUV": [
+        0.4488320883335265,
+        0.9453333333333334
+      ],
+      "rightCropUV": [
+        0.3281004709576138,
+        0.06266666666666666
+      ],
+      "models": {
+        "original": {
+          "signedEastNorthGridM": [
+            -1.8211282322299667,
+            -1.2586073763668537
+          ],
+          "gridM": 2.213730012009165
+        },
+        "translation": {
+          "signedEastNorthGridM": [
+            -1.1194251060369425,
+            -2.023770513944328
+          ],
+          "gridM": 2.3127385630754524
+        },
+        "rigid": {
+          "signedEastNorthGridM": [
+            0.8627465665340424,
+            -0.8805750999599695
+          ],
+          "gridM": 1.2327790332155188
+        }
+      },
+      "oneMoving": {
+        "208a": {
+          "translation": 2.9153522581488853,
+          "rigid": 2.6086864050285117
+        },
+        "210": {
+          "translation": 1.5326552206346242,
+          "rigid": 0.2992167252601685
+        }
+      },
+      "limitation": "Same named curb/parcel-side return by visual map correspondence; some returns lie in printed margins and outside crop or mask."
+    },
+    {
+      "feature": "Ovid/Harvard NE",
+      "left": "208a",
+      "right": "210",
+      "leftFullPreviewPx": [
+        482,
+        1417
+      ],
+      "rightFullPreviewPx": [
+        478,
+        94
+      ],
+      "leftCropUV": [
+        0.507833489616807,
+        0.9446666666666667
+      ],
+      "rightCropUV": [
+        0.3751962323390895,
+        0.06266666666666666
+      ],
+      "models": {
+        "original": {
+          "signedEastNorthGridM": [
+            -0.5335642693098634,
+            -1.5567160965874791
+          ],
+          "gridM": 1.645617159262362
+        },
+        "translation": {
+          "signedEastNorthGridM": [
+            0.16813885740702972,
+            -2.3218792341649532
+          ],
+          "gridM": 2.3279591605989505
+        },
+        "rigid": {
+          "signedEastNorthGridM": [
+            2.149032559071202,
+            -1.2572160065174103
+          ],
+          "gridM": 2.489765657043189
+        }
+      },
+      "oneMoving": {
+        "208a": {
+          "translation": 2.6855983936336942,
+          "rigid": 2.5815716024929554
+        },
+        "210": {
+          "translation": 1.230431445150241,
+          "rigid": 1.5455179501284855
+        }
+      },
+      "limitation": "Same named curb/parcel-side return by visual map correspondence; some returns lie in printed margins and outside crop or mask."
+    },
+    {
+      "feature": "Boston/6th NE",
+      "left": "209",
+      "right": "211",
+      "leftFullPreviewPx": [
+        502,
+        1331
+      ],
+      "rightFullPreviewPx": [
+        453,
+        132
+      ],
+      "leftCropUV": [
+        0.3940345368916798,
+        0.8873333333333333
+      ],
+      "rightCropUV": [
+        0.3555729984301413,
+        0.088
+      ],
+      "models": {
+        "original": {
+          "signedEastNorthGridM": [
+            0.36256149236578494,
+            -2.017525089904666
+          ],
+          "gridM": 2.0498434877183516
+        },
+        "translation": {
+          "signedEastNorthGridM": [
+            0.3647655584500171,
+            -2.6530892020091414
+          ],
+          "gridM": 2.678047091902765
+        },
+        "rigid": {
+          "signedEastNorthGridM": [
+            -0.8912410744815134,
+            -2.3038688199594617
+          ],
+          "gridM": 2.470247394983823
+        }
+      },
+      "oneMoving": {
+        "209": {
+          "translation": 2.3446129217630265,
+          "rigid": 2.3152533324062774
+        },
+        "211": {
+          "translation": 2.3993660090009774,
+          "rigid": 2.3924186331978445
+        }
+      },
+      "limitation": "Same named curb/parcel-side return by visual map correspondence; some returns lie in printed margins and outside crop or mask."
+    },
+    {
+      "feature": "Boston/6th SE",
+      "left": "209",
+      "right": "211",
+      "leftFullPreviewPx": [
+        503,
+        1367
+      ],
+      "rightFullPreviewPx": [
+        453,
+        170
+      ],
+      "leftCropUV": [
+        0.39481946624803765,
+        0.9113333333333333
+      ],
+      "rightCropUV": [
+        0.3555729984301413,
+        0.11333333333333333
+      ],
+      "models": {
+        "original": {
+          "signedEastNorthGridM": [
+            0.16402983316220343,
+            -2.5667438292875886
+          ],
+          "gridM": 2.5719797183012805
+        },
+        "translation": {
+          "signedEastNorthGridM": [
+            0.16623390128370374,
+            -3.2023079423233867
+          ],
+          "gridM": 3.206619694850551
+        },
+        "rigid": {
+          "signedEastNorthGridM": [
+            -1.1622838688199408,
+            -2.8541536470875144
+          ],
+          "gridM": 3.081736009605951
+        }
+      },
+      "oneMoving": {
+        "209": {
+          "translation": 2.888558547199364,
+          "rigid": 2.926254999317271
+        },
+        "211": {
+          "translation": 2.9041507372397803,
+          "rigid": 2.890379484255429
+        }
+      },
+      "limitation": "Same named curb/parcel-side return by visual map correspondence; some returns lie in printed margins and outside crop or mask."
+    },
+    {
+      "feature": "Boston/Vassar SE",
+      "left": "210",
+      "right": "212",
+      "leftFullPreviewPx": [
+        89,
+        1376
+      ],
+      "rightFullPreviewPx": [
+        87,
+        183
+      ],
+      "leftCropUV": [
+        0.06985871271585557,
+        0.9173333333333333
+      ],
+      "rightCropUV": [
+        0.06828885400313972,
+        0.122
+      ],
+      "models": {
+        "original": {
+          "signedEastNorthGridM": [
+            0.49599526019301265,
+            -2.742520990781486
+          ],
+          "gridM": 2.7870114249875257
+        },
+        "translation": {
+          "signedEastNorthGridM": [
+            0.2828564993105829,
+            -3.4164674757048488
+          ],
+          "gridM": 3.428156620073141
+        },
+        "rigid": {
+          "signedEastNorthGridM": [
+            1.586641405010596,
+            -4.862454971298575
+          ],
+          "gridM": 5.1147726534031035
+        }
+      },
+      "oneMoving": {
+        "210": {
+          "translation": 3.072643779148763,
+          "rigid": 4.896767824755041
+        },
+        "212": {
+          "translation": 3.2127976398010065,
+          "rigid": 3.0531375334740924
+        }
+      },
+      "limitation": "Same named curb/parcel-side return by visual map correspondence; some returns lie in printed margins and outside crop or mask."
+    },
+    {
+      "feature": "Boston/Harvard SE",
+      "left": "210",
+      "right": "212",
+      "leftFullPreviewPx": [
+        474,
+        1376
+      ],
+      "rightFullPreviewPx": [
+        470,
+        181
+      ],
+      "leftCropUV": [
+        0.37205651491365777,
+        0.9173333333333333
+      ],
+      "rightCropUV": [
+        0.36891679748822603,
+        0.12066666666666667
+      ],
+      "models": {
+        "original": {
+          "signedEastNorthGridM": [
+            -0.7740835036383942,
+            -3.644484357908368
+          ],
+          "gridM": 3.7257846832102177
+        },
+        "translation": {
+          "signedEastNorthGridM": [
+            -0.9872222653357312,
+            -4.318430840037763
+          ],
+          "gridM": 4.429836647255051
+        },
+        "rigid": {
+          "signedEastNorthGridM": [
+            0.31759649730520323,
+            -5.313483694568276
+          ],
+          "gridM": 5.32296688957798
+        }
+      },
+      "oneMoving": {
+        "210": {
+          "translation": 4.204689881467655,
+          "rigid": 5.024892160093235
+        },
+        "212": {
+          "translation": 4.008618865084718,
+          "rigid": 3.953628644854205
+        }
+      },
+      "limitation": "Same named curb/parcel-side return by visual map correspondence; some returns lie in printed margins and outside crop or mask."
+    },
+    {
+      "feature": "Corning/Vassar NW",
+      "left": "211",
+      "right": "212",
+      "leftFullPreviewPx": [
+        1148,
+        736
+      ],
+      "rightFullPreviewPx": [
+        41,
+        749
+      ],
+      "leftCropUV": [
+        0.9010989010989011,
+        0.49066666666666664
+      ],
+      "rightCropUV": [
+        0.03218210361067504,
+        0.49933333333333335
+      ],
+      "models": {
+        "original": {
+          "signedEastNorthGridM": [
+            -0.036344236810691655,
+            0.20454561337828636
+          ],
+          "gridM": 0.20774939591163924
+        },
+        "translation": {
+          "signedEastNorthGridM": [
+            0.14968793175648898,
+            0.17284894920885563
+          ],
+          "gridM": 0.2286552779975587
+        },
+        "rigid": {
+          "signedEastNorthGridM": [
+            0.1315300728310831,
+            0.5590526452288032
+          ],
+          "gridM": 0.5743170032275486
+        }
+      },
+      "oneMoving": {
+        "211": {
+          "translation": 0.5715243121355197,
+          "rigid": 0.6067758704705489
+        },
+        "212": {
+          "translation": 0.38079111454094267,
+          "rigid": 0.39619667848451456
+        }
+      },
+      "limitation": "Same named curb/parcel-side return by visual map correspondence; some returns lie in printed margins and outside crop or mask."
+    },
+    {
+      "feature": "Corning/Vassar NE",
+      "left": "211",
+      "right": "212",
+      "leftFullPreviewPx": [
+        1194,
+        738
+      ],
+      "rightFullPreviewPx": [
+        89,
+        749
+      ],
+      "leftCropUV": [
+        0.9372056514913658,
+        0.492
+      ],
+      "rightCropUV": [
+        0.06985871271585557,
+        0.49933333333333335
+      ],
+      "models": {
+        "original": {
+          "signedEastNorthGridM": [
+            0.4482848490588367,
+            0.6257486157119274
+          ],
+          "gridM": 0.7697536202974933
+        },
+        "translation": {
+          "signedEastNorthGridM": [
+            0.6343170186155476,
+            0.5940519515424967
+          ],
+          "gridM": 0.8690545444543546
+        },
+        "rigid": {
+          "signedEastNorthGridM": [
+            0.6157289358670823,
+            0.9495869781821966
+          ],
+          "gridM": 1.131740938376449
+        }
+      },
+      "oneMoving": {
+        "211": {
+          "translation": 0.9709819359211556,
+          "rigid": 1.010838309186739
+        },
+        "212": {
+          "translation": 0.883837870872326,
+          "rigid": 1.0138330438206256
+        }
+      },
+      "limitation": "Same named curb/parcel-side return by visual map correspondence; some returns lie in printed margins and outside crop or mask."
+    }
+  ],
+  "splitBoundary208": [
+    {
+      "fullPreviewPx": [
+        949.13,
+        750.0
+      ],
+      "aUV": [
+        1.0,
+        0.5
+      ],
+      "bUV": [
+        0.0,
+        0.15966386554621845
+      ],
+      "differenceGridM": 1.2785114669535262,
+      "signedEastNorthGridM": [
+        0.8245122514199466,
+        -0.9771239012479782
+      ]
+    },
+    {
+      "fullPreviewPx": [
+        949.13,
+        975.0
+      ],
+      "aUV": [
+        1.0,
+        0.65
+      ],
+      "bUV": [
+        0.0,
+        0.411764705882353
+      ],
+      "differenceGridM": 1.7595411747417815,
+      "signedEastNorthGridM": [
+        0.7781683290959336,
+        -1.578112542629242
+      ]
+    },
+    {
+      "fullPreviewPx": [
+        949.13,
+        1230.0
+      ],
+      "aUV": [
+        1.0,
+        0.82
+      ],
+      "bUV": [
+        0.0,
+        0.6974789915966385
+      ],
+      "differenceGridM": 2.3729194328399603,
+      "signedEastNorthGridM": [
+        0.7256443173973821,
+        -2.2592447763308883
+      ]
+    },
+    {
+      "fullPreviewPx": [
+        949.13,
+        1410.0
+      ],
+      "aUV": [
+        1.0,
+        0.94
+      ],
+      "bUV": [
+        0.0,
+        0.8991596638655461
+      ],
+      "differenceGridM": 2.825244818023637,
+      "signedEastNorthGridM": [
+        0.6885679647093639,
+        -2.7400515396147966
+      ]
+    }
+  ]
+}

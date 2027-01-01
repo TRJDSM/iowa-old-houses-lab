@@ -1,0 +1,64 @@
+{
+  "reference": "https://nrhs.com/programs/extant-and-bygone-roundhouses/bygone-roundhouse-online-database/",
+  "analysis": "The external turntable locations cite 1901 Sheet 238 and other cartography. Their registration lineage is unknown. Both are exploratory witnesses; no fit used them.",
+  "turntables": [
+    {
+      "name": "Des Moines",
+      "part": "238b",
+      "sourceFullPreviewPx": [
+        821,
+        658
+      ],
+      "cropUV": [
+        0.6490118577075099,
+        0.4143459915611813
+      ],
+      "publishedLonLat": [
+        -93.71473611111111,
+        41.56849444444445
+      ],
+      "gridDistanceM": 14.452128802916302,
+      "signedEastNorthM": [
+        -0.29452482296619564,
+        14.449127380736172
+      ],
+      "placementGridM": [
+        440408.55975484673,
+        4602129.537645275
+      ],
+      "referenceGridM": [
+        440408.8542796697,
+        4602115.088517894
+      ]
+    },
+    {
+      "name": "West Iowa",
+      "part": "238b2",
+      "sourceFullPreviewPx": [
+        475,
+        1098
+      ],
+      "cropUV": [
+        0.7084793795212171,
+        0.4428571428571424
+      ],
+      "publishedLonLat": [
+        -93.71590555555557,
+        41.56758055555556
+      ],
+      "gridDistanceM": 5.636934129905964,
+      "signedEastNorthM": [
+        3.2497325654840097,
+        4.605894553475082
+      ],
+      "placementGridM": [
+        440313.75972090533,
+        4602019.040805899
+      ],
+      "referenceGridM": [
+        440310.50998833985,
+        4602014.434911345
+      ]
+    }
+  ]
+}

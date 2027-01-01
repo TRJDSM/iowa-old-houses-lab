@@ -1,14 +1,14 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "13071c491582c59fcbb8320da00cc60c4d8da6db",
-  "approvedCount": 57,
+  "reviewBlob": "ae927ee98cf6ccfb6ef33d8a417fc82a03a03a04",
+  "approvedCount": 89,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
       "sheet": 237,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5758845,
@@ -37,14 +37,14 @@
           -93.7099446
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "This nominal crop is principally the Valley Junction sheet index diagram. Its separate geographic registration has no qualifying parcel-scale controls."
     },
     {
       "key": "g02629190102:02629_02_1901-0235:b",
       "sheet": 235,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6570059,
@@ -73,14 +73,14 @@
           -93.5990579
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Des Moines Coal Mining Company. Resolve which company shaft is shown near the Saylor area, then match the tipple and approach on a mine map."
     },
     {
       "key": "g02629190102:02629_02_1901-0235:c",
       "sheet": 235,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.643985,
@@ -109,14 +109,14 @@
           -93.6422594
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "O. K. Coal Mining Company. A published relative location differs materially from the current Oak Park pair. Establish numbered shaft identity and registration before movement."
     },
     {
       "key": "g02629190102:02629_02_1901-0235:d",
       "sheet": 235,
       "part": "d",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6076353,
@@ -145,14 +145,14 @@
           -93.5870826
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
+      "note": "One E 18th frontage check is within 1.3 m. Along-road and track position remain undetermined, without a verified factory parcel."
     },
     {
       "key": "g02629190102:02629_02_1901-0235:e",
       "sheet": 235,
       "part": "e",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6002242,
@@ -181,14 +181,14 @@
           -93.5243115
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Gibson Coal Mine. Match the mine number and time period. A later Gibson hole or modern rail line cannot identify the 1901 hoist alone."
     },
     {
       "key": "g02629190102:02629_02_1901-0235:f",
       "sheet": 235,
       "part": "f",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6523181,
@@ -217,14 +217,14 @@
           -93.5658848
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Klondyke Coal Company. Verify the Klondyke or Klondike alias and locate the original operating entrance and shed footprint."
     },
     {
       "key": "g02629190102:02629_02_1901-0236:a",
       "sheet": 236,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.664669,
@@ -253,14 +253,14 @@
           -93.6215415
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Saylor Coal Company. Match the particular Saylor shaft and rail line to historic plans; the source includes disconnected siding and site features."
     },
     {
       "key": "g02629190102:02629_02_1901-0236:b",
       "sheet": 236,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6338885,
@@ -289,14 +289,14 @@
           -93.6423841
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Flint Brick Company. Archive assigns the Flint Valley district and 236c northward relative relation. Locate factory kiln frontage and match a dedicated brickworks plan."
     },
     {
       "key": "g02629190102:02629_02_1901-0236:c",
       "sheet": 236,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6357999,
@@ -325,14 +325,14 @@
           -93.6427886
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Oak Park Coal Mining Co.. Archive places this north of Flint Brick. IGS ties it to Polk Junction and disputes the O. K. relative configuration. Confirm the exact shaft geometries."
     },
     {
       "key": "g02629190102:02629_02_1901-0236:d",
       "sheet": 236,
       "part": "d",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6234874,
@@ -361,14 +361,14 @@
           -93.6400465
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Miners’ Cooperative Coal and Mining Association, Lake Park Mine. Use the mine number or shaft record to locate the site; the historic label and nominal crop do not establish the footprint."
     },
     {
       "key": "g02629190102:02629_02_1901-0232:b",
       "sheet": 232,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5579218,
@@ -397,14 +397,14 @@
           -93.6267784
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Procter Coal and Mining Company. Identify the main shaft and detached air shaft in a mine plan and separate the neighboring brick caption from this panel."
     },
     {
       "key": "g02629190102:02629_02_1901-0232:c",
       "sheet": 232,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5617782,
@@ -433,14 +433,14 @@
           -93.6229921
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Des Moines Co-operative Brick Company. Confirm the plant location rather than the Locust/3rd office, then identify adjacent slough and drying buildings in a dated aerial or industrial plan."
     },
     {
       "key": "g02629190102:02629_02_1901-0232:d",
       "sheet": 232,
       "part": "d",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5684444,
@@ -469,14 +469,14 @@
           -93.6358127
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Merrill Brick. Find a cadastral or plant plan with the works building axis and adjacent rail course."
     },
     {
       "key": "g02629190102:02629_02_1901-0232:e",
       "sheet": 232,
       "part": "e",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5700956,
@@ -505,14 +505,14 @@
           -93.6350196
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Clifton Heights Coal Company. Locate the named shaft and dump in catalogued mine geodata, then check the slope and siding orientation."
     },
     {
       "key": "g02629190102:02629_02_1901-0232:f",
       "sheet": 232,
       "part": "f",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5569065,
@@ -541,14 +541,14 @@
           -93.658905
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Midway Coal Mining Company. Identify the mapped main or air shaft on a mine plan; the source's distance from the post office alone leaves multiple locations."
     },
     {
       "key": "g02629190102:02629_02_1901-0232:g",
       "sheet": 232,
       "part": "g",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5586671,
@@ -577,8 +577,8 @@
           -93.6284362
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
+      "note": "School location documented at SW 9th and Park. Two Park Avenue normals differ by 5.5–5.7 m while the side frontage differs by about 0.6 m. Need a dated second control group."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:a",
@@ -620,7 +620,7 @@
       "key": "g02629190102:02629_02_1901-0233:b",
       "sheet": 233,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5958969,
@@ -649,8 +649,8 @@
           -93.528708
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Christy Coal Company. Use the geological survey's Youngstown district lead to find the numbered mine and its shaft location. District identification is too broad for a fit."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:c",
@@ -692,7 +692,7 @@
       "key": "g02629190102:02629_02_1901-0233:d",
       "sheet": 233,
       "part": "d",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6049908,
@@ -721,14 +721,14 @@
           -93.5551874
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Jones Coal Company. Confirm the specifically named shaft four miles east of the post office from the mine registry. Verify any 1957 atlas overlap before using it as a location."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:e",
       "sheet": 233,
       "part": "e",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5617257,
@@ -757,14 +757,14 @@
           -93.6595483
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Star Brick Yard. Locate the yard as opposed to its business office and identify kiln rows or adjoining right-of-way in a dated industrial plan."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:f",
       "sheet": 233,
       "part": "f",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5521747,
@@ -793,14 +793,14 @@
           -93.577256
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Fred Regill brick yard as drawn. Resolve historical Fredregill versus Fred Regill spellings, then locate the exact works footprint with a deed or township map."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:g",
       "sheet": 233,
       "part": "g",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5630923,
@@ -829,14 +829,14 @@
           -93.5908563
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Gutman rendering works. Identify rail-served plant lot and the rendering building in a dated parcel or railroad plan."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:h",
       "sheet": 233,
       "part": "h",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5395548,
@@ -865,14 +865,14 @@
           -93.563249
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Dale Brick Company. Find the brickworks parcel or clay pit perimeter before attempting to align buildings."
     },
     {
       "key": "g02629190102:02629_02_1901-0233:i",
       "sheet": 233,
       "part": "i",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5527822,
@@ -901,14 +901,14 @@
           -93.5620507
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "N. H. Brereton brick yard. Identify where this yard operated and use the source scale to evaluate a dated plan of the kilns or yard boundaries."
     },
     {
       "key": "g02629190102:02629_02_1901-0234:a",
       "sheet": 234,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5938586,
@@ -937,14 +937,14 @@
           -93.5040398
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
+      "note": "Two Youngstown/Rising Sun frontage normals differ by 3.2–3.8 m. One avenue and the changed junction leave building position underdetermined."
     },
     {
       "key": "g02629190102:02629_02_1901-0234:b",
       "sheet": 234,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5826548,
@@ -973,14 +973,14 @@
           -93.5040741
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
+      "note": "Carbondale Road normals are about 0.5 and 3.6 m. The stream and industrial lots lack independent points."
     },
     {
       "key": "g02629190102:02629_02_1901-0234:c",
       "sheet": 234,
       "part": "c",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5925771,
@@ -1009,14 +1009,14 @@
           -93.5157202
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
+      "note": "Rising Sun Road normals are about 0.5 and 4.2 m. The former Youngstown school footprint is an unresolved landmark."
     },
     {
       "key": "g02629190102:02629_02_1901-0234:d",
       "sheet": 234,
       "part": "d",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6230934,
@@ -1045,14 +1045,14 @@
           -93.5795697
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Maple Grove Coal Mining Company. Find mine site and rail switch plan. A shaft and one siding are printed, without verified modern homologues."
     },
     {
       "key": "g02629190102:02629_02_1901-0234:e",
       "sheet": 234,
       "part": "e",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5821411,
@@ -1081,14 +1081,14 @@
           -93.5173948
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Carbondale coal mine by rail and a pond. Identify the particular Carbondale operation and stable railway curve. The shaft number remains unverified."
     },
     {
       "key": "g02629190102:02629_02_1901-0234:f",
       "sheet": 234,
       "part": "f",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5716155,
@@ -1117,14 +1117,14 @@
           -93.5199433
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Carbondale Coal Company Mine No. 2. Use the geology report's Township 78 Range 23 Section 9 lead, then establish the particular surface shaft and rail geometry."
     },
     {
       "key": "g02629190102:02629_02_1901-0234:g",
       "sheet": 234,
       "part": "g",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6059688,
@@ -1153,14 +1153,14 @@
           -93.5538723
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Hyde Park Sanitarium. Find a dated institutional parcel and locate the main building and carriage approach. Current anchor attribution has no independent confirmation."
     },
     {
       "key": "g02629190102:02629_02_1901-0234:h",
       "sheet": 234,
       "part": "h",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6200588,
@@ -1189,14 +1189,14 @@
           -93.5763664
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Great Western Coal Mine. Locate the named entrance and distinguish the carrier from the mine name using a dated site map."
     },
     {
       "key": "g02629190102:02629_02_1901-0218:",
       "sheet": 218,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5987108,
@@ -1225,14 +1225,14 @@
           -93.5515014
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
+      "note": "The printed 200 ft bar maps to 91.31 m under current anchors versus 60.96 m nominal. This is an archive diagnostic. A distributed historic fairground plan and survivor identities are needed before scale fitting."
     },
     {
       "key": "g02629190102:02629_02_1901-0235:",
       "sheet": 235,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6703776,
@@ -1261,8 +1261,8 @@
           -93.6029224
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Polk County Poor Farm. Use a county acquisition plat and the historic Poor Farm Road approach to locate the separately drawn buildings and corroborate the farm boundary."
     },
     {
       "key": "g02629190101:02629_01_1901-0054:a",
@@ -2270,7 +2270,7 @@
         ]
       ],
       "report": "data/controls/sherman-hill-line-test-01.json",
-      "note": "Visual approval despite individual held-out block regressions; preserve, not a general acceptance precedent."
+      "note": "Visual approval despite individual held-out block regressions; preserve, not a general acceptance precedent. Owner-reported edge check, 2026-12-31. The Sheet 15 scan owns the buildings south of Woodland. Rendered comparison confirms duplicated road and frontage in the overlapping margin. The mask trial reduced duplicate frontage but left a small band with lost ink-proxy pixels. The current mask was retained. See docs/runs/20261231-owner-repairs/README.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0192:",
@@ -2305,8 +2305,8 @@
           -93.6070065
         ]
       ],
-      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "note": "Four withheld Buchanan and Walker checks have 0.82 m original RMSE and worsen under both fitted moves. Filmore dwellings are cut by the static mask."
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Sheets 199 and 200 show outline where sampled building coverage is missing. Neither viewer has another footprint at the sampled rear shed. The verified bounded mask trial remains unpublished."
     },
     {
       "key": "g02629190102:02629_02_1901-0191:",
@@ -2341,8 +2341,8 @@
           -93.6096191
         ]
       ],
-      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "note": "The visible Walker check is 2.86 m at the original and worsens in both fitted moves. Static masking cuts sampled E 9th and Small Street dwellings."
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Full Map Sheet 182 shows outline or opposite frontage at the two missing Small Street dwelling locations. No alternate footprint covers the sampled E 9th loss. The verified bounded mask trial remains unpublished."
     },
     {
       "key": "g02629190102:02629_02_1901-0201:",
@@ -2420,7 +2420,7 @@
       "key": "g02629190102:02629_02_1901-0159:",
       "sheet": 159,
       "part": null,
-      "status": "deferred",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5955395,
@@ -2449,8 +2449,8 @@
           -93.5923617
         ]
       ],
-      "report": "data/controls/source-159-01.json",
-      "note": "LOC timed out after 76,559 of 506,146 bytes. No retry. The Library was inaccessible in the signed-out session. Obtain the original volume 2 scan from the ZIP before examining corners."
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "note": "Four held checks give 1.74 m at baseline. Small model gains worsen all five E 16th joins to approved 158. The separately supported 160a conflict is documented. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190101:02629_01_1901-0070:a",
@@ -2528,7 +2528,7 @@
       "key": "g02629190102:02629_02_1901-0160:a",
       "sheet": 160,
       "part": "a",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5961953,
@@ -2557,8 +2557,8 @@
           -93.5891951
         ]
       ],
-      "report": "data/controls/east-screen-01.json",
-      "note": "Most Des Moines, Grand and Capitol frontages agree. Verify the eastern diagonal with 160b and the west join with 159 before adjusting."
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "note": "E 17th joins differ by 11.8–14.8 m at baseline; preliminary status is preserved. Translation reduces them to 0.23–2.19 m but worsens four plausible interior parcel divisions to 11.2–12.8 m. The existing split needs historical adjudication. Owner approved the position on 2026-12-31. Trimming review remains open. Keep the reported coverage issue east of E 18th open."
     },
     {
       "key": "g02629190101:02629_01_1901-0021:",
@@ -2594,7 +2594,7 @@
         ]
       ],
       "report": "data/controls/sherman-hill-line-test-01.json",
-      "note": "Visual approval despite individual held-out block regressions; preserve, not a general acceptance precedent."
+      "note": "Visual approval despite individual held-out block regressions; preserve, not a general acceptance precedent. Owner-reported edge check, 2026-12-31. The bounded clipped strip contains the Sheet 22 cross-reference and Park right-of-way lines. Broad extension duplicates roadway ink over as-owned Sheet 22 detail. See docs/runs/20261231-owner-repairs/README.md."
     },
     {
       "key": "g02629190102:02629_02_1901-0214:",
@@ -2672,7 +2672,7 @@
       "key": "g02629190102:02629_02_1901-0203:",
       "sheet": 203,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6084367,
@@ -2701,8 +2701,8 @@
           -93.6086419
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "Polk held RMSE is 2.74 m and both fitted alternatives worsen it. Two Polk joins to 201 agree within 0.96 m. Pennsylvania and the 197 ties remain unresolved. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0215:",
@@ -2816,7 +2816,7 @@
       "key": "g02629190101:02629_01_1901-0071:b",
       "sheet": 71,
       "part": "b",
-      "status": "deferred",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6039314,
@@ -2833,20 +2833,20 @@
       ],
       "currentAnchors": [
         [
-          41.6039314,
-          -93.6271124
+          41.60392680256727,
+          -93.62705531162999
         ],
         [
-          41.6039463,
-          -93.6230364
+          41.60389947927586,
+          -93.62302988553729
         ],
         [
-          41.6020767,
-          -93.6272618
+          41.602216449730165,
+          -93.62706182059486
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "Forest fits locally but Indiana offsets are much larger across the entire southern edge. Check historical width and the skew against 67, 68 and 71a. No common translation."
+      "report": "docs/runs/20261229T005225Z-sheet-71b-correction/placement.json",
+      "note": "Removing the excessive north-to-south scale and westward skew brings the Indiana frontage into agreement with the 1930s street grid, the withheld parcel corners and the adjacent 67 and 68 returns. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190101:02629_01_1901-0019:",
@@ -2882,7 +2882,7 @@
         ]
       ],
       "report": "data/controls/sherman-hill-line-test-01.json",
-      "note": "Visual approval despite individual held-out block regressions; preserve, not a general acceptance precedent."
+      "note": "Visual approval despite individual held-out block regressions; preserve, not a general acceptance precedent. Owner-reported edge check, 2026-12-31. Same-era Sheet 20 supplies corresponding south buildings. Broad extension adds duplicated outlines; a tightened trial removes marked building detail. The transition remains unresolved. See docs/runs/20261231-owner-repairs/README.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0069:",
@@ -2996,7 +2996,7 @@
       "key": "g02629190102:02629_02_1901-0209:",
       "sheet": 209,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6261926,
@@ -3025,8 +3025,8 @@
           -93.6262557
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Original held RMSE is 1.32 m. The 0.08 m translation gain increases worst held error and worsens both Boston ties in the paired comparison. Owner approved the position on 2026-12-31. Trimming review remains open. Compare the reported alley mismatch with 207."
     },
     {
       "key": "g02629190101:02629_01_1901-0076:",
@@ -3284,7 +3284,7 @@
       "key": "g02629190102:02629_02_1901-0178:",
       "sheet": 178,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5812144,
@@ -3313,8 +3313,8 @@
           -93.6034591
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Maury through Railroad grid looks close. Check the apparent one-lot offset in the north against Shaw."
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "note": "Eight held points give 1.78 m at the original and 13.65–16.14 m under one-lot shifts. Four Shaw ties to approved 174 and 175 agree within 2.12 m. Exact historic interior lot identities and full west composite remain open. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0187:",
@@ -3392,7 +3392,7 @@
       "key": "g02629190102:02629_02_1901-0210:",
       "sheet": 210,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6262333,
@@ -3421,14 +3421,14 @@
           -93.6225865
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Original held RMSE is 2.52 m, with 3.41 m worst. Both fit trials increase held RMSE. Boston margin ties to 212 differ by 2.8–3.7 m. Owner approved the position on 2026-12-31. Trimming review remains open. Owner reports major overlap along the south edge. Prioritize a Revised-only trim comparison before any crop change."
     },
     {
       "key": "g02629190102:02629_02_1901-0212:",
       "sheet": 212,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6233839,
@@ -3457,8 +3457,8 @@
           -93.6225674
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Five original checks give 1.57 m RMSE with 3.16 m worst. The rigid trial improves only 0.28 m and worsens the paired Boston joins to 210. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190101:02629_01_1901-0086:",
@@ -3680,7 +3680,7 @@
       "key": "g02629190102:02629_02_1901-0207:",
       "sheet": 207,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6293288,
@@ -3709,14 +3709,14 @@
           -93.6260596
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Four original Euclid and Ovid checks give 0.70 m RMSE. Sampled Vassar and Ovid joins agree within 1.64 m, and the original far-east trim excludes paper and outline margin. Owner approved the position on 2026-12-31. Trimming review remains open. Compare the reported alley mismatch with 209."
     },
     {
       "key": "g02629190102:02629_02_1901-0208:a",
       "sheet": 208,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6293333,
@@ -3745,14 +3745,14 @@
           -93.6225647
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Four withheld checks give 1.16 m RMSE. The original Ovid ties to 210 agree within 2.2 m. Two dwelling envelopes cross the discontinuous split with 208b."
     },
     {
       "key": "g02629190102:02629_02_1901-0208:b",
       "sheet": 208,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6279235,
@@ -3781,8 +3781,8 @@
           -93.6195581
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Three checks give 0.59 m RMSE on a narrow block. The cut separates from 208a by 1.28–2.83 m, and neither crop includes the school inset building."
     },
     {
       "key": "g02629190101:02629_01_1901-0063:",
@@ -3854,7 +3854,7 @@
         ]
       ],
       "report": "data/controls/sherman-hill-line-test-01.json",
-      "note": "Visual approval despite individual held-out block regressions; preserve, not a general acceptance precedent."
+      "note": "Visual approval despite individual held-out block regressions; preserve, not a general acceptance precedent. Owner-reported edge check, 2026-12-31. The Sheet 16 scan owns the structures south of Woodland. Rendered comparison confirms an offset duplicate frontage line and cross-reference. The Revised-only mask removes overlapping margin ink in the verified window. See docs/runs/20261231-owner-repairs/README.md."
     },
     {
       "key": "g02629190101:02629_01_1901-0064:s",
@@ -3932,7 +3932,7 @@
       "key": "g02629190102:02629_02_1901-0229:p1",
       "sheet": 229,
       "part": "p1",
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5713994,
@@ -3961,14 +3961,14 @@
           -93.6173402
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Five usable points place the Hillside panel. Original held RMSE of 2.34 m changes only to 2.08 m translated. School envelope is inside the crop and the Indianola join remains incomplete. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0229:p2",
       "sheet": 229,
       "part": "p2",
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5708688,
@@ -3997,14 +3997,14 @@
           -93.6139194
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Three held points give 3.13 m at the original. The translation gain uses common cadastral and periodic alley evidence. The original frame includes the tested strip and the separate p3 panel is unresolved. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0229:p3",
       "sheet": 229,
       "part": "p3",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5699461,
@@ -4033,8 +4033,8 @@
           -93.6128506
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Only one ambiguous-lineage held frontage was identifiable at 9.54 m. Two ties were excluded, and Hartford lot repetition and the historic waterfront leave no reliable correction."
     },
     {
       "key": "g02629190101:02629_01_1901-0047:",
@@ -4400,7 +4400,7 @@
       "key": "g02629190102:02629_02_1901-0204:",
       "sheet": 204,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6084226,
@@ -4429,14 +4429,14 @@
           -93.6049601
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "Four Polk checks give 0.66 m original RMSE. The Polk returns agree with approved 202 within 1.11 m. Replatted railroad boundaries and the eastern inset remain locally uncertain. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0213:a",
       "sheet": 213,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5933357,
@@ -4465,14 +4465,14 @@
           -93.5906252
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "note": "Three Walnut checks give 0.50 m at baseline. A west dwelling envelope is only 56.7% retained and not replaced by approved 168 where sampled. Local crop trial restores the envelope and needs renderer and outward checks."
     },
     {
       "key": "g02629190102:02629_02_1901-0213:b",
       "sheet": 213,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5916328875,
@@ -4501,14 +4501,14 @@
           -93.59060821010638
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "The Brooks overlap and its shared source differ by 3.49–4.99 m. Nominal crops cover a dwelling only jointly. The local common-plane trial remains unverified against historic ground controls."
     },
     {
       "key": "g02629190102:02629_02_1901-0213:c",
       "sheet": 213,
       "part": "c",
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6057168,
@@ -4525,26 +4525,26 @@
       ],
       "currentAnchors": [
         [
-          41.6057168,
-          -93.5773618
+          41.60573610170334,
+          -93.57734721878444
         ],
         [
-          41.6057168,
-          -93.5764159
+          41.60573610158519,
+          -93.57640131850114
         ],
         [
-          41.6049932,
-          -93.5773618
+          41.60501250170473,
+          -93.57734721894491
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261229T005225Z-sheet-213-correction/213c.json",
+      "note": "The joint translation improves withheld Easton frontage comparisons and moves the drawn road axis toward both the 1930s and 1950s roadway traces. It preserves the shared 213c/d cut; the legal frontage and whole-crop coverage remain uncertain. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0213:d",
       "sheet": 213,
       "part": "d",
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6060786,
@@ -4561,26 +4561,26 @@
       ],
       "currentAnchors": [
         [
-          41.6060786,
-          -93.5764159
+          41.60609790158446,
+          -93.57640131842089
         ],
         [
-          41.6060786,
-          -93.5755112
+          41.606097901471436,
+          -93.57549661814993
         ],
         [
-          41.6049932,
-          -93.5764159
+          41.60501250158655,
+          -93.57640131866161
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261229T005225Z-sheet-213-correction/213d.json",
+      "note": "The joint translation improves withheld Easton frontage comparisons and moves the drawn road axis toward both the 1930s and 1950s roadway traces. It preserves the shared 213c/d cut; the legal frontage and whole-crop coverage remain uncertain. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0197:a",
       "sheet": 197,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6087519,
@@ -4609,14 +4609,14 @@
           -93.6105653
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "Washington held checks give 1.12 m original RMSE. A tentative cross-Pennsylvania comparison to 203 differs by 75 m; a historical stagger or misidentification remains possible."
     },
     {
       "key": "g02629190102:02629_02_1901-0197:b",
       "sheet": 197,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6059366,
@@ -4645,8 +4645,8 @@
           -93.6098717
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "The River View and southern checks give 0.53 m original RMSE, but the tentative Pennsylvania rail comparison to 203 differs by 78 m and common track identity is unresolved."
     },
     {
       "key": "g02629190101:02629_01_1901-0090:",
@@ -4832,7 +4832,7 @@
       "key": "g02629190102:02629_02_1901-0182:",
       "sheet": 182,
       "part": null,
-      "status": "deferred",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5957633,
@@ -4849,20 +4849,20 @@
       ],
       "currentAnchors": [
         [
-          41.5957633,
-          -93.6096097
+          41.59569177914003,
+          -93.60974290400375
         ],
         [
-          41.5966499,
-          -93.6056078
+          41.59646486746343,
+          -93.60585269797004
         ],
         [
-          41.5922008,
-          -93.6085393
+          41.592252003433806,
+          -93.60852976698011
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Diagonal and regular blocks give conflicting shifts. Check older Pennsylvania corners and the 183 split."
+      "report": "docs/runs/20261231-west-review/182.json",
+      "note": "Similarity from scan pixels. 21 comparisons to 1957 improve from 16.10 to 5.16 m RMSE. Pennsylvania lacks verified west control. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Owner visually approved on 2026-12-31. Keep the displayed geometry locked."
     },
     {
       "key": "g02629190102:02629_02_1901-0190:",
@@ -4904,7 +4904,7 @@
       "key": "g02629190102:02629_02_1901-0205:",
       "sheet": 205,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6228037,
@@ -4933,8 +4933,8 @@
           -93.6073026
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Original held RMSE is 0.62 m across four Hull and Morton corners. Translation and rigid worsen them. Former Grand View college interior and outward ties remain unverified. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0221:a",
@@ -5300,7 +5300,7 @@
       "key": "g02629190102:02629_02_1901-0176:",
       "sheet": 176,
       "part": null,
-      "status": "deferred",
+      "status": "approved",
       "originalAnchors": [
         [
           41.584285,
@@ -5317,26 +5317,26 @@
       ],
       "currentAnchors": [
         [
-          41.584285,
-          -93.6004802
+          41.58442185185634,
+          -93.60071950871448
         ],
         [
-          41.5849183,
-          -93.5967459
+          41.58519962670457,
+          -93.59683874903655
         ],
         [
-          41.5812325,
-          -93.5994768
+          41.580984499214125,
+          -93.59954423845655
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Uniform scale improves all 12 western join samples and lowers Shaw RMSE from 11.40 to 5.07 m. SE 13th and Shaw SW worsens from 4.83 to 7.01 m. Verify unequal scales and the SE 14th diagonal."
+      "report": "docs/runs/20261229T005225Z-sheet-176-correction/placement.json",
+      "note": "Affine placement improves the held Shaw cadastral grid, independently observed historic street axes, and all nine measured joins to approved Sheet 175. The former SE 14th corridor and rail-edge parcels remain less constrained. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0183:",
       "sheet": 183,
       "part": null,
-      "status": "deferred",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5963239,
@@ -5353,26 +5353,26 @@
       ],
       "currentAnchors": [
         [
-          41.5963239,
-          -93.6071249
+          41.596213304465856,
+          -93.60719232875864
         ],
         [
-          41.597042,
-          -93.6032923
+          41.59702003731091,
+          -93.60332722982193
         ],
         [
-          41.5928192,
-          -93.6058467
+          41.5927631719544,
+          -93.60595947555612
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Translation improves pooled checks but the E 12th and Des Moines corner regresses. Freeway crosses former blocks. Verify pre-freeway Maple and Lyon boundaries."
+      "report": "docs/runs/20261231-west-review/183.json",
+      "note": "Affine. 11 same-source parcel checks improve from 7.13 to 0.87 m RMSE. 19 comparisons to 1957 improve from 11.04 to 3.89 m. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Owner visually approved on 2026-12-31. Keep the displayed geometry locked."
     },
     {
       "key": "g02629190102:02629_02_1901-0225:",
       "sheet": 225,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5771535,
@@ -5401,14 +5401,14 @@
           -93.614751
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Five original held corners give 0.50 m RMSE and both fitted models worsen them. S 7th ties to 228 agree within 0.25 m. 226 has a separately measured Garfield discrepancy. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0226:",
       "sheet": 226,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.576455,
@@ -5437,14 +5437,14 @@
           -93.6117661
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "At current anchors held RMSE is 19.34 m. A 3.51 degree rigid trial gives 7.90 m and substantially improves middle and south Garfield ties. The original mask clips two churches. A local corrected-geometry mask replay restores them, with far-east geographic and publication safeguards still open."
     },
     {
       "key": "g02629190102:02629_02_1901-0228:",
       "sheet": 228,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5741989,
@@ -5473,8 +5473,8 @@
           -93.6162541
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "S 7th checks give 0.69 m at original anchors with good ties to 225. The existing mask entirely excludes two sampled edge dwellings, and the projected east replacement is sheet frame."
     },
     {
       "key": "g02629190101:02629_01_1901-0008:",
@@ -5516,7 +5516,7 @@
       "key": "g02629190102:02629_02_1901-0211:",
       "sheet": 211,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6233565,
@@ -5545,14 +5545,14 @@
           -93.6261119
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Five original held checks give 0.60 m RMSE. The translation gain is only 0.11 m, and Corning/Vassar ties already agree within 0.8 m. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0224:",
       "sheet": 224,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5778736,
@@ -5581,8 +5581,8 @@
           -93.6183251
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Five S 4th and 7th checks give 1.31 m at the original. S 7th outline ties to 227 agree within 0.9 m. Clay and the old rail blocks limit continuity claims. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190101:02629_01_1901-0091:",
@@ -5660,7 +5660,7 @@
       "key": "g02629190102:02629_02_1901-0206:",
       "sheet": 206,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6305494,
@@ -5689,14 +5689,14 @@
           -93.6201251
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Original holds 0.89 m RMSE across three Euclid checks. Bowman ties to 208b differ by 0.4 and 6.4 m, and campus redevelopment limits the interior checks. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0223:",
       "sheet": 223,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.580376,
@@ -5725,14 +5725,14 @@
           -93.6170168
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Five S 2nd and 4th checks give 1.48 m at the original. Minor gains do not establish northern coverage near the changed river and rail area. Owner approved the position on 2026-12-31. Trimming review remains open. Owner accepted placement and questioned the modern river overlap. Historical channel change remains unverified."
     },
     {
       "key": "g02629190102:02629_02_1901-0240:",
       "sheet": 240,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5726591,
@@ -5761,14 +5761,14 @@
           -93.7092113
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Six local checks give 1.32 m at the original. Fits improve that by under 0.4 m and worsen important Maple and Elm returns. The rail boundary remains limited. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0239:",
       "sheet": 239,
       "part": null,
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5729178,
@@ -5797,14 +5797,14 @@
           -93.7125831
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Six local checks give 0.96 m with 1.84 m worst. Fits raise the worst error. Two Maple joins to 240 agree within 0.91 m; the depot footprint is not independently fixed. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0237:a",
       "sheet": 237,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5758657,
@@ -5833,14 +5833,14 @@
           -93.7119429
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Three held Elm checks give 1.39 m at the original and both fitted alternatives worsen them. Three ties to 239 are within 1.57 m. Its shared split with 237b cuts the Christian Church foundation."
     },
     {
       "key": "g02629190102:02629_02_1901-0237:b",
       "sheet": 237,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5741057,
@@ -5869,14 +5869,14 @@
           -93.7099549
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Three original Elm checks give 0.66 m. Two outward ties to 240 agree within 0.53 m. The same-source Christian Church seam to 237a requires a paired coverage decision."
     },
     {
       "key": "g02629190102:02629_02_1901-0238:c",
       "sheet": 238,
       "part": "c",
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5730389,
@@ -5905,14 +5905,14 @@
           -93.7079309
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Four Elm checks give 0.73 m and three outward ties to 240 agree within 0.94 m. The Sacred Heart and Longfellow School sample envelopes lie in this crop. The checked strip is narrow. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0238:a",
       "sheet": 238,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5694601,
@@ -5941,14 +5941,14 @@
           -93.7113052
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Two Bennett tract checks give 1.13 m at the original and 12.10 m after a translation fitted to High Street. Need independent history for the changed rail-edge frontage."
     },
     {
       "key": "g02629190102:02629_02_1901-0238:b",
       "sheet": 238,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5691838,
@@ -5977,14 +5977,14 @@
           -93.7174128
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Original cut to 238b2 coincides in the sampled source reprojection. Des Moines turntable differs by 14.45 m from a database with uncertain lineage. Rail plan and complete companion crop remain required."
     },
     {
       "key": "g02629190102:02629_02_1901-0238:b2",
       "sheet": 238,
       "part": "b2",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5678341,
@@ -6013,14 +6013,14 @@
           -93.7174128
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "West Iowa turntable differs by 5.64 m from an exploratory coordinate. The original crop misses the southern end of the West Iowa roundhouse."
     },
     {
       "key": "g02629190102:02629_02_1901-0238:d",
       "sheet": 238,
       "part": "d",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5694191,
@@ -6049,14 +6049,14 @@
           -93.7024523
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "note": "Archival label identifies a separate Windsor and Brown elevator rail inset. Its exact track position could not be established independently."
     },
     {
       "key": "g02629190102:02629_02_1901-0236:w",
       "sheet": 236,
       "part": "w",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6086681,
@@ -6085,8 +6085,8 @@
           -93.581838
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
+      "note": "Lane agrees within 0.9 m but E Washington and Delaware are about 6.5 and 6.2 m from the modern proxies. Independent historic frontage or track control is needed."
     },
     {
       "key": "g02629190102:02629_02_1901-0152:",
@@ -6236,7 +6236,7 @@
       "key": "g02629190102:02629_02_1901-0227:",
       "sheet": 227,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5750085,
@@ -6265,14 +6265,14 @@
           -93.6195231
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "note": "Original held S 8th RMSE is 5.37 m and the translation worsens it. Good S 7th ties do not locate the altered Indianola and Bloomfield blocks."
     },
     {
       "key": "g02629190102:02629_02_1901-0230:a",
       "sheet": 230,
       "part": "a",
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5699436,
@@ -6301,14 +6301,14 @@
           -93.6061103
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
+      "note": "Four held Main Street comparisons give 1.41 m at the original against 2.59 m translated. Historic brewery lot identity and the separate frame transition remain limited. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0230:b",
       "sheet": 230,
       "part": "b",
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5667818,
@@ -6337,14 +6337,14 @@
           -93.6067728
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
+      "note": "Five held Franklin checks give 2.01 m at the original. Translation gains only 0.16 m while rigid substantially worsens it. Full composite transition remains open. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0231:a",
       "sheet": 231,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5773815,
@@ -6373,14 +6373,14 @@
           -93.6192147
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
+      "note": "S Jefferson and the historic rail frontage do not furnish distributed surviving controls. The separately drawn roundhouse has zero coverage in the only active source mask."
     },
     {
       "key": "g02629190102:02629_02_1901-0232:a",
       "sheet": 232,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.5702155,
@@ -6409,8 +6409,8 @@
           -93.6306457
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T235511Z-final-insets/decisions.json",
+      "note": "Capitol City Brick and Pipe Company. Match the 1902 South 12th/Chicago Great Western reference and independently locate the plant rail siding and river pump."
     },
     {
       "key": "g02629190101:02629_01_1901-0013:",
@@ -6920,7 +6920,7 @@
       "key": "g02629190102:02629_02_1901-0172:",
       "sheet": 172,
       "part": null,
-      "status": "deferred",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5865512,
@@ -6937,20 +6937,20 @@
       ],
       "currentAnchors": [
         [
-          41.5865512,
-          -93.6094645
+          41.58642742286886,
+          -93.6094701469392
         ],
         [
-          41.5873446,
-          -93.6055512
+          41.58722138473271,
+          -93.60563163901541
         ],
         [
-          41.5829993,
-          -93.6082062
+          41.58294332850868,
+          -93.60821060383469
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "A uniform scale test lowers withheld error from 8.52 to 2.33 m but the Vine hydrant discrepancy with 163 rises from 2.31 to 11.20 m. Resolve the symbol drawn on opposite sides of the water pipe."
+      "report": "docs/runs/20261229T005225Z-sheet-172-correction/placement.json",
+      "note": "The similarity fit improves withheld Elm and Raccoon corners, the historical street axes, and six property-edge ties to approved 173 and 174. The opposite-side Vine hydrant marks do not support treating that pair as the same point. Owner-reported edge check, 2026-12-31. Fresh same-era ties on each side of Raccoon agree better with the current fit and fixed Sheets 173 and 174. The prior upper fit was retained. See docs/runs/20261231-owner-repairs/README.md. Owner approved the position on 2026-12-31. Trimming review remains open. Preserve the earlier Raccoon Street observations."
     },
     {
       "key": "g02629190102:02629_02_1901-0184:",
@@ -6992,7 +6992,7 @@
       "key": "g02629190102:02629_02_1901-0194:",
       "sheet": 194,
       "part": null,
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6007915,
@@ -7021,8 +7021,8 @@
           -93.6001234
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
+      "note": "Four prior held checks give 1.40 m at the original. No alternate footprint covers the three sampled losses. A local mask extension restored all three in 18 bounded SCV/PBX states, but the unapproved 186 edge and duplicate ink at approved 193 remain open."
     },
     {
       "key": "g02629190102:02629_02_1901-0217:",
@@ -7417,8 +7417,8 @@
           -93.589419
         ]
       ],
-      "report": "data/controls/east-screen-01.json",
-      "note": "The narrow diagonal strip contains little independent street evidence. Check oblique lot endpoints on both sides of Grand and the split with 160a."
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "note": "Original held RMSE is 4.09 m against 6.45 m translated. Shared source cut differs from 160a by 13.48–22.49 m. Copying 160a anchors would displace the held east-side corners by 13.96–20.55 m."
     },
     {
       "key": "g02629190101:02629_01_1901-0001:",
@@ -8396,7 +8396,7 @@
       "key": "g02629190101:02629_01_1901-0068:",
       "sheet": 68,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6026915,
@@ -8425,8 +8425,8 @@
           -93.624726
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "Indiana, Creighton and University grid matches well in the north. Keep it fixed and verify former divisions in the redeveloped south."
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "note": "Original 1.85 m held RMSE and worst University diagnostic 3.85 m. Creighton agrees more closely, while the 67 joins differ by about 5 m and southern historical lot divisions remain unresolved. Owner approved the position on 2026-12-31. Trimming review remains open. Keep the reported uneven local alignment open."
     },
     {
       "key": "g02629190101:02629_01_1901-0072:",
@@ -8461,8 +8461,8 @@
           -93.6236083
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "Clark fit worsens agreement at Indiana, especially 4th. Confirm the intermediate row and the former eastern boundary before any further fit."
+      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
+      "note": "Three Forest diagnostics differ by 16.4 m at baseline. Indiana-only fits worsen them. Historic frontage identity and highway or parcel changes need independent corroboration."
     },
     {
       "key": "g02629190101:02629_01_1901-0078:",
@@ -9008,7 +9008,7 @@
       "key": "g02629190102:02629_02_1901-0195:a",
       "sheet": 195,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6006528,
@@ -9037,14 +9037,14 @@
           -93.6149076
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "Riverbank redevelopment and merged parcels leave no verified distributed historic point fits. The 25 local rings supply geographic context."
     },
     {
       "key": "g02629190102:02629_02_1901-0195:b",
       "sheet": 195,
       "part": "b",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6155124,
@@ -9073,14 +9073,14 @@
           -93.6255256
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261228T234533Z-targeted-insets/decisions.json",
+      "note": "Sixth Avenue and the two riverbank clubs are identified. The digital archive approach was measured but no 1901 abutment was verified in the bounded parcels or replacement bridge record."
     },
     {
       "key": "g02629190102:02629_02_1901-0198:a",
       "sheet": 198,
       "part": "a",
-      "status": "unexamined",
+      "status": "deferred",
       "originalAnchors": [
         [
           41.6038158,
@@ -9109,14 +9109,14 @@
           -93.6120446
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "Translation lowers held RMSE from 5.14 to 4.52 m. The Parnell discrepancy and altered river and railroad side remain unresolved."
     },
     {
       "key": "g02629190102:02629_02_1901-0198:b",
       "sheet": 198,
       "part": "b",
-      "status": "unexamined",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6084844,
@@ -9145,8 +9145,8 @@
           -93.6014638
         ]
       ],
-      "report": null,
-      "note": null
+      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+      "note": "The two Washington/E 14th fit points agree within 2.03 m; two local checks give 3.75 m at the original. One parcel is shared across roles. The static mask contains the school envelope. Owner approved the inset after trimming. 198a remains deferred."
     },
     {
       "key": "g02629190102:02629_02_1901-0219:a",
@@ -9260,7 +9260,7 @@
       "key": "g02629190102:02629_02_1901-0165:",
       "sheet": 165,
       "part": null,
-      "status": "deferred",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5903418,
@@ -9277,20 +9277,20 @@
       ],
       "currentAnchors": [
         [
-          41.5903418,
-          -93.6030671
+          41.59034320664098,
+          -93.60311288237641
         ],
         [
-          41.5911068,
-          -93.5992264
+          41.591088419220426,
+          -93.59923824057792
         ],
         [
-          41.5869209,
-          -93.6017483
+          41.58687219650851,
+          -93.60193554196165
         ]
       ],
-      "report": "data/controls/east-screen-01.json",
-      "note": "Large absolute gain conflicts with the E 13th and Walnut join to 156. Rotation leaves that conflict. Verify historic lot continuity after Capitol expansion and resolve the northern seam."
+      "report": "docs/runs/20261229T005225Z-sheet-165-correction/placement.json",
+      "note": "The constrained affine fit improves the held Court and Vine corners and both archived historical aerial checks, while keeping the Walnut seam against approved 156 within paired picking uncertainty. Owner approved the position on 2026-12-31. Trimming review remains open."
     },
     {
       "key": "g02629190102:02629_02_1901-0166:",
@@ -9365,8 +9365,5 @@
       "note": "Moderate confidence. Four cadastral frontage corners at Scott and Maury support the original for provisional review. Agar and stockyard joins and runtime coverage remain unresolved. Owner visually reviewed the sheet and said it looks very accurate on 2026-12-21; see docs/review-20261221-sheet220.md. Stockyard join remains unresolved."
     }
   ],
-  "unchangedReview": [
-    "g02629190102:02629_02_1901-0160:a",
-    "g02629190101:02629_01_1901-0068:"
-  ]
+  "unchangedReview": []
 }
