@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "c963e4e17e60e8576ef8f725f57da65ac5b33be6",
-  "approvedCount": 89,
+  "reviewBlob": "641fb2e5548134385f1b6c909abe76ada2fcdd89",
+  "approvedCount": 81,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -2341,8 +2341,8 @@
           -93.6096191
         ]
       ],
-      "report": "docs/runs/20261231-edge-repairs/decisions.json",
-      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. The join to approved 182 differs by about 6 m at Small St, so 182's empty block outline and its printed 191 remain visible over the restored row. 191 to 192 joins differ 7 to 9 m. One held check 2.86 m."
+      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
+      "note": "Ends just below the block line, without the scale bar fragment. 182 no longer prints over it. Remaining: Small St is about 4 m narrower than drawn because 182 and 191 disagree there; measurements did not support moving either. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0201:",
@@ -3320,7 +3320,7 @@
       "key": "g02629190102:02629_02_1901-0187:",
       "sheet": 187,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5987291,
@@ -3349,14 +3349,14 @@
           -93.5934338
         ]
       ],
-      "report": "docs/runs/20261231-edge-repairs/measure-187.json",
-      "note": "First measurement: twelve unfitted block corners average 1.68 m RMSE from 2017 lot corners, maximum 2.89 m. East side within 1 m; west side about 2 m off. Joins to approved 186 and 188 differ about 2 to 3 m. Measured only; not displayed or moved."
+      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
+      "note": "First display. Full drawing between E 16th and E 17th. Remaining: West side about 2 m off modern lots; joins to 186 and 188 differ 2 to 3 m. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0200:",
       "sheet": 200,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.60293,
@@ -3385,8 +3385,8 @@
           -93.6049571
         ]
       ],
-      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "note": "Hubbell fit points agree within 0.88 m, and southern checks have 2.04 m original RMSE. The E 13th/Filmore return is displaced 3.46 m and the east extension lacks controls. Owner visually approved this unchanged placement on 2026-12-21; see docs/review-20261221-east-residential.md."
+      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
+      "note": "Removed the empty outlines, second hydrant and scale bar that lay over 192 and 193. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0210:",
@@ -3500,7 +3500,7 @@
       "key": "g02629190102:02629_02_1901-0193:",
       "sheet": 193,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6000956,
@@ -3529,8 +3529,8 @@
           -93.6035239
         ]
       ],
-      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "note": "Four Buchanan and Walker checks have 2.77 m original RMSE. A 1.10 m translation improves those checks and worsens the Filmore join to 200. The east seam toward 194 remains unchecked. Owner visually approved this unchanged placement on 2026-12-21; see docs/review-20261221-east-residential.md."
+      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
+      "note": "Houses next to E 14th now come from 194 alone. Removed the margin above Filmore, which 200 draws. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0196:",
@@ -3745,8 +3745,8 @@
           -93.6225647
         ]
       ],
-      "report": "docs/runs/20261231-edge-repairs/decisions.json",
-      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. The two halves have 1.3 to 2.8 m relative offset, now in an empty alley, so the block number 6 is doubled. Margin printing from approved 206 and 210 remains."
+      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
+      "note": "Joined to 208b down 2nd Ave instead of the block 6 alley. Remaining: Margin printing from 206 and 210 remains. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0208:b",
@@ -3781,8 +3781,8 @@
           -93.6195581
         ]
       ],
-      "report": "docs/runs/20261231-edge-repairs/decisions.json",
-      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. Same alley offset as 208a. The Oak Park High School inset is in neither crop and remains off the map."
+      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
+      "note": "Now draws all of block 6 at its own better fitting position, so the number 6 appears once. Remaining: Margin printing from 206 and 210 remains, including a compass and scale bar over block 6. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0063:",
@@ -3932,7 +3932,7 @@
       "key": "g02629190102:02629_02_1901-0229:p1",
       "sheet": 229,
       "part": "p1",
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5713994,
@@ -3961,14 +3961,14 @@
           -93.6173402
         ]
       ],
-      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
-      "note": "Five usable points place the Hillside panel. Original held RMSE of 2.34 m changes only to 2.08 m translated. School envelope is inside the crop and the Indianola join remains incomplete. Owner approved the position on 2026-12-31. Trimming review remains open."
+      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
+      "note": "Removed the empty outline, second Adams curve and printed 228 that lay over 228. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0229:p2",
       "sheet": 229,
       "part": "p2",
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5708688,
@@ -3997,8 +3997,8 @@
           -93.6139194
         ]
       ],
-      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
-      "note": "Three held points give 3.13 m at the original. The translation gain uses common cadastral and periodic alley evidence. The original frame includes the tested strip and the separate p3 panel is unresolved. Owner approved the position on 2026-12-31. Trimming review remains open."
+      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
+      "note": "Removed the heavy border, empty outline and printed 228 that lay over dwellings on 228. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0229:p3",
@@ -4112,7 +4112,7 @@
       "key": "g02629190102:02629_02_1901-0186:",
       "sheet": 186,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5981772,
@@ -4141,14 +4141,14 @@
           -93.5962446
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Walker through Des Moines fronts agree. Check the eastern join when 187 is available. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
+      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
+      "note": "Removed the empty outlines east of E 16th that 187 draws in full. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0188:",
       "sheet": 188,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5993365,
@@ -4177,8 +4177,8 @@
           -93.5904141
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Regular Maple and Lyon rows agree. Verify the diagonal east edge and 187 before any shift. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
+      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
+      "note": "Removed the margin west of E 17th that 187 draws in full. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0048:",
@@ -4832,7 +4832,7 @@
       "key": "g02629190102:02629_02_1901-0182:",
       "sheet": 182,
       "part": null,
-      "status": "approved",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5957633,
@@ -4862,7 +4862,7 @@
         ]
       ],
       "report": "docs/runs/20261231-west-review/182.json",
-      "note": "Similarity from scan pixels. 21 comparisons to 1957 improve from 16.10 to 5.16 m RMSE. Pennsylvania lacks verified west control. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Owner visually approved on 2026-12-31. Keep the displayed geometry locked."
+      "note": "Removed the empty block outline and printed 191 that repeated the row drawn on 191 north of Small. Remaining: Same Small St disagreement with 191. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0190:",
@@ -5444,7 +5444,7 @@
       "key": "g02629190102:02629_02_1901-0228:",
       "sheet": 228,
       "part": null,
-      "status": "retained_original",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5741989,
@@ -5461,20 +5461,20 @@
       ],
       "currentAnchors": [
         [
-          41.5741989,
-          -93.6146295
+          41.57419828299326,
+          -93.61462682384568
         ],
         [
-          41.5732731,
-          -93.6107859
+          41.57325291294687,
+          -93.61081230382419
         ],
         [
-          41.5707788,
-          -93.6162541
+          41.570874123280824,
+          -93.61615650582023
         ]
       ],
-      "report": "docs/runs/20261231-edge-repairs/decisions.json",
-      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. Approved 229p1 and 229p2 still print their own empty outlines and a heavy border across dwellings north of Hillside. Adams curves differ."
+      "report": "docs/runs/20261231-seam-cleanup/228.json",
+      "note": "Corrected position. The north end fitted but the error grew to 8 to 14 m at Hillside and Adams. Adams and Indianola now read as single streets. Remaining: Hillside differs from 229 by about 3 m. Only three lots west of Indianola have usable modern corners. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0008:",
@@ -5768,7 +5768,7 @@
       "key": "g02629190102:02629_02_1901-0239:",
       "sheet": 239,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5729178,
@@ -5797,8 +5797,8 @@
           -93.7125831
         ]
       ],
-      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
-      "note": "Six local checks give 0.96 m with 1.84 m worst. Fits raise the worst error. Two Maple joins to 240 agree within 0.91 m; the depot footprint is not independently fixed. Owner approved the position on 2026-12-31. Trimming review remains open."
+      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
+      "note": "Removed the empty outline, printed 237 and compass arrow that lay over 237a and 237b north of Elm. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0237:a",
@@ -7021,8 +7021,8 @@
           -93.6001234
         ]
       ],
-      "report": "docs/runs/20261231-edge-repairs/decisions.json",
-      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. About 1 m doubling on the few dwellings straddling 193 and 194. Held error 1.40 m."
+      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
+      "note": "Takes the whole lots beside E 14th, so each dwelling next to 193 is drawn once. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0217:",
@@ -9368,10 +9368,17 @@
   "unchangedReview": [
     "g02629190102:02629_02_1901-0192:",
     "g02629190102:02629_02_1901-0191:",
+    "g02629190102:02629_02_1901-0187:",
+    "g02629190102:02629_02_1901-0200:",
+    "g02629190102:02629_02_1901-0193:",
     "g02629190102:02629_02_1901-0208:a",
     "g02629190102:02629_02_1901-0208:b",
+    "g02629190102:02629_02_1901-0229:p1",
+    "g02629190102:02629_02_1901-0229:p2",
+    "g02629190102:02629_02_1901-0186:",
+    "g02629190102:02629_02_1901-0188:",
     "g02629190102:02629_02_1901-0213:a",
-    "g02629190102:02629_02_1901-0228:",
+    "g02629190102:02629_02_1901-0239:",
     "g02629190102:02629_02_1901-0237:a",
     "g02629190102:02629_02_1901-0237:b",
     "g02629190102:02629_02_1901-0194:"

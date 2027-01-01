@@ -4,24 +4,38 @@ Updated 2026-12-31. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 89 protected approvals, nine pending placements, 157 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 81 protected approvals, 18 pending placements, 156 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
-## Edge repairs awaiting owner review · December 31, 2026
+## Seam cleanup awaiting owner review · December 31, 2026
+
+From research `aa6015f`. Tyler's standing permission, verbatim:
+
+> TYLER'S PERMISSION: You may change anything on 1901 Revised if the evidence shows it's more accurate, including the edges and margins of sheets I already approved. This replaces my earlier "don't change approved sheets."
+
+His rules with it: trim only blank margin, labels or a duplicate drawing; never remove the only copy of a house, street or label; try edge fixes first and move an approved sheet only if measurements and its neighbours both clearly support it; save old versions; put back anything not clearly better; mark every changed sheet pending again even if approved before; leave the original Full Map and pins alone.
+
+[Report, evidence and rollback](runs/20261231-seam-cleanup/README.md). Revised shows 99 placements: 81 approved, 18 pending: 182, 186, 187, 188, 191, 192, 193, 194, 200, 208a, 208b, 213a, 228, 229p1, 229p2, 237a, 237b and 239. Eight of these were approved before (182, 186, 188, 193, 200, 229p1, 229p2, 239); their [approval records are saved](../data/controls/reopened-approvals-20261231.json). When Tyler approves one, restore its record to the lock with the new edges and update the checker. Only 228 moved. 187 is new. The 213a triangle is off the paper on every sheet and cannot be filled.
+
+`edgeRepairs` now takes priority over older trims, only for sheets awaiting review. Before publishing any trim, check lost black ink as well as lost buildings: a colour check alone missed two street and place names in this batch.
+
+Publication: prepared and checked locally; not yet verified live.
+
+## Edge repairs, first batch · December 31, 2026
 
 From research `9893a5d`, Tyler authorized an edge-only batch. [Report, review table and rollback](runs/20261231-edge-repairs/README.md). 191, 192, 194, 208a, 208b, 213a, 228, 237a and 237b are pending on 1901 Revised with repaired display edges at their original positions. Nothing is approved until Tyler says so. Approved sheets, Full Map and pins unchanged. Publication status is recorded at the end of this section.
 
 The new `edgeRepairs` viewer constant and [control file](../data/controls/revised-edge-repairs-20261231.json) override region, equivalent anchors and mask for display only. Do not copy those re-expressed anchors into `SHEETS`. The checker proves they match the originals within 1 mm.
 
-Known leftovers come from approved neighbours' margins: 182 over 191 at Small St (about 6 m), 200 over 192, 229p1/229p2 over 228, 239 compass over the Christian Church. Fixing them needs Tyler's permission to trim approved sheets.
+Known leftovers come from approved neighbours' margins: 182 over 191 at Small St (about 6 m), 200 over 192, 229p1/229p2 over 228, 239 compass over the Christian Church. Fixed in the seam cleanup above.
 
 187 measured for the first time: 1.68 m RMSE, moderate-high, still deferred and hidden. Showing it is a possible next step. Tyler decided on December 31, 2026 to keep 65b off the map as a reference panel (it holds only a compass, the sheet number and line ends). Do not raise it again. 237c stays a reference panel. 197a, 197b and 226 untouched.
 
-Publication: live on both sites. [Lab 387246a](https://github.com/TRJDSM/iowa-old-houses-lab/commit/387246ad74bd4dbc7222fb47678af8e635b58494) and [main 30213a3](https://github.com/TRJDSM/iowa-old-houses/commit/30213a3e628dc835ca04d4eda95a7961564f5927) served pages matched the committed files byte for byte on December 31, 2026. The Mac can push to both repositories through its `gh` sign-in. The batch is finished; stop here until Tyler replies.
+Publication: live on both sites. [Lab 387246a](https://github.com/TRJDSM/iowa-old-houses-lab/commit/387246ad74bd4dbc7222fb47678af8e635b58494) and [main 30213a3](https://github.com/TRJDSM/iowa-old-houses/commit/30213a3e628dc835ca04d4eda95a7961564f5927) served pages matched the committed files byte for byte on December 31, 2026. The Mac can push to both repositories through its `gh` sign-in.
 
 ## Bounded one-sheet offline checkpoint · December 31, 2026
 

@@ -116,10 +116,20 @@ assert.deepEqual(JSON.parse(html.match(/const margin47=(.*?);/)[1]),JSON.parse(r
 const southMasks = JSON.parse(read('data/controls/revised-south-edge-masks.json'));
 const southMaskLine = 'const revisedSouthMasks='+JSON.stringify(southMasks)+';\n';
 const approvedSouthKeys = ['0020:', '0022:'].map(n=>'g02629190101:02629_01_1901-'+n);
+// Approvals returned to pending by an owner-authorized display change. Keep the original record intact.
+const reopened=new Map(JSON.parse(read('data/controls/reopened-approvals-20261231.json')).approvals.map(a=>[a.key,a]));
+assert.equal(reopened.size,8);
+for(const [k,a] of reopened){
+  const e=tracker.entries.find(x=>x.key===k);
+  assert.ok(['retained_original','candidate_pending_review'].includes(e.status));
+  assert.deepEqual(e.currentAnchors,a.anchors);
+  assert.ok(fs.existsSync(a.approvalRecord)&&fs.existsSync(a.report));
+  assert.ok(!JSON.parse(read('data/approved-anchors.json')).approvals.some(x=>x.key===k));
+}
 const westKeys = ['0182:', '0183:'].map(n=>'g02629190102:02629_02_1901-'+n);
 for (const key of westKeys) {
   const e=tracker.entries.find(e=>e.key===key);
-  assert.equal(e.status,'approved');
+  assert.ok(e.status==='approved'||reopened.has(key));
   const trial=JSON.parse(read('docs/runs/20261231-west-review/'+e.sheet+'.json'));
   assert.equal(trial.key,key);
   assert.deepEqual(e.currentAnchors,trial.anchorAfter);
@@ -140,18 +150,9 @@ assert.equal(Object.keys(batchTrim).length,39);
 const batchLine = 'const reviewTrims='+JSON.stringify(batchTrim)+';\n';
 const batchUse = 'k:reviewTrims[s.id+":"+(s.part||"")]||revisedSouthMasks[s.id+":"+(s.part||"")]||s.k';
 const batchPaper = 'display1901.forEach((s,i)=>{if(reviewTrims[s.id+":"+(s.part||"")])sanReviewed._S[i].pb=null;});\n';
-for(const fragment of [batchLine,batchUse,batchPaper]) assert.equal(html.split(fragment).length,2);
-assert.ok(html.split('const sanReviewed=new SCV(')[1].split('\n')[0].includes(batchUse));
-assert.ok(html.indexOf(batchPaper)>html.indexOf('const sanReviewed=new SCV('));
-for(const [id,points] of Object.entries(batchTrim)){
-  const e=tracker.entries.find(x=>x.key===id);
-  assert.ok(e && (e.status==='approved'||unchanged.includes(id)));
-  assert.ok(!(id in southMasks));
-  assert.ok(points.length>=3&&points.every(p=>p.length===2&&p.every(v=>Number.isFinite(v)&&v>=0&&v<=1)));
-}
-// Display-only edge repairs for deferred originals awaiting review. Each override must keep the
-// baseline georeference exactly; only the visible source area may differ.
-const repairFile='data/controls/revised-edge-repairs-20261231.json';
+// Display-only edge repairs for sheets awaiting review. An override never moves a sheet: any re-expressed
+// anchors must match the baseline. Position changes belong in SHEETS with their own report.
+const repairFile='data/controls/revised-edge-repairs-20261231b.json';
 const repairs=JSON.parse(read(repairFile));
 const repairLine='const edgeRepairs='+JSON.stringify(repairs)+';\n';
 const repairUse='.map(s=>({...s,...edgeRepairs[s.id+":"+(s.part||"")]}))';
@@ -159,11 +160,13 @@ const repairPaper='display1901.forEach((s,i)=>{if(edgeRepairs[s.id+":"+(s.part||
 for(const fragment of [repairLine,repairUse,repairPaper]) assert.equal(html.split(fragment).length,2);
 assert.ok(html.includes('const sanReviewed=new SCV(display1901'+repairUse+'.map(s=>({u:'));
 assert.ok(html.indexOf(repairPaper)>html.indexOf('const sanReviewed=new SCV('));
-assert.equal(Object.keys(repairs).length,9);
+assert.equal(Object.keys(repairs).length,18);
+const repairFirst='k:(edgeRepairs[s.id+":"+(s.part||"")]||{}).k||reviewTrims[';
+assert.equal(html.split(repairFirst).length,2);
 for(const [id,r] of Object.entries(repairs)){
   const i=tracker.entries.findIndex(x=>x.key===id), e=tracker.entries[i], b=base.sheets[i];
-  assert.ok(e && e.status!=='candidate_pending_review');
-  assert.ok(!(id in batchTrim)&&!(id in southMasks));
+  // Only a sheet awaiting review may override saved edges. Approval needs an explicit checker change.
+  assert.ok(e && (e.status==='candidate_pending_review'||unchanged.includes(id)));
   assert.ok(Object.keys(r).every(k=>['r','a','k'].includes(k)));
   assert.ok(r.k.length>=3&&r.k.every(p=>p.length===2&&p.every(v=>Number.isFinite(v)&&v>=0&&v<=1)));
   assert.equal('r' in r,'a' in r);
@@ -175,7 +178,16 @@ for(const [id,r] of Object.entries(repairs)){
   const m=r.a.map(merc), at=(u,v)=>[0,1].map(j=>m[0][j]+u*(m[1][j]-m[0][j])+v*(m[2][j]-m[0][j]));
   [at(x,y),at(x+w,y),at(x,y+h)].forEach((p,n)=>p.forEach((v,j)=>assert.ok(Math.abs(v-merc(b.a[n])[j])<1e-3)));
 }
-const withoutRepairs=html.replace(repairLine,'').replace(repairUse,'').replace(repairPaper,'');
+const withoutRepairs=html.replace(repairLine,'').replace(repairUse,'').replace(repairPaper,'').replace(repairFirst,'k:reviewTrims[');
+for(const fragment of [batchLine,batchUse,batchPaper]) assert.equal(withoutRepairs.split(fragment).length,2);
+assert.ok(withoutRepairs.split('const sanReviewed=new SCV(')[1].split('\n')[0].includes(batchUse));
+assert.ok(html.indexOf(batchPaper)>html.indexOf('const sanReviewed=new SCV('));
+for(const [id,points] of Object.entries(batchTrim)){
+  const e=tracker.entries.find(x=>x.key===id);
+  assert.ok(e && (e.status==='approved'||unchanged.includes(id)));
+  assert.ok(!(id in southMasks));
+  assert.ok(points.length>=3&&points.every(p=>p.length===2&&p.every(v=>Number.isFinite(v)&&v>=0&&v<=1)));
+}
 const withoutBatch=withoutRepairs.replace(batchLine,'').replace(batchUse,southMaskFragment).replace(batchPaper,'');
 assert.equal(withoutBatch.split(southMaskLine).length,2);
 assert.equal(withoutBatch.split(southMaskFragment).length,2);
@@ -201,7 +213,7 @@ assert.equal(tracker.approvedCount,locked.size);
 const ownerBatch=JSON.parse(read('docs/review-20261231-batch.json'));
 assert.equal(new Set(ownerBatch.map(e=>e.key)).size,29);
 for (const entry of ownerBatch) {
-  const approved=locked.get(entry.key);
+  const approved=locked.get(entry.key)||reopened.get(entry.key);
   assert.ok(approved);
   assert.deepEqual(approved.anchors,entry.anchors);
   assert.equal(approved.report,entry.report);

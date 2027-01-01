@@ -1846,6 +1846,16 @@
             "docs/runs/20261231-edge-repairs/decisions.json"
           ],
           "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Ends just below the block line, without the scale bar fragment. 182 no longer prints over it. Remaining: Small St is about 4 m narrower than drawn because 182 and 191 disagree there; measurements did not support moving either.",
+          "source": [
+            "docs/runs/20261231-seam-cleanup/README.md",
+            "docs/runs/20261231-seam-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3059,6 +3069,16 @@
             "docs/runs/20261231-edge-repairs/measure-187.json"
           ],
           "basis": "Printed 1901 corners against separated 2017 parcel corners; no fit applied."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "First display. Full drawing between E 16th and E 17th. Remaining: West side about 2 m off modern lots; joins to 186 and 188 differ 2 to 3 m.",
+          "source": [
+            "docs/runs/20261231-seam-cleanup/README.md",
+            "docs/runs/20261231-seam-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -3110,6 +3130,16 @@
             "docs/runs/20261222T062644Z-east-residential/decisions.json"
           ],
           "basis": "owner visual approval; no change in measured confidence"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Removed the empty outlines, second hydrant and scale bar that lay over 192 and 193. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-seam-cleanup/README.md",
+            "docs/runs/20261231-seam-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3302,6 +3332,16 @@
             "docs/runs/20261222T062644Z-east-residential/decisions.json"
           ],
           "basis": "owner visual approval; no change in measured confidence"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Houses next to E 14th now come from 194 alone. Removed the margin above Filmore, which 200 draws. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-seam-cleanup/README.md",
+            "docs/runs/20261231-seam-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3565,6 +3605,16 @@
             "docs/runs/20261231-edge-repairs/decisions.json"
           ],
           "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Joined to 208b down 2nd Ave instead of the block 6 alley. Remaining: Margin printing from 206 and 210 remains.",
+          "source": [
+            "docs/runs/20261231-seam-cleanup/README.md",
+            "docs/runs/20261231-seam-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3614,6 +3664,16 @@
             "docs/runs/20261231-edge-repairs/decisions.json"
           ],
           "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Now draws all of block 6 at its own better fitting position, so the number 6 appears once. Remaining: Margin printing from 206 and 210 remains, including a compass and scale bar over block 6.",
+          "source": [
+            "docs/runs/20261231-seam-cleanup/README.md",
+            "docs/runs/20261231-seam-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3802,6 +3862,16 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Removed the empty outline, second Adams curve and printed 228 that lay over 228. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-seam-cleanup/README.md",
+            "docs/runs/20261231-seam-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3860,6 +3930,16 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Removed the heavy border, empty outline and printed 228 that lay over dwellings on 228. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-seam-cleanup/README.md",
+            "docs/runs/20261231-seam-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4003,6 +4083,16 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Removed the empty outlines east of E 16th that 187 draws in full. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-seam-cleanup/README.md",
+            "docs/runs/20261231-seam-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4045,6 +4135,16 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Removed the margin west of E 17th that 187 draws in full. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-seam-cleanup/README.md",
+            "docs/runs/20261231-seam-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4824,6 +4924,16 @@
             "docs/runs/20261231-west-review/182.json"
           ],
           "basis": "Visual acceptance at the published geometry. No new geographic measurement."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-low",
+          "reason": "Removed the empty block outline and printed 191 that repeated the row drawn on 191 north of Small. Remaining: Same Small St disagreement with 191. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-seam-cleanup/README.md",
+            "docs/runs/20261231-west-review/182.json"
+          ],
+          "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -5599,6 +5709,16 @@
             "docs/runs/20261231-edge-repairs/decisions.json"
           ],
           "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Corrected position. The north end fitted but the error grew to 8 to 14 m at Hillside and Adams. Adams and Indianola now read as single streets. Remaining: Hillside differs from 229 by about 3 m. Only three lots west of Indianola have usable modern corners.",
+          "source": [
+            "docs/runs/20261231-seam-cleanup/README.md",
+            "docs/runs/20261231-seam-cleanup/228.json"
+          ],
+          "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6022,6 +6142,16 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Removed the empty outline, printed 237 and compass arrow that lay over 237a and 237b north of Elm. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-seam-cleanup/README.md",
+            "docs/runs/20261231-seam-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -7157,6 +7287,16 @@
             "docs/runs/20261231-edge-repairs/decisions.json"
           ],
           "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Takes the whole lots beside E 14th, so each dwelling next to 193 is drawn once.",
+          "source": [
+            "docs/runs/20261231-seam-cleanup/README.md",
+            "docs/runs/20261231-seam-cleanup/decisions.json"
+          ],
+          "basis": "Before and after renders from live LOC images, coloured building loss check, and 2017 lot corners where noted."
         }
       ],
       "initialTrackerStatus": "unexamined",
