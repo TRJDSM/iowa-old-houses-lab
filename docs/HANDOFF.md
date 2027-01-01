@@ -4,7 +4,7 @@ Updated 2027-01-01. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 90 protected approvals, 76 pending placements, 121 deferred, three rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 90 protected approvals, 76 pending placements, 93 deferred, one rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
@@ -27,7 +27,8 @@ After each batch send one TYLER: CHECK THIS list by page number, new pages first
 - **Batch 5, pending review:** Twelve new pages (2, 5, 36, 38, 67, 70a, 70b, 78, 85, 88, 89, 180). Nine neighbors had edges recut. [Report](runs/20270101-batch-5/README.md). Published and verified byte for byte on both sites: [lab fcefe66](https://github.com/TRJDSM/iowa-old-houses-lab/commit/fcefe6656b8ac9c8194e5179d64541a7e9abfc78), [main 2b137cc](https://github.com/TRJDSM/iowa-old-houses/commit/2b137cc723ef34e679ec451cba349aa3c7b6a8c0).
 - **Batch 6, pending review:** Seven new pages (3, 13, 17, 30, 42, 53, 221a). Three neighbors (8, 9, 29) had edges recut. [Report](runs/20270101-batch-6/README.md). Published and verified byte for byte on both sites: [lab daa73a6](https://github.com/TRJDSM/iowa-old-houses-lab/commit/daa73a61fcba743bbd89061c792d61ee269f3151), [main c5b0291](https://github.com/TRJDSM/iowa-old-houses/commit/c5b0291b3ae1863542887a98a6205645bce203db).
 - **Now:** 166 visible, 90 approved, 76 pending.
-- **Next:** retest the remaining deferred sheets against batch 6, then list approved sheets more than 5 ft off.
+- **Overnight run finished.** In progress: nothing. [Approved sheets over 5 ft off, and why leftovers stay deferred](runs/20270101-overnight-close/README.md). No approved sheet was changed by that measurement.
+- **Next:** Tyler reviews the 76 pending placements. Nothing is approved until Tyler says so. Open question for Tyler: 164 and approved 165 disagree at E 11th St by 65 ft or more; may 165 be re-examined?
 
 ## Owner approval of 20 more placements · January 1, 2027
 
