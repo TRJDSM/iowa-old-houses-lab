@@ -118,14 +118,17 @@ const southMasks = JSON.parse(read('data/controls/revised-south-edge-masks.json'
 const southMaskLine = 'const revisedSouthMasks='+JSON.stringify(southMasks)+';\n';
 const approvedSouthKeys = ['0020:', '0022:'].map(n=>'g02629190101:02629_01_1901-'+n);
 // Approvals returned to pending by an owner-authorized display change. Keep the original record intact.
-const reopened=new Map(JSON.parse(read('data/controls/reopened-approvals-20261231.json')).approvals.map(a=>[a.key,a]));
-assert.equal(reopened.size,17);
-for(const [k,a] of reopened){
+const reopenedList=JSON.parse(read('data/controls/reopened-approvals-20261231.json')).approvals;
+assert.equal(reopenedList.length,23);
+// A sheet reopened twice has two records. The oldest is the original approval.
+const reopened=new Map([...reopenedList].reverse().map(a=>[a.key,a]));
+for(const a of reopenedList){
+  const k=a.key;
   const e=tracker.entries.find(x=>x.key===k);
   assert.ok(['retained_original','candidate_pending_review','approved'].includes(e.status));
   assert.deepEqual(e.currentAnchors,a.anchors);
-  // Sheet 27 predates approval files. Its record names the locked viewer blob, which must still exist.
-  const blob=k==='g02629190101:02629_01_1901-0027:'&&a.approvalRecord.match(/locked in viewer blob ([0-9a-f]{40})$/);
+  // Sheets 11 and 27 predate approval files. Their records name the locked viewer blob, which must still exist.
+  const blob=['0011:','0027:'].some(n=>k==='g02629190101:02629_01_1901-'+n)&&a.approvalRecord.match(/locked in viewer blob ([0-9a-f]{40})$/);
   assert.ok(blob?git('cat-file','-t',blob[1])==='blob':fs.existsSync(a.approvalRecord));
   assert.ok(fs.existsSync(a.report));
   // The earlier record is history. A sheet approved again needs its own newer record.
@@ -158,16 +161,19 @@ const batchLine = 'const reviewTrims='+JSON.stringify(batchTrim)+';\n';
 const batchUse = 'k:reviewTrims[s.id+":"+(s.part||"")]||revisedSouthMasks[s.id+":"+(s.part||"")]||s.k';
 const batchPaper = 'display1901.forEach((s,i)=>{if(reviewTrims[s.id+":"+(s.part||"")])sanReviewed._S[i].pb=null;});\n';
 // Display-only edge repairs for sheets awaiting review. An override never moves a sheet: any re-expressed
-// anchors must match the baseline. Position changes belong in SHEETS with their own report.
-const repairFile='data/controls/revised-edge-repairs-20261231d.json';
+// anchors must match the recorded current position. Position changes belong in SHEETS with their own report.
+const repairFile='data/controls/revised-edge-repairs-20270101a.json';
 const repairs=JSON.parse(read(repairFile));
 const repairLine='const edgeRepairs='+JSON.stringify(repairs)+';\n';
 const repairUse='.map(s=>({...s,...edgeRepairs[s.id+":"+(s.part||"")]}))';
 const repairPaper='display1901.forEach((s,i)=>{if(edgeRepairs[s.id+":"+(s.part||"")])sanReviewed._S[i].pb=null;});\n';
-for(const fragment of [repairLine,repairUse,repairPaper]) assert.equal(html.split(fragment).length,2);
+// 47 keeps its pinned margin exception. This later line lets an edge repair trim it.
+const repair47='// Owner-authorized trim of 47. The pinned margin exception above stays as approved history.\n{const k47="g02629190101:02629_01_1901-0047:",s47=sanReviewed._S.find(t=>t.u.includes("1901-0047/"));if(s47&&edgeRepairs[k47])s47.k=edgeRepairs[k47].k;}\n';
+assert.ok(html.indexOf(repair47)>html.indexOf('original47.k=margin47.s47'));
+for(const fragment of [repairLine,repairUse,repairPaper,repair47]) assert.equal(html.split(fragment).length,2);
 assert.ok(html.includes('const sanReviewed=new SCV(display1901'+repairUse+'.map(s=>({u:'));
 assert.ok(html.indexOf(repairPaper)>html.indexOf('const sanReviewed=new SCV('));
-assert.equal(Object.keys(repairs).length,40);
+assert.equal(Object.keys(repairs).length,55);
 const repairFirst='k:(edgeRepairs[s.id+":"+(s.part||"")]||{}).k||reviewTrims[';
 assert.equal(html.split(repairFirst).length,2);
 for(const [id,r] of Object.entries(repairs)){
@@ -188,11 +194,11 @@ for(const [id,r] of Object.entries(repairs)){
   // Compare in the viewer's own Web Mercator plane, in metres, with a 1 mm limit.
   const merc=([lat,lng])=>[6378137*Math.log(Math.tan(Math.PI/4+lat*Math.PI/360)),6378137*lng*Math.PI/180];
   const m=r.a.map(merc), at=(u,v)=>[0,1].map(j=>m[0][j]+u*(m[1][j]-m[0][j])+v*(m[2][j]-m[0][j]));
-  [at(x,y),at(x+w,y),at(x,y+h)].forEach((p,n)=>p.forEach((v,j)=>assert.ok(Math.abs(v-merc(b.a[n])[j])<1e-3)));
+  [at(x,y),at(x+w,y),at(x,y+h)].forEach((p,n)=>p.forEach((v,j)=>assert.ok(Math.abs(v-merc(e.currentAnchors[n])[j])<1e-3)));
 }
 // Locked edges cannot be dropped from the viewer without returning the sheet to review.
 for(const a of JSON.parse(read('data/approved-anchors.json')).approvals) if(a.edges) assert.ok(a.key in repairs);
-const withoutRepairs=html.replace(repairLine,'').replace(repairUse,'').replace(repairPaper,'').replace(repairFirst,'k:reviewTrims[');
+const withoutRepairs=html.replace(repairLine,'').replace(repairUse,'').replace(repairPaper,'').replace(repair47,'').replace(repairFirst,'k:reviewTrims[');
 for(const fragment of [batchLine,batchUse,batchPaper]) assert.equal(withoutRepairs.split(fragment).length,2);
 assert.ok(withoutRepairs.split('const sanReviewed=new SCV(')[1].split('\n')[0].includes(batchUse));
 assert.ok(html.indexOf(batchPaper)>html.indexOf('const sanReviewed=new SCV('));
@@ -255,7 +261,7 @@ for (const n of ['0063','0073']) {
 }
 // Sheet 47 was approved at its original anchors. Preserve the pending-review evidence.
 const key47 = 'g02629190101:02629_01_1901-0047:';
-const approved47 = locked.get(key47);
+const approved47 = reopened.get(key47)||locked.get(key47);
 assert.ok(approved47);
 assert.deepEqual(approved47.anchors,base.sheets.find(s=>key(s)===key47).a);
 assert.equal(approved47.report,'data/controls/sheet47-original.json');

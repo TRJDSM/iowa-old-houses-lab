@@ -1,0 +1,112 @@
+{
+ "key": "g02629190102:02629_02_1901-0163:",
+ "sheet": 163,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 16,
+  "ftWas": 13.0,
+  "ftNow": 3.3,
+  "ftMedian": 3.3,
+  "ftWorst": 8.2,
+  "moved": 22.6
+ },
+ "anchorBefore": [
+  [
+   41.5893179,
+   -93.6097455
+  ],
+  [
+   41.5901069,
+   -93.6058638
+  ],
+  [
+   41.5859153,
+   -93.6084671
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5892957,
+   -93.6097021
+  ],
+  [
+   41.5900661,
+   -93.6057905
+  ],
+  [
+   41.585841,
+   -93.6084857
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.968111,
+    0.131906
+   ],
+   [
+    0.600111,
+    0.131906
+   ],
+   [
+    0.600111,
+    0.074906
+   ],
+   [
+    0.570789,
+    0.074906
+   ],
+   [
+    0.570773,
+    0.097439
+   ],
+   [
+    0.055889,
+    0.100272
+   ],
+   [
+    0.055889,
+    0.886023
+   ],
+   [
+    0.786093,
+    0.878409
+   ],
+   [
+    0.786844,
+    0.975094
+   ],
+   [
+    0.968111,
+    0.975094
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-01.json",
+  "note": "Northern fit at Walnut and Court degrades the lower alley checks. Confirm the rail approach, eastern clearance and alley identity before shifting near 162.",
+  "currentAnchors": [
+   [
+    41.5893179,
+    -93.6097455
+   ],
+   [
+    41.5901069,
+    -93.6058638
+   ],
+   [
+    41.5859153,
+    -93.6084671
+   ]
+  ]
+ },
+ "change": "Corrected position. It was 26 ft from 162 and now meets it within about 4 ft. The white gap at Vine is closed.",
+ "limitations": "No clear check east of E 8th.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-1/README.md"
+}

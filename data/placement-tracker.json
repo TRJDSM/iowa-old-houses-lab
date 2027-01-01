@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "7242a04427795d7fb698aab063ba0264c29a8c2a",
-  "approvedCount": 112,
+  "reviewBlob": "1a3bedcb110c932bb54f7d8751dd1b5a6ae813ff",
+  "approvedCount": 106,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -1556,7 +1556,7 @@
       "key": "g02629190101:02629_01_1901-0059:a",
       "sheet": 59,
       "part": "a",
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.606464,
@@ -1573,26 +1573,26 @@
       ],
       "currentAnchors": [
         [
-          41.606464,
-          -93.6468156
+          41.6064621,
+          -93.6467584
         ],
         [
-          41.6064622,
-          -93.6452033
+          41.6064577,
+          -93.6453036
         ],
         [
-          41.6029939,
-          -93.6468651
+          41.6029969,
+          -93.6467768
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "East and west limits disagree along the Clark to Forest grid. Verify street width and the independent ends of the strip."
+      "report": "docs/runs/20270101-batch-1/59a.json",
+      "note": "Corrected position. The old one stretched this strip sideways. Houses it shares with 60w now land within about 2 ft. Remaining: One of eight spots is 22 ft off, north of Clark. 21st St is labelled twice. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0059:b",
       "sheet": 59,
       "part": "b",
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6064663,
@@ -1609,26 +1609,26 @@
       ],
       "currentAnchors": [
         [
-          41.6064663,
-          -93.64526
+          41.6064527,
+          -93.6452365
         ],
         [
-          41.6064663,
-          -93.6438256
+          41.6064527,
+          -93.6438491
         ],
         [
-          41.6029737,
-          -93.64526
+          41.6029873,
+          -93.6452365
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "The two sides suggest different offsets along the strip. Identify full-width corners instead of repeated lot divisions."
+      "report": "docs/runs/20270101-batch-1/59b.json",
+      "note": "Corrected position, at Sanborn's own scale. Remaining: One of seven spots is 19 ft off, north of Clark. Houses shared with 60e differ by about 5 ft. 20th and 21st St are labelled twice. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0059:c",
       "sheet": 59,
       "part": "c",
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6064712,
@@ -1645,26 +1645,26 @@
       ],
       "currentAnchors": [
         [
-          41.6064712,
-          -93.6438223
+          41.6064623,
+          -93.6437766
         ],
         [
-          41.6064712,
-          -93.6425837
+          41.6064534,
+          -93.6425697
         ],
         [
-          41.6029786,
-          -93.6438223
+          41.6029963,
+          -93.6438225
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "Most axial lines agree but the east end peaks one lot away. Need named intersections at both ends and a check against 59b."
+      "report": "docs/runs/20270101-batch-1/59c.json",
+      "note": "Corrected position, at Sanborn's own scale. Remaining: 20th St is labelled twice. Nothing is shown south of it yet. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0057:a",
       "sheet": 57,
       "part": "a",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6068993,
@@ -1693,8 +1693,8 @@
           -93.6509653
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "Clark and Forest strip has west-side drift. Check both ends against the adjoining strip and identify surviving corners."
+      "report": "docs/runs/20270101-batch-1/decisions.json",
+      "note": "First display at the original position. Remaining: 24th St is labelled twice. No clear check along 25th St. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0057:b",
@@ -2060,7 +2060,7 @@
       "key": "g02629190101:02629_01_1901-0060:w",
       "sheet": 60,
       "part": "w",
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6035997,
@@ -2089,14 +2089,14 @@
           -93.6468347
         ]
       ],
-      "report": "docs/runs/20261231-next-batch/decisions.json",
-      "note": "First display. North and south block edges within 0.5 m. Remaining: No independent east-west check. The east half 60e is still unfinished, so the sheet stops at 21st. Approved by Tyler as displayed on January 1, 2027."
+      "report": "docs/runs/20270101-batch-1/decisions.json",
+      "note": "Gives up the strip north of Carpenter where 60 leaves out three houses and three sheds that 59 draws. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0060:e",
       "sheet": 60,
       "part": "e",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6035971,
@@ -2125,8 +2125,8 @@
           -93.6452225
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "Carpenter frontages differ near the split and the east end has little independent support. Check the join with 60w and a surviving eastern lot."
+      "report": "docs/runs/20270101-batch-1/decisions.json",
+      "note": "First display of the block from 21st to 20th only, at the original position. Remaining: The block from 20th to 19th stays hidden. Sanborn squeezed 20th St, so its houses land about 27 ft west of the same houses on 59c. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0036:",
@@ -2744,7 +2744,7 @@
       "key": "g02629190101:02629_01_1901-0066:",
       "sheet": 66,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6027651,
@@ -2773,8 +2773,8 @@
           -93.6319996
         ]
       ],
-      "report": "data/controls/north-screen-01.json",
-      "note": "Mary and Indiana fit worsens University and North. No change. Check the 8th frontage separately as the corner at Indiana is ambiguous. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
+      "report": "docs/runs/20270101-batch-1/decisions.json",
+      "note": "Removed the bottom margin, scale bar and printed 48 that lay over houses on 48. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0071:a",
@@ -4040,7 +4040,7 @@
       "key": "g02629190101:02629_01_1901-0047:",
       "sheet": 47,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5998406,
@@ -4069,8 +4069,8 @@
           -93.6362428
         ]
       ],
-      "report": "data/controls/sheet47-original.json",
-      "note": "Tyler visually approved the original placement and corroborated its alignment through firsthand experience digging on the block."
+      "report": "docs/runs/20270101-batch-1/decisions.json",
+      "note": "Removed the wide blank margin east of 11th St that lay over 48, with its printed 48 and its copy of Lincoln St. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0153:",
@@ -4184,7 +4184,7 @@
       "key": "g02629190101:02629_01_1901-0048:",
       "sheet": 48,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5997789,
@@ -4213,8 +4213,8 @@
           -93.6333328
         ]
       ],
-      "report": "data/controls/north-screen-01.json",
-      "note": "Charles and Grove show residuals on the 9th side. Used this scan for the 49 seam. Need confirmed corners at the west end of Lincoln before moving the sheet."
+      "report": "docs/runs/20270101-batch-1/decisions.json",
+      "note": "First display at the original position. 47's wide margin is trimmed off it. Remaining: Lots along 9th St sit about 20 ft off because Sanborn drew the last half block narrow. 65's printed 48 and library stamp still show over Enos Ave. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0199:",
@@ -6092,7 +6092,7 @@
       "key": "g02629190102:02629_02_1901-0152:",
       "sheet": 152,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5910799,
@@ -6109,20 +6109,20 @@
       ],
       "currentAnchors": [
         [
-          41.5910799,
-          -93.6155685
+          41.5910768,
+          -93.6155802
         ],
         [
-          41.5918493,
-          -93.6118081
+          41.5918477,
+          -93.6116687
         ],
         [
-          41.5876101,
-          -93.6142901
+          41.5876224,
+          -93.614363
         ]
       ],
-      "report": "data/controls/east-screen-01.json",
-      "note": "Grand and Locust are close but the northern cross streets have lost continuity. Resolve the E 4th to E 5th Walnut seam with 162."
+      "report": "docs/runs/20270101-batch-1/152.json",
+      "note": "Corrected position. Hydrants and street lines on E 5th now meet 153. Remaining: One of fourteen spots is 20 ft off, by the railroad. E 5th St is labelled twice. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0157:",
@@ -6452,7 +6452,7 @@
       "key": "g02629190102:02629_02_1901-0161:",
       "sheet": 161,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5879343,
@@ -6469,26 +6469,26 @@
       ],
       "currentAnchors": [
         [
-          41.5879343,
-          -93.6167253
+          41.587957,
+          -93.6167473
         ],
         [
-          41.5887171,
-          -93.6128559
+          41.5887428,
+          -93.6128412
         ],
         [
-          41.5845155,
-          -93.6155125
+          41.5845071,
+          -93.6155066
         ]
       ],
-      "report": "data/controls/east-screen-01.json",
-      "note": "Court and the southern streets are close. The upper blocks and E 4th rail approach need surviving controls before resolving 162."
+      "report": "docs/runs/20270101-batch-1/161.json",
+      "note": "Corrected position. Tracks now run into 162. Remaining: One spot near the river is 11 ft off. The riverbank has no check. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0162:",
       "sheet": 162,
       "part": null,
-      "status": "approved",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5886488,
@@ -6518,13 +6518,13 @@
         ]
       ],
       "report": "docs/runs/20261231-next-batch/162.json",
-      "note": "Corrected position. A small stretch lowers held-out error from 2.46 to 0.59 m; measured again afterwards at 0.4 m. Remaining: Part of the printed 153 and its compass remain north of Walnut. Approved by Tyler as displayed on January 1, 2027."
+      "note": "Removed the margins west of the alley and north of Walnut that lay over 161 and 152. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0171:",
       "sheet": 171,
       "part": null,
-      "status": "approved",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5856999,
@@ -6554,7 +6554,7 @@
         ]
       ],
       "report": "docs/runs/20261231-next-batch/171.json",
-      "note": "Corrected position. Moved 3.25 m north and 0.83 m west. Held-out error falls from 2.92 to 0.97 m, and the tracks meet 172. Remaining: One edge at the south end still reads about 3 m off. Printed 172 remains beside the shed east of S.E. 5th. Approved by Tyler as displayed on January 1, 2027."
+      "note": "Removed the printed 171, the compass and the margin west of S.E. 3rd that lay over 169. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0170:a",
@@ -6776,7 +6776,7 @@
       "key": "g02629190102:02629_02_1901-0154:",
       "sheet": 154,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5924131,
@@ -6793,26 +6793,26 @@
       ],
       "currentAnchors": [
         [
-          41.5924131,
-          -93.6089117
+          41.5924324,
+          -93.6088961
         ],
         [
-          41.5932399,
-          -93.6049143
+          41.5932512,
+          -93.6050021
         ],
         [
-          41.5890661,
-          -93.6076263
+          41.5889934,
+          -93.6076033
         ]
       ],
-      "report": "data/controls/east-screen-01.json",
-      "note": "The diagonal west of E 9th and the changed Capitol grounds interrupt the Walnut approach. Need pre-expansion street and lot limits."
+      "report": "docs/runs/20270101-batch-1/154.json",
+      "note": "Corrected position. It now meets 153 at Pennsylvania and 163 at Walnut. Remaining: Only eight spots, none on the Capitol grounds. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0163:",
       "sheet": 163,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5893179,
@@ -6829,20 +6829,20 @@
       ],
       "currentAnchors": [
         [
-          41.5893179,
-          -93.6097455
+          41.5892957,
+          -93.6097021
         ],
         [
-          41.5901069,
-          -93.6058638
+          41.5900661,
+          -93.6057905
         ],
         [
-          41.5859153,
-          -93.6084671
+          41.585841,
+          -93.6084857
         ]
       ],
-      "report": "data/controls/east-screen-01.json",
-      "note": "Northern fit at Walnut and Court degrades the lower alley checks. Confirm the rail approach, eastern clearance and alley identity before shifting near 162."
+      "report": "docs/runs/20270101-batch-1/163.json",
+      "note": "Corrected position. It was 26 ft from 162 and now meets it within about 4 ft. The white gap at Vine is closed. Remaining: No clear check east of E 8th. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0164:",
@@ -6884,7 +6884,7 @@
       "key": "g02629190102:02629_02_1901-0169:",
       "sheet": 169,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.585053,
@@ -6913,8 +6913,8 @@
           -93.6147748
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Vine and Raccoon appear closer than the intervening Market and Elm rows. Verify the old gas works and river edge before using interior divisions."
+      "report": "docs/runs/20270101-batch-1/decisions.json",
+      "note": "First display at the original position. Its tracks and lot lines meet 171 within about 1 ft. Remaining: Three spots by the river along S.E. 1st are 15 to 22 ft off, perhaps because the street changed later. Two attempts to move the sheet did not improve it. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0172:",
@@ -7676,7 +7676,7 @@
       "key": "g02629190101:02629_01_1901-0011:",
       "sheet": 11,
       "part": null,
-      "status": "approved",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.58781084260351,
@@ -7705,14 +7705,14 @@
           -93.63063203448282
         ]
       ],
-      "report": "data/controls/sheet11-26-absolute-diagnostic.json",
-      "note": null
+      "report": "docs/runs/20270101-batch-1/11.json",
+      "note": "Removed the margin and partial outlines east of 8th St that lay over 12. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0012:",
       "sheet": 12,
       "part": null,
-      "status": "rejected",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5883567,
@@ -7729,20 +7729,20 @@
       ],
       "currentAnchors": [
         [
-          41.5883567,
-          -93.6289582
+          41.5883042,
+          -93.6288481
         ],
         [
-          41.5891385,
-          -93.624874
+          41.5890839,
+          -93.6249397
         ],
         [
-          41.5848706,
-          -93.6277414
+          41.5848694,
+          -93.6276233
         ]
       ],
-      "report": "data/controls/central-screen-01.json",
-      "note": "Reject translation and rigid models. Both worsen 6th and Walnut while improving the west. Need independent evidence of historic block dimensions and the 11, 28 and 13 joins before any scale test."
+      "report": "docs/runs/20270101-batch-1/12.json",
+      "note": "Corrected position. The old position stretched the sheet; it is now at Sanborn's own scale. Remaining: High St joins at a slight angle to 24. The Younkers note south of Walnut stands alone until sheet 7 is added. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0010:a",
@@ -9365,5 +9365,13 @@
       "note": "Moderate confidence. Four cadastral frontage corners at Scott and Maury support the original for provisional review. Agar and stockyard joins and runtime coverage remain unresolved. Owner visually reviewed the sheet and said it looks very accurate on 2026-12-21; see docs/review-20261221-sheet220.md. Stockyard join remains unresolved."
     }
   ],
-  "unchangedReview": []
+  "unchangedReview": [
+    "g02629190101:02629_01_1901-0057:a",
+    "g02629190101:02629_01_1901-0060:w",
+    "g02629190101:02629_01_1901-0060:e",
+    "g02629190101:02629_01_1901-0066:",
+    "g02629190101:02629_01_1901-0047:",
+    "g02629190101:02629_01_1901-0048:",
+    "g02629190102:02629_02_1901-0169:"
+  ]
 }

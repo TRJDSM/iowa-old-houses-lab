@@ -1,0 +1,124 @@
+{
+ "key": "g02629190102:02629_02_1901-0154:",
+ "sheet": 154,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 8,
+  "ftWas": 14.0,
+  "ftNow": 1.5,
+  "ftMedian": 0.8,
+  "ftWorst": 4.1,
+  "moved": 23.1
+ },
+ "anchorBefore": [
+  [
+   41.5924131,
+   -93.6089117
+  ],
+  [
+   41.5932399,
+   -93.6049143
+  ],
+  [
+   41.5890661,
+   -93.6076263
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5924324,
+   -93.6088961
+  ],
+  [
+   41.5932512,
+   -93.6050021
+  ],
+  [
+   41.5889934,
+   -93.6076033
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.124972,
+    0.883863
+   ],
+   [
+    0.123856,
+    0.940855
+   ],
+   [
+    0.491803,
+    0.946025
+   ],
+   [
+    0.491429,
+    0.965094
+   ],
+   [
+    0.968111,
+    0.965094
+   ],
+   [
+    0.968111,
+    0.015906
+   ],
+   [
+    0.955772,
+    0.015906
+   ],
+   [
+    0.955485,
+    0.034699
+   ],
+   [
+    0.209655,
+    0.030039
+   ],
+   [
+    0.210056,
+    0.015906
+   ],
+   [
+    0.144909,
+    0.015906
+   ],
+   [
+    0.111493,
+    0.157611
+   ],
+   [
+    0.096768,
+    0.883467
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-01.json",
+  "note": "The diagonal west of E 9th and the changed Capitol grounds interrupt the Walnut approach. Need pre-expansion street and lot limits.",
+  "currentAnchors": [
+   [
+    41.5924131,
+    -93.6089117
+   ],
+   [
+    41.5932399,
+    -93.6049143
+   ],
+   [
+    41.5890661,
+    -93.6076263
+   ]
+  ]
+ },
+ "change": "Corrected position. It now meets 153 at Pennsylvania and 163 at Walnut.",
+ "limitations": "Only eight spots, none on the Capitol grounds.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-1/README.md"
+}

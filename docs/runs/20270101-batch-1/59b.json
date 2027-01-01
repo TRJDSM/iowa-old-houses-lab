@@ -1,0 +1,111 @@
+{
+ "key": "g02629190101:02629_01_1901-0059:b",
+ "sheet": 59,
+ "part": "b",
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 7,
+  "ftWas": 7.5,
+  "ftNow": 4.6,
+  "ftMedian": 2.5,
+  "ftWorst": 18.9,
+  "moved": 8.0
+ },
+ "anchorBefore": [
+  [
+   41.6064663,
+   -93.64526
+  ],
+  [
+   41.6064663,
+   -93.6438256
+  ],
+  [
+   41.6029737,
+   -93.64526
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.6064527,
+   -93.6452365
+  ],
+  [
+   41.6064527,
+   -93.6438491
+  ],
+  [
+   41.6029873,
+   -93.6452365
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "r": "full",
+  "a": [
+   [
+    41.606452700000006,
+    -93.64664238464479
+   ],
+   [
+    41.606452700000006,
+    -93.64259760460918
+   ],
+   [
+    41.60291657561308,
+    -93.64664238464479
+   ]
+  ],
+  "k": [
+   [
+    0.694111,
+    0.975095
+   ],
+   [
+    0.694111,
+    0.012905
+   ],
+   [
+    0.344384,
+    0.012905
+   ],
+   [
+    0.344384,
+    0.834347
+   ],
+   [
+    0.678689,
+    0.831834
+   ],
+   [
+    0.680142,
+    0.975095
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/north-screen-02.json",
+  "note": "The two sides suggest different offsets along the strip. Identify full-width corners instead of repeated lot divisions.",
+  "currentAnchors": [
+   [
+    41.6064663,
+    -93.64526
+   ],
+   [
+    41.6064663,
+    -93.6438256
+   ],
+   [
+    41.6029737,
+    -93.64526
+   ]
+  ]
+ },
+ "change": "Corrected position, at Sanborn's own scale.",
+ "limitations": "One of seven spots is 19 ft off, north of Clark. Houses shared with 60e differ by about 5 ft. 20th and 21st St are labelled twice.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-1/README.md"
+}

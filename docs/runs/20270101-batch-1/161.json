@@ -1,0 +1,96 @@
+{
+ "key": "g02629190102:02629_02_1901-0161:",
+ "sheet": 161,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 27,
+  "ftWas": 4.8,
+  "ftNow": 1.0,
+  "ftMedian": 0.8,
+  "ftWorst": 11.5,
+  "moved": 8.4
+ },
+ "anchorBefore": [
+  [
+   41.5879343,
+   -93.6167253
+  ],
+  [
+   41.5887171,
+   -93.6128559
+  ],
+  [
+   41.5845155,
+   -93.6155125
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.587957,
+   -93.6167473
+  ],
+  [
+   41.5887428,
+   -93.6128412
+  ],
+  [
+   41.5845071,
+   -93.6155066
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.953111,
+    0.888094
+   ],
+   [
+    0.953111,
+    0.148767
+   ],
+   [
+    0.561978,
+    0.121497
+   ],
+   [
+    0.562168,
+    0.089906
+   ],
+   [
+    0.012889,
+    0.089906
+   ],
+   [
+    0.012889,
+    0.888094
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-01.json",
+  "note": "Court and the southern streets are close. The upper blocks and E 4th rail approach need surviving controls before resolving 162.",
+  "currentAnchors": [
+   [
+    41.5879343,
+    -93.6167253
+   ],
+   [
+    41.5887171,
+    -93.6128559
+   ],
+   [
+    41.5845155,
+    -93.6155125
+   ]
+  ]
+ },
+ "change": "Corrected position. Tracks now run into 162.",
+ "limitations": "One spot near the river is 11 ft off. The riverbank has no check.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-1/README.md"
+}

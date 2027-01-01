@@ -1,5 +1,5 @@
 {
-  "note": "Original approval records for sheets returned to pending after an owner-authorized display change. Restore these only with the matching displayBefore in decisions.json of docs/runs/20261231-seam-cleanup, docs/runs/20261231-compass-cleanup or docs/runs/20261231-next-batch. Ten of them have since been approved again with new records.",
+  "note": "Original approval records for sheets returned to pending after an owner-authorized display change. Restore these only with the matching displayBefore in the decisions.json of the run that changed them (docs/runs/20261231-seam-cleanup onward). Some have since been approved again with new records. A sheet reopened twice has two records, oldest first.",
   "approvals": [
     {
       "key": "g02629190102:02629_02_1901-0229:p1",
@@ -323,6 +323,132 @@
       ],
       "report": "data/controls/university-screen-01.json",
       "approvalRecord": "docs/review-20261220-twelve-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0011:",
+      "anchors": [
+        [
+          41.587621870116,
+          -93.63205470083616
+        ],
+        [
+          41.588527982385216,
+          -93.62803729076549
+        ],
+        [
+          41.58408678397377,
+          -93.63063203448282
+        ]
+      ],
+      "report": "data/controls/sheet11-26-absolute-diagnostic.json",
+      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0047:",
+      "anchors": [
+        [
+          41.5998406,
+          -93.6362631
+        ],
+        [
+          41.5998128,
+          -93.6322152
+        ],
+        [
+          41.596312,
+          -93.6362428
+        ]
+      ],
+      "report": "data/controls/sheet47-original.json",
+      "approvalRecord": "docs/sheet47-review.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0060:w",
+      "anchors": [
+        [
+          41.6035997,
+          -93.6468347
+        ],
+        [
+          41.6035997,
+          -93.6452445
+        ],
+        [
+          41.6004187,
+          -93.6468347
+        ]
+      ],
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "approvalRecord": "docs/review-20270101-twenty.md",
+      "edges": {
+        "file": "data/controls/revised-edge-repairs-20261231d.json",
+        "sha256": "69553739fb4f0c2398b7dedd7e7ba56e1c4639af9dbb672f3b034e9458a965ec"
+      }
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0066:",
+      "anchors": [
+        [
+          41.6027651,
+          -93.63204
+        ],
+        [
+          41.6028181,
+          -93.6279912
+        ],
+        [
+          41.599224,
+          -93.6319996
+        ]
+      ],
+      "report": "data/controls/north-screen-01.json",
+      "approvalRecord": "docs/review-20261220-twelve-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0162:",
+      "anchors": [
+        [
+          41.5886478,
+          -93.6132914
+        ],
+        [
+          41.5894235,
+          -93.6094047
+        ],
+        [
+          41.5851909,
+          -93.6120351
+        ]
+      ],
+      "report": "docs/runs/20261231-next-batch/162.json",
+      "approvalRecord": "docs/review-20270101-twenty.md",
+      "edges": {
+        "file": "data/controls/revised-edge-repairs-20261231d.json",
+        "sha256": "8199c798bcd40802b5be49870ecc699ca9bb09bed7065435f068d36011b7d74d"
+      }
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0171:",
+      "anchors": [
+        [
+          41.5857291,
+          -93.6129474
+        ],
+        [
+          41.5865284,
+          -93.6090447
+        ],
+        [
+          41.582301,
+          -93.6117086
+        ]
+      ],
+      "report": "docs/runs/20261231-next-batch/171.json",
+      "approvalRecord": "docs/review-20270101-twenty.md",
+      "edges": {
+        "file": "data/controls/revised-edge-repairs-20261231d.json",
+        "sha256": "fcc5adbad6781fd43f1effcf7fae4ce0dead4be982c217bf56acf336f60ea224"
+      }
     }
   ]
 }
