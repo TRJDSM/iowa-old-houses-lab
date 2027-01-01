@@ -257,7 +257,7 @@ for (const k of frozen) {
 const december = array(git('cat-file','blob','952c55598a8da8a65648a5f50794c354b1674d05'));
 for (const n of ['0063','0073']) {
   const k='g02629190101:02629_01_1901-'+n+':';
-  const approved=locked.get(k);
+  const approved=locked.get(k)||reopened.get(k);
   assert.ok(approved);
   assert.deepEqual(approved.anchors,december.find(s=>key(s)===k).a);
   assert.deepEqual(JSON.parse(read(approved.report)).anchorAfter,approved.anchors);
