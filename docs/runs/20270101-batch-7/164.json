@@ -1,0 +1,168 @@
+{
+ "key": "g02629190102:02629_02_1901-0164:",
+ "sheet": 164,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 11,
+  "ftWas": 17.7,
+  "ftNow": 4.3,
+  "ftMedian": 4.1,
+  "ftWorst": 21.3,
+  "moved": 42.2
+ },
+ "anchorBefore": [
+  [
+   41.5900909,
+   -93.6062011
+  ],
+  [
+   41.5908189,
+   -93.6024239
+  ],
+  [
+   41.5865796,
+   -93.605077
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5899722885,
+   -93.6063585025
+  ],
+  [
+   41.5907315492,
+   -93.6024430375
+  ],
+  [
+   41.5865141472,
+   -93.6051596315
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.058889,
+    0.306094
+   ],
+   [
+    0.069889,
+    0.306094
+   ],
+   [
+    0.069889,
+    0.339906
+   ],
+   [
+    0.058889,
+    0.339906
+   ],
+   [
+    0.058889,
+    0.500094
+   ],
+   [
+    0.067389,
+    0.500094
+   ],
+   [
+    0.067389,
+    0.579094
+   ],
+   [
+    0.077889,
+    0.579094
+   ],
+   [
+    0.077889,
+    0.608906
+   ],
+   [
+    0.067389,
+    0.608906
+   ],
+   [
+    0.067389,
+    0.639906
+   ],
+   [
+    0.058889,
+    0.639906
+   ],
+   [
+    0.058889,
+    0.983094
+   ],
+   [
+    0.912111,
+    0.983094
+   ],
+   [
+    0.912111,
+    0.117906
+   ],
+   [
+    0.679111,
+    0.117906
+   ],
+   [
+    0.679111,
+    0.028906
+   ],
+   [
+    0.584103,
+    0.028906
+   ],
+   [
+    0.586954,
+    0.147385
+   ],
+   [
+    0.112499,
+    0.15558
+   ],
+   [
+    0.112413,
+    0.136431
+   ],
+   [
+    0.104889,
+    0.136456
+   ],
+   [
+    0.104889,
+    0.169906
+   ],
+   [
+    0.058889,
+    0.169906
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-01.json",
+  "note": "The Capitol approach had replaced much of the street grid by the 1930s. Need earlier controls on both sides of Court and a check against 165.",
+  "currentAnchors": [
+   [
+    41.5900909,
+    -93.6062011
+   ],
+   [
+    41.5908189,
+    -93.6024239
+   ],
+   [
+    41.5865796,
+    -93.605077
+   ]
+  ]
+ },
+ "change": "New page, at Sanborn's own scale. E Court, E Walnut and the railroad run straight across from 163 to 165.",
+ "limitations": "Few modern lines survive here: four clear areas by lot lines, one of them about 20 ft off. The joins with 154, 163 and 165 are the main evidence. It meets 163 within about 9 ft and 165 within about 5 to 14 ft across E 11th.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-7/README.md"
+}
