@@ -1,0 +1,104 @@
+{
+ "key": "g02629190101:02629_01_1901-0005:",
+ "sheet": 5,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 15,
+  "ftWas": 22.2,
+  "ftNow": 6.3,
+  "ftMedian": 4.9,
+  "ftWorst": 16.4,
+  "moved": 34.3
+ },
+ "anchorBefore": [
+  [
+   41.582923182592786,
+   -93.63541453786543
+  ],
+  [
+   41.583829302640524,
+   -93.63139711930796
+  ],
+  [
+   41.579388099423866,
+   -93.63399185517451
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5829461,
+   -93.6352262
+  ],
+  [
+   41.5837637,
+   -93.6313317
+  ],
+  [
+   41.5795232,
+   -93.6339417
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.874594,
+    0.081408
+   ],
+   [
+    0.159846,
+    0.081859
+   ],
+   [
+    0.159917,
+    0.014905
+   ],
+   [
+    0.011889,
+    0.014905
+   ],
+   [
+    0.011889,
+    0.975095
+   ],
+   [
+    0.983111,
+    0.975095
+   ],
+   [
+    0.983111,
+    0.669675
+   ],
+   [
+    0.871829,
+    0.669299
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/south-screen-01.json",
+  "note": "The Cherry and Mulberry blocks cover only the northeast of the sheet and the rail fan has changed. Need controls beyond the tracks.",
+  "currentAnchors": [
+   [
+    41.582923182592786,
+    -93.63541453786543
+   ],
+   [
+    41.583829302640524,
+    -93.63139711930796
+   ],
+   [
+    41.579388099423866,
+    -93.63399185517451
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. Mulberry and Cherry meet 18 and 6.",
+ "limitations": "Averages 6 ft off. The rail yard has few modern lines to check against.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-5/README.md"
+}

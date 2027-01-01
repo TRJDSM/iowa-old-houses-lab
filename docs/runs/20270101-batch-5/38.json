@@ -1,0 +1,104 @@
+{
+ "key": "g02629190101:02629_01_1901-0038:",
+ "sheet": 38,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 10,
+  "ftWas": 21.8,
+  "ftNow": 2.5,
+  "ftMedian": 0.8,
+  "ftWorst": 19.7,
+  "moved": 21.0
+ },
+ "anchorBefore": [
+  [
+   41.59693003007332,
+   -93.63768265428398
+  ],
+  [
+   41.59685936118793,
+   -93.63362767364077
+  ],
+  [
+   41.59337404185494,
+   -93.63779323248586
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5969369,
+   -93.6377444
+  ],
+  [
+   41.5969563,
+   -93.6336996
+  ],
+  [
+   41.5933939,
+   -93.6377139
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.960422,
+    0.983095
+   ],
+   [
+    0.96809,
+    0.176752
+   ],
+   [
+    0.382488,
+    0.168953
+   ],
+   [
+    0.382879,
+    0.012905
+   ],
+   [
+    0.011889,
+    0.012905
+   ],
+   [
+    0.011889,
+    0.029621
+   ],
+   [
+    0.042955,
+    0.029827
+   ],
+   [
+    0.034092,
+    0.983095
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/west-screen-01.json",
+  "note": "Only the northeast Day Street pattern suggests a coherent offset. Diagonal redevelopment and freeway obscure School and most of Crocker. Need independent west and south corners before extrapolating toward 21 or 23.",
+  "currentAnchors": [
+   [
+    41.59693003007332,
+    -93.63768265428398
+   ],
+   [
+    41.59685936118793,
+    -93.63362767364077
+   ],
+   [
+    41.59337404185494,
+    -93.63779323248586
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. The original was 22 ft off. Day, School and 12th meet 47 and 39.",
+ "limitations": "One of 10 spots is 20 ft off. 12th and 15th St are labelled twice.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-5/README.md"
+}

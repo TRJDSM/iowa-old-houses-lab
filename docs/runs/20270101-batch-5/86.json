@@ -1,0 +1,123 @@
+{
+ "key": "g02629190101:02629_01_1901-0086:",
+ "sheet": 86,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 24,
+  "ftWas": 7.8,
+  "ftNow": 4.3,
+  "ftMedian": 2.9,
+  "ftWorst": 15.6,
+  "moved": 19.9
+ },
+ "anchorBefore": [
+  [
+   41.6092538,
+   -93.6464102
+  ],
+  [
+   41.609255,
+   -93.6424765
+  ],
+  [
+   41.6057823,
+   -93.6464379
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.6092838,
+   -93.6465147
+  ],
+  [
+   41.6092807,
+   -93.6424698
+  ],
+  [
+   41.605725,
+   -93.6465196
+  ]
+ ],
+ "displayBefore": {
+  "k": [
+   [
+    0.011889,
+    0.946094
+   ],
+   [
+    0.980111,
+    0.946094
+   ],
+   [
+    0.980111,
+    0.012906
+   ],
+   [
+    0.011889,
+    0.012906
+   ]
+  ]
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.980222,
+    0.172162
+   ],
+   [
+    0.643592,
+    0.171207
+   ],
+   [
+    0.599134,
+    0.033081
+   ],
+   [
+    0.361286,
+    0.032406
+   ],
+   [
+    0.361363,
+    0.012812
+   ],
+   [
+    0.011778,
+    0.012812
+   ],
+   [
+    0.011778,
+    0.946188
+   ],
+   [
+    0.980222,
+    0.946188
+   ]
+  ]
+ },
+ "before": {
+  "status": "candidate_pending_review",
+  "report": "docs/runs/20270101-batch-4/86.json",
+  "note": "New page, placed at Sanborn's own scale. Clark, 19th and 20th meet 59 and 61. Remaining: One of 26 spots is 16 ft off. Nothing is shown north or west of it yet. Awaiting owner review.",
+  "currentAnchors": [
+   [
+    41.6092838,
+    -93.6465147
+   ],
+   [
+    41.6092807,
+    -93.6424698
+   ],
+   [
+    41.605725,
+    -93.6465196
+   ]
+  ]
+ },
+ "change": "Removed the blank corner that covered houses on 85.",
+ "limitations": "One of 24 spots is 16 ft off.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-5/README.md"
+}

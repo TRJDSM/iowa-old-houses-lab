@@ -1,0 +1,127 @@
+{
+ "key": "g02629190101:02629_01_1901-0036:",
+ "sheet": 36,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 12,
+  "ftWas": 7.5,
+  "ftNow": 3.5,
+  "ftMedian": 2.1,
+  "ftWorst": 10.7,
+  "moved": 30.9
+ },
+ "anchorBefore": [
+  [
+   41.5974443,
+   -93.6449763
+  ],
+  [
+   41.5974346,
+   -93.6413147
+  ],
+  [
+   41.5945574,
+   -93.6449162
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.597516625756,
+   -93.644911
+  ],
+  [
+   41.597532625745984,
+   -93.64134380000002
+  ],
+  [
+   41.594540227620286,
+   -93.64488709999999
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "r": "full",
+  "a": [
+   [
+    41.59777617575241,
+    -93.6451602366749
+   ],
+   [
+    41.59779431831435,
+    -93.64111533362468
+   ],
+   [
+    41.594234529870185,
+    -93.64513179783626
+   ]
+  ],
+  "k": [
+   [
+    0.045595,
+    0.092254
+   ],
+   [
+    0.086704,
+    0.092463
+   ],
+   [
+    0.083205,
+    0.906898
+   ],
+   [
+    0.902248,
+    0.915711
+   ],
+   [
+    0.907921,
+    0.27011
+   ],
+   [
+    0.983111,
+    0.270583
+   ],
+   [
+    0.983111,
+    0.10581
+   ],
+   [
+    0.36155,
+    0.106171
+   ],
+   [
+    0.361524,
+    0.072811
+   ],
+   [
+    0.045691,
+    0.071495
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/west-screen-01.json",
+  "note": "Atkins to School shows opposing east and west edge offsets. The freeway crosses the old grid. Need surviving controls on both sides and at End before testing scale or moving against 19.",
+  "currentAnchors": [
+   [
+    41.5974443,
+    -93.6449763
+   ],
+   [
+    41.5974346,
+    -93.6413147
+   ],
+   [
+    41.5945574,
+    -93.6449162
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. 19th, 20th, 21st and Atkins meet 35, 45, 46 and 19.",
+ "limitations": "One of 12 spots is 11 ft off. Atkins and End are labelled twice.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-5/README.md"
+}

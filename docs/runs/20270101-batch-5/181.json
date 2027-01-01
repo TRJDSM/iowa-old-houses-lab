@@ -1,0 +1,159 @@
+{
+ "key": "g02629190102:02629_02_1901-0181:",
+ "sheet": 181,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 6,
+  "ftWas": 9.2,
+  "ftNow": 1.8,
+  "ftMedian": 1.6,
+  "ftWorst": 4.1,
+  "moved": 21.4
+ },
+ "anchorBefore": [
+  [
+   41.5951612,
+   -93.611999
+  ],
+  [
+   41.5959414,
+   -93.6082494
+  ],
+  [
+   41.5917784,
+   -93.6107881
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5951945,
+   -93.6121255
+  ],
+  [
+   41.5960283,
+   -93.6082372
+  ],
+  [
+   41.5917608,
+   -93.6108089
+  ]
+ ],
+ "displayBefore": {
+  "k": [
+   [
+    0.78811,
+    0.690011
+   ],
+   [
+    0.800109,
+    0.615018
+   ],
+   [
+    0.870109,
+    0.386018
+   ],
+   [
+    0.880127,
+    0.322906
+   ],
+   [
+    0.495111,
+    0.322906
+   ],
+   [
+    0.495111,
+    0.170929
+   ],
+   [
+    0.100015,
+    0.075906
+   ],
+   [
+    0.045889,
+    0.075906
+   ],
+   [
+    0.045889,
+    0.947528
+   ],
+   [
+    0.629898,
+    0.955076
+   ],
+   [
+    0.758101,
+    0.955094
+   ]
+  ]
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.113395,
+    0.948495
+   ],
+   [
+    0.629897,
+    0.95517
+   ],
+   [
+    0.758202,
+    0.955188
+   ],
+   [
+    0.78822,
+    0.690022
+   ],
+   [
+    0.800218,
+    0.615036
+   ],
+   [
+    0.870218,
+    0.386036
+   ],
+   [
+    0.880254,
+    0.322812
+   ],
+   [
+    0.495222,
+    0.322812
+   ],
+   [
+    0.495222,
+    0.170858
+   ],
+   [
+    0.12765,
+    0.082455
+   ]
+  ]
+ },
+ "before": {
+  "status": "candidate_pending_review",
+  "report": "docs/runs/20270101-batch-2/181.json",
+  "note": "Corrected position, at Sanborn's own scale. It now meets Pennsylvania evenly. Remaining: Only seven clear spots on the ground shown. North of Maple, only the blocks west of E 7th are shown. Awaiting owner review.",
+  "currentAnchors": [
+   [
+    41.5951945,
+    -93.6121255
+   ],
+   [
+    41.5960283,
+    -93.6082372
+   ],
+   [
+    41.5917608,
+    -93.6108089
+   ]
+  ]
+ },
+ "change": "Edge moved into E 6th St so house fronts on 180 show.",
+ "limitations": "Only seven clear spots.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-5/README.md"
+}

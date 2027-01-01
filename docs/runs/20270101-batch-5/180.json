@@ -1,0 +1,96 @@
+{
+ "key": "g02629190102:02629_02_1901-0180:",
+ "sheet": 180,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 5,
+  "ftWas": 35.9,
+  "ftNow": 1.1,
+  "ftMedian": 0.8,
+  "ftWorst": 3.3,
+  "moved": 35.9
+ },
+ "anchorBefore": [
+  [
+   41.5945531,
+   -93.615346
+  ],
+  [
+   41.5953332,
+   -93.6115312
+  ],
+  [
+   41.5910721,
+   -93.6140667
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.594546,
+   -93.6152446
+  ],
+  [
+   41.5953393,
+   -93.6113412
+  ],
+  [
+   41.5910988,
+   -93.6139921
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.546348,
+    0.94257
+   ],
+   [
+    0.930111,
+    0.943011
+   ],
+   [
+    0.930111,
+    0.012906
+   ],
+   [
+    0.011889,
+    0.012906
+   ],
+   [
+    0.011889,
+    0.952062
+   ],
+   [
+    0.546219,
+    0.95554
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-02.json",
+  "note": "Maple and Lyon west of E 6th lack continuous former lots. Verify older rights-of-way before accepting a repeated-lot peak.",
+  "currentAnchors": [
+   [
+    41.5945531,
+    -93.615346
+   ],
+   [
+    41.5953332,
+    -93.6115312
+   ],
+   [
+    41.5910721,
+    -93.6140667
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. E 6th, Lyon and Des Moines meet 181, 153 and 152.",
+ "limitations": "Only two clear spots. The joins with its neighbors carry this one.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-5/README.md"
+}

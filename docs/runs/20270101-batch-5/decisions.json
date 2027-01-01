@@ -1,0 +1,2576 @@
+{
+ "schema": "oih-next-batch-v1",
+ "date": "2027-01-01",
+ "entries": [
+  {
+   "key": "g02629190101:02629_01_1901-0002:",
+   "sheet": 2,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 19,
+    "ftWas": 22.5,
+    "ftNow": 4.3,
+    "ftMedian": 1.6,
+    "ftWorst": 20.5,
+    "moved": 57.1
+   },
+   "anchorBefore": [
+    [
+     41.58240698811891,
+     -93.62719169608809
+    ],
+    [
+     41.58308850917737,
+     -93.62332590912693
+    ],
+    [
+     41.579005331501484,
+     -93.62612165220617
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5824248,
+     -93.6274024
+    ],
+    [
+     41.5831946,
+     -93.6234905
+    ],
+    [
+     41.5789866,
+     -93.6261932
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.952482,
+      0.044641
+     ],
+     [
+      0.027631,
+      0.057681
+     ],
+     [
+      0.026978,
+      0.012905
+     ],
+     [
+      0.011889,
+      0.012905
+     ],
+     [
+      0.011889,
+      0.975095
+     ],
+     [
+      0.983111,
+      0.975095
+     ],
+     [
+      0.983111,
+      0.045037
+     ],
+     [
+      0.95249,
+      0.045311
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/south-screen-01.json",
+    "note": "Market, Elm and Tuttle give mixed directions across the rail corridor. Need historic widths and surviving corners north and south.",
+    "currentAnchors": [
+     [
+      41.58240698811891,
+      -93.62719169608809
+     ],
+     [
+      41.58308850917737,
+      -93.62332590912693
+     ],
+     [
+      41.579005331501484,
+      -93.62612165220617
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. The original was 22 ft off. SW 7th and SW 8th meet 7 across the tracks.",
+   "limitations": "Half the spots are within 2 ft, but one is 20 ft off. Nothing is shown south, east or west of it.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0005:",
+   "sheet": 5,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "feet": {
+    "spots": 15,
+    "ftWas": 22.2,
+    "ftNow": 6.3,
+    "ftMedian": 4.9,
+    "ftWorst": 16.4,
+    "moved": 34.3
+   },
+   "anchorBefore": [
+    [
+     41.582923182592786,
+     -93.63541453786543
+    ],
+    [
+     41.583829302640524,
+     -93.63139711930796
+    ],
+    [
+     41.579388099423866,
+     -93.63399185517451
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5829461,
+     -93.6352262
+    ],
+    [
+     41.5837637,
+     -93.6313317
+    ],
+    [
+     41.5795232,
+     -93.6339417
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.874594,
+      0.081408
+     ],
+     [
+      0.159846,
+      0.081859
+     ],
+     [
+      0.159917,
+      0.014905
+     ],
+     [
+      0.011889,
+      0.014905
+     ],
+     [
+      0.011889,
+      0.975095
+     ],
+     [
+      0.983111,
+      0.975095
+     ],
+     [
+      0.983111,
+      0.669675
+     ],
+     [
+      0.871829,
+      0.669299
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/south-screen-01.json",
+    "note": "The Cherry and Mulberry blocks cover only the northeast of the sheet and the rail fan has changed. Need controls beyond the tracks.",
+    "currentAnchors": [
+     [
+      41.582923182592786,
+      -93.63541453786543
+     ],
+     [
+      41.583829302640524,
+      -93.63139711930796
+     ],
+     [
+      41.579388099423866,
+      -93.63399185517451
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. Mulberry and Cherry meet 18 and 6.",
+   "limitations": "Averages 6 ft off. The rail yard has few modern lines to check against.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0036:",
+   "sheet": 36,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 12,
+    "ftWas": 7.5,
+    "ftNow": 3.5,
+    "ftMedian": 2.1,
+    "ftWorst": 10.7,
+    "moved": 30.9
+   },
+   "anchorBefore": [
+    [
+     41.5974443,
+     -93.6449763
+    ],
+    [
+     41.5974346,
+     -93.6413147
+    ],
+    [
+     41.5945574,
+     -93.6449162
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.597516625756,
+     -93.644911
+    ],
+    [
+     41.597532625745984,
+     -93.64134380000002
+    ],
+    [
+     41.594540227620286,
+     -93.64488709999999
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.59777617575241,
+      -93.6451602366749
+     ],
+     [
+      41.59779431831435,
+      -93.64111533362468
+     ],
+     [
+      41.594234529870185,
+      -93.64513179783626
+     ]
+    ],
+    "k": [
+     [
+      0.045595,
+      0.092254
+     ],
+     [
+      0.086704,
+      0.092463
+     ],
+     [
+      0.083205,
+      0.906898
+     ],
+     [
+      0.902248,
+      0.915711
+     ],
+     [
+      0.907921,
+      0.27011
+     ],
+     [
+      0.983111,
+      0.270583
+     ],
+     [
+      0.983111,
+      0.10581
+     ],
+     [
+      0.36155,
+      0.106171
+     ],
+     [
+      0.361524,
+      0.072811
+     ],
+     [
+      0.045691,
+      0.071495
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/west-screen-01.json",
+    "note": "Atkins to School shows opposing east and west edge offsets. The freeway crosses the old grid. Need surviving controls on both sides and at End before testing scale or moving against 19.",
+    "currentAnchors": [
+     [
+      41.5974443,
+      -93.6449763
+     ],
+     [
+      41.5974346,
+      -93.6413147
+     ],
+     [
+      41.5945574,
+      -93.6449162
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. 19th, 20th, 21st and Atkins meet 35, 45, 46 and 19.",
+   "limitations": "One of 12 spots is 11 ft off. Atkins and End are labelled twice.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0038:",
+   "sheet": 38,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 10,
+    "ftWas": 21.8,
+    "ftNow": 2.5,
+    "ftMedian": 0.8,
+    "ftWorst": 19.7,
+    "moved": 21.0
+   },
+   "anchorBefore": [
+    [
+     41.59693003007332,
+     -93.63768265428398
+    ],
+    [
+     41.59685936118793,
+     -93.63362767364077
+    ],
+    [
+     41.59337404185494,
+     -93.63779323248586
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5969369,
+     -93.6377444
+    ],
+    [
+     41.5969563,
+     -93.6336996
+    ],
+    [
+     41.5933939,
+     -93.6377139
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.960422,
+      0.983095
+     ],
+     [
+      0.96809,
+      0.176752
+     ],
+     [
+      0.382488,
+      0.168953
+     ],
+     [
+      0.382879,
+      0.012905
+     ],
+     [
+      0.011889,
+      0.012905
+     ],
+     [
+      0.011889,
+      0.029621
+     ],
+     [
+      0.042955,
+      0.029827
+     ],
+     [
+      0.034092,
+      0.983095
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/west-screen-01.json",
+    "note": "Only the northeast Day Street pattern suggests a coherent offset. Diagonal redevelopment and freeway obscure School and most of Crocker. Need independent west and south corners before extrapolating toward 21 or 23.",
+    "currentAnchors": [
+     [
+      41.59693003007332,
+      -93.63768265428398
+     ],
+     [
+      41.59685936118793,
+      -93.63362767364077
+     ],
+     [
+      41.59337404185494,
+      -93.63779323248586
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. The original was 22 ft off. Day, School and 12th meet 47 and 39.",
+   "limitations": "One of 10 spots is 20 ft off. 12th and 15th St are labelled twice.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0049:",
+   "sheet": 49,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "feet": {
+    "spots": 16,
+    "ftWas": 28.4,
+    "ftNow": 9.3,
+    "ftMedian": 9.0,
+    "ftWorst": 22.1,
+    "moved": 34.8
+   },
+   "anchorBefore": [
+    [
+     41.599683793740844,
+     -93.62929276336244
+    ],
+    [
+     41.599641400339856,
+     -93.62523707941841
+    ],
+    [
+     41.5961271887675,
+     -93.62935909787483
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.599686155574105,
+     -93.62942016713453
+    ],
+    [
+     41.59964376666934,
+     -93.6253644830145
+    ],
+    [
+     41.59612955057745,
+     -93.62948649465189
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.012389,
+      0.938728
+     ],
+     [
+      0.346081,
+      0.933104
+     ],
+     [
+      0.346219,
+      0.939079
+     ],
+     [
+      0.641683,
+      0.9341
+     ],
+     [
+      0.641475,
+      0.925137
+     ],
+     [
+      0.969178,
+      0.919614
+     ],
+     [
+      0.970794,
+      0.989418
+     ],
+     [
+      0.983444,
+      0.989418
+     ],
+     [
+      0.983444,
+      0.01414
+     ],
+     [
+      0.012389,
+      0.01414
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.34611,
+      0.939175
+     ],
+     [
+      0.641796,
+      0.934193
+     ],
+     [
+      0.641588,
+      0.92523
+     ],
+     [
+      0.969069,
+      0.91971
+     ],
+     [
+      0.970685,
+      0.989512
+     ],
+     [
+      0.983555,
+      0.989512
+     ],
+     [
+      0.983555,
+      0.067991
+     ],
+     [
+      0.910856,
+      0.069072
+     ],
+     [
+      0.910081,
+      0.031147
+     ],
+     [
+      0.345474,
+      0.039548
+     ],
+     [
+      0.344802,
+      0.014046
+     ],
+     [
+      0.012278,
+      0.014046
+     ],
+     [
+      0.012278,
+      0.938824
+     ],
+     [
+      0.345972,
+      0.9332
+     ]
+    ]
+   },
+   "before": {
+    "status": "candidate_pending_review",
+    "report": "data/controls/sheet49-translation-01.json",
+    "note": "Removed its scale bar and outline copies of houses that 41 draws in full. Remaining: Its placement averages about 9 ft off. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.599686155574105,
+      -93.62942016713453
+     ],
+     [
+      41.59964376666934,
+      -93.6253644830145
+     ],
+     [
+      41.59612955057745,
+      -93.62948649465189
+     ]
+    ]
+   },
+   "change": "Removed the top margin and outline copies of houses that 67 draws in full.",
+   "limitations": "Its placement averages about 9 ft off.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0067:",
+   "sheet": 67,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 25,
+    "ftWas": 15.0,
+    "ftNow": 4.0,
+    "ftMedian": 1.6,
+    "ftWorst": 19.7,
+    "moved": 5.0
+   },
+   "anchorBefore": [
+    [
+     41.6027971,
+     -93.6283598
+    ],
+    [
+     41.6027812,
+     -93.6243139
+    ],
+    [
+     41.5993775,
+     -93.6283426
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6028014,
+     -93.62835
+    ],
+    [
+     41.6028119,
+     -93.6243051
+    ],
+    [
+     41.5992511,
+     -93.6283335
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.071403,
+      0.039167
+     ],
+     [
+      0.076643,
+      0.922095
+     ],
+     [
+      0.642889,
+      0.922095
+     ],
+     [
+      0.642889,
+      0.960095
+     ],
+     [
+      0.904485,
+      0.960095
+     ],
+     [
+      0.898748,
+      0.146905
+     ],
+     [
+      0.350111,
+      0.146905
+     ],
+     [
+      0.350111,
+      0.012905
+     ],
+     [
+      0.331368,
+      0.012905
+     ],
+     [
+      0.331167,
+      0.04009
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/sheet67-pending-20261219.json",
+    "note": "Withdrawn after human review. Experimental anchors preserved in submission report at 28bffed5. Duplicate houses and offset alleys against protected 49.",
+    "currentAnchors": [
+     [
+      41.6027971,
+      -93.6283598
+     ],
+     [
+      41.6027812,
+      -93.6243139
+     ],
+     [
+      41.5993775,
+      -93.6283426
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. North and Indiana run straight across from 66. Lots meet 49 and 70.",
+   "limitations": "Half the spots are within 2 ft, but one is 20 ft off.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0070:a",
+   "sheet": 70,
+   "part": "a",
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 7,
+    "ftWas": 3.4,
+    "ftNow": 1.8,
+    "ftMedian": 1.6,
+    "ftWorst": 3.3,
+    "moved": 12.5
+   },
+   "anchorBefore": [
+    [
+     41.6060216,
+     -93.6308003
+    ],
+    [
+     41.6060085,
+     -93.6293649
+    ],
+    [
+     41.6025104,
+     -93.6307821
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6060421,
+     -93.6307421
+    ],
+    [
+     41.6060444,
+     -93.6293636
+    ],
+    [
+     41.6024835,
+     -93.6307316
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.6060421,
+      -93.6307421
+     ],
+     [
+      41.606048848826084,
+      -93.62669720563377
+     ],
+     [
+      41.60248349999999,
+      -93.6307316
+     ]
+    ],
+    "k": [
+     [
+      0.340111,
+      0.059906
+     ],
+     [
+      0.077299,
+      0.059906
+     ],
+     [
+      0.079022,
+      0.954611
+     ],
+     [
+      0.340111,
+      0.951221
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/north-screen-02.json",
+    "note": "The Clark, Forest and Mary frontages give inconsistent directions between halves. Need specific surviving cross-street corners.",
+    "currentAnchors": [
+     [
+      41.6060216,
+      -93.6308003
+     ],
+     [
+      41.6060085,
+      -93.6293649
+     ],
+     [
+      41.6025104,
+      -93.6307821
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. 10th and Forest meet 69.",
+   "limitations": "Only seven clear spots.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0070:b",
+   "sheet": 70,
+   "part": "b",
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 8,
+    "ftWas": 1.3,
+    "ftNow": 1.3,
+    "ftMedian": 0.8,
+    "ftWorst": 3.3,
+    "moved": 0.0
+   },
+   "anchorBefore": [
+    [
+     41.6060181,
+     -93.6293762
+    ],
+    [
+     41.6060167,
+     -93.6266981
+    ],
+    [
+     41.6025212,
+     -93.6293632
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6060181,
+     -93.6293762
+    ],
+    [
+     41.6060167,
+     -93.6266981
+    ],
+    [
+     41.6025212,
+     -93.6293632
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.606018806847196,
+      -93.630728348307
+     ],
+     [
+      41.60601670000001,
+      -93.6266981
+     ],
+     [
+      41.60252190688553,
+      -93.630715348307
+     ]
+    ],
+    "k": [
+     [
+      0.338889,
+      0.059904
+     ],
+     [
+      0.338889,
+      0.960096
+     ],
+     [
+      0.658828,
+      0.95544
+     ],
+     [
+      0.65886,
+      0.960096
+     ],
+     [
+      0.920567,
+      0.960096
+     ],
+     [
+      0.922926,
+      0.59867
+     ],
+     [
+      0.983111,
+      0.599104
+     ],
+     [
+      0.983111,
+      0.059904
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/north-screen-02.json",
+    "note": "The short crop shows a possible one-lot alias on one side. Verify street width and shared boundaries with 70a.",
+    "currentAnchors": [
+     [
+      41.6060181,
+      -93.6293762
+     ],
+     [
+      41.6060167,
+      -93.6266981
+     ],
+     [
+      41.6025212,
+      -93.6293632
+     ]
+    ]
+   },
+   "change": "New page part at its original position, which agrees with 70a within 4 ft.",
+   "limitations": "Only eight clear spots. 7th St is labelled twice.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0071:b",
+   "sheet": 71,
+   "part": "b",
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": true,
+   "feet": {
+    "spots": 10,
+    "ftWas": 32.3,
+    "ftNow": 4.8,
+    "ftMedian": 1.2,
+    "ftWorst": 17.2,
+    "moved": 54.0
+   },
+   "anchorBefore": [
+    [
+     41.6039314,
+     -93.6271124
+    ],
+    [
+     41.6039463,
+     -93.6230364
+    ],
+    [
+     41.6020767,
+     -93.6272618
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.60392680256727,
+     -93.62705531162999
+    ],
+    [
+     41.60389947927586,
+     -93.62302988553729
+    ],
+    [
+     41.602216449730165,
+     -93.62706182059486
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.0125,
+      0
+     ],
+     [
+      0.0125,
+      1
+     ],
+     [
+      0.5829579421,
+      1
+     ],
+     [
+      0.5823994262,
+      0.9203007519
+     ],
+     [
+      0.9875,
+      0.9203007519
+     ],
+     [
+      0.9875,
+      0
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.012388,
+      0.683927
+     ],
+     [
+      0.030557,
+      0.683526
+     ],
+     [
+      0.031556,
+      0.961655
+     ],
+     [
+      0.582716,
+      0.949482
+     ],
+     [
+      0.582512,
+      0.920497
+     ],
+     [
+      0.987612,
+      0.920497
+     ],
+     [
+      0.987612,
+      0
+     ],
+     [
+      0.012388,
+      0
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "docs/runs/20261229T005225Z-sheet-71b-correction/placement.json",
+    "note": "Removing the excessive north-to-south scale and westward skew brings the Indiana frontage into agreement with the 1930s street grid, the withheld parcel corners and the adjacent 67 and 68 returns. Owner approved the position on 2026-12-31. Trimming review remains open.",
+    "currentAnchors": [
+     [
+      41.60392680256727,
+      -93.62705531162999
+     ],
+     [
+      41.60389947927586,
+      -93.62302988553729
+     ],
+     [
+      41.602216449730165,
+      -93.62706182059486
+     ]
+    ]
+   },
+   "change": "Removed the dark film strip and margin along Indiana, where 67 begins.",
+   "limitations": "One of 10 spots is 17 ft off.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0074:",
+   "sheet": 74,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 36,
+    "ftWas": 3.1,
+    "ftNow": 3.1,
+    "ftMedian": 2.9,
+    "ftWorst": 10.7,
+    "moved": 0.0
+   },
+   "anchorBefore": [
+    [
+     41.60918,
+     -93.6344202
+    ],
+    [
+     41.6091641,
+     -93.6303838
+    ],
+    [
+     41.6056708,
+     -93.6344178
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.60918,
+     -93.6344202
+    ],
+    [
+     41.6091641,
+     -93.6303838
+    ],
+    [
+     41.6056708,
+     -93.6344178
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.008222,
+      0.989457
+     ],
+     [
+      0.983445,
+      0.989457
+     ],
+     [
+      0.983445,
+      0.014089
+     ],
+     [
+      0.911974,
+      0.014089
+     ],
+     [
+      0.912051,
+      0.053034
+     ],
+     [
+      0.105389,
+      0.054441
+     ],
+     [
+      0.105312,
+      0.014089
+     ],
+     [
+      0.008222,
+      0.014089
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.983556,
+      0.013993
+     ],
+     [
+      0.911863,
+      0.013993
+     ],
+     [
+      0.91194,
+      0.052938
+     ],
+     [
+      0.1055,
+      0.054345
+     ],
+     [
+      0.105423,
+      0.013993
+     ],
+     [
+      0.008111,
+      0.013993
+     ],
+     [
+      0.008111,
+      0.989553
+     ],
+     [
+      0.983556,
+      0.989553
+     ]
+    ]
+   },
+   "before": {
+    "status": "retained_original",
+    "report": "docs/runs/20270101-batch-3/decisions.json",
+    "note": "Removed the margin north of Washington, with its printed 80, that lay over 80. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.60918,
+      -93.6344202
+     ],
+     [
+      41.6091641,
+      -93.6303838
+     ],
+     [
+      41.6056708,
+      -93.6344178
+     ]
+    ]
+   },
+   "change": "Removed the margin south of Clark that covered houses on 70.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0075:",
+   "sheet": 75,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": true,
+   "feet": {
+    "spots": 30,
+    "ftWas": 3.6,
+    "ftNow": 3.6,
+    "ftMedian": 2.1,
+    "ftWorst": 18.9,
+    "moved": 0.0
+   },
+   "anchorBefore": [
+    [
+     41.6091599,
+     -93.6307677
+    ],
+    [
+     41.6091537,
+     -93.6267136
+    ],
+    [
+     41.6056589,
+     -93.6307547
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6091599,
+     -93.6307677
+    ],
+    [
+     41.6091537,
+     -93.6267136
+    ],
+    [
+     41.6056589,
+     -93.6307547
+    ]
+   ],
+   "displayBefore": {
+    "k": null
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.081366,
+      0.989458
+     ],
+     [
+      0.08132,
+      0.951814
+     ],
+     [
+      0.341986,
+      0.950849
+     ],
+     [
+      0.341981,
+      0.957301
+     ],
+     [
+      0.983444,
+      0.956553
+     ],
+     [
+      0.983444,
+      0.010542
+     ],
+     [
+      0.008223,
+      0.010542
+     ],
+     [
+      0.008223,
+      0.989458
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "data/controls/north-screen-01.json",
+    "note": "Both fits worsen held-out Clark checks. Recheck the west end at 10th before any future adjustment. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md.",
+    "currentAnchors": [
+     [
+      41.6091599,
+      -93.6307677
+     ],
+     [
+      41.6091537,
+      -93.6267136
+     ],
+     [
+      41.6056589,
+      -93.6307547
+     ]
+    ]
+   },
+   "change": "Removed the margin and scale bar south of Clark that covered houses on 70.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0076:",
+   "sheet": 76,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": true,
+   "feet": {
+    "spots": 28,
+    "ftWas": 3.9,
+    "ftNow": 3.9,
+    "ftMedian": 3.7,
+    "ftWorst": 15.6,
+    "moved": 0.0
+   },
+   "anchorBefore": [
+    [
+     41.609154,
+     -93.6272424
+    ],
+    [
+     41.60916,
+     -93.6232384
+    ],
+    [
+     41.6056147,
+     -93.6271983
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.609154,
+     -93.6272424
+    ],
+    [
+     41.60916,
+     -93.6232384
+    ],
+    [
+     41.6056147,
+     -93.6271983
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.008221,
+      0.989457
+     ],
+     [
+      0.983446,
+      0.989457
+     ],
+     [
+      0.983446,
+      0.962656
+     ],
+     [
+      0.963307,
+      0.96248
+     ],
+     [
+      0.970766,
+      0.370235
+     ],
+     [
+      0.945207,
+      0.083404
+     ],
+     [
+      0.967451,
+      0.073651
+     ],
+     [
+      0.968245,
+      0.010543
+     ],
+     [
+      0.008221,
+      0.010543
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.983558,
+      0.962562
+     ],
+     [
+      0.96342,
+      0.962386
+     ],
+     [
+      0.970878,
+      0.370231
+     ],
+     [
+      0.945324,
+      0.083459
+     ],
+     [
+      0.967562,
+      0.073709
+     ],
+     [
+      0.968358,
+      0.010448
+     ],
+     [
+      0.008109,
+      0.010448
+     ],
+     [
+      0.008109,
+      0.946213
+     ],
+     [
+      0.107927,
+      0.946441
+     ],
+     [
+      0.107594,
+      0.989552
+     ],
+     [
+      0.983558,
+      0.989552
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "docs/runs/20261231-next-batch/decisions.json",
+    "note": "Removed the margin east of 4th that lay over houses on 77. Approved by Tyler as displayed on January 1, 2027.",
+    "currentAnchors": [
+     [
+      41.609154,
+      -93.6272424
+     ],
+     [
+      41.60916,
+      -93.6232384
+     ],
+     [
+      41.6056147,
+      -93.6271983
+     ]
+    ]
+   },
+   "change": "Removed the margin south of Clark that covered houses on 70.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0078:",
+   "sheet": 78,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 14,
+    "ftWas": 3.3,
+    "ftNow": 3.3,
+    "ftMedian": 2.5,
+    "ftWorst": 10.7,
+    "moved": 0.0
+   },
+   "anchorBefore": [
+    [
+     41.6092621,
+     -93.6199765
+    ],
+    [
+     41.6092519,
+     -93.6159721
+    ],
+    [
+     41.6055543,
+     -93.6199546
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6092621,
+     -93.6199765
+    ],
+    [
+     41.6092519,
+     -93.6159721
+    ],
+    [
+     41.6055543,
+     -93.6199546
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.983112,
+      0.017409
+     ],
+     [
+      0.011888,
+      0.017409
+     ],
+     [
+      0.011888,
+      0.076667
+     ],
+     [
+      0.0681,
+      0.076564
+     ],
+     [
+      0.061863,
+      0.952108
+     ],
+     [
+      0.011888,
+      0.951908
+     ],
+     [
+      0.011888,
+      0.975091
+     ],
+     [
+      0.983112,
+      0.975091
+     ]
+    ]
+   },
+   "before": {
+    "status": "rejected",
+    "report": "data/controls/north-screen-02.json",
+    "note": "Washington and College fit shifts the well-aligned Clarkson row away. Verify changed alignment at Main and northern street widths before a scale test.",
+    "currentAnchors": [
+     [
+      41.6092621,
+      -93.6199765
+     ],
+     [
+      41.6092519,
+      -93.6159721
+     ],
+     [
+      41.6055543,
+      -93.6199546
+     ]
+    ]
+   },
+   "change": "New page at its original position, which fits better than any other.",
+   "limitations": "An earlier test rejected moving it, which agrees with keeping the original. The two bluffside streets have little to check against. Nothing is shown south or east of it.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0084:a",
+   "sheet": 84,
+   "part": "a",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": true,
+   "feet": {
+    "spots": 18,
+    "ftWas": 2.6,
+    "ftNow": 2.6,
+    "ftMedian": 1.2,
+    "ftWorst": 8.2,
+    "moved": 0.0
+   },
+   "anchorBefore": [
+    [
+     41.6124552,
+     -93.620036
+    ],
+    [
+     41.6124517,
+     -93.6159997
+    ],
+    [
+     41.6089278,
+     -93.6200426
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6124552,
+     -93.620036
+    ],
+    [
+     41.6124517,
+     -93.6159997
+    ],
+    [
+     41.6089278,
+     -93.6200426
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0,
+      0
+     ],
+     [
+      0.395,
+      0
+     ],
+     [
+      0.395,
+      0.31
+     ],
+     [
+      1,
+      0.31
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.029343,
+      0.985911
+     ],
+     [
+      0.028923,
+      0.924203
+     ],
+     [
+      0.979278,
+      0.92603
+     ],
+     [
+      0.979278,
+      0.309905
+     ],
+     [
+      0.395111,
+      0.309905
+     ],
+     [
+      0.395111,
+      0.014089
+     ],
+     [
+      0.008222,
+      0.014089
+     ],
+     [
+      0.008222,
+      0.985911
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "data/controls/north-screen-02.json",
+    "note": "Franklin and Jefferson agree along the main mask. Preserve the grid while checking 84b separately. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md.",
+    "currentAnchors": [
+     [
+      41.6124552,
+      -93.620036
+     ],
+     [
+      41.6124517,
+      -93.6159997
+     ],
+     [
+      41.6089278,
+      -93.6200426
+     ]
+    ]
+   },
+   "change": "Removed the margin and scale bar at Washington that covered houses on 78.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0085:",
+   "sheet": 85,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 19,
+    "ftWas": 6.2,
+    "ftNow": 4.3,
+    "ftMedian": 1.6,
+    "ftWorst": 14.8,
+    "moved": 11.0
+   },
+   "anchorBefore": [
+    [
+     41.6120251,
+     -93.6450753
+    ],
+    [
+     41.6120119,
+     -93.6410557
+    ],
+    [
+     41.6084141,
+     -93.6450963
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.61201237222217,
+     -93.64508810000001
+    ],
+    [
+     41.61199917222492,
+     -93.64104310000002
+    ],
+    [
+     41.60845377296534,
+     -93.6451089
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.011889,
+      0.800094
+     ],
+     [
+      0.249916,
+      0.800094
+     ],
+     [
+      0.294916,
+      0.938094
+     ],
+     [
+      0.983111,
+      0.938094
+     ],
+     [
+      0.983111,
+      0.014906
+     ],
+     [
+      0.011889,
+      0.014906
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/north-screen-02.json",
+    "note": "Western diagonal near Franklin and Jefferson conflicts with more regular Washington blocks. Trace both sides of the diagonal in earlier imagery.",
+    "currentAnchors": [
+     [
+      41.6120251,
+      -93.6450753
+     ],
+     [
+      41.6120119,
+      -93.6410557
+     ],
+     [
+      41.6084141,
+      -93.6450963
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. 20th and May meet 86.",
+   "limitations": "One of 19 spots is 15 ft off. Nothing is shown north or east of it.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0086:",
+   "sheet": 86,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 24,
+    "ftWas": 7.8,
+    "ftNow": 4.3,
+    "ftMedian": 2.9,
+    "ftWorst": 15.6,
+    "moved": 19.9
+   },
+   "anchorBefore": [
+    [
+     41.6092538,
+     -93.6464102
+    ],
+    [
+     41.609255,
+     -93.6424765
+    ],
+    [
+     41.6057823,
+     -93.6464379
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6092838,
+     -93.6465147
+    ],
+    [
+     41.6092807,
+     -93.6424698
+    ],
+    [
+     41.605725,
+     -93.6465196
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.011889,
+      0.946094
+     ],
+     [
+      0.980111,
+      0.946094
+     ],
+     [
+      0.980111,
+      0.012906
+     ],
+     [
+      0.011889,
+      0.012906
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.980222,
+      0.172162
+     ],
+     [
+      0.643592,
+      0.171207
+     ],
+     [
+      0.599134,
+      0.033081
+     ],
+     [
+      0.361286,
+      0.032406
+     ],
+     [
+      0.361363,
+      0.012812
+     ],
+     [
+      0.011778,
+      0.012812
+     ],
+     [
+      0.011778,
+      0.946188
+     ],
+     [
+      0.980222,
+      0.946188
+     ]
+    ]
+   },
+   "before": {
+    "status": "candidate_pending_review",
+    "report": "docs/runs/20270101-batch-4/86.json",
+    "note": "New page, placed at Sanborn's own scale. Clark, 19th and 20th meet 59 and 61. Remaining: One of 26 spots is 16 ft off. Nothing is shown north or west of it yet. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.6092838,
+      -93.6465147
+     ],
+     [
+      41.6092807,
+      -93.6424698
+     ],
+     [
+      41.605725,
+      -93.6465196
+     ]
+    ]
+   },
+   "change": "Removed the blank corner that covered houses on 85.",
+   "limitations": "One of 24 spots is 16 ft off.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0088:",
+   "sheet": 88,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "feet": {
+    "spots": 18,
+    "ftWas": 14.0,
+    "ftNow": 3.3,
+    "ftMedian": 2.5,
+    "ftWorst": 11.5,
+    "moved": 25.6
+   },
+   "anchorBefore": [
+    [
+     41.5869866,
+     -93.6680177
+    ],
+    [
+     41.586959,
+     -93.6638556
+    ],
+    [
+     41.5833436,
+     -93.6680608
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.586884,
+     -93.6680162
+    ],
+    [
+     41.5868961,
+     -93.6639713
+    ],
+    [
+     41.583324,
+     -93.6679971
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.935991,
+      0.975094
+     ],
+     [
+      0.940039,
+      0.714355
+     ],
+     [
+      0.92904,
+      0.714232
+     ],
+     [
+      0.937664,
+      0.1588
+     ],
+     [
+      0.983111,
+      0.159308
+     ],
+     [
+      0.983111,
+      0.012906
+     ],
+     [
+      0.011889,
+      0.012906
+     ],
+     [
+      0.011889,
+      0.975094
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/south-screen-01.json",
+    "note": "Grand appears close but cross-street offsets disagree near Ingersoll. Verify historic width and independent northern corners.",
+    "currentAnchors": [
+     [
+      41.5869866,
+      -93.6680177
+     ],
+     [
+      41.586959,
+      -93.6638556
+     ],
+     [
+      41.5833436,
+      -93.6680608
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. Grand runs straight into 89.",
+   "limitations": "Only 89 touches it, so it stands apart from the rest of the map.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0089:",
+   "sheet": 89,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "feet": {
+    "spots": 6,
+    "ftWas": 2.1,
+    "ftNow": 2.3,
+    "ftMedian": 0.4,
+    "ftWorst": 11.5,
+    "moved": 8.5
+   },
+   "anchorBefore": [
+    [
+     41.5863793,
+     -93.6643972
+    ],
+    [
+     41.5863521,
+     -93.6602968
+    ],
+    [
+     41.5827903,
+     -93.6644397
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5863802,
+     -93.6643933
+    ],
+    [
+     41.5863525,
+     -93.6603485
+    ],
+    [
+     41.5828203,
+     -93.664437
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.041889,
+      0.570094
+     ],
+     [
+      0.052889,
+      0.570094
+     ],
+     [
+      0.052889,
+      0.975094
+     ],
+     [
+      0.983111,
+      0.975094
+     ],
+     [
+      0.983111,
+      0.012906
+     ],
+     [
+      0.041889,
+      0.012906
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/south-screen-01.json",
+    "note": "Grand is close while former lots to the south have been consolidated. Check campus boundary history before relying on either edge.",
+    "currentAnchors": [
+     [
+      41.5863793,
+      -93.6643972
+     ],
+     [
+      41.5863521,
+      -93.6602968
+     ],
+     [
+      41.5827903,
+      -93.6644397
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. Grand runs straight into 88.",
+   "limitations": "Only six clear spots, one 11 ft off. Only 88 touches it.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0180:",
+   "sheet": 180,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "feet": {
+    "spots": 5,
+    "ftWas": 35.9,
+    "ftNow": 1.1,
+    "ftMedian": 0.8,
+    "ftWorst": 3.3,
+    "moved": 35.9
+   },
+   "anchorBefore": [
+    [
+     41.5945531,
+     -93.615346
+    ],
+    [
+     41.5953332,
+     -93.6115312
+    ],
+    [
+     41.5910721,
+     -93.6140667
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.594546,
+     -93.6152446
+    ],
+    [
+     41.5953393,
+     -93.6113412
+    ],
+    [
+     41.5910988,
+     -93.6139921
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.546348,
+      0.94257
+     ],
+     [
+      0.930111,
+      0.943011
+     ],
+     [
+      0.930111,
+      0.012906
+     ],
+     [
+      0.011889,
+      0.012906
+     ],
+     [
+      0.011889,
+      0.952062
+     ],
+     [
+      0.546219,
+      0.95554
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/east-screen-02.json",
+    "note": "Maple and Lyon west of E 6th lack continuous former lots. Verify older rights-of-way before accepting a repeated-lot peak.",
+    "currentAnchors": [
+     [
+      41.5945531,
+      -93.615346
+     ],
+     [
+      41.5953332,
+      -93.6115312
+     ],
+     [
+      41.5910721,
+      -93.6140667
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. E 6th, Lyon and Des Moines meet 181, 153 and 152.",
+   "limitations": "Only two clear spots. The joins with its neighbors carry this one.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0181:",
+   "sheet": 181,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 6,
+    "ftWas": 9.2,
+    "ftNow": 1.8,
+    "ftMedian": 1.6,
+    "ftWorst": 4.1,
+    "moved": 21.4
+   },
+   "anchorBefore": [
+    [
+     41.5951612,
+     -93.611999
+    ],
+    [
+     41.5959414,
+     -93.6082494
+    ],
+    [
+     41.5917784,
+     -93.6107881
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5951945,
+     -93.6121255
+    ],
+    [
+     41.5960283,
+     -93.6082372
+    ],
+    [
+     41.5917608,
+     -93.6108089
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.78811,
+      0.690011
+     ],
+     [
+      0.800109,
+      0.615018
+     ],
+     [
+      0.870109,
+      0.386018
+     ],
+     [
+      0.880127,
+      0.322906
+     ],
+     [
+      0.495111,
+      0.322906
+     ],
+     [
+      0.495111,
+      0.170929
+     ],
+     [
+      0.100015,
+      0.075906
+     ],
+     [
+      0.045889,
+      0.075906
+     ],
+     [
+      0.045889,
+      0.947528
+     ],
+     [
+      0.629898,
+      0.955076
+     ],
+     [
+      0.758101,
+      0.955094
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.113395,
+      0.948495
+     ],
+     [
+      0.629897,
+      0.95517
+     ],
+     [
+      0.758202,
+      0.955188
+     ],
+     [
+      0.78822,
+      0.690022
+     ],
+     [
+      0.800218,
+      0.615036
+     ],
+     [
+      0.870218,
+      0.386036
+     ],
+     [
+      0.880254,
+      0.322812
+     ],
+     [
+      0.495222,
+      0.322812
+     ],
+     [
+      0.495222,
+      0.170858
+     ],
+     [
+      0.12765,
+      0.082455
+     ]
+    ]
+   },
+   "before": {
+    "status": "candidate_pending_review",
+    "report": "docs/runs/20270101-batch-2/181.json",
+    "note": "Corrected position, at Sanborn's own scale. It now meets Pennsylvania evenly. Remaining: Only seven clear spots on the ground shown. North of Maple, only the blocks west of E 7th are shown. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.5951945,
+      -93.6121255
+     ],
+     [
+      41.5960283,
+      -93.6082372
+     ],
+     [
+      41.5917608,
+      -93.6108089
+     ]
+    ]
+   },
+   "change": "Edge moved into E 6th St so house fronts on 180 show.",
+   "limitations": "Only seven clear spots.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0190:",
+   "sheet": 190,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 20,
+    "ftWas": 23.9,
+    "ftNow": 3.2,
+    "ftMedian": 3.3,
+    "ftWorst": 9.8,
+    "moved": 48.5
+   },
+   "anchorBefore": [
+    [
+     41.5977864,
+     -93.6124273
+    ],
+    [
+     41.5977796,
+     -93.6084997
+    ],
+    [
+     41.5946659,
+     -93.6123014
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5978955,
+     -93.6124245
+    ],
+    [
+     41.597922,
+     -93.6083797
+    ],
+    [
+     41.5943324,
+     -93.6123827
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.836761,
+      0.119296
+     ],
+     [
+      0.397283,
+      0.114744
+     ],
+     [
+      0.396693,
+      0.155742
+     ],
+     [
+      0.238488,
+      0.154103
+     ],
+     [
+      0.239538,
+      0.081108
+     ],
+     [
+      0.20154,
+      0.080714
+     ],
+     [
+      0.202487,
+      0.014906
+     ],
+     [
+      0.011889,
+      0.014906
+     ],
+     [
+      0.011889,
+      0.973094
+     ],
+     [
+      0.184824,
+      0.973094
+     ],
+     [
+      0.13549,
+      0.822053
+     ],
+     [
+      0.186546,
+      0.810034
+     ],
+     [
+      0.596365,
+      0.812197
+     ],
+     [
+      0.644383,
+      0.959206
+     ],
+     [
+      0.888177,
+      0.901818
+     ],
+     [
+      0.815864,
+      0.652327
+     ],
+     [
+      0.838818,
+      0.650755
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.396583,
+      0.155647
+     ],
+     [
+      0.2386,
+      0.15401
+     ],
+     [
+      0.23965,
+      0.081015
+     ],
+     [
+      0.201652,
+      0.080621
+     ],
+     [
+      0.202599,
+      0.014812
+     ],
+     [
+      0.011778,
+      0.014812
+     ],
+     [
+      0.011778,
+      0.788784
+     ],
+     [
+      0.196102,
+      0.747729
+     ],
+     [
+      0.215432,
+      0.810281
+     ],
+     [
+      0.59628,
+      0.812291
+     ],
+     [
+      0.644306,
+      0.959322
+     ],
+     [
+      0.888311,
+      0.901884
+     ],
+     [
+      0.816003,
+      0.652412
+     ],
+     [
+      0.838929,
+      0.650842
+     ],
+     [
+      0.836872,
+      0.119203
+     ],
+     [
+      0.397173,
+      0.114649
+     ]
+    ]
+   },
+   "before": {
+    "status": "candidate_pending_review",
+    "report": "docs/runs/20270101-batch-4/190.json",
+    "note": "New page, placed at Sanborn's own scale. The original was 24 ft off. Pennsylvania, Buchanan and Maple meet 191, 196, 181 and 182. Remaining: No neighbor is shown on the west side. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.5978955,
+      -93.6124245
+     ],
+     [
+      41.597922,
+      -93.6083797
+     ],
+     [
+      41.5943324,
+      -93.6123827
+     ]
+    ]
+   },
+   "change": "Removed the blank corner that covered houses on 180.",
+   "limitations": "No neighbor is shown north-west of it.",
+   "status": "candidate_pending_review"
+  }
+ ]
+}

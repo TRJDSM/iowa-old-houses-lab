@@ -119,7 +119,7 @@ const southMaskLine = 'const revisedSouthMasks='+JSON.stringify(southMasks)+';\n
 const approvedSouthKeys = ['0020:', '0022:'].map(n=>'g02629190101:02629_01_1901-'+n);
 // Approvals returned to pending by an owner-authorized display change. Keep the original record intact.
 const reopenedList=JSON.parse(read('data/controls/reopened-approvals-20261231.json')).approvals;
-assert.equal(reopenedList.length,34);
+assert.equal(reopenedList.length,38);
 // A sheet reopened twice has two records. The oldest is the original approval.
 const reopened=new Map([...reopenedList].reverse().map(a=>[a.key,a]));
 for(const a of reopenedList){
@@ -166,7 +166,7 @@ const batchUse = 'k:reviewTrims[s.id+":"+(s.part||"")]||revisedSouthMasks[s.id+"
 const batchPaper = 'display1901.forEach((s,i)=>{if(reviewTrims[s.id+":"+(s.part||"")])sanReviewed._S[i].pb=null;});\n';
 // Display-only edge repairs for sheets awaiting review. An override never moves a sheet: any re-expressed
 // anchors must match the recorded current position. Position changes belong in SHEETS with their own report.
-const repairFile='data/controls/revised-edge-repairs-20270101d.json';
+const repairFile='data/controls/revised-edge-repairs-20270101e.json';
 const repairs=JSON.parse(read(repairFile));
 const repairLine='const edgeRepairs='+JSON.stringify(repairs)+';\n';
 const repairUse='.map(s=>({...s,...edgeRepairs[s.id+":"+(s.part||"")]}))';
@@ -177,7 +177,7 @@ assert.ok(html.indexOf(repair47)>html.indexOf('original47.k=margin47.s47'));
 for(const fragment of [repairLine,repairUse,repairPaper,repair47]) assert.equal(html.split(fragment).length,2);
 assert.ok(html.includes('const sanReviewed=new SCV(display1901'+repairUse+'.map(s=>({u:'));
 assert.ok(html.indexOf(repairPaper)>html.indexOf('const sanReviewed=new SCV('));
-assert.equal(Object.keys(repairs).length,86);
+assert.equal(Object.keys(repairs).length,101);
 const repairFirst='k:(edgeRepairs[s.id+":"+(s.part||"")]||{}).k||reviewTrims[';
 assert.equal(html.split(repairFirst).length,2);
 for(const [id,r] of Object.entries(repairs)){
