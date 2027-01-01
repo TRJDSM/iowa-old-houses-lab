@@ -4,20 +4,24 @@ Updated 2026-12-31. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 79 protected approvals, 20 pending placements, 156 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 99 protected approvals, no pending placements, 156 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
-## Compass and scale bar cleanup awaiting owner review · December 31, 2026
+## Owner approval of 20 placements · December 31, 2026
+
+From research `a2cd0aa`. Tyler reviewed and approved all 20 pending sheets as live. [Record, ratings and known flaws](review-20261231-twenty.md). Revised is 99 approved and 0 pending. The approval lock now holds each sheet's edge hash as well as its position, and the checker fails if either changes. To change an approved sheet under Tyler's standing permission, save the old record and display, return it to pending and remove it from the lock in the same commit.
+
+## Compass and scale bar cleanup, since approved · December 31, 2026
 
 From research `69eacc5`. Tyler asked to fix 208 and Elm first and approved nothing yet. [Report and rollback](runs/20261231-compass-cleanup/README.md). Trimmed 206 and 210 off 208, and replaced 239's compass star in Elm with 237b. No sheet moved. 206 and 210 return to pending, so Revised shows 99 placements: 79 approved and 20 pending (the 18 listed below plus 206 and 210). The thin south pointer of the 239 star stays because only 239 draws that ground.
 
 Publication: live on both sites. [Lab b8d58bb](https://github.com/TRJDSM/iowa-old-houses-lab/commit/b8d58bb768757efeb61a2dbe7b514951b3e3e86c) and [main d80af2d](https://github.com/TRJDSM/iowa-old-houses/commit/d80af2d1042923daece0efb26c9dfd3f7a0f368c) served pages matched the committed files byte for byte on December 31, 2026. Next: Tyler reviews the 20 pending placements. Nothing is approved until Tyler says so.
 
-## Seam cleanup awaiting owner review · December 31, 2026
+## Seam cleanup, since approved · December 31, 2026
 
 From research `aa6015f`. Tyler's standing permission, verbatim:
 

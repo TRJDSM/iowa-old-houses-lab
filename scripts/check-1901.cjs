@@ -85,7 +85,7 @@ function without1891(viewer) {
 }
 const strip = h => h.trimEnd().replace(/const SHEETS=.*?;/,'').replace(/const REVIEWED1901=.*?;/,'');
 // Keep the reviewed Full Map comparison for 63/73 as well as pending sheets.
-const comparison = e=>e.status==='candidate_pending_review'||[63,73,165,172,176,182,183].includes(e.sheet)
+const comparison = e=>e.status==='candidate_pending_review'||[63,73,165,172,176,182,183,228].includes(e.sheet)
   ||(e.sheet===71&&e.part==='b')||(e.sheet===213&&['c','d'].includes(e.part))||(e.sheet===65&&["a","c"].includes(e.part));
 const rollback = Object.fromEntries(tracker.entries.filter(comparison)
   .sort((a,b)=>a.key.localeCompare(b.key)).map(e=>[e.key,e.originalAnchors]));
@@ -121,10 +121,13 @@ const reopened=new Map(JSON.parse(read('data/controls/reopened-approvals-2026123
 assert.equal(reopened.size,10);
 for(const [k,a] of reopened){
   const e=tracker.entries.find(x=>x.key===k);
-  assert.ok(['retained_original','candidate_pending_review'].includes(e.status));
+  assert.ok(['retained_original','candidate_pending_review','approved'].includes(e.status));
   assert.deepEqual(e.currentAnchors,a.anchors);
   assert.ok(fs.existsSync(a.approvalRecord)&&fs.existsSync(a.report));
-  assert.ok(!JSON.parse(read('data/approved-anchors.json')).approvals.some(x=>x.key===k));
+  // The earlier record is history. A sheet approved again needs its own newer record.
+  const again=JSON.parse(read('data/approved-anchors.json')).approvals.find(x=>x.key===k);
+  assert.equal(Boolean(again),e.status==='approved');
+  if(again) assert.ok(again.edges&&again.approvalRecord!==a.approvalRecord);
 }
 const westKeys = ['0182:', '0183:'].map(n=>'g02629190102:02629_02_1901-'+n);
 for (const key of westKeys) {
@@ -165,8 +168,13 @@ const repairFirst='k:(edgeRepairs[s.id+":"+(s.part||"")]||{}).k||reviewTrims[';
 assert.equal(html.split(repairFirst).length,2);
 for(const [id,r] of Object.entries(repairs)){
   const i=tracker.entries.findIndex(x=>x.key===id), e=tracker.entries[i], b=base.sheets[i];
-  // Only a sheet awaiting review may override saved edges. Approval needs an explicit checker change.
-  assert.ok(e && (e.status==='candidate_pending_review'||unchanged.includes(id)));
+  // A sheet awaiting review may override saved edges. An approved sheet must match the edges Tyler approved.
+  const own=JSON.parse(read('data/approved-anchors.json')).approvals.find(a=>a.key===id);
+  assert.ok(e && (e.status==='candidate_pending_review'||unchanged.includes(id)||(e.status==='approved'&&own&&own.edges)));
+  if(own) {
+    assert.equal(require('node:crypto').createHash('sha256').update(JSON.stringify(r)).digest('hex'),own.edges.sha256);
+    assert.deepEqual(JSON.parse(read(own.edges.file))[id],r);
+  }
   assert.ok(Object.keys(r).every(k=>['r','a','k'].includes(k)));
   assert.ok(r.k.length>=3&&r.k.every(p=>p.length===2&&p.every(v=>Number.isFinite(v)&&v>=0&&v<=1)));
   assert.equal('r' in r,'a' in r);
@@ -178,6 +186,8 @@ for(const [id,r] of Object.entries(repairs)){
   const m=r.a.map(merc), at=(u,v)=>[0,1].map(j=>m[0][j]+u*(m[1][j]-m[0][j])+v*(m[2][j]-m[0][j]));
   [at(x,y),at(x+w,y),at(x,y+h)].forEach((p,n)=>p.forEach((v,j)=>assert.ok(Math.abs(v-merc(b.a[n])[j])<1e-3)));
 }
+// Locked edges cannot be dropped from the viewer without returning the sheet to review.
+for(const a of JSON.parse(read('data/approved-anchors.json')).approvals) if(a.edges) assert.ok(a.key in repairs);
 const withoutRepairs=html.replace(repairLine,'').replace(repairUse,'').replace(repairPaper,'').replace(repairFirst,'k:reviewTrims[');
 for(const fragment of [batchLine,batchUse,batchPaper]) assert.equal(withoutRepairs.split(fragment).length,2);
 assert.ok(withoutRepairs.split('const sanReviewed=new SCV(')[1].split('\n')[0].includes(batchUse));
@@ -213,7 +223,7 @@ assert.equal(tracker.approvedCount,locked.size);
 const ownerBatch=JSON.parse(read('docs/review-20261231-batch.json'));
 assert.equal(new Set(ownerBatch.map(e=>e.key)).size,29);
 for (const entry of ownerBatch) {
-  const approved=locked.get(entry.key)||reopened.get(entry.key);
+  const approved=reopened.get(entry.key)||locked.get(entry.key);
   assert.ok(approved);
   assert.deepEqual(approved.anchors,entry.anchors);
   assert.equal(approved.report,entry.report);
