@@ -1,0 +1,2344 @@
+{
+ "schema": "oih-seam-cleanup-v1",
+ "date": "2026-12-31",
+ "entries": [
+  {
+   "key": "g02629190102:02629_02_1901-0228:",
+   "sheet": 228,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.5741989,
+     -93.6146295
+    ],
+    [
+     41.5732731,
+     -93.6107859
+    ],
+    [
+     41.5707788,
+     -93.6162541
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.57419828299326,
+     -93.61462682384568
+    ],
+    [
+     41.57325291294687,
+     -93.61081230382419
+    ],
+    [
+     41.570874123280824,
+     -93.61615650582023
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.079955,
+      0.494663
+     ],
+     [
+      0.079955,
+      0.536812
+     ],
+     [
+      0.102681,
+      0.651835
+     ],
+     [
+      0.021769,
+      0.805216
+     ],
+     [
+      0.065434,
+      0.871211
+     ],
+     [
+      0.136356,
+      0.851269
+     ],
+     [
+      0.214515,
+      0.901867
+     ],
+     [
+      0.272714,
+      0.958632
+     ],
+     [
+      0.515471,
+      0.888072
+     ],
+     [
+      0.560926,
+      0.872734
+     ],
+     [
+      0.981863,
+      0.755395
+     ],
+     [
+      0.981863,
+      0.06438
+     ],
+     [
+      0.886408,
+      0.06438
+     ],
+     [
+      0.886408,
+      0.055025
+     ],
+     [
+      0.054501,
+      0.055252
+     ],
+     [
+      0.054501,
+      0.490828
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.054545,
+      0.490798
+     ],
+     [
+      0.08,
+      0.494632
+     ],
+     [
+      0.08,
+      0.53681
+     ],
+     [
+      0.102727,
+      0.65184
+     ],
+     [
+      0.021818,
+      0.805215
+     ],
+     [
+      0.065455,
+      0.871166
+     ],
+     [
+      0.136364,
+      0.876534
+     ],
+     [
+      0.186364,
+      0.889571
+     ],
+     [
+      0.218182,
+      0.917178
+     ],
+     [
+      0.238182,
+      0.95092
+     ],
+     [
+      0.243636,
+      0.962423
+     ],
+     [
+      0.274545,
+      0.957822
+     ],
+     [
+      0.509091,
+      0.881902
+     ],
+     [
+      0.545455,
+      0.878834
+     ],
+     [
+      0.560909,
+      0.872699
+     ],
+     [
+      0.636364,
+      0.863497
+     ],
+     [
+      0.840909,
+      0.800613
+     ],
+     [
+      0.845455,
+      0.779908
+     ],
+     [
+      0.878182,
+      0.771472
+     ],
+     [
+      0.92,
+      0.769172
+     ],
+     [
+      0.981818,
+      0.755368
+     ],
+     [
+      0.981818,
+      0.064417
+     ],
+     [
+      0.886364,
+      0.064417
+     ],
+     [
+      0.886364,
+      0.050654
+     ],
+     [
+      0.054545,
+      0.056873
+     ]
+    ]
+   },
+   "before": {
+    "status": "retained_original",
+    "report": "docs/runs/20261231-edge-repairs/decisions.json",
+    "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. Approved 229p1 and 229p2 still print their own empty outlines and a heavy border across dwellings north of Hillside. Adams curves differ.",
+    "currentAnchors": [
+     [
+      41.5741989,
+      -93.6146295
+     ],
+     [
+      41.5732731,
+      -93.6107859
+     ],
+     [
+      41.5707788,
+      -93.6162541
+     ]
+    ]
+   },
+   "change": "Corrected position. The north end fitted but the error grew to 8 to 14 m at Hillside and Adams. Adams and Indianola now read as single streets.",
+   "limitations": "Hillside differs from 229 by about 3 m. Only three lots west of Indianola have usable modern corners.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0229:p1",
+   "sheet": 229,
+   "part": "p1",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.5713994,
+     -93.6173758
+    ],
+    [
+     41.5714088,
+     -93.6137558
+    ],
+    [
+     41.5696999,
+     -93.6173402
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5713994,
+     -93.6173758
+    ],
+    [
+     41.5714088,
+     -93.6137558
+    ],
+    [
+     41.5696999,
+     -93.6173402
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.9575,
+      1
+     ],
+     [
+      0.9575,
+      0.3175083374
+     ],
+     [
+      1,
+      0.3177434097
+     ],
+     [
+      1,
+      0.0266666667
+     ],
+     [
+      0.0083333333,
+      0.0266666667
+     ],
+     [
+      0.0083333333,
+      1
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.008333,
+      0.026667
+     ],
+     [
+      0.008333,
+      1
+     ],
+     [
+      0.9575,
+      1
+     ],
+     [
+      0.9575,
+      0.377197
+     ],
+     [
+      0.919769,
+      0.363388
+     ],
+     [
+      0.640307,
+      0.379873
+     ],
+     [
+      0.607545,
+      0.371894
+     ],
+     [
+      0.606967,
+      0.348645
+     ],
+     [
+      0.600863,
+      0.270898
+     ],
+     [
+      0.579382,
+      0.197976
+     ],
+     [
+      0.532189,
+      0.14378
+     ],
+     [
+      0.460957,
+      0.093943
+     ],
+     [
+      0.453673,
+      0.026667
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+    "note": "Five usable points place the Hillside panel. Original held RMSE of 2.34 m changes only to 2.08 m translated. School envelope is inside the crop and the Indianola join remains incomplete. Owner approved the position on 2026-12-31. Trimming review remains open.",
+    "currentAnchors": [
+     [
+      41.5713994,
+      -93.6173758
+     ],
+     [
+      41.5714088,
+      -93.6137558
+     ],
+     [
+      41.5696999,
+      -93.6173402
+     ]
+    ]
+   },
+   "change": "Removed the empty outline, second Adams curve and printed 228 that lay over 228.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0229:p2",
+   "sheet": 229,
+   "part": "p2",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.5708688,
+     -93.6139301
+    ],
+    [
+     41.5708688,
+     -93.6101025
+    ],
+    [
+     41.5697007,
+     -93.6139194
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5708688,
+     -93.6139301
+    ],
+    [
+     41.5708688,
+     -93.6101025
+    ],
+    [
+     41.5697007,
+     -93.6139194
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.9833333333,
+      1
+     ],
+     [
+      0.9833333333,
+      0
+     ],
+     [
+      0.0082958765,
+      0
+     ],
+     [
+      0.0118677813,
+      0.9929794853
+     ],
+     [
+      0,
+      0.9930804647
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.008608,
+      0.086844
+     ],
+     [
+      0.011868,
+      0.992979
+     ],
+     [
+      0,
+      0.99308
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0.983333,
+      1
+     ],
+     [
+      0.983333,
+      0
+     ],
+     [
+      0.505882,
+      0
+     ],
+     [
+      0.493081,
+      0.089378
+     ],
+     [
+      0.427496,
+      0.078871
+     ],
+     [
+      0.384946,
+      0.05155
+     ],
+     [
+      0.347708,
+      0.048983
+     ],
+     [
+      0.334718,
+      0.104358
+     ],
+     [
+      0.106878,
+      0.117698
+     ],
+     [
+      0.028023,
+      0.082781
+     ],
+     [
+      0.010195,
+      0.087722
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+    "note": "Three held points give 3.13 m at the original. The translation gain uses common cadastral and periodic alley evidence. The original frame includes the tested strip and the separate p3 panel is unresolved. Owner approved the position on 2026-12-31. Trimming review remains open.",
+    "currentAnchors": [
+     [
+      41.5708688,
+      -93.6139301
+     ],
+     [
+      41.5708688,
+      -93.6101025
+     ],
+     [
+      41.5697007,
+      -93.6139194
+     ]
+    ]
+   },
+   "change": "Removed the heavy border, empty outline and printed 228 that lay over dwellings on 228.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0191:",
+   "sheet": 191,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.5988655,
+     -93.6096843
+    ],
+    [
+     41.5987941,
+     -93.6056525
+    ],
+    [
+     41.5953282,
+     -93.6096191
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5988655,
+     -93.6096843
+    ],
+    [
+     41.5987941,
+     -93.6056525
+    ],
+    [
+     41.5953282,
+     -93.6096191
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.760045,
+      0.764745
+     ],
+     [
+      0.760045,
+      0.21769
+     ],
+     [
+      0.76077,
+      0.072963
+     ],
+     [
+      0.512675,
+      0.076521
+     ],
+     [
+      0.478238,
+      0.063542
+     ],
+     [
+      0.473234,
+      0.046258
+     ],
+     [
+      0.154501,
+      0.046258
+     ],
+     [
+      0.152683,
+      0.944482
+     ],
+     [
+      0.800875,
+      0.944482
+     ],
+     [
+      0.777503,
+      0.859421
+     ],
+     [
+      0.773141,
+      0.761523
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.725455,
+      0.944444
+     ],
+     [
+      0.725455,
+      0.938272
+     ],
+     [
+      0.772727,
+      0.938272
+     ],
+     [
+      0.772727,
+      0.928241
+     ],
+     [
+      0.796412,
+      0.928241
+     ],
+     [
+      0.777503,
+      0.859421
+     ],
+     [
+      0.773141,
+      0.761523
+     ],
+     [
+      0.760045,
+      0.764745
+     ],
+     [
+      0.760045,
+      0.21769
+     ],
+     [
+      0.76077,
+      0.072963
+     ],
+     [
+      0.512675,
+      0.076521
+     ],
+     [
+      0.478238,
+      0.063542
+     ],
+     [
+      0.473234,
+      0.046258
+     ],
+     [
+      0.154501,
+      0.046258
+     ],
+     [
+      0.152683,
+      0.944444
+     ]
+    ]
+   },
+   "before": {
+    "status": "retained_original",
+    "report": "docs/runs/20261231-edge-repairs/decisions.json",
+    "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. The join to approved 182 differs by about 6 m at Small St, so 182's empty block outline and its printed 191 remain visible over the restored row. 191 to 192 joins differ 7 to 9 m. One held check 2.86 m.",
+    "currentAnchors": [
+     [
+      41.5988655,
+      -93.6096843
+     ],
+     [
+      41.5987941,
+      -93.6056525
+     ],
+     [
+      41.5953282,
+      -93.6096191
+     ]
+    ]
+   },
+   "change": "Ends just below the block line, without the scale bar fragment. 182 no longer prints over it.",
+   "limitations": "Small St is about 4 m narrower than drawn because 182 and 191 disagree there; measurements did not support moving either.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0182:",
+   "sheet": 182,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-low",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.5957633,
+     -93.6096097
+    ],
+    [
+     41.5966499,
+     -93.6056078
+    ],
+    [
+     41.5922008,
+     -93.6085393
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.59569177914003,
+     -93.60974290400375
+    ],
+    [
+     41.59646486746343,
+     -93.60585269797004
+    ],
+    [
+     41.592252003433806,
+     -93.60852976698011
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.1375,
+      0.9596745666784577
+     ],
+     [
+      0.14583333333333334,
+      0.060841881853555005
+     ],
+     [
+      0.7862502881397279,
+      0.1541047999418092
+     ],
+     [
+      0.7841770305022422,
+      0.2631486975687808
+     ],
+     [
+      0.7669809574961958,
+      0.3279617711553583
+     ],
+     [
+      0.7629012052547415,
+      0.34718125651523535
+     ],
+     [
+      0.7517470044464286,
+      0.362924039549543
+     ],
+     [
+      0.6808177972608336,
+      0.6044428868566951
+     ],
+     [
+      0.683794759743671,
+      0.6225226918602517
+     ],
+     [
+      0.6838711517571363,
+      0.6424086480098526
+     ],
+     [
+      0.8878093322825581,
+      0.6416813448554747
+     ],
+     [
+      0.8890138706694822,
+      0.9552402606049173
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.785011,
+      0.219303
+     ],
+     [
+      0.17883,
+      0.075088
+     ],
+     [
+      0.181646,
+      0.066057
+     ],
+     [
+      0.145833,
+      0.060842
+     ],
+     [
+      0.1375,
+      0.959675
+     ],
+     [
+      0.889014,
+      0.95524
+     ],
+     [
+      0.887809,
+      0.641681
+     ],
+     [
+      0.683871,
+      0.642409
+     ],
+     [
+      0.683795,
+      0.622523
+     ],
+     [
+      0.680818,
+      0.604443
+     ],
+     [
+      0.751747,
+      0.362924
+     ],
+     [
+      0.762901,
+      0.347181
+     ],
+     [
+      0.766981,
+      0.327962
+     ],
+     [
+      0.784177,
+      0.263149
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "docs/runs/20261231-west-review/182.json",
+    "note": "Similarity from scan pixels. 21 comparisons to 1957 improve from 16.10 to 5.16 m RMSE. Pennsylvania lacks verified west control. Seven relative checks between sheets improve from 6.13 to 0.67 m. Both trials remain north of the 1957 mosaic at Small Street. Historical comparison only. Owner visually approved on 2026-12-31. Keep the displayed geometry locked.",
+    "currentAnchors": [
+     [
+      41.59569177914003,
+      -93.60974290400375
+     ],
+     [
+      41.59646486746343,
+      -93.60585269797004
+     ],
+     [
+      41.592252003433806,
+      -93.60852976698011
+     ]
+    ]
+   },
+   "change": "Removed the empty block outline and printed 191 that repeated the row drawn on 191 north of Small.",
+   "limitations": "Same Small St disagreement with 191.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0194:",
+   "sheet": 194,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.6007915,
+     -93.6013299
+    ],
+    [
+     41.6015553,
+     -93.597436
+    ],
+    [
+     41.5973922,
+     -93.6001234
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6007915,
+     -93.6013299
+    ],
+    [
+     41.6015553,
+     -93.597436
+    ],
+    [
+     41.5973922,
+     -93.6001234
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.079046,
+      0.388079
+     ],
+     [
+      0.079046,
+      0.430594
+     ],
+     [
+      0.095055,
+      0.430594
+     ],
+     [
+      0.095093,
+      0.466011
+     ],
+     [
+      0.061774,
+      0.466011
+     ],
+     [
+      0.061774,
+      0.497723
+     ],
+     [
+      0.095128,
+      0.497723
+     ],
+     [
+      0.095138,
+      0.506906
+     ],
+     [
+      0.059955,
+      0.506906
+     ],
+     [
+      0.059955,
+      0.521643
+     ],
+     [
+      0.095154,
+      0.521643
+     ],
+     [
+      0.095209,
+      0.572493
+     ],
+     [
+      0.06541,
+      0.572493
+     ],
+     [
+      0.06541,
+      0.611149
+     ],
+     [
+      0.095251,
+      0.611149
+     ],
+     [
+      0.095352,
+      0.703666
+     ],
+     [
+      0.059046,
+      0.703666
+     ],
+     [
+      0.059046,
+      0.746952
+     ],
+     [
+      0.095399,
+      0.746952
+     ],
+     [
+      0.095438,
+      0.782369
+     ],
+     [
+      0.056319,
+      0.782369
+     ],
+     [
+      0.056319,
+      0.829514
+     ],
+     [
+      0.095489,
+      0.829514
+     ],
+     [
+      0.09554,
+      0.876505
+     ],
+     [
+      0.058137,
+      0.876505
+     ],
+     [
+      0.058137,
+      0.918248
+     ],
+     [
+      0.095586,
+      0.918248
+     ],
+     [
+      0.095614,
+      0.944343
+     ],
+     [
+      0.28336,
+      0.942939
+     ],
+     [
+      0.872772,
+      0.942939
+     ],
+     [
+      0.872772,
+      0.938532
+     ],
+     [
+      0.981863,
+      0.938313
+     ],
+     [
+      0.981863,
+      0.010764
+     ],
+     [
+      0.094597,
+      0.010764
+     ],
+     [
+      0.095008,
+      0.388079
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.981863,
+      0.938313
+     ],
+     [
+      0.981863,
+      0.010764
+     ],
+     [
+      0.094597,
+      0.010764
+     ],
+     [
+      0.094802,
+      0.199074
+     ],
+     [
+      0.049091,
+      0.199074
+     ],
+     [
+      0.049091,
+      0.320988
+     ],
+     [
+      0.051364,
+      0.320988
+     ],
+     [
+      0.051364,
+      0.362654
+     ],
+     [
+      0.056818,
+      0.362654
+     ],
+     [
+      0.056818,
+      0.45679
+     ],
+     [
+      0.080909,
+      0.45679
+     ],
+     [
+      0.080909,
+      0.476852
+     ],
+     [
+      0.056818,
+      0.476852
+     ],
+     [
+      0.056818,
+      0.798611
+     ],
+     [
+      0.051818,
+      0.798611
+     ],
+     [
+      0.051818,
+      0.935185
+     ],
+     [
+      0.095604,
+      0.935185
+     ],
+     [
+      0.095614,
+      0.944343
+     ],
+     [
+      0.28336,
+      0.942939
+     ],
+     [
+      0.872772,
+      0.942939
+     ],
+     [
+      0.872772,
+      0.938532
+     ]
+    ]
+   },
+   "before": {
+    "status": "retained_original",
+    "report": "docs/runs/20261231-edge-repairs/decisions.json",
+    "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. About 1 m doubling on the few dwellings straddling 193 and 194. Held error 1.40 m.",
+    "currentAnchors": [
+     [
+      41.6007915,
+      -93.6013299
+     ],
+     [
+      41.6015553,
+      -93.597436
+     ],
+     [
+      41.5973922,
+      -93.6001234
+     ]
+    ]
+   },
+   "change": "Takes the whole lots beside E 14th, so each dwelling next to 193 is drawn once.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0193:",
+   "sheet": 193,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.6000956,
+     -93.6047532
+    ],
+    [
+     41.6009148,
+     -93.6008893
+    ],
+    [
+     41.596645,
+     -93.6035239
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6000956,
+     -93.6047532
+    ],
+    [
+     41.6009148,
+     -93.6008893
+    ],
+    [
+     41.596645,
+     -93.6035239
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.024,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0.965
+     ],
+     [
+      0.016,
+      0.95
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.979167,
+      0.964682
+     ],
+     [
+      0.979167,
+      0.929298
+     ],
+     [
+      0.936012,
+      0.928582
+     ],
+     [
+      0.936158,
+      0.796894
+     ],
+     [
+      0.94117,
+      0.796978
+     ],
+     [
+      0.94152,
+      0.481349
+     ],
+     [
+      0.969041,
+      0.481349
+     ],
+     [
+      0.969041,
+      0.452293
+     ],
+     [
+      0.941553,
+      0.452293
+     ],
+     [
+      0.94165,
+      0.364788
+     ],
+     [
+      0.936182,
+      0.364698
+     ],
+     [
+      0.936228,
+      0.323661
+     ],
+     [
+      0.933949,
+      0.323624
+     ],
+     [
+      0.934079,
+      0.206374
+     ],
+     [
+      0.979167,
+      0.207122
+     ],
+     [
+      0.979167,
+      0.010601
+     ],
+     [
+      0.607512,
+      0.010601
+     ],
+     [
+      0.589972,
+      0.065734
+     ],
+     [
+      0.023497,
+      0.059751
+     ],
+     [
+      0.016,
+      0.95
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+    "note": "Four Buchanan and Walker checks have 2.77 m original RMSE. A 1.10 m translation improves those checks and worsens the Filmore join to 200. The east seam toward 194 remains unchecked. Owner visually approved this unchanged placement on 2026-12-21; see docs/review-20261221-east-residential.md.",
+    "currentAnchors": [
+     [
+      41.6000956,
+      -93.6047532
+     ],
+     [
+      41.6009148,
+      -93.6008893
+     ],
+     [
+      41.596645,
+      -93.6035239
+     ]
+    ]
+   },
+   "change": "Houses next to E 14th now come from 194 alone. Removed the margin above Filmore, which 200 draws.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0200:",
+   "sheet": 200,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.60293,
+     -93.6049954
+    ],
+    [
+     41.6029568,
+     -93.6009434
+    ],
+    [
+     41.5993978,
+     -93.6049571
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.60293,
+     -93.6049954
+    ],
+    [
+     41.6029568,
+     -93.6009434
+    ],
+    [
+     41.5993978,
+     -93.6049571
+    ]
+   ],
+   "displayBefore": {
+    "k": null
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.008333,
+      0.841359
+     ],
+     [
+      0.082415,
+      0.825052
+     ],
+     [
+      0.092314,
+      0.858995
+     ],
+     [
+      0.635328,
+      0.737611
+     ],
+     [
+      0.632948,
+      0.989399
+     ],
+     [
+      0.979167,
+      0.989399
+     ],
+     [
+      0.979167,
+      0.014134
+     ],
+     [
+      0.008333,
+      0.014134
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+    "note": "Hubbell fit points agree within 0.88 m, and southern checks have 2.04 m original RMSE. The E 13th/Filmore return is displaced 3.46 m and the east extension lacks controls. Owner visually approved this unchanged placement on 2026-12-21; see docs/review-20261221-east-residential.md.",
+    "currentAnchors": [
+     [
+      41.60293,
+      -93.6049954
+     ],
+     [
+      41.6029568,
+      -93.6009434
+     ],
+     [
+      41.5993978,
+      -93.6049571
+     ]
+    ]
+   },
+   "change": "Removed the empty outlines, second hydrant and scale bar that lay over 192 and 193.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0239:",
+   "sheet": 239,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.5729178,
+     -93.7125786
+    ],
+    [
+     41.5728904,
+     -93.7086091
+    ],
+    [
+     41.5693687,
+     -93.7125831
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5729178,
+     -93.7125786
+    ],
+    [
+     41.5728904,
+     -93.7086091
+    ],
+    [
+     41.5693687,
+     -93.7125831
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.9125,
+      0.0766503496
+     ],
+     [
+      0.9833333333,
+      0.0764000624
+     ],
+     [
+      0.9833333333,
+      0.0140350877
+     ],
+     [
+      0.0083333333,
+      0.0140350877
+     ],
+     [
+      0.0083333333,
+      0.9894736842
+     ],
+     [
+      0.9125,
+      0.9894736842
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.008333,
+      0.014035
+     ],
+     [
+      0.008333,
+      0.989474
+     ],
+     [
+      0.9125,
+      0.989474
+     ],
+     [
+      0.9125,
+      0.091123
+     ],
+     [
+      0.584135,
+      0.089724
+     ],
+     [
+      0.58415,
+      0.085986
+     ],
+     [
+      0.17716,
+      0.087642
+     ],
+     [
+      0.177303,
+      0.052346
+     ],
+     [
+      0.301697,
+      0.052346
+     ],
+     [
+      0.301697,
+      0.014035
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+    "note": "Six local checks give 0.96 m with 1.84 m worst. Fits raise the worst error. Two Maple joins to 240 agree within 0.91 m; the depot footprint is not independently fixed. Owner approved the position on 2026-12-31. Trimming review remains open.",
+    "currentAnchors": [
+     [
+      41.5729178,
+      -93.7125786
+     ],
+     [
+      41.5728904,
+      -93.7086091
+     ],
+     [
+      41.5693687,
+      -93.7125831
+     ]
+    ]
+   },
+   "change": "Removed the empty outline, printed 237 and compass arrow that lay over 237a and 237b north of Elm.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0208:a",
+   "sheet": 208,
+   "part": "a",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.6293333,
+     -93.6225284
+    ],
+    [
+     41.6293484,
+     -93.6195301
+    ],
+    [
+     41.6258281,
+     -93.6225647
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6293333,
+     -93.6225284
+    ],
+    [
+     41.6293484,
+     -93.6195301
+    ],
+    [
+     41.6258281,
+     -93.6225647
+    ]
+   ],
+   "displayBefore": {
+    "r": "full",
+    "a": [
+     [
+      41.629333300000006,
+      -93.62252839999998
+     ],
+     [
+      41.62935356845554,
+      -93.6185038362416
+     ],
+     [
+      41.62582809999999,
+      -93.62256470000001
+     ]
+    ],
+    "k": [
+     [
+      0.105733,
+      0.443711
+     ],
+     [
+      0.106049,
+      0.497647
+     ],
+     [
+      0.084501,
+      0.497647
+     ],
+     [
+      0.084501,
+      0.946026
+     ],
+     [
+      0.806408,
+      0.946026
+     ],
+     [
+      0.806408,
+      0.497647
+     ],
+     [
+      0.609762,
+      0.497647
+     ],
+     [
+      0.608927,
+      0.443711
+     ],
+     [
+      0.627317,
+      0.443711
+     ],
+     [
+      0.627317,
+      0.012307
+     ],
+     [
+      0.038874,
+      0.012307
+     ],
+     [
+      0.03895,
+      0.017326
+     ],
+     [
+      0.084501,
+      0.017447
+     ],
+     [
+      0.084501,
+      0.443711
+     ]
+    ]
+   },
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.629333300000006,
+      -93.62252839999998
+     ],
+     [
+      41.62935356845554,
+      -93.6185038362416
+     ],
+     [
+      41.62582809999999,
+      -93.62256470000001
+     ]
+    ],
+    "k": [
+     [
+      0.021818,
+      0.017051
+     ],
+     [
+      0.084545,
+      0.017218
+     ],
+     [
+      0.084545,
+      0.443673
+     ],
+     [
+      0.106,
+      0.443673
+     ],
+     [
+      0.106317,
+      0.497685
+     ],
+     [
+      0.084545,
+      0.497685
+     ],
+     [
+      0.084545,
+      0.945988
+     ],
+     [
+      0.627273,
+      0.945988
+     ],
+     [
+      0.627273,
+      0.900619
+     ],
+     [
+      0.663636,
+      0.900693
+     ],
+     [
+      0.663636,
+      0.661326
+     ],
+     [
+      0.627273,
+      0.661115
+     ],
+     [
+      0.627273,
+      0.564815
+     ],
+     [
+      0.661818,
+      0.564815
+     ],
+     [
+      0.661818,
+      0.496142
+     ],
+     [
+      0.625455,
+      0.496142
+     ],
+     [
+      0.625455,
+      0.497685
+     ],
+     [
+      0.609495,
+      0.497685
+     ],
+     [
+      0.608659,
+      0.443673
+     ],
+     [
+      0.627273,
+      0.443673
+     ],
+     [
+      0.627273,
+      0.012346
+     ],
+     [
+      0.021818,
+      0.012346
+     ]
+    ]
+   },
+   "before": {
+    "status": "retained_original",
+    "report": "docs/runs/20261231-edge-repairs/decisions.json",
+    "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. The two halves have 1.3 to 2.8 m relative offset, now in an empty alley, so the block number 6 is doubled. Margin printing from approved 206 and 210 remains.",
+    "currentAnchors": [
+     [
+      41.6293333,
+      -93.6225284
+     ],
+     [
+      41.6293484,
+      -93.6195301
+     ],
+     [
+      41.6258281,
+      -93.6225647
+     ]
+    ]
+   },
+   "change": "Joined to 208b down 2nd Ave instead of the block 6 alley.",
+   "limitations": "Margin printing from 206 and 210 remains.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0208:b",
+   "sheet": 208,
+   "part": "b",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.6279235,
+     -93.6195345
+    ],
+    [
+     41.6279252,
+     -93.6185029
+    ],
+    [
+     41.6258164,
+     -93.6195581
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6279235,
+     -93.6195345
+    ],
+    [
+     41.6279252,
+     -93.6185029
+    ],
+    [
+     41.6258164,
+     -93.6195581
+    ]
+   ],
+   "displayBefore": {
+    "r": "full",
+    "a": [
+     [
+      41.62935273859137,
+      -93.62253232633057
+     ],
+     [
+      41.629359405110016,
+      -93.61848683613445
+     ],
+     [
+      41.62581143317072,
+      -93.6225719901961
+     ]
+    ],
+    "k": [
+     [
+      0.932772,
+      0.894177
+     ],
+     [
+      0.983681,
+      0.894084
+     ],
+     [
+      0.983681,
+      0.657898
+     ],
+     [
+      0.932772,
+      0.657802
+     ],
+     [
+      0.932772,
+      0.497647
+     ],
+     [
+      0.799046,
+      0.497647
+     ],
+     [
+      0.799046,
+      0.946026
+     ],
+     [
+      0.932772,
+      0.946026
+     ]
+    ]
+   },
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.62935273859137,
+      -93.62253232633057
+     ],
+     [
+      41.629359405110016,
+      -93.61848683613445
+     ],
+     [
+      41.62581143317072,
+      -93.6225719901961
+     ]
+    ],
+    "k": [
+     [
+      0.932727,
+      0.65803
+     ],
+     [
+      0.932727,
+      0.497685
+     ],
+     [
+      0.664545,
+      0.497685
+     ],
+     [
+      0.664545,
+      0.657525
+     ],
+     [
+      0.656364,
+      0.65751
+     ],
+     [
+      0.656364,
+      0.894457
+     ],
+     [
+      0.664545,
+      0.894442
+     ],
+     [
+      0.664545,
+      0.945988
+     ],
+     [
+      0.932727,
+      0.945988
+     ],
+     [
+      0.932727,
+      0.89395
+     ],
+     [
+      0.983636,
+      0.893856
+     ],
+     [
+      0.983636,
+      0.658126
+     ]
+    ]
+   },
+   "before": {
+    "status": "retained_original",
+    "report": "docs/runs/20261231-edge-repairs/decisions.json",
+    "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. Same alley offset as 208a. The Oak Park High School inset is in neither crop and remains off the map.",
+    "currentAnchors": [
+     [
+      41.6279235,
+      -93.6195345
+     ],
+     [
+      41.6279252,
+      -93.6185029
+     ],
+     [
+      41.6258164,
+      -93.6195581
+     ]
+    ]
+   },
+   "change": "Now draws all of block 6 at its own better fitting position, so the number 6 appears once.",
+   "limitations": "Margin printing from 206 and 210 remains, including a compass and scale bar over block 6.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0187:",
+   "sheet": 187,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.5987291,
+     -93.5946844
+    ],
+    [
+     41.599528,
+     -93.590843
+    ],
+    [
+     41.5953097,
+     -93.5934338
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5987291,
+     -93.5946844
+    ],
+    [
+     41.599528,
+     -93.590843
+    ],
+    [
+     41.5953097,
+     -93.5934338
+    ]
+   ],
+   "displayBefore": {
+    "k": null
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.161818,
+      0.94213
+     ],
+     [
+      0.793298,
+      0.94213
+     ],
+     [
+      0.793174,
+      0.953704
+     ],
+     [
+      0.854545,
+      0.953704
+     ],
+     [
+      0.854545,
+      0.012346
+     ],
+     [
+      0.124545,
+      0.012346
+     ],
+     [
+      0.124545,
+      0.933486
+     ],
+     [
+      0.161818,
+      0.933558
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "docs/runs/20261231-edge-repairs/measure-187.json",
+    "note": "First measurement: twelve unfitted block corners average 1.68 m RMSE from 2017 lot corners, maximum 2.89 m. East side within 1 m; west side about 2 m off. Joins to approved 186 and 188 differ about 2 to 3 m. Measured only; not displayed or moved.",
+    "currentAnchors": [
+     [
+      41.5987291,
+      -93.5946844
+     ],
+     [
+      41.599528,
+      -93.590843
+     ],
+     [
+      41.5953097,
+      -93.5934338
+     ]
+    ]
+   },
+   "change": "First display. Full drawing between E 16th and E 17th.",
+   "limitations": "West side about 2 m off modern lots; joins to 186 and 188 differ 2 to 3 m.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0186:",
+   "sheet": 186,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.5981772,
+     -93.5974522
+    ],
+    [
+     41.5989618,
+     -93.5935454
+    ],
+    [
+     41.5947576,
+     -93.5962446
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5981772,
+     -93.5974522
+    ],
+    [
+     41.5989618,
+     -93.5935454
+    ],
+    [
+     41.5947576,
+     -93.5962446
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.7080102486,
+      0.9500123927
+     ],
+     [
+      0.9833333333,
+      0.9484629407
+     ],
+     [
+      0.9833333333,
+      0.0106007067
+     ],
+     [
+      0.0083333333,
+      0.0106007067
+     ],
+     [
+      0.0083333333,
+      0.9893992933
+     ],
+     [
+      0.7083790002,
+      0.9893992933
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.977906,
+      0.012829
+     ],
+     [
+      0.977884,
+      0.010601
+     ],
+     [
+      0.008333,
+      0.010601
+     ],
+     [
+      0.008333,
+      0.989399
+     ],
+     [
+      0.708379,
+      0.989399
+     ],
+     [
+      0.70801,
+      0.950012
+     ],
+     [
+      0.983333,
+      0.948463
+     ],
+     [
+      0.983333,
+      0.941945
+     ],
+     [
+      0.878954,
+      0.942738
+     ],
+     [
+      0.878866,
+      0.93415
+     ],
+     [
+      0.84213,
+      0.934357
+     ],
+     [
+      0.832679,
+      0.013934
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "data/controls/east-screen-02.json",
+    "note": "Walker through Des Moines fronts agree. Check the eastern join when 187 is available. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md.",
+    "currentAnchors": [
+     [
+      41.5981772,
+      -93.5974522
+     ],
+     [
+      41.5989618,
+      -93.5935454
+     ],
+     [
+      41.5947576,
+      -93.5962446
+     ]
+    ]
+   },
+   "change": "Removed the empty outlines east of E 16th that 187 draws in full.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0188:",
+   "sheet": 188,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.5993365,
+     -93.591618
+    ],
+    [
+     41.6001198,
+     -93.5877408
+    ],
+    [
+     41.5959245,
+     -93.5904141
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5993365,
+     -93.591618
+    ],
+    [
+     41.6001198,
+     -93.5877408
+    ],
+    [
+     41.5959245,
+     -93.5904141
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.0233395104,
+      0.950644577
+     ],
+     [
+      0.0237138205,
+      0.9893992933
+     ],
+     [
+      0.0237138205,
+      0.9893992933
+     ],
+     [
+      0.0235711273,
+      0.9746253488
+     ],
+     [
+      0.8824425637,
+      0.9807301652
+     ],
+     [
+      0.8800547718,
+      0.9893992933
+     ],
+     [
+      0.9833333333,
+      0.9893992933
+     ],
+     [
+      0.9833333333,
+      0.0106007067
+     ],
+     [
+      0.0083333333,
+      0.0106007067
+     ],
+     [
+      0.0083333333,
+      0.9507094783
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.008333,
+      0.948392
+     ],
+     [
+      0.008333,
+      0.950709
+     ],
+     [
+      0.02334,
+      0.950645
+     ],
+     [
+      0.023571,
+      0.974625
+     ],
+     [
+      0.882443,
+      0.98073
+     ],
+     [
+      0.880055,
+      0.989399
+     ],
+     [
+      0.983333,
+      0.989399
+     ],
+     [
+      0.983333,
+      0.010601
+     ],
+     [
+      0.056986,
+      0.010601
+     ],
+     [
+      0.066893,
+      0.948023
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "data/controls/east-screen-02.json",
+    "note": "Regular Maple and Lyon rows agree. Verify the diagonal east edge and 187 before any shift. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md.",
+    "currentAnchors": [
+     [
+      41.5993365,
+      -93.591618
+     ],
+     [
+      41.6001198,
+      -93.5877408
+     ],
+     [
+      41.5959245,
+      -93.5904141
+     ]
+    ]
+   },
+   "change": "Removed the margin west of E 17th that 187 draws in full.",
+   "limitations": "",
+   "status": "retained_original"
+  }
+ ]
+}

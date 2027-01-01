@@ -1,0 +1,157 @@
+{
+  "note": "Original approval records for sheets returned to pending after an owner-authorized display change. Restore these only with the matching displayBefore in docs/runs/20261231-seam-cleanup/decisions.json.",
+  "approvals": [
+    {
+      "key": "g02629190102:02629_02_1901-0229:p1",
+      "anchors": [
+        [
+          41.5713994,
+          -93.6173758
+        ],
+        [
+          41.5714088,
+          -93.6137558
+        ],
+        [
+          41.5696999,
+          -93.6173402
+        ]
+      ],
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0229:p2",
+      "anchors": [
+        [
+          41.5708688,
+          -93.6139301
+        ],
+        [
+          41.5708688,
+          -93.6101025
+        ],
+        [
+          41.5697007,
+          -93.6139194
+        ]
+      ],
+      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0182:",
+      "anchors": [
+        [
+          41.59569177914003,
+          -93.60974290400375
+        ],
+        [
+          41.59646486746343,
+          -93.60585269797004
+        ],
+        [
+          41.592252003433806,
+          -93.60852976698011
+        ]
+      ],
+      "report": "docs/runs/20261231-west-review/182.json",
+      "approvalRecord": "docs/review-20261231-west-pair.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0193:",
+      "anchors": [
+        [
+          41.6000956,
+          -93.6047532
+        ],
+        [
+          41.6009148,
+          -93.6008893
+        ],
+        [
+          41.596645,
+          -93.6035239
+        ]
+      ],
+      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+      "approvalRecord": "docs/review-20261221-east-residential.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0200:",
+      "anchors": [
+        [
+          41.60293,
+          -93.6049954
+        ],
+        [
+          41.6029568,
+          -93.6009434
+        ],
+        [
+          41.5993978,
+          -93.6049571
+        ]
+      ],
+      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+      "approvalRecord": "docs/review-20261221-east-residential.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0239:",
+      "anchors": [
+        [
+          41.5729178,
+          -93.7125786
+        ],
+        [
+          41.5728904,
+          -93.7086091
+        ],
+        [
+          41.5693687,
+          -93.7125831
+        ]
+      ],
+      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0186:",
+      "anchors": [
+        [
+          41.5981772,
+          -93.5974522
+        ],
+        [
+          41.5989618,
+          -93.5935454
+        ],
+        [
+          41.5947576,
+          -93.5962446
+        ]
+      ],
+      "report": "data/controls/east-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0188:",
+      "anchors": [
+        [
+          41.5993365,
+          -93.591618
+        ],
+        [
+          41.6001198,
+          -93.5877408
+        ],
+        [
+          41.5959245,
+          -93.5904141
+        ]
+      ],
+      "report": "data/controls/east-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    }
+  ]
+}

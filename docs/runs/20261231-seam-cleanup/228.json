@@ -1,0 +1,429 @@
+{
+ "key": "g02629190102:02629_02_1901-0228:",
+ "sheet": 228,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "anchorBefore": [
+  [
+   41.5741989,
+   -93.6146295
+  ],
+  [
+   41.5732731,
+   -93.6107859
+  ],
+  [
+   41.5707788,
+   -93.6162541
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.57419828299326,
+   -93.61462682384568
+  ],
+  [
+   41.57325291294687,
+   -93.61081230382419
+  ],
+  [
+   41.570874123280824,
+   -93.61615650582023
+  ]
+ ],
+ "displayBefore": {
+  "k": [
+   [
+    0.079955,
+    0.494663
+   ],
+   [
+    0.079955,
+    0.536812
+   ],
+   [
+    0.102681,
+    0.651835
+   ],
+   [
+    0.021769,
+    0.805216
+   ],
+   [
+    0.065434,
+    0.871211
+   ],
+   [
+    0.136356,
+    0.851269
+   ],
+   [
+    0.214515,
+    0.901867
+   ],
+   [
+    0.272714,
+    0.958632
+   ],
+   [
+    0.515471,
+    0.888072
+   ],
+   [
+    0.560926,
+    0.872734
+   ],
+   [
+    0.981863,
+    0.755395
+   ],
+   [
+    0.981863,
+    0.06438
+   ],
+   [
+    0.886408,
+    0.06438
+   ],
+   [
+    0.886408,
+    0.055025
+   ],
+   [
+    0.054501,
+    0.055252
+   ],
+   [
+    0.054501,
+    0.490828
+   ]
+  ]
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.054545,
+    0.490798
+   ],
+   [
+    0.08,
+    0.494632
+   ],
+   [
+    0.08,
+    0.53681
+   ],
+   [
+    0.102727,
+    0.65184
+   ],
+   [
+    0.021818,
+    0.805215
+   ],
+   [
+    0.065455,
+    0.871166
+   ],
+   [
+    0.136364,
+    0.876534
+   ],
+   [
+    0.186364,
+    0.889571
+   ],
+   [
+    0.218182,
+    0.917178
+   ],
+   [
+    0.238182,
+    0.95092
+   ],
+   [
+    0.243636,
+    0.962423
+   ],
+   [
+    0.274545,
+    0.957822
+   ],
+   [
+    0.509091,
+    0.881902
+   ],
+   [
+    0.545455,
+    0.878834
+   ],
+   [
+    0.560909,
+    0.872699
+   ],
+   [
+    0.636364,
+    0.863497
+   ],
+   [
+    0.840909,
+    0.800613
+   ],
+   [
+    0.845455,
+    0.779908
+   ],
+   [
+    0.878182,
+    0.771472
+   ],
+   [
+    0.92,
+    0.769172
+   ],
+   [
+    0.981818,
+    0.755368
+   ],
+   [
+    0.981818,
+    0.064417
+   ],
+   [
+    0.886364,
+    0.064417
+   ],
+   [
+    0.886364,
+    0.050654
+   ],
+   [
+    0.054545,
+    0.056873
+   ]
+  ]
+ },
+ "before": {
+  "status": "retained_original",
+  "report": "docs/runs/20261231-edge-repairs/decisions.json",
+  "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. Approved 229p1 and 229p2 still print their own empty outlines and a heavy border across dwellings north of Hillside. Adams curves differ.",
+  "currentAnchors": [
+   [
+    41.5741989,
+    -93.6146295
+   ],
+   [
+    41.5732731,
+    -93.6107859
+   ],
+   [
+    41.5707788,
+    -93.6162541
+   ]
+  ]
+ },
+ "change": "Corrected position. The north end fitted but the error grew to 8 to 14 m at Hillside and Adams. Adams and Indianola now read as single streets.",
+ "limitations": "Hillside differs from 229 by about 3 m. Only three lots west of Indianola have usable modern corners.",
+ "fit": {
+  "reference": "Iowa Parcels 2017 block corners",
+  "model": "affine",
+  "controls": [
+   {
+    "block": "block1",
+    "previewPixel": [
+     122,
+     103
+    ],
+    "needE": 0.52,
+    "needN": 0.61
+   },
+   {
+    "block": "block1",
+    "previewPixel": [
+     122,
+     369
+    ],
+    "needE": 1.4,
+    "needN": 2.21
+   },
+   {
+    "block": "block1",
+    "previewPixel": [
+     254,
+     369
+    ],
+    "needE": 1.12,
+    "needN": 2.17
+   },
+   {
+    "block": "block1",
+    "previewPixel": [
+     268,
+     104
+    ],
+    "needE": 0.99,
+    "needN": 0.64
+   },
+   {
+    "block": "block1",
+    "previewPixel": [
+     400,
+     103
+    ],
+    "needE": 0.54,
+    "needN": 0.33
+   },
+   {
+    "block": "block1",
+    "previewPixel": [
+     400,
+     368
+    ],
+    "needE": 1.45,
+    "needN": 1.6
+   },
+   {
+    "block": "block2",
+    "previewPixel": [
+     466,
+     101
+    ],
+    "needE": 0.24,
+    "needN": -0.29
+   },
+   {
+    "block": "block2",
+    "previewPixel": [
+     984,
+     101
+    ],
+    "needE": -0.19,
+    "needN": -0.66
+   },
+   {
+    "block": "block2",
+    "previewPixel": [
+     466,
+     367
+    ],
+    "needE": 1.41,
+    "needN": 1.73
+   },
+   {
+    "block": "block2",
+    "previewPixel": [
+     984,
+     367
+    ],
+    "needE": 1.02,
+    "needN": 1.34
+   },
+   {
+    "block": "block4",
+    "previewPixel": [
+     467,
+     418
+    ],
+    "needE": 1.38,
+    "needN": 2.29
+   },
+   {
+    "block": "block4",
+    "previewPixel": [
+     987,
+     418
+    ],
+    "needE": 0.41,
+    "needN": 2.09
+   },
+   {
+    "block": "block4",
+    "previewPixel": [
+     468,
+     539
+    ],
+    "needE": 1.48,
+    "needN": 2.91
+   },
+   {
+    "block": "block4",
+    "previewPixel": [
+     988,
+     539
+    ],
+    "needE": 0.53,
+    "needN": 2.7
+   },
+   {
+    "block": "block4",
+    "previewPixel": [
+     988,
+     665
+    ],
+    "needE": 0.7,
+    "needN": 2.49
+   },
+   {
+    "block": "Hillside W",
+    "previewPixel": [
+     302,
+     1238
+    ],
+    "needE": 8.07,
+    "needN": 11.53
+   },
+   {
+    "block": "Hillside mid",
+    "previewPixel": [
+     618,
+     1127
+    ],
+    "needE": 6.34,
+    "needN": 8.21
+   },
+   {
+    "block": "Hillside mid",
+    "previewPixel": [
+     660,
+     1177
+    ],
+    "needE": 6.05,
+    "needN": 6.55
+   }
+  ],
+  "rmseM": {
+   "original": 5.0,
+   "shift": 3.78,
+   "similarity": 1.62,
+   "affine": 1.04
+  },
+  "leftOutBlockRmseM": {
+   "original": 5.0,
+   "shift": 4.31,
+   "similarity": 2.26,
+   "affine": 1.63
+  },
+  "leftOutMaxM": {
+   "original": 14.07,
+   "affine": 3.71
+  },
+  "scaleMPerPreviewPixel": {
+   "before": [
+    0.3057,
+    0.3097
+   ],
+   "after": [
+    0.3042,
+    0.3001
+   ]
+  },
+  "skewDeg": {
+   "before": 1.72,
+   "after": 0.67
+  },
+  "independent": "Adams and Hillside against 229p1, not used in the fit: mismatch about 14 m before, 3.5 m after",
+  "excluded": "Indianola southwest corner: street changed since 1901"
+ }
+}
