@@ -1,0 +1,243 @@
+{
+ "key": "g02629190101:02629_01_1901-0048:",
+ "sheet": 48,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 17,
+  "ftWas": 7.8,
+  "ftNow": 6.6,
+  "ftMedian": 4.1,
+  "ftWorst": 21.3,
+  "moved": 10.3
+ },
+ "anchorBefore": [
+  [
+   41.5997789,
+   -93.633369
+  ],
+  [
+   41.5997115,
+   -93.6292758
+  ],
+  [
+   41.5962248,
+   -93.6333328
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5997160054,
+   -93.6333407504
+  ],
+  [
+   41.5997227579,
+   -93.6292957554
+  ],
+  [
+   41.5961730207,
+   -93.6333301296
+  ]
+ ],
+ "displayBefore": {
+  "k": [
+   [
+    0.08889,
+    0.625095
+   ],
+   [
+    0.202883,
+    0.625095
+   ],
+   [
+    0.195891,
+    0.719989
+   ],
+   [
+    0.16989,
+    0.819992
+   ],
+   [
+    0.16989,
+    0.956095
+   ],
+   [
+    0.261798,
+    0.956095
+   ],
+   [
+    0.954449,
+    0.950196
+   ],
+   [
+    0.976883,
+    0.053905
+   ],
+   [
+    0.89511,
+    0.053905
+   ],
+   [
+    0.89511,
+    0.025905
+   ],
+   [
+    0.68489,
+    0.025905
+   ],
+   [
+    0.68489,
+    0.045905
+   ],
+   [
+    0.09589,
+    0.045905
+   ],
+   [
+    0.09589,
+    0.419905
+   ],
+   [
+    0.08889,
+    0.419905
+   ]
+  ]
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.069889,
+    0.319905
+   ],
+   [
+    0.064889,
+    0.319905
+   ],
+   [
+    0.064889,
+    0.589905
+   ],
+   [
+    0.061889,
+    0.589905
+   ],
+   [
+    0.061889,
+    0.635095
+   ],
+   [
+    0.188889,
+    0.635095
+   ],
+   [
+    0.188889,
+    0.719987
+   ],
+   [
+    0.171889,
+    0.769985
+   ],
+   [
+    0.170889,
+    0.799999
+   ],
+   [
+    0.170889,
+    0.947595
+   ],
+   [
+    0.690111,
+    0.947595
+   ],
+   [
+    0.690111,
+    0.946595
+   ],
+   [
+    0.824889,
+    0.946595
+   ],
+   [
+    0.824889,
+    0.950595
+   ],
+   [
+    0.971111,
+    0.950595
+   ],
+   [
+    0.971111,
+    0.509905
+   ],
+   [
+    0.966611,
+    0.509905
+   ],
+   [
+    0.966611,
+    0.452095
+   ],
+   [
+    0.982111,
+    0.452095
+   ],
+   [
+    0.982111,
+    0.424905
+   ],
+   [
+    0.971111,
+    0.424905
+   ],
+   [
+    0.971111,
+    0.047405
+   ],
+   [
+    0.913111,
+    0.047405
+   ],
+   [
+    0.913111,
+    0.040405
+   ],
+   [
+    0.698389,
+    0.040405
+   ],
+   [
+    0.698389,
+    0.060405
+   ],
+   [
+    0.069889,
+    0.060405
+   ]
+  ]
+ },
+ "before": {
+  "status": "retained_original",
+  "report": "docs/runs/20270101-batch-1/decisions.json",
+  "note": "First display at the original position. 47's wide margin is trimmed off it. Remaining: Lots along 9th St sit about 20 ft off because Sanborn drew the last half block narrow. 65's printed 48 and library stamp still show over Enos Ave. Awaiting owner review.",
+  "currentAnchors": [
+   [
+    41.5997789,
+    -93.633369
+   ],
+   [
+    41.5997115,
+    -93.6292758
+   ],
+   [
+    41.5962248,
+    -93.6333328
+   ]
+  ]
+ },
+ "change": "Moved. The old position was twisted and skewed, so it was 12 to 15 ft off at the north and 20 to 22 ft off along 9th. It now sits at Sanborn's own scale and is within about 3 ft by lot lines, except along 9th.",
+ "limitations": "The printed 9th St frontage is 11 to 16 ft from the modern line while the alley behind it is exact, so 9th was probably widened later. The block-edge average (6.6 ft) is mostly that street.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-7/README.md"
+}

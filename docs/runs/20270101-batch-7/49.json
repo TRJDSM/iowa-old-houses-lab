@@ -1,0 +1,179 @@
+{
+ "key": "g02629190101:02629_01_1901-0049:",
+ "sheet": 49,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 13,
+  "ftWas": 38.0,
+  "ftNow": 6.6,
+  "ftMedian": 6.6,
+  "ftWorst": 16.4,
+  "moved": 46.7
+ },
+ "anchorBefore": [
+  [
+   41.599683793740844,
+   -93.62929276336244
+  ],
+  [
+   41.599641400339856,
+   -93.62523707941841
+  ],
+  [
+   41.5961271887675,
+   -93.62935909787483
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5996749523,
+   -93.6294757917
+  ],
+  [
+   41.5996657955,
+   -93.6254308313
+  ],
+  [
+   41.5961320995,
+   -93.6294902317
+  ]
+ ],
+ "displayBefore": {
+  "k": [
+   [
+    0.34611,
+    0.939175
+   ],
+   [
+    0.641796,
+    0.934193
+   ],
+   [
+    0.641588,
+    0.92523
+   ],
+   [
+    0.969069,
+    0.91971
+   ],
+   [
+    0.970685,
+    0.989512
+   ],
+   [
+    0.983555,
+    0.989512
+   ],
+   [
+    0.983555,
+    0.067991
+   ],
+   [
+    0.910856,
+    0.069072
+   ],
+   [
+    0.910081,
+    0.031147
+   ],
+   [
+    0.345474,
+    0.039548
+   ],
+   [
+    0.344802,
+    0.014046
+   ],
+   [
+    0.012278,
+    0.014046
+   ],
+   [
+    0.012278,
+    0.938824
+   ],
+   [
+    0.345972,
+    0.9332
+   ]
+  ]
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.640111,
+    0.943095
+   ],
+   [
+    0.640111,
+    0.931095
+   ],
+   [
+    0.969111,
+    0.931095
+   ],
+   [
+    0.969111,
+    0.840095
+   ],
+   [
+    0.984111,
+    0.840095
+   ],
+   [
+    0.984111,
+    0.104905
+   ],
+   [
+    0.952111,
+    0.104905
+   ],
+   [
+    0.952111,
+    0.035905
+   ],
+   [
+    0.627889,
+    0.035905
+   ],
+   [
+    0.627889,
+    0.039905
+   ],
+   [
+    0.329888,
+    0.039905
+   ],
+   [
+    0.334889,
+    0.943095
+   ]
+  ]
+ },
+ "before": {
+  "status": "candidate_pending_review",
+  "report": "docs/runs/20270101-batch-5/49.json",
+  "note": "Removed the top margin and outline copies of houses that 67 draws in full. Remaining: Its placement averages about 9 ft off. Awaiting owner review.",
+  "currentAnchors": [
+   [
+    41.599686155574105,
+    -93.62942016713453
+   ],
+   [
+    41.59964376666934,
+    -93.6253644830145
+   ],
+   [
+    41.59612955057745,
+    -93.62948649465189
+   ]
+  ]
+ },
+ "change": "Moved and split along 8th St. The old position was turned, so it was 15 to 23 ft off at the north and about right in the center. Both pieces are at Sanborn's own scale, not stretched. The strip from 9th to 8th has its own half-degree turn.",
+ "limitations": "The west side of 7th is 16 to 18 ft from the modern line. Modern 7th has changed. Lines step slightly along 8th where the pieces meet.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-7/README.md"
+}

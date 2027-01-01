@@ -1,0 +1,143 @@
+{
+ "key": "g02629190102:02629_02_1901-0165:",
+ "sheet": 165,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": true,
+ "feet": {
+  "spots": 8,
+  "ftWas": 26.3,
+  "ftNow": 1.4,
+  "ftMedian": 0.8,
+  "ftWorst": 3.3,
+  "moved": 26.4
+ },
+ "anchorBefore": [
+  [
+   41.5903418,
+   -93.6030671
+  ],
+  [
+   41.5911068,
+   -93.5992264
+  ],
+  [
+   41.5869209,
+   -93.6017483
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5902920015,
+   -93.6031740241
+  ],
+  [
+   41.5910955252,
+   -93.5992743818
+  ],
+  [
+   41.5868478844,
+   -93.6019053651
+  ]
+ ],
+ "displayBefore": {
+  "k": [
+   [
+    0.075,
+    0.9893992933
+   ],
+   [
+    0.823,
+    0.9893992933
+   ],
+   [
+    0.823,
+    0.044460127
+   ],
+   [
+    0.5670859262,
+    0.044460127
+   ],
+   [
+    0.5670309514,
+    0.041
+   ],
+   [
+    0.075,
+    0.041
+   ]
+  ]
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.832469,
+    0.063094
+   ],
+   [
+    0.832902,
+    0.04511
+   ],
+   [
+    0.749916,
+    0.043906
+   ],
+   [
+    0.121741,
+    0.043906
+   ],
+   [
+    0.106393,
+    0.903034
+   ],
+   [
+    0.074889,
+    0.90263
+   ],
+   [
+    0.074889,
+    0.989094
+   ],
+   [
+    0.822611,
+    0.989094
+   ],
+   [
+    0.822611,
+    0.557906
+   ],
+   [
+    0.812111,
+    0.557906
+   ],
+   [
+    0.812111,
+    0.063094
+   ]
+  ]
+ },
+ "before": {
+  "status": "approved",
+  "report": "docs/runs/20261229T005225Z-sheet-165-correction/placement.json",
+  "note": "The constrained affine fit improves the held Court and Vine corners and both archived historical aerial checks, while keeping the Walnut seam against approved 156 within paired picking uncertainty. Owner approved the position on 2026-12-31. Trimming review remains open.",
+  "currentAnchors": [
+   [
+    41.59034320664098,
+    -93.60311288237641
+   ],
+   [
+    41.591088419220426,
+    -93.59923824057792
+   ],
+   [
+    41.58687219650851,
+    -93.60193554196165
+   ]
+  ]
+ },
+ "change": "Moved, mostly a one-degree turn. The old position leaned 7 to 10 ft west at the north and 6 to 10 ft east at the south, and up to 14 ft in the north-south direction. It now sits at Sanborn's own scale and averages 1.7 ft off in 28 checks.",
+ "limitations": "The west third has no surviving modern lines. Its north-west blocks rest on the rest of the page.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-7/README.md"
+}

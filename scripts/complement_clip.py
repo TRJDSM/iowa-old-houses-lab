@@ -51,7 +51,10 @@ def replay49(live):
     archived_models = read_json(WAVE + "models.json")
     north = read_json(UNIVERSITY + "north.json")
     anchors = {"67": archived_models["67"]["axis"]["anchors"], "49": north["similarity"]["anchors"]}
-    if (north["approved"]["anchors"] != live[KEY49].anchors or
+    # 49 moved in January 2027. This old trial used its first approved position, kept in the approval history.
+    approved49 = next(a for a in read_json("data/controls/reopened-approvals-20261231.json")["approvals"]
+                      if a["key"] == KEY49)
+    if (north["approved"]["anchors"] != approved49["anchors"] or
             anchors["67"] != read_json("data/controls/sheet67-pending-20261219.json")["anchorAfter"]):
         raise ValueError("49/67 archived anchor cross-check failed")
     planes = {name: Plane(key, "full", anchors[name],
