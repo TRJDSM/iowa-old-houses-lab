@@ -11,6 +11,16 @@ Complete the 1901 Des Moines Sanborn overlay with defensible property-level accu
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
+## Next batch in progress · December 31, 2026
+
+Tyler authorized the next 8 to 12 sheets plus 197a and 197b, favoring sheets beside approved ones and older areas near downtown. Publish to both maps in groups as pending, then send one TYLER: CHECK THIS table with sheet, confidence, where to zoom, what Tyler should see and what would make it wrong. Do not recommend approving everything before Tyler has looked. Same rules as the seam cleanup below.
+
+Tyler also asked for a progress save here, pushed to the research branch, after every two or three sheets. Unfinished sheets stay off 1901 Revised.
+
+- **Done:** approvals published ([lab 58ff703](https://github.com/TRJDSM/iowa-old-houses-lab/commit/58ff703e1fb4ac5b8dc1182aaff3588d295718ab), [main 2e1b4b7](https://github.com/TRJDSM/iowa-old-houses/commit/2e1b4b78e19fa571d53fe265b36c4cf5269ce93d), both served pages matched). Positions measured for 29, 35, 39, 54b, 58a, 58b, 58c, 60w, 77, 162, 171, 197a and 197b.
+- **In progress:** display edges for those 13. No viewer or tracker change yet.
+- **Next:** [the batch record](runs/20261231-next-batch/README.md) has measurements, trial positions, tools and remaining steps.
+
 ## Owner approval of 20 placements · December 31, 2026
 
 From research `a2cd0aa`. Tyler reviewed and approved all 20 pending sheets as live. [Record, ratings and known flaws](review-20261231-twenty.md). Revised is 99 approved and 0 pending. The approval lock now holds each sheet's edge hash as well as its position, and the checker fails if either changes. To change an approved sheet under Tyler's standing permission, save the old record and display, return it to pending and remove it from the lock in the same commit.
