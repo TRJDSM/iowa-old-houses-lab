@@ -1163,7 +1163,7 @@
       "key": "g02629190101:02629_01_1901-0062:n",
       "sheet": 62,
       "part": "n",
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1181,6 +1181,16 @@
           "source": [
             "docs/runs/20270101-batch-2/README.md",
             "docs/runs/20270101-batch-2/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Corrected position, at Sanborn's own scale. It was one street width (57 ft) too far east. 18th St now runs straight into 61. Gillett to Carpenter only. Remaining: The south part of sheet 62, below Carpenter, stays hidden.",
+          "source": [
+            "docs/runs/20270101-batch-3/README.md",
+            "docs/runs/20270101-batch-3/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
@@ -1235,6 +1245,16 @@
             "docs/runs/20270101-batch-2/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Edge recut to meet the moved 62. Remaining: 19th St is labelled by 59 only.",
+          "source": [
+            "docs/runs/20270101-batch-3/README.md",
+            "docs/runs/20270101-batch-3/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -1264,6 +1284,16 @@
           "source": [
             "docs/runs/20270101-batch-2/README.md",
             "docs/runs/20270101-batch-2/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Edge recut to meet the moved 62. Remaining: One of fifteen spots is 9 ft off, near 16th St at the top. 16th St is labelled twice.",
+          "source": [
+            "docs/runs/20270101-batch-3/README.md",
+            "docs/runs/20270101-batch-3/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
@@ -1328,6 +1358,16 @@
             "docs/runs/20270101-batch-1/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate",
+          "reason": "Moved about 5 ft to fit the block edges better. Remaining: Only seven clear spots. 20th and 21st St are labelled twice.",
+          "source": [
+            "docs/runs/20270101-batch-3/README.md",
+            "docs/runs/20270101-batch-3/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -1357,6 +1397,16 @@
           "source": [
             "docs/runs/20270101-batch-1/README.md",
             "docs/runs/20270101-batch-1/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate",
+          "reason": "Edge recut to meet the moved 59b. Remaining: 20th St is labelled twice.",
+          "source": [
+            "docs/runs/20270101-batch-3/README.md",
+            "docs/runs/20270101-batch-3/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
@@ -1620,6 +1670,16 @@
             "docs/runs/20261231-next-batch/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Removed its faint copy of a house on 22nd St that 45 draws whole. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270101-batch-3/README.md",
+            "docs/runs/20270101-batch-3/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -1878,7 +1938,7 @@
       "key": "g02629190101:02629_01_1901-0046:",
       "sheet": 46,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1896,6 +1956,16 @@
           "source": [
             "docs/runs/20270101-batch-2/README.md",
             "docs/runs/20270101-batch-2/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Corrected position, at Sanborn's own scale. Batch 2 had it 29 ft too far south. University now meets 60 across the street. Remaining: Nothing is shown east or south of it yet.",
+          "source": [
+            "docs/runs/20270101-batch-3/README.md",
+            "docs/runs/20270101-batch-3/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
@@ -1927,6 +1997,16 @@
           "source": [
             "docs/runs/20270101-batch-2/README.md",
             "docs/runs/20270101-batch-2/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Now draws its last house on 22nd St once, instead of half hidden under 35. Remaining: The sheet is about 30 ft short between University and its bottom edge, so the join with 35 is uneven.",
+          "source": [
+            "docs/runs/20270101-batch-3/README.md",
+            "docs/runs/20270101-batch-3/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
@@ -3282,6 +3362,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Removed the margin north of Washington, with its printed 80, that lay over 80. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270101-batch-3/README.md",
+            "docs/runs/20270101-batch-3/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -5971,6 +6061,16 @@
             "docs/sheets63-73-review.md"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Removed the margin north of Washington that lay over 80. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270101-batch-3/README.md",
+            "docs/runs/20270101-batch-3/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -6520,6 +6620,16 @@
           "source": [
             "docs/runs/20270101-batch-2/README.md",
             "docs/runs/20270101-batch-2/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Corrected position, at Sanborn's own scale. Batch 2 had it one street width (52 ft) too far north. Jefferson now runs straight into 81, and the alleys and streets meet 73 and 74. Remaining: No clear check along Spring Creek.",
+          "source": [
+            "docs/runs/20270101-batch-3/README.md",
+            "docs/runs/20270101-batch-3/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
@@ -8708,6 +8818,16 @@
             "docs/runs/20270101-batch-2/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Edge recut to meet the moved 26a. Remaining: One of 26 spots is 11 ft off. 11th St is labelled twice.",
+          "source": [
+            "docs/runs/20270101-batch-3/README.md",
+            "docs/runs/20270101-batch-3/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -8908,7 +9028,7 @@
       "key": "g02629190101:02629_01_1901-0026:a",
       "sheet": 26,
       "part": "a",
-      "confidence": "moderate-low",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -8937,6 +9057,16 @@
           "source": [
             "docs/runs/20270101-batch-2/README.md",
             "docs/runs/20270101-batch-2/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate",
+          "reason": "Corrected position, at Sanborn's own scale, replacing a stretched one. Remaining: A few spots are still 6 to 10 ft off. Two scale bars cross at Pleasant and 9th.",
+          "source": [
+            "docs/runs/20270101-batch-3/README.md",
+            "docs/runs/20270101-batch-3/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }

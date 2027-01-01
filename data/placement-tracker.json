@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "007e2165a7f1d39df73490fa821662621278c65e",
-  "approvedCount": 103,
+  "reviewBlob": "c17a6a34a4bdfd0c20ce1ba3bd56a7c2a22a73e1",
+  "approvedCount": 100,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -1412,7 +1412,7 @@
       "key": "g02629190101:02629_01_1901-0062:n",
       "sheet": 62,
       "part": "n",
-      "status": "retained_original",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6032005,
@@ -1429,20 +1429,20 @@
       ],
       "currentAnchors": [
         [
-          41.6032005,
-          -93.6426732
+          41.6032164069,
+          -93.6428703113
         ],
         [
-          41.6032005,
-          -93.6388689
+          41.6032164069,
+          -93.6390681053
         ],
         [
-          41.6022243,
-          -93.6426732
+          41.6022201008,
+          -93.6428703113
         ]
       ],
-      "report": "docs/runs/20270101-batch-2/decisions.json",
-      "note": "First display at the original position, Gillett to Carpenter only. Remaining: The south part of sheet 62, below Carpenter, stays hidden. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-3/62n.json",
+      "note": "Corrected position, at Sanborn's own scale. It was one street width (57 ft) too far east. 18th St now runs straight into 61. Gillett to Carpenter only. Remaining: The south part of sheet 62, below Carpenter, stays hidden. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0062:o",
@@ -1513,8 +1513,8 @@
           -93.6426937
         ]
       ],
-      "report": "docs/runs/20270101-batch-2/61a.json",
-      "note": "Corrected position, at Sanborn's own scale. The old one squeezed this strip. Remaining: 19th St is labelled by 59 only. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-3/61a.json",
+      "note": "Edge recut to meet the moved 62. Remaining: 19th St is labelled by 59 only. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0061:b",
@@ -1549,8 +1549,8 @@
           -93.640223
         ]
       ],
-      "report": "docs/runs/20270101-batch-2/61b.json",
-      "note": "Corrected position, at Sanborn's own scale. Remaining: One of fifteen spots is 9 ft off, near 16th St at the top. 16th St is labelled twice. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-3/61b.json",
+      "note": "Edge recut to meet the moved 62. Remaining: One of fifteen spots is 9 ft off, near 16th St at the top. 16th St is labelled twice. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0059:a",
@@ -1609,20 +1609,20 @@
       ],
       "currentAnchors": [
         [
-          41.6064527,
-          -93.6452365
+          41.6064668734,
+          -93.6452365389
         ],
         [
-          41.6064527,
-          -93.6438491
+          41.6064668734,
+          -93.6438490634
         ],
         [
-          41.6029873,
-          -93.6452365
+          41.603000126,
+          -93.6452365389
         ]
       ],
-      "report": "docs/runs/20270101-batch-1/59b.json",
-      "note": "Corrected position, at Sanborn's own scale. Remaining: One of seven spots is 19 ft off, north of Clark. Houses shared with 60e differ by about 5 ft. 20th and 21st St are labelled twice. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-3/59b.json",
+      "note": "Moved about 5 ft to fit the block edges better. Remaining: Only seven clear spots. 20th and 21st St are labelled twice. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0059:c",
@@ -1657,8 +1657,8 @@
           -93.6438225
         ]
       ],
-      "report": "docs/runs/20270101-batch-1/59c.json",
-      "note": "Corrected position, at Sanborn's own scale. Remaining: 20th St is labelled twice. Nothing is shown south of it yet. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-3/59c.json",
+      "note": "Edge recut to meet the moved 59b. Remaining: 20th St is labelled twice. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0057:a",
@@ -1880,7 +1880,7 @@
       "key": "g02629190101:02629_01_1901-0035:",
       "sheet": 35,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5974907,
@@ -1909,8 +1909,8 @@
           -93.6483495
         ]
       ],
-      "report": "docs/runs/20261231-next-batch/decisions.json",
-      "note": "First display, including the margin strip the old crop cut. 22 of 23 block edges within 2 m; held-out error 1.26 m. Remaining: 23rd St is labelled twice, once by 34 and once by 35. South blocks sit about 1.5 m off. Approved by Tyler as displayed on January 1, 2027."
+      "report": "docs/runs/20270101-batch-3/decisions.json",
+      "note": "Removed its faint copy of a house on 22nd St that 45 draws whole. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0056:",
@@ -2185,20 +2185,20 @@
       ],
       "currentAnchors": [
         [
-          41.6003544,
-          -93.6437745
+          41.6004211168,
+          -93.6437842974
         ],
         [
-          41.60036,
-          -93.6401827
+          41.6004390542,
+          -93.6401925554
         ],
         [
-          41.5974011,
-          -93.6437663
+          41.5974674835,
+          -93.6437579524
         ]
       ],
-      "report": "docs/runs/20270101-batch-2/46.json",
-      "note": "Corrected position, at Sanborn's own scale. Remaining: One of twelve spots is 21 ft off, near the south edge. Nothing is shown east or south of it yet. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-3/46.json",
+      "note": "Corrected position, at Sanborn's own scale. Batch 2 had it 29 ft too far south. University now meets 60 across the street. Remaining: Nothing is shown east or south of it yet. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0045:",
@@ -2233,8 +2233,8 @@
           -93.6469609
         ]
       ],
-      "report": "docs/runs/20270101-batch-2/decisions.json",
-      "note": "First display at the original position. Remaining: No clear check on the west edge at 22nd St. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-3/decisions.json",
+      "note": "Now draws its last house on 22nd St once, instead of half hidden under 35. Remaining: The sheet is about 30 ft short between University and its bottom edge, so the join with 35 is uneven. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0020:",
@@ -3212,7 +3212,7 @@
       "key": "g02629190101:02629_01_1901-0074:",
       "sheet": 74,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.60918,
@@ -3241,8 +3241,8 @@
           -93.6344178
         ]
       ],
-      "report": "data/controls/north-screen-01.json",
-      "note": "Original Clark checks beat both models fitted to Washington and College. Preserve 13th seam until 73 is resolved. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
+      "report": "docs/runs/20270101-batch-3/decisions.json",
+      "note": "Removed the margin north of Washington, with its printed 80, that lay over 80. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0075:",
@@ -5228,7 +5228,7 @@
       "key": "g02629190101:02629_01_1901-0073:",
       "sheet": 73,
       "part": null,
-      "status": "approved",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6090399,
@@ -5258,7 +5258,7 @@
         ]
       ],
       "report": "data/controls/sheet73-pending-20261218.json",
-      "note": "Tyler Johnston approved the reviewed geometry at cabcf23. See docs/sheets63-73-review.md."
+      "note": "Removed the margin north of Washington that lay over 80. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0174:",
@@ -5641,20 +5641,20 @@
       ],
       "currentAnchors": [
         [
-          41.6124906,
-          -93.634458
+          41.6123563,
+          -93.6344494
         ],
         [
-          41.6124884,
-          -93.6304131
+          41.6123465,
+          -93.6304045
         ],
         [
-          41.608932,
-          -93.6344615
+          41.6087978,
+          -93.6344648
         ]
       ],
-      "report": "docs/runs/20270101-batch-2/80.json",
-      "note": "Corrected position, at Sanborn's own scale. The old one squeezed the sheet. Remaining: Two spots near Franklin and 10th are about 10 ft off. No clear check along Spring Creek. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-3/80.json",
+      "note": "Corrected position, at Sanborn's own scale. Batch 2 had it one street width (52 ft) too far north. Jefferson now runs straight into 81, and the alleys and streets meet 73 and 74. Remaining: No clear check along Spring Creek. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0206:",
@@ -7705,8 +7705,8 @@
           -93.6306603
         ]
       ],
-      "report": "docs/runs/20270101-batch-2/11.json",
-      "note": "Corrected position, at Sanborn's own scale. It was approved while stretched and about 10 ft off. Walnut and High now run straight into 6, 12 and 28. Remaining: One of 26 spots is 11 ft off. 11th St is labelled twice. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-3/11.json",
+      "note": "Edge recut to meet the moved 26a. Remaining: One of 26 spots is 11 ft off. 11th St is labelled twice. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0012:",
@@ -7981,20 +7981,20 @@
       ],
       "currentAnchors": [
         [
-          41.589506914218106,
-          -93.63410511199633
+          41.5895573,
+          -93.6340395
         ],
         [
-          41.59038207798744,
-          -93.63022492686149
+          41.5903648,
+          -93.6301413
         ],
         [
-          41.586101604615465,
-          -93.63273467214265
+          41.58614,
+          -93.6327739
         ]
       ],
-      "report": "docs/runs/20270101-batch-2/26a.json",
-      "note": "Removed the margin, scale bar and partial outlines south of High and Grand that lay over 11. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-3/26a.json",
+      "note": "Corrected position, at Sanborn's own scale, replacing a stretched one. Remaining: A few spots are still 6 to 10 ft off. Two scale bars cross at Pleasant and 9th. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0026:b",
@@ -9366,12 +9366,13 @@
     }
   ],
   "unchangedReview": [
-    "g02629190101:02629_01_1901-0062:n",
     "g02629190101:02629_01_1901-0057:a",
+    "g02629190101:02629_01_1901-0035:",
     "g02629190101:02629_01_1901-0060:w",
     "g02629190101:02629_01_1901-0060:e",
     "g02629190101:02629_01_1901-0045:",
     "g02629190101:02629_01_1901-0066:",
+    "g02629190101:02629_01_1901-0074:",
     "g02629190101:02629_01_1901-0047:",
     "g02629190101:02629_01_1901-0048:",
     "g02629190101:02629_01_1901-0009:",

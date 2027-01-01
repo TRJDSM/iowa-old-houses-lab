@@ -4,7 +4,7 @@ Updated 2027-01-01. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 103 protected approvals, 33 pending placements, 121 deferred, three rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 100 protected approvals, 36 pending placements, 121 deferred, three rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
@@ -21,8 +21,10 @@ After each batch send one TYLER: CHECK THIS list by page number, new pages first
 - **Method:** most old errors were stretching. Every full scan should be about 0.1403 m per pixel. `tools/std.py` holds that scale and only slides and turns. [Results for every unfinished sheet](runs/20270101-batch-1/all-sheet-scan.json).
 - **Batch 2, pending review:** new 6, 7, 8, 45, 46, 61a, 61b, 62n (Gillett to Carpenter only), 80, 166, 181 and 184. 11 was corrected from about 10 ft off to 2 ft. Edges changed: 9, 12, 26a, 154 and 182. [Report, table and rollback](runs/20270101-batch-2/README.md). Published and verified byte for byte on both sites: [lab 25e1c39](https://github.com/TRJDSM/iowa-old-houses-lab/commit/25e1c39679765808004431d0acbff69f925c0a51), [main 0b6bfff](https://github.com/TRJDSM/iowa-old-houses/commit/0b6bfff77d1755174d125d98aee13cab276e1981).
 - **Tyler's decision, January 1, 2027:** leave sheet 12's Younkers fire-protection note off 1901 Revised so sheet 7's buildings show. It stays on the Full Map. This does not approve 7 or 12.
-- **Now:** 136 visible, 103 approved, 33 pending. Work has stopped for Tyler's review, as asked.
-- **Next, only when Tyler says so:** record the review, then consider 71a, 70a, 70b, 160b, 170a, 196, 199, 2, 5, 36, 40 and 67. The fixed-scale fits are in the full scan.
+- **Overnight run authorized by Tyler, January 1, 2027.** Leave everything pending. Improve weak sheets, then place the next most likely ones in batches of 8 to 12, publishing each as pending. Skip anything that needs an answer. If sheets run out, measure approved ones without changing them. End with one combined list.
+- **Batch 3 corrections, pending review:** 80, 62n, 46, 26a and 59b moved. 80, 62n and 46 had been placed on the wrong side of a street. [Report and new neighbor test](runs/20270101-batch-3/README.md). B3PUB
+- **Now:** 136 visible, 100 approved, 36 pending.
+- **Next:** batch 4. Strongest by both tests: 86, 227, 196, 199, 190, 160b, 170a, 41, 83, 40, 30, 67, 38, 5 and 2.
 
 ## Owner approval of 20 more placements · January 1, 2027
 
