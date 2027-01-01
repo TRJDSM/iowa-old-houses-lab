@@ -149,7 +149,34 @@ for(const [id,points] of Object.entries(batchTrim)){
   assert.ok(!(id in southMasks));
   assert.ok(points.length>=3&&points.every(p=>p.length===2&&p.every(v=>Number.isFinite(v)&&v>=0&&v<=1)));
 }
-const withoutBatch=html.replace(batchLine,'').replace(batchUse,southMaskFragment).replace(batchPaper,'');
+// Display-only edge repairs for deferred originals awaiting review. Each override must keep the
+// baseline georeference exactly; only the visible source area may differ.
+const repairFile='data/controls/revised-edge-repairs-20261231.json';
+const repairs=JSON.parse(read(repairFile));
+const repairLine='const edgeRepairs='+JSON.stringify(repairs)+';\n';
+const repairUse='.map(s=>({...s,...edgeRepairs[s.id+":"+(s.part||"")]}))';
+const repairPaper='display1901.forEach((s,i)=>{if(edgeRepairs[s.id+":"+(s.part||"")])sanReviewed._S[i].pb=null;});\n';
+for(const fragment of [repairLine,repairUse,repairPaper]) assert.equal(html.split(fragment).length,2);
+assert.ok(html.includes('const sanReviewed=new SCV(display1901'+repairUse+'.map(s=>({u:'));
+assert.ok(html.indexOf(repairPaper)>html.indexOf('const sanReviewed=new SCV('));
+assert.equal(Object.keys(repairs).length,9);
+for(const [id,r] of Object.entries(repairs)){
+  const i=tracker.entries.findIndex(x=>x.key===id), e=tracker.entries[i], b=base.sheets[i];
+  assert.ok(e && e.status!=='candidate_pending_review');
+  assert.ok(!(id in batchTrim)&&!(id in southMasks));
+  assert.ok(Object.keys(r).every(k=>['r','a','k'].includes(k)));
+  assert.ok(r.k.length>=3&&r.k.every(p=>p.length===2&&p.every(v=>Number.isFinite(v)&&v>=0&&v<=1)));
+  assert.equal('r' in r,'a' in r);
+  if(!r.a) continue;
+  assert.equal(r.r,'full');
+  const [x,y,w,h]=b.r.slice(4).split(',').map(v=>Number(v)/100);
+  // Compare in the viewer's own Web Mercator plane, in metres, with a 1 mm limit.
+  const merc=([lat,lng])=>[6378137*Math.log(Math.tan(Math.PI/4+lat*Math.PI/360)),6378137*lng*Math.PI/180];
+  const m=r.a.map(merc), at=(u,v)=>[0,1].map(j=>m[0][j]+u*(m[1][j]-m[0][j])+v*(m[2][j]-m[0][j]));
+  [at(x,y),at(x+w,y),at(x,y+h)].forEach((p,n)=>p.forEach((v,j)=>assert.ok(Math.abs(v-merc(b.a[n])[j])<1e-3)));
+}
+const withoutRepairs=html.replace(repairLine,'').replace(repairUse,'').replace(repairPaper,'');
+const withoutBatch=withoutRepairs.replace(batchLine,'').replace(batchUse,southMaskFragment).replace(batchPaper,'');
 assert.equal(withoutBatch.split(southMaskLine).length,2);
 assert.equal(withoutBatch.split(southMaskFragment).length,2);
 assert.ok(withoutBatch.split('const sanReviewed=new SCV(')[1].split('\n')[0].includes(southMaskFragment));

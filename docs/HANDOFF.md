@@ -4,12 +4,24 @@ Updated 2026-12-31. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 89 protected approvals, zero pending placements, 166 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 89 protected approvals, nine pending placements, 157 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
+
+## Edge repairs awaiting owner review · December 31, 2026
+
+From research `9893a5d`, Tyler authorized an edge-only batch. [Report, review table and rollback](runs/20261231-edge-repairs/README.md). 191, 192, 194, 208a, 208b, 213a, 228, 237a and 237b are pending on 1901 Revised with repaired display edges at their original positions. Nothing is approved until Tyler says so. Approved sheets, Full Map and pins unchanged. Publication status is recorded at the end of this section.
+
+The new `edgeRepairs` viewer constant and [control file](../data/controls/revised-edge-repairs-20261231.json) override region, equivalent anchors and mask for display only. Do not copy those re-expressed anchors into `SHEETS`. The checker proves they match the originals within 1 mm.
+
+Known leftovers come from approved neighbours' margins: 182 over 191 at Small St (about 6 m), 200 over 192, 229p1/229p2 over 228, 239 compass over the Christian Church. Fixing them needs Tyler's permission to trim approved sheets.
+
+187 measured for the first time: 1.68 m RMSE, moderate-high, still deferred and hidden. Showing it is a possible next step. Open owner question: keep 65b off the map as a reference panel (it holds only a compass, the sheet number and line ends). 237c stays a reference panel. 197a, 197b and 226 untouched.
+
+Publication: local checkpoint saved; deployment not yet verified.
 
 ## Bounded one-sheet offline checkpoint · December 31, 2026
 

@@ -1764,6 +1764,16 @@
           ],
           "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
           "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Restored the Filmore dwellings and rear shed that the old edge cut; removed duplicate street and margin printing against 193 and 183. Remaining: Approved 200 repeats an empty outline at Filmore and E 12th. Part of the printed 183 remains at Walker. Joins to 193 differ 3 to 4 m.",
+          "source": [
+            "docs/runs/20261231-edge-repairs/README.md",
+            "docs/runs/20261231-edge-repairs/decisions.json"
+          ],
+          "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -1826,6 +1836,16 @@
           ],
           "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
           "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Lower edge had cut through the dwellings north of Small St. Extended to the block line; east edge stops at E 9th so 192, 183 show their own side. Remaining: The join to approved 182 differs by about 6 m at Small St, so 182's empty block outline and its printed 191 remain visible over the restored row. 191 to 192 joins differ 7 to 9 m. One held check 2.86 m.",
+          "source": [
+            "docs/runs/20261231-edge-repairs/README.md",
+            "docs/runs/20261231-edge-repairs/decisions.json"
+          ],
+          "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3011,7 +3031,7 @@
       "key": "g02629190102:02629_02_1901-0187:",
       "sheet": 187,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -3021,6 +3041,15 @@
             "data/controls/source-187-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "First measurement: twelve unfitted block corners average 1.68 m RMSE from 2017 lot corners, maximum 2.89 m. East side within 1 m; west side about 2 m off. Joins to approved 186 and 188 differ about 2 to 3 m.",
+          "source": [
+            "docs/runs/20261231-edge-repairs/measure-187.json"
+          ],
+          "basis": "Printed 1901 corners against separated 2017 parcel corners; no fit applied."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -3517,6 +3546,16 @@
             "heldPointCount": 4
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Extended to the alley in block 6 so dwellings on Hamilton and the barn are whole; removed the white gap and dark page edge. Remaining: The two halves have 1.3 to 2.8 m relative offset, now in an empty alley, so the block number 6 is doubled. Margin printing from approved 206 and 210 remains.",
+          "source": [
+            "docs/runs/20261231-edge-repairs/README.md",
+            "docs/runs/20261231-edge-repairs/decisions.json"
+          ],
+          "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -3556,6 +3595,16 @@
             "heldPointCount": 3
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Starts at the block 6 alley instead of cutting through two dwellings; extra page edge and repeated Euclid printing removed. Remaining: Same alley offset as 208a. The Oak Park High School inset is in neither crop and remains off the map.",
+          "source": [
+            "docs/runs/20261231-edge-repairs/README.md",
+            "docs/runs/20261231-edge-repairs/decisions.json"
+          ],
+          "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4251,6 +4300,16 @@
             "heldPointCount": 3
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Uses the full scan at the same position so the cut dwellings at the 168 edge and the Brooks strip are whole. Remaining: A small uncovered triangle remains where 159, 168 and 213a meet.",
+          "source": [
+            "docs/runs/20261231-edge-repairs/README.md",
+            "docs/runs/20261231-edge-repairs/decisions.json"
+          ],
+          "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5521,6 +5580,16 @@
             "heldPointCount": 3
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Restored the east dwelling and the northwest corner lots; removed the lower margin printing (scale bar, 229 numbers, stamp) that covered 229p1 and 229p2. Remaining: Approved 229p1 and 229p2 still print their own empty outlines and a heavy border across dwellings north of Hillside. Adams curves differ.",
+          "source": [
+            "docs/runs/20261231-edge-repairs/README.md",
+            "docs/runs/20261231-edge-repairs/decisions.json"
+          ],
+          "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5983,6 +6052,16 @@
             "heldPointCount": 3
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Cut moved from the middle of block 19 to 6th St and the alley, closing the white gap. Remaining: Approved 239 prints its compass over the Christian Church. Held error 1.39 m.",
+          "source": [
+            "docs/runs/20261231-edge-repairs/README.md",
+            "docs/runs/20261231-edge-repairs/decisions.json"
+          ],
+          "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6022,6 +6101,16 @@
             "heldPointCount": 3
           },
           "limitations": "Shared Iowa Parcels 2017 lineage and prior visual exposure. Full runtime extent unverified."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Extended west to 6th St so the Christian Church is one building; lower margin printing over 239 and 240 removed. Remaining: Halves differ 0.5 to 2.1 m, now along streets and an alley. 239 compass remains over the church.",
+          "source": [
+            "docs/runs/20261231-edge-repairs/README.md",
+            "docs/runs/20261231-edge-repairs/decisions.json"
+          ],
+          "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -7049,6 +7138,16 @@
           ],
           "basis": "New static complementary checks and inspection of projected archive crops; geography carried forward.",
           "limitations": "Feature-envelope evidence is bounded to the recorded samples and archive derivatives."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Full drawing shown up to its neighbours, with whole dwellings kept along the 193 edge and Walker. Remaining: About 1 m doubling on the few dwellings straddling 193 and 194. Held error 1.40 m.",
+          "source": [
+            "docs/runs/20261231-edge-repairs/README.md",
+            "docs/runs/20261231-edge-repairs/decisions.json"
+          ],
+          "basis": "Before and after renders from the live LOC images against current Revised neighbours; prior held measurements retained."
         }
       ],
       "initialTrackerStatus": "unexamined",
