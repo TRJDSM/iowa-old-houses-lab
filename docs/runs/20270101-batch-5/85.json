@@ -1,0 +1,96 @@
+{
+ "key": "g02629190101:02629_01_1901-0085:",
+ "sheet": 85,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 19,
+  "ftWas": 6.2,
+  "ftNow": 4.3,
+  "ftMedian": 1.6,
+  "ftWorst": 14.8,
+  "moved": 11.0
+ },
+ "anchorBefore": [
+  [
+   41.6120251,
+   -93.6450753
+  ],
+  [
+   41.6120119,
+   -93.6410557
+  ],
+  [
+   41.6084141,
+   -93.6450963
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.61201237222217,
+   -93.64508810000001
+  ],
+  [
+   41.61199917222492,
+   -93.64104310000002
+  ],
+  [
+   41.60845377296534,
+   -93.6451089
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.011889,
+    0.800094
+   ],
+   [
+    0.249916,
+    0.800094
+   ],
+   [
+    0.294916,
+    0.938094
+   ],
+   [
+    0.983111,
+    0.938094
+   ],
+   [
+    0.983111,
+    0.014906
+   ],
+   [
+    0.011889,
+    0.014906
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/north-screen-02.json",
+  "note": "Western diagonal near Franklin and Jefferson conflicts with more regular Washington blocks. Trace both sides of the diagonal in earlier imagery.",
+  "currentAnchors": [
+   [
+    41.6120251,
+    -93.6450753
+   ],
+   [
+    41.6120119,
+    -93.6410557
+   ],
+   [
+    41.6084141,
+    -93.6450963
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. 20th and May meet 86.",
+ "limitations": "One of 19 spots is 15 ft off. Nothing is shown north or east of it.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-5/README.md"
+}

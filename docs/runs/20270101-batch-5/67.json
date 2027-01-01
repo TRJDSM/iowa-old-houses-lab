@@ -1,0 +1,112 @@
+{
+ "key": "g02629190101:02629_01_1901-0067:",
+ "sheet": 67,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 25,
+  "ftWas": 15.0,
+  "ftNow": 4.0,
+  "ftMedian": 1.6,
+  "ftWorst": 19.7,
+  "moved": 5.0
+ },
+ "anchorBefore": [
+  [
+   41.6027971,
+   -93.6283598
+  ],
+  [
+   41.6027812,
+   -93.6243139
+  ],
+  [
+   41.5993775,
+   -93.6283426
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.6028014,
+   -93.62835
+  ],
+  [
+   41.6028119,
+   -93.6243051
+  ],
+  [
+   41.5992511,
+   -93.6283335
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.071403,
+    0.039167
+   ],
+   [
+    0.076643,
+    0.922095
+   ],
+   [
+    0.642889,
+    0.922095
+   ],
+   [
+    0.642889,
+    0.960095
+   ],
+   [
+    0.904485,
+    0.960095
+   ],
+   [
+    0.898748,
+    0.146905
+   ],
+   [
+    0.350111,
+    0.146905
+   ],
+   [
+    0.350111,
+    0.012905
+   ],
+   [
+    0.331368,
+    0.012905
+   ],
+   [
+    0.331167,
+    0.04009
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/sheet67-pending-20261219.json",
+  "note": "Withdrawn after human review. Experimental anchors preserved in submission report at 28bffed5. Duplicate houses and offset alleys against protected 49.",
+  "currentAnchors": [
+   [
+    41.6027971,
+    -93.6283598
+   ],
+   [
+    41.6027812,
+    -93.6243139
+   ],
+   [
+    41.5993775,
+    -93.6283426
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. North and Indiana run straight across from 66. Lots meet 49 and 70.",
+ "limitations": "Half the spots are within 2 ft, but one is 20 ft off.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-5/README.md"
+}

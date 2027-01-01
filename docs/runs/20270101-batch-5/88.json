@@ -1,0 +1,104 @@
+{
+ "key": "g02629190101:02629_01_1901-0088:",
+ "sheet": 88,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 18,
+  "ftWas": 14.0,
+  "ftNow": 3.3,
+  "ftMedian": 2.5,
+  "ftWorst": 11.5,
+  "moved": 25.6
+ },
+ "anchorBefore": [
+  [
+   41.5869866,
+   -93.6680177
+  ],
+  [
+   41.586959,
+   -93.6638556
+  ],
+  [
+   41.5833436,
+   -93.6680608
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.586884,
+   -93.6680162
+  ],
+  [
+   41.5868961,
+   -93.6639713
+  ],
+  [
+   41.583324,
+   -93.6679971
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.935991,
+    0.975094
+   ],
+   [
+    0.940039,
+    0.714355
+   ],
+   [
+    0.92904,
+    0.714232
+   ],
+   [
+    0.937664,
+    0.1588
+   ],
+   [
+    0.983111,
+    0.159308
+   ],
+   [
+    0.983111,
+    0.012906
+   ],
+   [
+    0.011889,
+    0.012906
+   ],
+   [
+    0.011889,
+    0.975094
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/south-screen-01.json",
+  "note": "Grand appears close but cross-street offsets disagree near Ingersoll. Verify historic width and independent northern corners.",
+  "currentAnchors": [
+   [
+    41.5869866,
+    -93.6680177
+   ],
+   [
+    41.586959,
+    -93.6638556
+   ],
+   [
+    41.5833436,
+    -93.6680608
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. Grand runs straight into 89.",
+ "limitations": "Only 89 touches it, so it stands apart from the rest of the map.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-5/README.md"
+}

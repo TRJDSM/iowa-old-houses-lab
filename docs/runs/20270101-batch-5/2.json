@@ -1,0 +1,104 @@
+{
+ "key": "g02629190101:02629_01_1901-0002:",
+ "sheet": 2,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 19,
+  "ftWas": 22.5,
+  "ftNow": 4.3,
+  "ftMedian": 1.6,
+  "ftWorst": 20.5,
+  "moved": 57.1
+ },
+ "anchorBefore": [
+  [
+   41.58240698811891,
+   -93.62719169608809
+  ],
+  [
+   41.58308850917737,
+   -93.62332590912693
+  ],
+  [
+   41.579005331501484,
+   -93.62612165220617
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5824248,
+   -93.6274024
+  ],
+  [
+   41.5831946,
+   -93.6234905
+  ],
+  [
+   41.5789866,
+   -93.6261932
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.952482,
+    0.044641
+   ],
+   [
+    0.027631,
+    0.057681
+   ],
+   [
+    0.026978,
+    0.012905
+   ],
+   [
+    0.011889,
+    0.012905
+   ],
+   [
+    0.011889,
+    0.975095
+   ],
+   [
+    0.983111,
+    0.975095
+   ],
+   [
+    0.983111,
+    0.045037
+   ],
+   [
+    0.95249,
+    0.045311
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/south-screen-01.json",
+  "note": "Market, Elm and Tuttle give mixed directions across the rail corridor. Need historic widths and surviving corners north and south.",
+  "currentAnchors": [
+   [
+    41.58240698811891,
+    -93.62719169608809
+   ],
+   [
+    41.58308850917737,
+    -93.62332590912693
+   ],
+   [
+    41.579005331501484,
+    -93.62612165220617
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. The original was 22 ft off. SW 7th and SW 8th meet 7 across the tracks.",
+ "limitations": "Half the spots are within 2 ft, but one is 20 ft off. Nothing is shown south, east or west of it.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-5/README.md"
+}

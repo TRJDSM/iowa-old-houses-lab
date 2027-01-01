@@ -1,0 +1,131 @@
+{
+ "key": "g02629190101:02629_01_1901-0071:b",
+ "sheet": 71,
+ "part": "b",
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": true,
+ "feet": {
+  "spots": 10,
+  "ftWas": 32.3,
+  "ftNow": 4.8,
+  "ftMedian": 1.2,
+  "ftWorst": 17.2,
+  "moved": 54.0
+ },
+ "anchorBefore": [
+  [
+   41.6039314,
+   -93.6271124
+  ],
+  [
+   41.6039463,
+   -93.6230364
+  ],
+  [
+   41.6020767,
+   -93.6272618
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.60392680256727,
+   -93.62705531162999
+  ],
+  [
+   41.60389947927586,
+   -93.62302988553729
+  ],
+  [
+   41.602216449730165,
+   -93.62706182059486
+  ]
+ ],
+ "displayBefore": {
+  "k": [
+   [
+    0.0125,
+    0
+   ],
+   [
+    0.0125,
+    1
+   ],
+   [
+    0.5829579421,
+    1
+   ],
+   [
+    0.5823994262,
+    0.9203007519
+   ],
+   [
+    0.9875,
+    0.9203007519
+   ],
+   [
+    0.9875,
+    0
+   ]
+  ]
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.012388,
+    0.683927
+   ],
+   [
+    0.030557,
+    0.683526
+   ],
+   [
+    0.031556,
+    0.961655
+   ],
+   [
+    0.582716,
+    0.949482
+   ],
+   [
+    0.582512,
+    0.920497
+   ],
+   [
+    0.987612,
+    0.920497
+   ],
+   [
+    0.987612,
+    0
+   ],
+   [
+    0.012388,
+    0
+   ]
+  ]
+ },
+ "before": {
+  "status": "approved",
+  "report": "docs/runs/20261229T005225Z-sheet-71b-correction/placement.json",
+  "note": "Removing the excessive north-to-south scale and westward skew brings the Indiana frontage into agreement with the 1930s street grid, the withheld parcel corners and the adjacent 67 and 68 returns. Owner approved the position on 2026-12-31. Trimming review remains open.",
+  "currentAnchors": [
+   [
+    41.60392680256727,
+    -93.62705531162999
+   ],
+   [
+    41.60389947927586,
+    -93.62302988553729
+   ],
+   [
+    41.602216449730165,
+    -93.62706182059486
+   ]
+  ]
+ },
+ "change": "Removed the dark film strip and margin along Indiana, where 67 begins.",
+ "limitations": "One of 10 spots is 17 ft off.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-5/README.md"
+}

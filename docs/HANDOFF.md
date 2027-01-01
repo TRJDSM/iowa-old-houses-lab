@@ -4,7 +4,7 @@ Updated 2027-01-01. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 95 protected approvals, 52 pending placements, 121 deferred, three rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 91 protected approvals, 68 pending placements, 121 deferred, three rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
@@ -24,8 +24,9 @@ After each batch send one TYLER: CHECK THIS list by page number, new pages first
 - **Overnight run authorized by Tyler, January 1, 2027.** Leave everything pending. Improve weak sheets, then place the next most likely ones in batches of 8 to 12, publishing each as pending. Skip anything that needs an answer. If sheets run out, measure approved ones without changing them. End with one combined list.
 - **Batch 3 corrections, pending review:** 80, 62n, 46, 26a and 59b moved. 80, 62n and 46 had been placed on the wrong side of a street. [Report and new neighbor test](runs/20270101-batch-3/README.md). Published and verified byte for byte on both sites: [lab aacf42b](https://github.com/TRJDSM/iowa-old-houses-lab/commit/aacf42bfce3000b037d0133e12eeb7ca364f4f62), [main 5f09213](https://github.com/TRJDSM/iowa-old-houses/commit/5f092130e26e40250dcaa369adacd11db0236508).
 - **Batch 4, pending review:** Eleven new pages (40, 41, 83, 86, 160b, 170a, 170b, 190, 196, 199, 227). Approved 160a moved 52 ft west, onto its correct lots. Eight neighbors had edges recut. [Report](runs/20270101-batch-4/README.md). Published and verified byte for byte on both sites: [lab 37d36f2](https://github.com/TRJDSM/iowa-old-houses-lab/commit/37d36f288f9c633f7b1beae0a895f3f9e4135452), [main df4562e](https://github.com/TRJDSM/iowa-old-houses/commit/df4562e3c3a412031b6858d067d14818f6e2a36f).
-- **Now:** 147 visible, 95 approved, 52 pending.
-- **Next:** batch 5. Candidates: 2, 5, 67, 38, 88, 85, 25, 70a, 70b, 71a, 36, 44, 17, 180, 164, 3, 72. Sheet 30 is deferred for now: its best join with 29 leaves it 8.7 ft off, and its best-measured position joins worse.
+- **Batch 5, pending review:** Twelve new pages (2, 5, 36, 38, 67, 70a, 70b, 78, 85, 88, 89, 180). Nine neighbors had edges recut. [Report](runs/20270101-batch-5/README.md). B5PUB
+- **Now:** 159 visible, 91 approved, 68 pending.
+- **Next:** batch 6. Candidates still to test against the new neighbors: 17, 23, 25, 42, 44, 1, 3, 50, 53, 72, 93, 164, 198a, 87, 30. Then list approved sheets more than 5 ft off.
 
 ## Owner approval of 20 more placements · January 1, 2027
 
