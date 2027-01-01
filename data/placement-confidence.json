@@ -2809,6 +2809,15 @@
             "data/controls/north-screen-02.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "unassessed",
+          "reason": "Tyler viewed the crop and decided to keep it off the map as a reference panel. No placement to rate.",
+          "source": [
+            "docs/HANDOFF.md"
+          ],
+          "basis": "Owner decision; not an accuracy judgment"
         }
       ],
       "initialTrackerStatus": "deferred",

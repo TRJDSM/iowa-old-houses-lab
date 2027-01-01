@@ -19,7 +19,7 @@ The new `edgeRepairs` viewer constant and [control file](../data/controls/revise
 
 Known leftovers come from approved neighbours' margins: 182 over 191 at Small St (about 6 m), 200 over 192, 229p1/229p2 over 228, 239 compass over the Christian Church. Fixing them needs Tyler's permission to trim approved sheets.
 
-187 measured for the first time: 1.68 m RMSE, moderate-high, still deferred and hidden. Showing it is a possible next step. Open owner question: keep 65b off the map as a reference panel (it holds only a compass, the sheet number and line ends). 237c stays a reference panel. 197a, 197b and 226 untouched.
+187 measured for the first time: 1.68 m RMSE, moderate-high, still deferred and hidden. Showing it is a possible next step. Tyler decided on December 31, 2026 to keep 65b off the map as a reference panel (it holds only a compass, the sheet number and line ends). Do not raise it again. 237c stays a reference panel. 197a, 197b and 226 untouched.
 
 Publication: live on both sites. [Lab 387246a](https://github.com/TRJDSM/iowa-old-houses-lab/commit/387246ad74bd4dbc7222fb47678af8e635b58494) and [main 30213a3](https://github.com/TRJDSM/iowa-old-houses/commit/30213a3e628dc835ca04d4eda95a7961564f5927) served pages matched the committed files byte for byte on December 31, 2026. The Mac can push to both repositories through its `gh` sign-in. The batch is finished; stop here until Tyler replies.
 
