@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "be64542b50a1e467270f6a76c8003c8febd2ef25",
-  "approvedCount": 79,
+  "reviewBlob": "92e6ccb342f1c7047e1fe48df3276ce329986fc6",
+  "approvedCount": 99,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -2276,7 +2276,7 @@
       "key": "g02629190102:02629_02_1901-0192:",
       "sheet": 192,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5994599,
@@ -2306,13 +2306,13 @@
         ]
       ],
       "report": "docs/runs/20261231-edge-repairs/decisions.json",
-      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. Approved 200 repeats an empty outline at Filmore and E 12th. Part of the printed 183 remains at Walker. Joins to 193 differ 3 to 4 m."
+      "note": "Edges repaired on Revised only; original position unchanged. The repeated outline from 200 at Filmore was removed later. Part of the printed 183 remains at Walker. Joins to 193 differ 3 to 4 m. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0191:",
       "sheet": 191,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5988655,
@@ -2342,7 +2342,7 @@
         ]
       ],
       "report": "docs/runs/20261231-seam-cleanup/decisions.json",
-      "note": "Ends just below the block line, without the scale bar fragment. 182 no longer prints over it. Remaining: Small St is about 4 m narrower than drawn because 182 and 191 disagree there; measurements did not support moving either. Awaiting owner review."
+      "note": "Ends just below the block line, without the scale bar fragment. 182 no longer prints over it. Remaining: Small St is about 4 m narrower than drawn because 182 and 191 disagree there; measurements did not support moving either. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0201:",
@@ -3320,7 +3320,7 @@
       "key": "g02629190102:02629_02_1901-0187:",
       "sheet": 187,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5987291,
@@ -3350,13 +3350,13 @@
         ]
       ],
       "report": "docs/runs/20261231-seam-cleanup/decisions.json",
-      "note": "First display. Full drawing between E 16th and E 17th. Remaining: West side about 2 m off modern lots; joins to 186 and 188 differ 2 to 3 m. Awaiting owner review."
+      "note": "First display. Full drawing between E 16th and E 17th. Remaining: West side about 2 m off modern lots; joins to 186 and 188 differ 2 to 3 m. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0200:",
       "sheet": 200,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.60293,
@@ -3386,13 +3386,13 @@
         ]
       ],
       "report": "docs/runs/20261231-seam-cleanup/decisions.json",
-      "note": "Removed the empty outlines, second hydrant and scale bar that lay over 192 and 193. Awaiting owner review."
+      "note": "Removed the empty outlines, second hydrant and scale bar that lay over 192 and 193. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0210:",
       "sheet": 210,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6262333,
@@ -3422,7 +3422,7 @@
         ]
       ],
       "report": "docs/runs/20261231-compass-cleanup/decisions.json",
-      "note": "Removed the printed 208 and 210, title and empty outline that lay over the south row of 208 above Ovid. Awaiting owner review."
+      "note": "Removed the printed 208 and 210, title and empty outline that lay over the south row of 208 above Ovid. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0212:",
@@ -3500,7 +3500,7 @@
       "key": "g02629190102:02629_02_1901-0193:",
       "sheet": 193,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6000956,
@@ -3530,7 +3530,7 @@
         ]
       ],
       "report": "docs/runs/20261231-seam-cleanup/decisions.json",
-      "note": "Houses next to E 14th now come from 194 alone. Removed the margin above Filmore, which 200 draws. Awaiting owner review."
+      "note": "Houses next to E 14th now come from 194 alone. Removed the margin above Filmore, which 200 draws. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0196:",
@@ -3716,7 +3716,7 @@
       "key": "g02629190102:02629_02_1901-0208:a",
       "sheet": 208,
       "part": "a",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6293333,
@@ -3746,13 +3746,13 @@
         ]
       ],
       "report": "docs/runs/20261231-compass-cleanup/decisions.json",
-      "note": "Now draws 2nd Ave south of Euclid itself, where 206 was trimmed. Awaiting owner review."
+      "note": "Now draws 2nd Ave south of Euclid itself, where 206 was trimmed. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0208:b",
       "sheet": 208,
       "part": "b",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6279235,
@@ -3782,7 +3782,7 @@
         ]
       ],
       "report": "docs/runs/20261231-compass-cleanup/decisions.json",
-      "note": "Now draws all of block 6 from Euclid to Ovid, without 206 or 210 printing over it. Awaiting owner review."
+      "note": "Now draws all of block 6 from Euclid to Ovid, without 206 or 210 printing over it. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190101:02629_01_1901-0063:",
@@ -3932,7 +3932,7 @@
       "key": "g02629190102:02629_02_1901-0229:p1",
       "sheet": 229,
       "part": "p1",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5713994,
@@ -3962,13 +3962,13 @@
         ]
       ],
       "report": "docs/runs/20261231-seam-cleanup/decisions.json",
-      "note": "Removed the empty outline, second Adams curve and printed 228 that lay over 228. Awaiting owner review."
+      "note": "Removed the empty outline, second Adams curve and printed 228 that lay over 228. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0229:p2",
       "sheet": 229,
       "part": "p2",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5708688,
@@ -3998,7 +3998,7 @@
         ]
       ],
       "report": "docs/runs/20261231-seam-cleanup/decisions.json",
-      "note": "Removed the heavy border, empty outline and printed 228 that lay over dwellings on 228. Awaiting owner review."
+      "note": "Removed the heavy border, empty outline and printed 228 that lay over dwellings on 228. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0229:p3",
@@ -4112,7 +4112,7 @@
       "key": "g02629190102:02629_02_1901-0186:",
       "sheet": 186,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5981772,
@@ -4142,13 +4142,13 @@
         ]
       ],
       "report": "docs/runs/20261231-seam-cleanup/decisions.json",
-      "note": "Removed the empty outlines east of E 16th that 187 draws in full. Awaiting owner review."
+      "note": "Removed the empty outlines east of E 16th that 187 draws in full. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0188:",
       "sheet": 188,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5993365,
@@ -4178,7 +4178,7 @@
         ]
       ],
       "report": "docs/runs/20261231-seam-cleanup/decisions.json",
-      "note": "Removed the margin west of E 17th that 187 draws in full. Awaiting owner review."
+      "note": "Removed the margin west of E 17th that 187 draws in full. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190101:02629_01_1901-0048:",
@@ -4436,7 +4436,7 @@
       "key": "g02629190102:02629_02_1901-0213:a",
       "sheet": 213,
       "part": "a",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5933357,
@@ -4466,7 +4466,7 @@
         ]
       ],
       "report": "docs/runs/20261231-edge-repairs/decisions.json",
-      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. A small uncovered triangle remains where 159, 168 and 213a meet."
+      "note": "Edges repaired on Revised only; original position unchanged. A small uncovered triangle remains where 159, 168 and 213a meet. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0213:b",
@@ -4832,7 +4832,7 @@
       "key": "g02629190102:02629_02_1901-0182:",
       "sheet": 182,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5957633,
@@ -4862,7 +4862,7 @@
         ]
       ],
       "report": "docs/runs/20261231-west-review/182.json",
-      "note": "Removed the empty block outline and printed 191 that repeated the row drawn on 191 north of Small. Remaining: Same Small St disagreement with 191. Awaiting owner review."
+      "note": "Removed the empty block outline and printed 191 that repeated the row drawn on 191 north of Small. Remaining: Same Small St disagreement with 191. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0190:",
@@ -5444,7 +5444,7 @@
       "key": "g02629190102:02629_02_1901-0228:",
       "sheet": 228,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5741989,
@@ -5474,7 +5474,7 @@
         ]
       ],
       "report": "docs/runs/20261231-seam-cleanup/228.json",
-      "note": "Corrected position. The north end fitted but the error grew to 8 to 14 m at Hillside and Adams. Adams and Indianola now read as single streets. Remaining: Hillside differs from 229 by about 3 m. Only three lots west of Indianola have usable modern corners. Awaiting owner review."
+      "note": "Corrected position. The original was 8 to 14 m off at Hillside and Adams. Adams and Indianola now read as single streets. Remaining: Hillside differs from 229 by about 3 m. Only three lots west of Indianola have usable modern corners. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190101:02629_01_1901-0008:",
@@ -5660,7 +5660,7 @@
       "key": "g02629190102:02629_02_1901-0206:",
       "sheet": 206,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6305494,
@@ -5690,7 +5690,7 @@
         ]
       ],
       "report": "docs/runs/20261231-compass-cleanup/decisions.json",
-      "note": "Removed the compass, scale bar, printed 208 and empty outline that lay over 208 west of 1st, south of Euclid. Awaiting owner review."
+      "note": "Removed the compass, scale bar, printed 208 and empty outline that lay over 208 west of 1st, south of Euclid. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0223:",
@@ -5768,7 +5768,7 @@
       "key": "g02629190102:02629_02_1901-0239:",
       "sheet": 239,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5729178,
@@ -5798,13 +5798,13 @@
         ]
       ],
       "report": "docs/runs/20261231-compass-cleanup/decisions.json",
-      "note": "Removed the compass star from Elm and the first strip of lots 17 and 18. Its thin south pointer remains because no other sheet draws that ground. Awaiting owner review."
+      "note": "Removed the compass star from Elm and the first strip of lots 17 and 18. Its thin south pointer remains because no other sheet draws that ground. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0237:a",
       "sheet": 237,
       "part": "a",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5758657,
@@ -5834,13 +5834,13 @@
         ]
       ],
       "report": "docs/runs/20261231-edge-repairs/decisions.json",
-      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. Approved 239 prints its compass over the Christian Church. Held error 1.39 m."
+      "note": "Edges repaired on Revised only; original position unchanged. The 239 compass over the Christian Church was removed later. Held error 1.39 m. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0237:b",
       "sheet": 237,
       "part": "b",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5741057,
@@ -5870,7 +5870,7 @@
         ]
       ],
       "report": "docs/runs/20261231-compass-cleanup/decisions.json",
-      "note": "Now draws Elm and the blank front strip of the lots south of it where the 239 star was, including the printed ELM. Awaiting owner review."
+      "note": "Now draws Elm and the blank front strip of the lots south of it where the 239 star was, including the printed ELM. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0238:c",
@@ -6992,7 +6992,7 @@
       "key": "g02629190102:02629_02_1901-0194:",
       "sheet": 194,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6007915,
@@ -7022,7 +7022,7 @@
         ]
       ],
       "report": "docs/runs/20261231-seam-cleanup/decisions.json",
-      "note": "Takes the whole lots beside E 14th, so each dwelling next to 193 is drawn once. Awaiting owner review."
+      "note": "Takes the whole lots beside E 14th, so each dwelling next to 193 is drawn once. Approved by Tyler as displayed on December 31, 2026."
     },
     {
       "key": "g02629190102:02629_02_1901-0217:",
@@ -9365,24 +9365,5 @@
       "note": "Moderate confidence. Four cadastral frontage corners at Scott and Maury support the original for provisional review. Agar and stockyard joins and runtime coverage remain unresolved. Owner visually reviewed the sheet and said it looks very accurate on 2026-12-21; see docs/review-20261221-sheet220.md. Stockyard join remains unresolved."
     }
   ],
-  "unchangedReview": [
-    "g02629190102:02629_02_1901-0192:",
-    "g02629190102:02629_02_1901-0191:",
-    "g02629190102:02629_02_1901-0187:",
-    "g02629190102:02629_02_1901-0200:",
-    "g02629190102:02629_02_1901-0210:",
-    "g02629190102:02629_02_1901-0193:",
-    "g02629190102:02629_02_1901-0208:a",
-    "g02629190102:02629_02_1901-0208:b",
-    "g02629190102:02629_02_1901-0229:p1",
-    "g02629190102:02629_02_1901-0229:p2",
-    "g02629190102:02629_02_1901-0186:",
-    "g02629190102:02629_02_1901-0188:",
-    "g02629190102:02629_02_1901-0213:a",
-    "g02629190102:02629_02_1901-0206:",
-    "g02629190102:02629_02_1901-0239:",
-    "g02629190102:02629_02_1901-0237:a",
-    "g02629190102:02629_02_1901-0237:b",
-    "g02629190102:02629_02_1901-0194:"
-  ]
+  "unchangedReview": []
 }
