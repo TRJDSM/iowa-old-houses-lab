@@ -1,0 +1,164 @@
+{
+ "key": "g02629190102:02629_02_1901-0187:",
+ "status": "deferred",
+ "measurementOnly": true,
+ "anchorBefore": [
+  [
+   41.5987291,
+   -93.5946844
+  ],
+  [
+   41.599528,
+   -93.590843
+  ],
+  [
+   41.5953097,
+   -93.5934338
+  ]
+ ],
+ "confidence": "moderate-high",
+ "source": "Library of Congress volume 2 sheet 187, live 2400 px image",
+ "reference": "Iowa Parcels 2017 nearest lot corner, EPSG:26915 grid metres",
+ "corners": [
+  {
+   "corner": "Walker/E16 SE",
+   "pixelPreview1100x1296": [
+    191,
+    93
+   ],
+   "residualM": 2.89,
+   "dE": -2.86,
+   "dN": 0.41
+  },
+  {
+   "corner": "Walker/E17 SW",
+   "pixelPreview1100x1296": [
+    888,
+    97
+   ],
+   "residualM": 0.95,
+   "dE": -0.11,
+   "dN": 0.95
+  },
+  {
+   "corner": "Maple/E16 NE",
+   "pixelPreview1100x1296": [
+    189,
+    408
+   ],
+   "residualM": 2.55,
+   "dE": -2.45,
+   "dN": -0.72
+  },
+  {
+   "corner": "Maple/E17 NW",
+   "pixelPreview1100x1296": [
+    887,
+    413
+   ],
+   "residualM": 0.07,
+   "dE": -0.07,
+   "dN": 0.02
+  },
+  {
+   "corner": "Maple/E16 SE",
+   "pixelPreview1100x1296": [
+    188,
+    488
+   ],
+   "residualM": 2.38,
+   "dE": -2.26,
+   "dN": -0.75
+  },
+  {
+   "corner": "Maple/E17 SW",
+   "pixelPreview1100x1296": [
+    886,
+    494
+   ],
+   "residualM": 0.3,
+   "dE": 0.04,
+   "dN": 0.29
+  },
+  {
+   "corner": "Lyon/E16 NE",
+   "pixelPreview1100x1296": [
+    185,
+    808
+   ],
+   "residualM": 1.97,
+   "dE": -1.94,
+   "dN": -0.34
+  },
+  {
+   "corner": "Lyon/E17 NW",
+   "pixelPreview1100x1296": [
+    883,
+    813
+   ],
+   "residualM": 0.6,
+   "dE": 0.44,
+   "dN": 0.41
+  },
+  {
+   "corner": "Lyon/E16 SE",
+   "pixelPreview1100x1296": [
+    184,
+    888
+   ],
+   "residualM": 1.78,
+   "dE": -1.75,
+   "dN": -0.36
+  },
+  {
+   "corner": "Lyon/E17 SW",
+   "pixelPreview1100x1296": [
+    882,
+    893
+   ],
+   "residualM": 0.74,
+   "dE": 0.63,
+   "dN": 0.38
+  },
+  {
+   "corner": "Des Moines/E16 NE",
+   "pixelPreview1100x1296": [
+    183,
+    1206
+   ],
+   "residualM": 1.98,
+   "dE": -1.86,
+   "dN": -0.69
+  },
+  {
+   "corner": "Des Moines/E17 NW",
+   "pixelPreview1100x1296": [
+    880,
+    1211
+   ],
+   "residualM": 0.82,
+   "dE": 0.81,
+   "dN": 0.13
+  }
+ ],
+ "rmseM": 1.68,
+ "maxM": 2.89,
+ "meanOffsetM": {
+  "E": -0.95,
+  "N": -0.02
+ },
+ "neighbourJoinsM": {
+  "186": {
+   "Maple": 2.4,
+   "Lyon": 1.9,
+   "alley": 1.9
+  },
+  "188": {
+   "Maple": 3.0,
+   "Lyon": 3.0,
+   "alley": "rejected: inconsistent automatic match of 6.3 m"
+  }
+ },
+ "method": "Twelve printed block corners hand read from a 1100 x 1296 preview and compared, unfitted, with the nearest 2017 parcel vertex. Neighbour joins are automatic line correlations in a 60 m window and indicate size only.",
+ "limitations": "Nearest vertex matching can understate error. One reader, one pass, about 0.3 m per preview pixel. Modern lots may differ from 1901."
+}

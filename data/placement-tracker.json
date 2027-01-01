@@ -1,7 +1,7 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "ae927ee98cf6ccfb6ef33d8a417fc82a03a03a04",
+  "reviewBlob": "c963e4e17e60e8576ef8f725f57da65ac5b33be6",
   "approvedCount": 89,
   "entries": [
     {
@@ -2276,7 +2276,7 @@
       "key": "g02629190102:02629_02_1901-0192:",
       "sheet": 192,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5994599,
@@ -2305,14 +2305,14 @@
           -93.6070065
         ]
       ],
-      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
-      "note": "Sheets 199 and 200 show outline where sampled building coverage is missing. Neither viewer has another footprint at the sampled rear shed. The verified bounded mask trial remains unpublished."
+      "report": "docs/runs/20261231-edge-repairs/decisions.json",
+      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. Approved 200 repeats an empty outline at Filmore and E 12th. Part of the printed 183 remains at Walker. Joins to 193 differ 3 to 4 m."
     },
     {
       "key": "g02629190102:02629_02_1901-0191:",
       "sheet": 191,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5988655,
@@ -2341,8 +2341,8 @@
           -93.6096191
         ]
       ],
-      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
-      "note": "Full Map Sheet 182 shows outline or opposite frontage at the two missing Small Street dwelling locations. No alternate footprint covers the sampled E 9th loss. The verified bounded mask trial remains unpublished."
+      "report": "docs/runs/20261231-edge-repairs/decisions.json",
+      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. The join to approved 182 differs by about 6 m at Small St, so 182's empty block outline and its printed 191 remain visible over the restored row. 191 to 192 joins differ 7 to 9 m. One held check 2.86 m."
     },
     {
       "key": "g02629190102:02629_02_1901-0201:",
@@ -3349,8 +3349,8 @@
           -93.5934338
         ]
       ],
-      "report": "data/controls/source-187-01.json",
-      "note": "One LOC timeout after 80,691 of 446,002 bytes. No retry. The Library was unavailable in this session. Obtain the original volume 2 image before comparing 186 and 188."
+      "report": "docs/runs/20261231-edge-repairs/measure-187.json",
+      "note": "First measurement: twelve unfitted block corners average 1.68 m RMSE from 2017 lot corners, maximum 2.89 m. East side within 1 m; west side about 2 m off. Joins to approved 186 and 188 differ about 2 to 3 m. Measured only; not displayed or moved."
     },
     {
       "key": "g02629190102:02629_02_1901-0200:",
@@ -3716,7 +3716,7 @@
       "key": "g02629190102:02629_02_1901-0208:a",
       "sheet": 208,
       "part": "a",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6293333,
@@ -3745,14 +3745,14 @@
           -93.6225647
         ]
       ],
-      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
-      "note": "Four withheld checks give 1.16 m RMSE. The original Ovid ties to 210 agree within 2.2 m. Two dwelling envelopes cross the discontinuous split with 208b."
+      "report": "docs/runs/20261231-edge-repairs/decisions.json",
+      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. The two halves have 1.3 to 2.8 m relative offset, now in an empty alley, so the block number 6 is doubled. Margin printing from approved 206 and 210 remains."
     },
     {
       "key": "g02629190102:02629_02_1901-0208:b",
       "sheet": 208,
       "part": "b",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6279235,
@@ -3781,8 +3781,8 @@
           -93.6195581
         ]
       ],
-      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
-      "note": "Three checks give 0.59 m RMSE on a narrow block. The cut separates from 208a by 1.28–2.83 m, and neither crop includes the school inset building."
+      "report": "docs/runs/20261231-edge-repairs/decisions.json",
+      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. Same alley offset as 208a. The Oak Park High School inset is in neither crop and remains off the map."
     },
     {
       "key": "g02629190101:02629_01_1901-0063:",
@@ -4436,7 +4436,7 @@
       "key": "g02629190102:02629_02_1901-0213:a",
       "sheet": 213,
       "part": "a",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5933357,
@@ -4465,8 +4465,8 @@
           -93.5906252
         ]
       ],
-      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
-      "note": "Three Walnut checks give 0.50 m at baseline. A west dwelling envelope is only 56.7% retained and not replaced by approved 168 where sampled. Local crop trial restores the envelope and needs renderer and outward checks."
+      "report": "docs/runs/20261231-edge-repairs/decisions.json",
+      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. A small uncovered triangle remains where 159, 168 and 213a meet."
     },
     {
       "key": "g02629190102:02629_02_1901-0213:b",
@@ -5444,7 +5444,7 @@
       "key": "g02629190102:02629_02_1901-0228:",
       "sheet": 228,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5741989,
@@ -5473,8 +5473,8 @@
           -93.6162541
         ]
       ],
-      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
-      "note": "S 7th checks give 0.69 m at original anchors with good ties to 225. The existing mask entirely excludes two sampled edge dwellings, and the projected east replacement is sheet frame."
+      "report": "docs/runs/20261231-edge-repairs/decisions.json",
+      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. Approved 229p1 and 229p2 still print their own empty outlines and a heavy border across dwellings north of Hillside. Adams curves differ."
     },
     {
       "key": "g02629190101:02629_01_1901-0008:",
@@ -5804,7 +5804,7 @@
       "key": "g02629190102:02629_02_1901-0237:a",
       "sheet": 237,
       "part": "a",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5758657,
@@ -5833,14 +5833,14 @@
           -93.7119429
         ]
       ],
-      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
-      "note": "Three held Elm checks give 1.39 m at the original and both fitted alternatives worsen them. Three ties to 239 are within 1.57 m. Its shared split with 237b cuts the Christian Church foundation."
+      "report": "docs/runs/20261231-edge-repairs/decisions.json",
+      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. Approved 239 prints its compass over the Christian Church. Held error 1.39 m."
     },
     {
       "key": "g02629190102:02629_02_1901-0237:b",
       "sheet": 237,
       "part": "b",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5741057,
@@ -5869,8 +5869,8 @@
           -93.7099549
         ]
       ],
-      "report": "docs/runs/20261228T233753Z-valley-junction/decisions.json",
-      "note": "Three original Elm checks give 0.66 m. Two outward ties to 240 agree within 0.53 m. The same-source Christian Church seam to 237a requires a paired coverage decision."
+      "report": "docs/runs/20261231-edge-repairs/decisions.json",
+      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. Halves differ 0.5 to 2.1 m, now along streets and an alley. 239 compass remains over the church."
     },
     {
       "key": "g02629190102:02629_02_1901-0238:c",
@@ -6992,7 +6992,7 @@
       "key": "g02629190102:02629_02_1901-0194:",
       "sheet": 194,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6007915,
@@ -7021,8 +7021,8 @@
           -93.6001234
         ]
       ],
-      "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
-      "note": "Four prior held checks give 1.40 m at the original. No alternate footprint covers the three sampled losses. A local mask extension restored all three in 18 bounded SCV/PBX states, but the unapproved 186 edge and duplicate ink at approved 193 remain open."
+      "report": "docs/runs/20261231-edge-repairs/decisions.json",
+      "note": "Edges repaired on Revised only; original position unchanged. Awaiting owner review. About 1 m doubling on the few dwellings straddling 193 and 194. Held error 1.40 m."
     },
     {
       "key": "g02629190102:02629_02_1901-0217:",
@@ -9365,5 +9365,15 @@
       "note": "Moderate confidence. Four cadastral frontage corners at Scott and Maury support the original for provisional review. Agar and stockyard joins and runtime coverage remain unresolved. Owner visually reviewed the sheet and said it looks very accurate on 2026-12-21; see docs/review-20261221-sheet220.md. Stockyard join remains unresolved."
     }
   ],
-  "unchangedReview": []
+  "unchangedReview": [
+    "g02629190102:02629_02_1901-0192:",
+    "g02629190102:02629_02_1901-0191:",
+    "g02629190102:02629_02_1901-0208:a",
+    "g02629190102:02629_02_1901-0208:b",
+    "g02629190102:02629_02_1901-0213:a",
+    "g02629190102:02629_02_1901-0228:",
+    "g02629190102:02629_02_1901-0237:a",
+    "g02629190102:02629_02_1901-0237:b",
+    "g02629190102:02629_02_1901-0194:"
+  ]
 }
