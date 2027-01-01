@@ -1,0 +1,88 @@
+{
+ "key": "g02629190101:02629_01_1901-0007:",
+ "sheet": 7,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 19,
+  "ftWas": 4.8,
+  "ftNow": 3.7,
+  "ftMedian": 3.3,
+  "ftWorst": 9.8,
+  "moved": 16.0
+ },
+ "anchorBefore": [
+  [
+   41.5854701,
+   -93.6284941
+  ],
+  [
+   41.5863284,
+   -93.6245649
+  ],
+  [
+   41.5820127,
+   -93.6271463
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.585474,
+   -93.6284819
+  ],
+  [
+   41.5862921,
+   -93.6245877
+  ],
+  [
+   41.5820514,
+   -93.6271967
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.014091,
+    0.089905
+   ],
+   [
+    0.009909,
+    0.946095
+   ],
+   [
+    0.935917,
+    0.946095
+   ],
+   [
+    0.942028,
+    0.089905
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/south-screen-01.json",
+  "note": "Walnut street edges look close but the southern railway frontage diverges. Check early maps of the rail right-of-way and Cherry width.",
+  "currentAnchors": [
+   [
+    41.5854701,
+    -93.6284941
+   ],
+   [
+    41.5863284,
+    -93.6245649
+   ],
+   [
+    41.5820127,
+    -93.6271463
+   ]
+  ]
+ },
+ "change": "Corrected position, at Sanborn's own scale.",
+ "limitations": "Spots near 6th Ave are 6 to 10 ft off. 9th St is labelled twice. It covers the ground where 12 printed its Younkers fire-protection note.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-2/README.md"
+}

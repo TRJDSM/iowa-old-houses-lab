@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "1a3bedcb110c932bb54f7d8751dd1b5a6ae813ff",
-  "approvedCount": 106,
+  "reviewBlob": "007e2165a7f1d39df73490fa821662621278c65e",
+  "approvedCount": 103,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -1412,7 +1412,7 @@
       "key": "g02629190101:02629_01_1901-0062:n",
       "sheet": 62,
       "part": "n",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6032005,
@@ -1441,8 +1441,8 @@
           -93.6426732
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "Gillett and Carpenter dominate. The halves disagree by about one lot. Verify which subdivisions persist on both rows."
+      "report": "docs/runs/20270101-batch-2/decisions.json",
+      "note": "First display at the original position, Gillett to Carpenter only. Remaining: The south part of sheet 62, below Carpenter, stays hidden. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0062:o",
@@ -1484,7 +1484,7 @@
       "key": "g02629190101:02629_01_1901-0061:a",
       "sheet": 61,
       "part": "a",
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6065386,
@@ -1501,26 +1501,26 @@
       ],
       "currentAnchors": [
         [
-          41.6065386,
-          -93.6428348
+          41.6065409,
+          -93.6426796
         ],
         [
-          41.6065356,
-          -93.6402304
+          41.6065354,
+          -93.640224
         ],
         [
-          41.6029894,
-          -93.642741
+          41.602992,
+          -93.6426937
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "Clark to Forest block widths disagree where modern lots are consolidated. Need pre-consolidation corners independently on each side."
+      "report": "docs/runs/20270101-batch-2/61a.json",
+      "note": "Corrected position, at Sanborn's own scale. The old one squeezed this strip. Remaining: 19th St is labelled by 59 only. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0061:b",
       "sheet": 61,
       "part": "b",
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6065202,
@@ -1537,20 +1537,20 @@
       ],
       "currentAnchors": [
         [
-          41.6065202,
-          -93.6402806
+          41.6065373,
+          -93.6402104
         ],
         [
-          41.6065202,
-          -93.638947
+          41.6065349,
+          -93.6389852
         ],
         [
-          41.6029984,
-          -93.6402806
+          41.6029874,
+          -93.640223
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "The short strip looks close but has limited support across its width. Need independent east and west boundaries plus the 61a join."
+      "report": "docs/runs/20270101-batch-2/61b.json",
+      "note": "Corrected position, at Sanborn's own scale. Remaining: One of fifteen spots is 9 ft off, near 16th St at the top. 16th St is labelled twice. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0059:a",
@@ -2168,7 +2168,7 @@
       "key": "g02629190101:02629_01_1901-0046:",
       "sheet": 46,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6004431,
@@ -2185,26 +2185,26 @@
       ],
       "currentAnchors": [
         [
-          41.6004431,
-          -93.6437651
+          41.6003544,
+          -93.6437745
         ],
         [
-          41.6004431,
-          -93.6401927
+          41.60036,
+          -93.6401827
         ],
         [
-          41.5973339,
-          -93.6437597
+          41.5974011,
+          -93.6437663
         ]
       ],
-      "report": "data/controls/university-screen-01.json",
-      "note": "University agrees closely. East and central lots diverge at different depths toward Atkins. Obtain more cross-block controls and check the 45 join before any scale experiment."
+      "report": "docs/runs/20270101-batch-2/46.json",
+      "note": "Corrected position, at Sanborn's own scale. Remaining: One of twelve spots is 21 ft off, near the south edge. Nothing is shown east or south of it yet. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0045:",
       "sheet": 45,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6005053,
@@ -2233,8 +2233,8 @@
           -93.6469609
         ]
       ],
-      "report": "data/controls/university-screen-01.json",
-      "note": "West block at Atkins and University shows a southward offset while east block parcel divisions agree. Need independent controls on both sides of 21st and at the join with 46."
+      "report": "docs/runs/20270101-batch-2/decisions.json",
+      "note": "First display at the original position. Remaining: No clear check on the west edge at 22nd St. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0020:",
@@ -4832,7 +4832,7 @@
       "key": "g02629190102:02629_02_1901-0182:",
       "sheet": 182,
       "part": null,
-      "status": "approved",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5957633,
@@ -4862,7 +4862,7 @@
         ]
       ],
       "report": "docs/runs/20261231-west-review/182.json",
-      "note": "Removed the empty block outline and printed 191 that repeated the row drawn on 191 north of Small. Remaining: Same Small St disagreement with 191. Approved by Tyler as displayed on December 31, 2026."
+      "note": "Removed the margin west of Pennsylvania that lay over houses and a church on 181. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0190:",
@@ -5156,7 +5156,7 @@
       "key": "g02629190101:02629_01_1901-0009:",
       "sheet": 9,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5866511,
@@ -5185,8 +5185,8 @@
           -93.6218042
         ]
       ],
-      "report": "data/controls/south-screen-01.json",
-      "note": "Walnut and Court agree well. The gain on south Court and Vine is below corner-picking precision. Verify changed railway boundaries separately. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
+      "report": "docs/runs/20270101-batch-2/decisions.json",
+      "note": "Removed the blank margin, compass and partial outlines west of 4th St that lay over 8. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0067:",
@@ -5480,7 +5480,7 @@
       "key": "g02629190101:02629_01_1901-0008:",
       "sheet": 8,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5862421,
@@ -5497,20 +5497,20 @@
       ],
       "currentAnchors": [
         [
-          41.5862421,
-          -93.6256452
+          41.5861172,
+          -93.6254766
         ],
         [
-          41.5870817,
-          -93.6214719
+          41.5869176,
+          -93.6215758
         ],
         [
-          41.5825892,
-          -93.6243339
+          41.5826888,
+          -93.6242192
         ]
       ],
-      "report": "data/controls/south-screen-01.json",
-      "note": "Court and the railway zone give conflicting offsets. Need persistent full-width corners on either side of the tracks."
+      "report": "docs/runs/20270101-batch-2/8.json",
+      "note": "Corrected position, at Sanborn's own scale. The old one squeezed the sheet. Remaining: Only nine clear spots on the ground shown. A small wall diagram for 409-411 Court Av, printed in the east margin, is not shown. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0211:",
@@ -5624,7 +5624,7 @@
       "key": "g02629190101:02629_01_1901-0080:",
       "sheet": 80,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.612354,
@@ -5641,20 +5641,20 @@
       ],
       "currentAnchors": [
         [
-          41.612354,
-          -93.6343619
+          41.6124906,
+          -93.634458
         ],
         [
-          41.6123478,
-          -93.6305244
+          41.6124884,
+          -93.6304131
         ],
         [
-          41.6089457,
-          -93.6343445
+          41.608932,
+          -93.6344615
         ]
       ],
-      "report": "data/controls/north-screen-01.json",
-      "note": "Opposing offsets from 13th to 10th and latitude-dependent residuals. Both models worsen Washington. Verify former street widths near the present ball field and the 73 seam before considering scale."
+      "report": "docs/runs/20270101-batch-2/80.json",
+      "note": "Corrected position, at Sanborn's own scale. The old one squeezed the sheet. Remaining: Two spots near Franklin and 10th are about 10 ft off. No clear check along Spring Creek. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0206:",
@@ -6805,8 +6805,8 @@
           -93.6076033
         ]
       ],
-      "report": "docs/runs/20270101-batch-1/154.json",
-      "note": "Corrected position. It now meets 153 at Pennsylvania and 163 at Walnut. Remaining: Only eight spots, none on the Capitol grounds. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-2/154.json",
+      "note": "Its west edge now closes the white wedge beside 153 and 181. Remaining: Only eight spots, none on the Capitol grounds. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0163:",
@@ -6956,7 +6956,7 @@
       "key": "g02629190102:02629_02_1901-0184:",
       "sheet": 184,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5968705,
@@ -6973,20 +6973,20 @@
       ],
       "currentAnchors": [
         [
-          41.5968705,
-          -93.6040488
+          41.5968469,
+          -93.6040075
         ],
         [
-          41.5976531,
-          -93.6000847
+          41.5976378,
+          -93.6001032
         ],
         [
-          41.5934175,
-          -93.6027994
+          41.5934076,
+          -93.6027619
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "State Square and the southern Lyon rows show different shifts. Verify the former square and freeway limits."
+      "report": "docs/runs/20270101-batch-2/184.json",
+      "note": "Corrected position, at Sanborn's own scale. Remaining: Page numbers from 184 and 185 overlap at Walker. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0194:",
@@ -7604,7 +7604,7 @@
       "key": "g02629190101:02629_01_1901-0006:",
       "sheet": 6,
       "part": null,
-      "status": "rejected",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5847675,
@@ -7621,26 +7621,26 @@
       ],
       "currentAnchors": [
         [
-          41.5847675,
-          -93.6323708
+          41.5846644,
+          -93.6322475
         ],
         [
-          41.5856076,
-          -93.6283281
+          41.5854704,
+          -93.6283487
         ],
         [
-          41.5812099,
-          -93.6310512
+          41.5812377,
+          -93.6309813
         ]
       ],
-      "report": "data/controls/south-screen-01.json",
-      "note": "The Mulberry translation pulls Cherry and Vine out of place. Opposing cross-street residuals also suggest a size mismatch. Verify scale against independent Walnut and Vine controls before fitting again."
+      "report": "docs/runs/20270101-batch-2/6.json",
+      "note": "Corrected position, at Sanborn's own scale. The old one squeezed the sheet. Remaining: One of 28 spots is 18 ft off. 9th St is labelled twice. Nothing is shown south of Vine yet. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0007:",
       "sheet": 7,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5854701,
@@ -7657,20 +7657,20 @@
       ],
       "currentAnchors": [
         [
-          41.5854701,
-          -93.6284941
+          41.585474,
+          -93.6284819
         ],
         [
-          41.5863284,
-          -93.6245649
+          41.5862921,
+          -93.6245877
         ],
         [
-          41.5820127,
-          -93.6271463
+          41.5820514,
+          -93.6271967
         ]
       ],
-      "report": "data/controls/south-screen-01.json",
-      "note": "Walnut street edges look close but the southern railway frontage diverges. Check early maps of the rail right-of-way and Cherry width."
+      "report": "docs/runs/20270101-batch-2/7.json",
+      "note": "Corrected position, at Sanborn's own scale. Remaining: Spots near 6th Ave are 6 to 10 ft off. 9th St is labelled twice. It covers the ground where 12 printed its Younkers fire-protection note. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0011:",
@@ -7693,20 +7693,20 @@
       ],
       "currentAnchors": [
         [
-          41.587621870116,
-          -93.63205470083616
+          41.5876208,
+          -93.6319179
         ],
         [
-          41.588527982385216,
-          -93.62803729076549
+          41.5884214,
+          -93.6280171
         ],
         [
-          41.58408678397377,
-          -93.63063203448282
+          41.5841926,
+          -93.6306603
         ]
       ],
-      "report": "docs/runs/20270101-batch-1/11.json",
-      "note": "Removed the margin and partial outlines east of 8th St that lay over 12. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-2/11.json",
+      "note": "Corrected position, at Sanborn's own scale. It was approved while stretched and about 10 ft off. Walnut and High now run straight into 6, 12 and 28. Remaining: One of 26 spots is 11 ft off. 11th St is labelled twice. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0012:",
@@ -7741,8 +7741,8 @@
           -93.6276233
         ]
       ],
-      "report": "docs/runs/20270101-batch-1/12.json",
-      "note": "Corrected position. The old position stretched the sheet; it is now at Sanborn's own scale. Remaining: High St joins at a slight angle to 24. The Younkers note south of Walnut stands alone until sheet 7 is added. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-2/12.json",
+      "note": "Gives up its bottom margin to 7 and meets the corrected 11 at 8th St. Remaining: Its Younkers fire-protection note was printed over ground that 7 draws, so the note now shows only on the Full Map. High St joins at a slight angle to 24. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0010:a",
@@ -7964,7 +7964,7 @@
       "key": "g02629190101:02629_01_1901-0026:a",
       "sheet": 26,
       "part": "a",
-      "status": "approved",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.58974858728926,
@@ -7993,8 +7993,8 @@
           -93.63273467214265
         ]
       ],
-      "report": "data/controls/sheet11-26-absolute-diagnostic.json",
-      "note": null
+      "report": "docs/runs/20270101-batch-2/26a.json",
+      "note": "Removed the margin, scale bar and partial outlines south of High and Grand that lay over 11. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0026:b",
@@ -8900,7 +8900,7 @@
       "key": "g02629190102:02629_02_1901-0181:",
       "sheet": 181,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5951612,
@@ -8917,20 +8917,20 @@
       ],
       "currentAnchors": [
         [
-          41.5951612,
-          -93.611999
+          41.5951945,
+          -93.6121255
         ],
         [
-          41.5959414,
-          -93.6082494
+          41.5960283,
+          -93.6082372
         ],
         [
-          41.5917784,
-          -93.6107881
+          41.5917608,
+          -93.6108089
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Maple and Lyon differ near Pennsylvania. Seek historic intersections on each side of the current freeway."
+      "report": "docs/runs/20270101-batch-2/181.json",
+      "note": "Corrected position, at Sanborn's own scale. It now meets Pennsylvania evenly. Remaining: Only seven clear spots on the ground shown. North of Maple, only the blocks west of E 7th are shown. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0189:a",
@@ -9296,7 +9296,7 @@
       "key": "g02629190102:02629_02_1901-0166:",
       "sheet": 166,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5907991,
@@ -9313,20 +9313,20 @@
       ],
       "currentAnchors": [
         [
-          41.5907991,
-          -93.6006292
+          41.5907946,
+          -93.6006014
         ],
         [
-          41.5916019,
-          -93.5966985
+          41.5915675,
+          -93.5966906
         ],
         [
-          41.5873437,
-          -93.5993823
+          41.5873408,
+          -93.5993811
         ]
       ],
-      "report": "data/controls/east-screen-01.json",
-      "note": "E 13th street edges appear closer than the east side, where Vine and the former streets change angle. Confirm the approach to 167 before addressing 165."
+      "report": "docs/runs/20270101-batch-2/166.json",
+      "note": "Corrected position, at Sanborn's own scale. Remaining: Only seven clear spots. E Walnut is labelled twice, and a scale bar sits in E Vine. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0220:",
@@ -9366,12 +9366,15 @@
     }
   ],
   "unchangedReview": [
+    "g02629190101:02629_01_1901-0062:n",
     "g02629190101:02629_01_1901-0057:a",
     "g02629190101:02629_01_1901-0060:w",
     "g02629190101:02629_01_1901-0060:e",
+    "g02629190101:02629_01_1901-0045:",
     "g02629190101:02629_01_1901-0066:",
     "g02629190101:02629_01_1901-0047:",
     "g02629190101:02629_01_1901-0048:",
+    "g02629190101:02629_01_1901-0009:",
     "g02629190102:02629_02_1901-0169:"
   ]
 }

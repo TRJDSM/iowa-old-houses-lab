@@ -1,0 +1,112 @@
+{
+ "key": "g02629190101:02629_01_1901-0080:",
+ "sheet": 80,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 14,
+  "ftWas": 17.8,
+  "ftNow": 2.3,
+  "ftMedian": 0.8,
+  "ftWorst": 9.8,
+  "moved": 52.8
+ },
+ "anchorBefore": [
+  [
+   41.612354,
+   -93.6343619
+  ],
+  [
+   41.6123478,
+   -93.6305244
+  ],
+  [
+   41.6089457,
+   -93.6343445
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.6124906,
+   -93.634458
+  ],
+  [
+   41.6124884,
+   -93.6304131
+  ],
+  [
+   41.608932,
+   -93.6344615
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.012889,
+    0.012906
+   ],
+   [
+    0.012889,
+    0.170839
+   ],
+   [
+    0.111862,
+    0.170828
+   ],
+   [
+    0.114488,
+    0.945548
+   ],
+   [
+    0.921012,
+    0.94866
+   ],
+   [
+    0.918057,
+    0.095287
+   ],
+   [
+    0.970111,
+    0.095419
+   ],
+   [
+    0.970111,
+    0.089906
+   ],
+   [
+    0.929111,
+    0.089906
+   ],
+   [
+    0.929111,
+    0.012906
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/north-screen-01.json",
+  "note": "Opposing offsets from 13th to 10th and latitude-dependent residuals. Both models worsen Washington. Verify former street widths near the present ball field and the 73 seam before considering scale.",
+  "currentAnchors": [
+   [
+    41.612354,
+    -93.6343619
+   ],
+   [
+    41.6123478,
+    -93.6305244
+   ],
+   [
+    41.6089457,
+    -93.6343445
+   ]
+  ]
+ },
+ "change": "Corrected position, at Sanborn's own scale. The old one squeezed the sheet.",
+ "limitations": "Two spots near Franklin and 10th are about 10 ft off. No clear check along Spring Creek.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-2/README.md"
+}

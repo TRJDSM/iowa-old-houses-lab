@@ -1,0 +1,116 @@
+{
+ "key": "g02629190102:02629_02_1901-0181:",
+ "sheet": 181,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 7,
+  "ftWas": 8.3,
+  "ftNow": 2.1,
+  "ftMedian": 1.6,
+  "ftWorst": 4.1,
+  "moved": 21.6
+ },
+ "anchorBefore": [
+  [
+   41.5951612,
+   -93.611999
+  ],
+  [
+   41.5959414,
+   -93.6082494
+  ],
+  [
+   41.5917784,
+   -93.6107881
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5951945,
+   -93.6121255
+  ],
+  [
+   41.5960283,
+   -93.6082372
+  ],
+  [
+   41.5917608,
+   -93.6108089
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.78811,
+    0.690011
+   ],
+   [
+    0.800109,
+    0.615018
+   ],
+   [
+    0.870109,
+    0.386018
+   ],
+   [
+    0.880127,
+    0.322906
+   ],
+   [
+    0.495111,
+    0.322906
+   ],
+   [
+    0.495111,
+    0.170929
+   ],
+   [
+    0.100015,
+    0.075906
+   ],
+   [
+    0.045889,
+    0.075906
+   ],
+   [
+    0.045889,
+    0.947528
+   ],
+   [
+    0.629898,
+    0.955076
+   ],
+   [
+    0.758101,
+    0.955094
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-02.json",
+  "note": "Maple and Lyon differ near Pennsylvania. Seek historic intersections on each side of the current freeway.",
+  "currentAnchors": [
+   [
+    41.5951612,
+    -93.611999
+   ],
+   [
+    41.5959414,
+    -93.6082494
+   ],
+   [
+    41.5917784,
+    -93.6107881
+   ]
+  ]
+ },
+ "change": "Corrected position, at Sanborn's own scale. It now meets Pennsylvania evenly.",
+ "limitations": "Only seven clear spots on the ground shown. North of Maple, only the blocks west of E 7th are shown.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-2/README.md"
+}

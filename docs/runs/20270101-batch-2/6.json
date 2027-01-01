@@ -1,0 +1,112 @@
+{
+ "key": "g02629190101:02629_01_1901-0006:",
+ "sheet": 6,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 28,
+  "ftWas": 18.7,
+  "ftNow": 1.7,
+  "ftMedian": 0.8,
+  "ftWorst": 18.0,
+  "moved": 42.6
+ },
+ "anchorBefore": [
+  [
+   41.5847675,
+   -93.6323708
+  ],
+  [
+   41.5856076,
+   -93.6283281
+  ],
+  [
+   41.5812099,
+   -93.6310512
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5846644,
+   -93.6322475
+  ],
+  [
+   41.5854704,
+   -93.6283487
+  ],
+  [
+   41.5812377,
+   -93.6309813
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.984111,
+    0.966095
+   ],
+   [
+    0.984111,
+    0.084905
+   ],
+   [
+    0.370111,
+    0.084905
+   ],
+   [
+    0.370111,
+    0.054905
+   ],
+   [
+    0.355884,
+    0.054905
+   ],
+   [
+    0.355951,
+    0.06819
+   ],
+   [
+    0.035355,
+    0.069476
+   ],
+   [
+    0.036899,
+    0.377266
+   ],
+   [
+    0.012889,
+    0.377362
+   ],
+   [
+    0.012889,
+    0.966095
+   ]
+  ]
+ },
+ "before": {
+  "status": "rejected",
+  "report": "data/controls/south-screen-01.json",
+  "note": "The Mulberry translation pulls Cherry and Vine out of place. Opposing cross-street residuals also suggest a size mismatch. Verify scale against independent Walnut and Vine controls before fitting again.",
+  "currentAnchors": [
+   [
+    41.5847675,
+    -93.6323708
+   ],
+   [
+    41.5856076,
+    -93.6283281
+   ],
+   [
+    41.5812099,
+    -93.6310512
+   ]
+  ]
+ },
+ "change": "Corrected position, at Sanborn's own scale. The old one squeezed the sheet.",
+ "limitations": "One of 28 spots is 18 ft off. 9th St is labelled twice. Nothing is shown south of Vine yet.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-2/README.md"
+}
