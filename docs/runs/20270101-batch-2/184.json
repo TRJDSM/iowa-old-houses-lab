@@ -1,0 +1,120 @@
+{
+ "key": "g02629190102:02629_02_1901-0184:",
+ "sheet": 184,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 9,
+  "ftWas": 4.5,
+  "ftNow": 1.4,
+  "ftMedian": 0.8,
+  "ftWorst": 4.1,
+  "moved": 9.5
+ },
+ "anchorBefore": [
+  [
+   41.5968705,
+   -93.6040488
+  ],
+  [
+   41.5976531,
+   -93.6000847
+  ],
+  [
+   41.5934175,
+   -93.6027994
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5968469,
+   -93.6040075
+  ],
+  [
+   41.5976378,
+   -93.6001032
+  ],
+  [
+   41.5934076,
+   -93.6027619
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.115092,
+    0.030114
+   ],
+   [
+    0.115227,
+    0.019906
+   ],
+   [
+    0.087889,
+    0.019906
+   ],
+   [
+    0.087889,
+    0.040279
+   ],
+   [
+    0.104584,
+    0.039978
+   ],
+   [
+    0.100974,
+    0.950085
+   ],
+   [
+    0.087889,
+    0.95017
+   ],
+   [
+    0.087889,
+    0.973094
+   ],
+   [
+    0.215329,
+    0.973094
+   ],
+   [
+    0.21539,
+    0.954413
+   ],
+   [
+    0.983111,
+    0.958812
+   ],
+   [
+    0.983016,
+    0.034821
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-02.json",
+  "note": "State Square and the southern Lyon rows show different shifts. Verify the former square and freeway limits.",
+  "currentAnchors": [
+   [
+    41.5968705,
+    -93.6040488
+   ],
+   [
+    41.5976531,
+    -93.6000847
+   ],
+   [
+    41.5934175,
+    -93.6027994
+   ]
+  ]
+ },
+ "change": "Corrected position, at Sanborn's own scale.",
+ "limitations": "Page numbers from 184 and 185 overlap at Walker.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-2/README.md"
+}

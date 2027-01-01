@@ -1,0 +1,108 @@
+{
+ "key": "g02629190102:02629_02_1901-0166:",
+ "sheet": 166,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 7,
+  "ftWas": 6.3,
+  "ftNow": 2.3,
+  "ftMedian": 0.8,
+  "ftWorst": 4.9,
+  "moved": 9.1
+ },
+ "anchorBefore": [
+  [
+   41.5907991,
+   -93.6006292
+  ],
+  [
+   41.5916019,
+   -93.5966985
+  ],
+  [
+   41.5873437,
+   -93.5993823
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5907946,
+   -93.6006014
+  ],
+  [
+   41.5915675,
+   -93.5966906
+  ],
+  [
+   41.5873408,
+   -93.5993811
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.173847,
+    0.053778
+   ],
+   [
+    0.162982,
+    0.983094
+   ],
+   [
+    0.665088,
+    0.983094
+   ],
+   [
+    0.696108,
+    0.873023
+   ],
+   [
+    0.701628,
+    0.855829
+   ],
+   [
+    0.699089,
+    0.85527
+   ],
+   [
+    0.79674,
+    0.542319
+   ],
+   [
+    0.855146,
+    0.519386
+   ],
+   [
+    0.821374,
+    0.051947
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-01.json",
+  "note": "E 13th street edges appear closer than the east side, where Vine and the former streets change angle. Confirm the approach to 167 before addressing 165.",
+  "currentAnchors": [
+   [
+    41.5907991,
+    -93.6006292
+   ],
+   [
+    41.5916019,
+    -93.5966985
+   ],
+   [
+    41.5873437,
+    -93.5993823
+   ]
+  ]
+ },
+ "change": "Corrected position, at Sanborn's own scale.",
+ "limitations": "Only seven clear spots. E Walnut is labelled twice, and a scale bar sits in E Vine.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-2/README.md"
+}

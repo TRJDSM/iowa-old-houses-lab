@@ -1,0 +1,159 @@
+{
+ "key": "g02629190101:02629_01_1901-0011:",
+ "sheet": 11,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 26,
+  "ftWas": 62.4,
+  "ftNow": 1.9,
+  "ftMedian": 0.8,
+  "ftWorst": 11.5,
+  "moved": 100.5
+ },
+ "anchorBefore": [
+  [
+   41.58781084260351,
+   -93.63227643328293
+  ],
+  [
+   41.58871696265125,
+   -93.62825901472546
+  ],
+  [
+   41.58427575943459,
+   -93.63085375059201
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5876208,
+   -93.6319179
+  ],
+  [
+   41.5884214,
+   -93.6280171
+  ],
+  [
+   41.5841926,
+   -93.6306603
+  ]
+ ],
+ "displayBefore": {
+  "k": [
+   [
+    0.008226,
+    0.989453
+   ],
+   [
+    0.987607,
+    0.989453
+   ],
+   [
+    0.987607,
+    0.942162
+   ],
+   [
+    0.937787,
+    0.940796
+   ],
+   [
+    0.968157,
+    0.127673
+   ],
+   [
+    0.987607,
+    0.128206
+   ],
+   [
+    0.987607,
+    0.014093
+   ],
+   [
+    0.008226,
+    0.014093
+   ]
+  ]
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.015171,
+    0.325905
+   ],
+   [
+    0.01887,
+    0.838848
+   ],
+   [
+    0.032088,
+    0.838827
+   ],
+   [
+    0.032154,
+    0.868828
+   ],
+   [
+    0.647153,
+    0.867865
+   ],
+   [
+    0.647145,
+    0.864366
+   ],
+   [
+    0.945162,
+    0.862844
+   ],
+   [
+    0.951523,
+    0.105637
+   ],
+   [
+    0.707875,
+    0.099905
+   ],
+   [
+    0.624889,
+    0.099905
+   ],
+   [
+    0.624889,
+    0.121905
+   ],
+   [
+    0.319889,
+    0.121905
+   ],
+   [
+    0.319889,
+    0.325905
+   ]
+  ]
+ },
+ "before": {
+  "status": "candidate_pending_review",
+  "report": "docs/runs/20270101-batch-1/11.json",
+  "note": "Removed the margin and partial outlines east of 8th St that lay over 12. Awaiting owner review.",
+  "currentAnchors": [
+   [
+    41.587621870116,
+    -93.63205470083616
+   ],
+   [
+    41.588527982385216,
+    -93.62803729076549
+   ],
+   [
+    41.58408678397377,
+    -93.63063203448282
+   ]
+  ]
+ },
+ "change": "Corrected position, at Sanborn's own scale. It was approved while stretched and about 10 ft off. Walnut and High now run straight into 6, 12 and 28.",
+ "limitations": "One of 26 spots is 11 ft off. 11th St is labelled twice.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-2/README.md"
+}

@@ -117,25 +117,6 @@
       "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
     },
     {
-      "key": "g02629190101:02629_01_1901-0026:a",
-      "anchors": [
-        [
-          41.589506914218106,
-          -93.63410511199633
-        ],
-        [
-          41.59038207798744,
-          -93.63022492686149
-        ],
-        [
-          41.586101604615465,
-          -93.63273467214265
-        ]
-      ],
-      "report": "data/controls/sheet11-26-absolute-diagnostic.json",
-      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
-    },
-    {
       "key": "g02629190101:02629_01_1901-0049:",
       "anchors": [
         [
@@ -343,25 +324,6 @@
       ],
       "report": "data/controls/east-screen-01.json",
       "approvalRecord": "docs/review-20261220-seven-originals.md"
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0009:",
-      "anchors": [
-        [
-          41.5866511,
-          -93.6229927
-        ],
-        [
-          41.5874829,
-          -93.6190375
-        ],
-        [
-          41.5832177,
-          -93.6218042
-        ]
-      ],
-      "report": "data/controls/south-screen-01.json",
-      "approvalRecord": "docs/review-20261220-twelve-originals.md"
     },
     {
       "key": "g02629190101:02629_01_1901-0034:",
@@ -1312,29 +1274,6 @@
       ],
       "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
       "approvalRecord": "docs/review-20261231-198b.md"
-    },
-    {
-      "key": "g02629190102:02629_02_1901-0182:",
-      "anchors": [
-        [
-          41.59569177914003,
-          -93.60974290400375
-        ],
-        [
-          41.59646486746343,
-          -93.60585269797004
-        ],
-        [
-          41.592252003433806,
-          -93.60852976698011
-        ]
-      ],
-      "report": "docs/runs/20261231-west-review/182.json",
-      "approvalRecord": "docs/review-20261231-twenty.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20261231c.json",
-        "sha256": "eb2fccac351139071a90da2f3300b6303c783d77a8b52010d850728324da7173"
-      }
     },
     {
       "key": "g02629190102:02629_02_1901-0186:",

@@ -1,0 +1,88 @@
+{
+ "key": "g02629190101:02629_01_1901-0008:",
+ "sheet": 8,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 9,
+  "ftWas": 19.9,
+  "ftNow": 1.5,
+  "ftMedian": 1.6,
+  "ftWorst": 3.3,
+  "moved": 44.7
+ },
+ "anchorBefore": [
+  [
+   41.5862421,
+   -93.6256452
+  ],
+  [
+   41.5870817,
+   -93.6214719
+  ],
+  [
+   41.5825892,
+   -93.6243339
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5861172,
+   -93.6254766
+  ],
+  [
+   41.5869176,
+   -93.6215758
+  ],
+  [
+   41.5826888,
+   -93.6242192
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.168889,
+    0.949095
+   ],
+   [
+    0.835111,
+    0.949095
+   ],
+   [
+    0.835111,
+    0.071905
+   ],
+   [
+    0.168889,
+    0.071905
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/south-screen-01.json",
+  "note": "Court and the railway zone give conflicting offsets. Need persistent full-width corners on either side of the tracks.",
+  "currentAnchors": [
+   [
+    41.5862421,
+    -93.6256452
+   ],
+   [
+    41.5870817,
+    -93.6214719
+   ],
+   [
+    41.5825892,
+    -93.6243339
+   ]
+  ]
+ },
+ "change": "Corrected position, at Sanborn's own scale. The old one squeezed the sheet.",
+ "limitations": "Only nine clear spots on the ground shown. A small wall diagram for 409-411 Court Av, printed in the east margin, is not shown.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-2/README.md"
+}

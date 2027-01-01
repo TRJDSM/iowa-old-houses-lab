@@ -4,7 +4,7 @@ Updated 2027-01-01. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 106 protected approvals, 18 pending placements, 132 deferred, four rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 103 protected approvals, 33 pending placements, 121 deferred, three rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
@@ -19,8 +19,9 @@ After each batch send one TYLER: CHECK THIS list by page number, new pages first
 
 - **Batch 1, pending review:** new 12, 48, 57a, 59a, 59b, 59c, 60e (21st to 20th only), 152, 154, 161, 163 and 169. Trimmed and pending again: 11, 47, 60w, 66, 162 and 171. [Report, table, tools and rollback](runs/20270101-batch-1/README.md). Published and verified byte for byte on both sites: [lab 2f14dca](https://github.com/TRJDSM/iowa-old-houses-lab/commit/2f14dca098d56c27e0aee2e7f61325c30a99e5ae), [main 19399f6](https://github.com/TRJDSM/iowa-old-houses/commit/19399f6c2d23a463cd9bd148a82ddbfa4a13eef3).
 - **Method:** most old errors were stretching. Every full scan should be about 0.1403 m per pixel. `tools/std.py` holds that scale and only slides and turns. [Results for every unfinished sheet](runs/20270101-batch-1/all-sheet-scan.json).
-- **In progress:** batch 2. Measured and cut, not on the map yet: 6, 7, 8, 45, 46, 61a, 61b, 62n, 80, 166, 181 and 184, plus a correction to 11. Trims: 9, 26a, 182. Also 12 and 154. [Positions](runs/20270101-batch-2/positions.json) and [edges](runs/20270101-batch-2/tools/plan2.py) are saved; run them with the batch 1 tools and `PLAN=plan2`.
-- **Next:** measure, cut, check and publish batch 2, then stop. Approved 11 averages about 10 ft off and may deserve a correction.
+- **Batch 2, pending review:** new 6, 7, 8, 45, 46, 61a, 61b, 62n (Gillett to Carpenter only), 80, 166, 181 and 184. 11 was corrected from about 10 ft off to 2 ft. Edges changed: 9, 12, 26a, 154 and 182. [Report, table and rollback](runs/20270101-batch-2/README.md). B2PUB
+- **Now:** 136 visible, 103 approved, 33 pending. Work has stopped for Tyler's review, as asked.
+- **Next, only when Tyler says so:** record the review, then consider 71a, 70a, 70b, 160b, 170a, 196, 199, 2, 5, 36, 40 and 67. The fixed-scale fits are in the full scan.
 
 ## Owner approval of 20 more placements · January 1, 2027
 
