@@ -1,0 +1,2088 @@
+{
+ "schema": "oih-next-batch-v1",
+ "date": "2026-12-31",
+ "entries": [
+  {
+   "key": "g02629190102:02629_02_1901-0171:",
+   "sheet": 171,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.5856999,
+     -93.6129375
+    ],
+    [
+     41.5864992,
+     -93.6090348
+    ],
+    [
+     41.5822718,
+     -93.6116987
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5857291,
+     -93.6129474
+    ],
+    [
+     41.5865284,
+     -93.6090447
+    ],
+    [
+     41.582301,
+     -93.6117086
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.430222,
+      0.90519
+     ],
+     [
+      0.945222,
+      0.90519
+     ],
+     [
+      0.945222,
+      0.54419
+     ],
+     [
+      0.982222,
+      0.54419
+     ],
+     [
+      0.982222,
+      0.45781
+     ],
+     [
+      0.945222,
+      0.45781
+     ],
+     [
+      0.945222,
+      0.09281
+     ],
+     [
+      0.200222,
+      0.09281
+     ],
+     [
+      0.200222,
+      0.03984
+     ],
+     [
+      0.188881,
+      0.038169
+     ],
+     [
+      0.188838,
+      0.011905
+     ],
+     [
+      0.119889,
+      0.011905
+     ],
+     [
+      0.119889,
+      0.028002
+     ],
+     [
+      0.009778,
+      0.011776
+     ],
+     [
+      0.011778,
+      0.97519
+     ],
+     [
+      0.430222,
+      0.97519
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/east-screen-02.json",
+    "note": "Cross streets agree better than the Market and Elm rows. Verify the Vine rail alignment with 162 and 172.",
+    "currentAnchors": [
+     [
+      41.5856999,
+      -93.6129375
+     ],
+     [
+      41.5864992,
+      -93.6090348
+     ],
+     [
+      41.5822718,
+      -93.6116987
+     ]
+    ]
+   },
+   "change": "Corrected position. Moved 3.25 m north and 0.83 m west. Held-out error falls from 2.92 to 0.97 m, and the tracks meet 172.",
+   "limitations": "One edge at the south end still reads about 3 m off. Printed 172 remains beside the shed east of S.E. 5th.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0162:",
+   "sheet": 162,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.5886488,
+     -93.6133103
+    ],
+    [
+     41.5894357,
+     -93.6093627
+    ],
+    [
+     41.5852297,
+     -93.6120529
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5886478,
+     -93.6132914
+    ],
+    [
+     41.5894235,
+     -93.6094047
+    ],
+    [
+     41.5851909,
+     -93.6120351
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.017888,
+      0.842801
+     ],
+     [
+      0.029069,
+      0.844364
+     ],
+     [
+      0.02898,
+      0.896915
+     ],
+     [
+      0.77837,
+      0.892822
+     ],
+     [
+      0.778352,
+      0.903728
+     ],
+     [
+      0.983112,
+      0.902174
+     ],
+     [
+      0.983112,
+      0.599906
+     ],
+     [
+      0.975112,
+      0.599906
+     ],
+     [
+      0.975112,
+      0.118612
+     ],
+     [
+      0.586088,
+      0.119664
+     ],
+     [
+      0.586258,
+      0.102906
+     ],
+     [
+      0.031888,
+      0.102906
+     ],
+     [
+      0.031888,
+      0.599906
+     ],
+     [
+      0.017888,
+      0.599906
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/east-screen-01.json",
+    "note": "A small southwest translation helps the held-out row and west join but worsens checks toward 153, 163 and 172. Resolve the eastern grid and Vine rail alignment first.",
+    "currentAnchors": [
+     [
+      41.5886488,
+      -93.6133103
+     ],
+     [
+      41.5894357,
+      -93.6093627
+     ],
+     [
+      41.5852297,
+      -93.6120529
+     ]
+    ]
+   },
+   "change": "Corrected position. A small stretch lowers held-out error from 2.46 to 0.59 m; measured again afterwards at 0.4 m.",
+   "limitations": "Part of the printed 153 and its compass remain north of Walnut.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0077:",
+   "sheet": 77,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.6092264,
+     -93.6236297
+    ],
+    [
+     41.6092012,
+     -93.6195973
+    ],
+    [
+     41.6057002,
+     -93.623636
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6092264,
+     -93.6236297
+    ],
+    [
+     41.6092012,
+     -93.6195973
+    ],
+    [
+     41.6057002,
+     -93.623636
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.042883,
+      0.101946
+     ],
+     [
+      0.071889,
+      0.390005
+     ],
+     [
+      0.071889,
+      0.985095
+     ],
+     [
+      0.975111,
+      0.985095
+     ],
+     [
+      0.975111,
+      0.062751
+     ],
+     [
+      0.899037,
+      0.06322
+     ],
+     [
+      0.89904,
+      0.013905
+     ],
+     [
+      0.064889,
+      0.013905
+     ],
+     [
+      0.064889,
+      0.091943
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/north-screen-02.json",
+    "note": "College shows drift near the bend while Clark is closer. Need corner controls on each side of the bend.",
+    "currentAnchors": [
+     [
+      41.6092264,
+      -93.6236297
+     ],
+     [
+      41.6092012,
+      -93.6195973
+     ],
+     [
+      41.6057002,
+      -93.623636
+     ]
+    ]
+   },
+   "change": "First display. 23 of 32 block edges within 2 m; College and Clark within 0.5 m.",
+   "limitations": "East side near Bluff about 3 m off. 4th St is 3 to 5 m wider than drawn because 76 and 77 disagree.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0029:",
+   "sheet": 29,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.5937349,
+     -93.626183
+    ],
+    [
+     41.5937172,
+     -93.6222302
+    ],
+    [
+     41.5901951,
+     -93.6261347
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5937349,
+     -93.626183
+    ],
+    [
+     41.5937172,
+     -93.6222302
+    ],
+    [
+     41.5901951,
+     -93.6261347
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.102873,
+      0.198775
+     ],
+     [
+      0.100747,
+      0.372762
+     ],
+     [
+      0.155919,
+      0.372486
+     ],
+     [
+      0.148352,
+      0.991688
+     ],
+     [
+      0.981959,
+      0.98752
+     ],
+     [
+      0.985417,
+      0.070692
+     ],
+     [
+      0.159595,
+      0.071587
+     ],
+     [
+      0.158045,
+      0.1985
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/central-screen-01.json",
+    "note": "6th to 5th retains much of the pattern, but displacement east of 5th differs and 4th is obscured. Need pre-redevelopment corners toward 42 and 30.",
+    "currentAnchors": [
+     [
+      41.5937349,
+      -93.626183
+     ],
+     [
+      41.5937172,
+      -93.6222302
+     ],
+     [
+      41.5901951,
+      -93.6261347
+     ]
+    ]
+   },
+   "change": "First display. 18 of 20 modern block edges within 2 m; held-out error 1.32 m.",
+   "limitations": "Edges between 4th and 5th differ by 1 to 3 m in mixed directions. Large later redevelopment there.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0035:",
+   "sheet": 35,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.5974907,
+     -93.6483605
+    ],
+    [
+     41.5974908,
+     -93.6449234
+    ],
+    [
+     41.5939699,
+     -93.6483495
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5974907,
+     -93.6483605
+    ],
+    [
+     41.5974908,
+     -93.6449234
+    ],
+    [
+     41.5939699,
+     -93.6483495
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.59749069541167,
+      -93.64851820497906
+     ],
+     [
+      41.59749081240084,
+      -93.64449717032684
+     ],
+     [
+      41.59396989541143,
+      -93.64850720497905
+     ]
+    ],
+    "k": [
+     [
+      0.923839,
+      0.010741
+     ],
+     [
+      0.07051,
+      0.010741
+     ],
+     [
+      0.076301,
+      0.737228
+     ],
+     [
+      0.056299,
+      0.737578
+     ],
+     [
+      0.056299,
+      0.989843
+     ],
+     [
+      0.886432,
+      0.989843
+     ],
+     [
+      0.886856,
+      0.830579
+     ],
+     [
+      0.923839,
+      0.830789
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/west-screen-01.json",
+    "note": "School and the south edge suggest a southward correction, but the east side of block 2 already agrees. Translation gains less than the pick tolerance and rotation hurts Cottage Grove Ct. Verify pre-freeway corners and the diagonal join to 34 first.",
+    "currentAnchors": [
+     [
+      41.5974907,
+      -93.6483605
+     ],
+     [
+      41.5974908,
+      -93.6449234
+     ],
+     [
+      41.5939699,
+      -93.6483495
+     ]
+    ]
+   },
+   "change": "First display, including the margin strip the old crop cut. 22 of 23 block edges within 2 m; held-out error 1.26 m.",
+   "limitations": "23rd St is labelled twice, once by 34 and once by 35. South blocks sit about 1.5 m off.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0039:",
+   "sheet": 39,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.5964118,
+     -93.6291921
+    ],
+    [
+     41.5934053,
+     -93.6292095
+    ],
+    [
+     41.596427,
+     -93.6338962
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5964118,
+     -93.6291921
+    ],
+    [
+     41.5934053,
+     -93.6292095
+    ],
+    [
+     41.596427,
+     -93.6338962
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.017896,
+      0.653573
+     ],
+     [
+      0.032047,
+      0.653469
+     ],
+     [
+      0.030159,
+      0.985247
+     ],
+     [
+      0.979102,
+      0.9831
+     ],
+     [
+      0.982304,
+      0.013344
+     ],
+     [
+      0.081044,
+      0.019284
+     ],
+     [
+      0.080692,
+      0.050485
+     ],
+     [
+      0.023963,
+      0.050019
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/central-screen-01.json",
+    "note": "School corridor survives in part, while the northwest is cut by a diagonal and southern lot interiors have changed. Verify the 40 and 48 joins and controls west of 11th.",
+    "currentAnchors": [
+     [
+      41.5964118,
+      -93.6291921
+     ],
+     [
+      41.5934053,
+      -93.6292095
+     ],
+     [
+      41.596427,
+      -93.6338962
+     ]
+    ]
+   },
+   "change": "First display. All 11 clear block edges within 2 m.",
+   "limitations": "No clear check south of School on the west side. Parts of printed 47 and 48 remain on Day.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0054:b",
+   "sheet": 54,
+   "part": "b",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.6004815,
+     -93.6568353
+    ],
+    [
+     41.6005037,
+     -93.6544162
+    ],
+    [
+     41.5975855,
+     -93.6568398
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6004815,
+     -93.6568353
+    ],
+    [
+     41.6005037,
+     -93.6544162
+    ],
+    [
+     41.5975855,
+     -93.6568398
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.6004673774122,
+      -93.65837421632878
+     ],
+     [
+      41.6005037,
+      -93.65441619999999
+     ],
+     [
+      41.596935651927886,
+      -93.65837970413367
+     ]
+    ],
+    "k": [
+     [
+      0.954443,
+      0.041428
+     ],
+     [
+      0.979688,
+      0.041267
+     ],
+     [
+      0.979659,
+      0.020915
+     ],
+     [
+      0.388897,
+      0.009673
+     ],
+     [
+      0.389096,
+      0.153811
+     ],
+     [
+      0.397157,
+      0.808718
+     ],
+     [
+      0.958828,
+      0.817769
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/university-screen-01.json",
+    "note": "Brattleboro and Cottage Grove look close, but the split at the western trim requires independent ties to 54a and 43. Verify opposing frontages before adjustment.",
+    "currentAnchors": [
+     [
+      41.6004815,
+      -93.6568353
+     ],
+     [
+      41.6005037,
+      -93.6544162
+     ],
+     [
+      41.5975855,
+      -93.6568398
+     ]
+    ]
+   },
+   "change": "First display east of 29th. 12 of 14 block edges within 2 m; held-out error 1.84 m.",
+   "limitations": "Two edges differ by more than 4 m. Part of the printed 54 remains at University and 28th.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0058:a",
+   "sheet": 58,
+   "part": "a",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.6037868,
+     -93.6509943
+    ],
+    [
+     41.6037868,
+     -93.6496545
+    ],
+    [
+     41.6003572,
+     -93.6509943
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6037868,
+     -93.6509943
+    ],
+    [
+     41.6037868,
+     -93.6496545
+    ],
+    [
+     41.6003572,
+     -93.6509943
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.6037868,
+      -93.65099429999998
+     ],
+     [
+      41.6037868,
+      -93.64693072898305
+     ],
+     [
+      41.60022671958552,
+      -93.65099429999998
+     ]
+    ],
+    "k": [
+     [
+      0.316611,
+      0.963094
+     ],
+     [
+      0.316611,
+      0.012406
+     ],
+     [
+      0.007889,
+      0.012406
+     ],
+     [
+      0.007889,
+      0.948589
+     ],
+     [
+      0.063127,
+      0.947652
+     ],
+     [
+      0.063192,
+      0.963094
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/university-screen-01.json",
+    "note": "Narrow strip with little independent parcel evidence north of Carpenter. Check continuity with 57a and 58b before adjusting.",
+    "currentAnchors": [
+     [
+      41.6037868,
+      -93.6509943
+     ],
+     [
+      41.6037868,
+      -93.6496545
+     ],
+     [
+      41.6003572,
+      -93.6509943
+     ]
+    ]
+   },
+   "change": "First display. North and south block edges within 1 m.",
+   "limitations": "No independent east-west check. 24th St is labelled twice because Sanborn drew it too narrow and the parts were spread to its true width.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0058:b",
+   "sheet": 58,
+   "part": "b",
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.6037947,
+     -93.6496603
+    ],
+    [
+     41.6037947,
+     -93.6481666
+    ],
+    [
+     41.6003542,
+     -93.6496603
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6037947,
+     -93.6496603
+    ],
+    [
+     41.6037947,
+     -93.6481666
+    ],
+    [
+     41.6003542,
+     -93.6496603
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.60379470000001,
+      -93.65092440080724
+     ],
+     [
+      41.60379470000001,
+      -93.64678075899633
+     ],
+     [
+      41.600234687183814,
+      -93.65092440080724
+     ]
+    ],
+    "k": [
+     [
+      0.652108,
+      0.963094
+     ],
+     [
+      0.652108,
+      0.026482
+     ],
+     [
+      0.528618,
+      0.026482
+     ],
+     [
+      0.528618,
+      0.012406
+     ],
+     [
+      0.472524,
+      0.012406
+     ],
+     [
+      0.472524,
+      0.024066
+     ],
+     [
+      0.416863,
+      0.024066
+     ],
+     [
+      0.416863,
+      0.012406
+     ],
+     [
+      0.292907,
+      0.012406
+     ],
+     [
+      0.292907,
+      0.963094
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/university-screen-01.json",
+    "note": "Carpenter and the alley look close. Confirm opposing frontage across both split seams and obtain independent northern lot checks.",
+    "currentAnchors": [
+     [
+      41.6037947,
+      -93.6496603
+     ],
+     [
+      41.6037947,
+      -93.6481666
+     ],
+     [
+      41.6003542,
+      -93.6496603
+     ]
+    ]
+   },
+   "change": "First display. All 7 clear block edges within 1 m in both directions, and houses shared with 57b coincide.",
+   "limitations": "24th and 23rd St are labelled twice, as for 58a.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0058:c",
+   "sheet": 58,
+   "part": "c",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.6037924,
+     -93.6481687
+    ],
+    [
+     41.6037924,
+     -93.6467
+    ],
+    [
+     41.6004237,
+     -93.6481687
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6037924,
+     -93.6481687
+    ],
+    [
+     41.6037924,
+     -93.6467
+    ],
+    [
+     41.6004237,
+     -93.6481687
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.6037924,
+      -93.65080572514823
+     ],
+     [
+      41.6037924,
+      -93.6467
+     ],
+     [
+      41.60025012394261,
+      -93.65080572514823
+     ]
+    ],
+    "k": [
+     [
+      0.628507,
+      0.950095
+     ],
+     [
+      0.978109,
+      0.950095
+     ],
+     [
+      0.978109,
+      0.013405
+     ],
+     [
+      0.628507,
+      0.013405
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/university-screen-01.json",
+    "note": "Mixed interior line support on either side of Carpenter. Check variable trim at 58b and the join to 60w before a fit.",
+    "currentAnchors": [
+     [
+      41.6037924,
+      -93.6481687
+     ],
+     [
+      41.6037924,
+      -93.6467
+     ],
+     [
+      41.6004237,
+      -93.6481687
+     ]
+    ]
+   },
+   "change": "First display. North and south block edges within 1.2 m.",
+   "limitations": "No independent east-west check. 23rd and 22nd St are labelled twice.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0060:w",
+   "sheet": 60,
+   "part": "w",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.6035997,
+     -93.6468347
+    ],
+    [
+     41.6035997,
+     -93.6452445
+    ],
+    [
+     41.6004187,
+     -93.6468347
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6035997,
+     -93.6468347
+    ],
+    [
+     41.6035997,
+     -93.6452445
+    ],
+    [
+     41.6004187,
+     -93.6468347
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.6035997,
+      -93.6468347
+     ],
+     [
+      41.6035997,
+      -93.64276112877269
+     ],
+     [
+      41.60005737382449,
+      -93.6468347
+     ]
+    ],
+    "k": [
+     [
+      0.010282,
+      0.895218
+     ],
+     [
+      0.352677,
+      0.895218
+     ],
+     [
+      0.355498,
+      0.564722
+     ],
+     [
+      0.36678,
+      0.528678
+     ],
+     [
+      0.375242,
+      0.360455
+     ],
+     [
+      0.378063,
+      0.009517
+     ],
+     [
+      0.010282,
+      0.009517
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/university-screen-01.json",
+    "note": "Close western frontage and alley at Carpenter. Verify boundary with the eastern crop and continuity at University before a change.",
+    "currentAnchors": [
+     [
+      41.6035997,
+      -93.6468347
+     ],
+     [
+      41.6035997,
+      -93.6452445
+     ],
+     [
+      41.6004187,
+      -93.6468347
+     ]
+    ]
+   },
+   "change": "First display. North and south block edges within 0.5 m.",
+   "limitations": "No independent east-west check. The east half 60e is still unfinished, so the sheet stops at 21st.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0197:a",
+   "sheet": 197,
+   "part": "a",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.6087519,
+     -93.6105446
+    ],
+    [
+     41.6087445,
+     -93.6082847
+    ],
+    [
+     41.605197,
+     -93.6105653
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6087519,
+     -93.6105446
+    ],
+    [
+     41.6087445,
+     -93.6082847
+    ],
+    [
+     41.605197,
+     -93.6105653
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.018025,
+      0.992086
+     ],
+     [
+      0.316748,
+      0.991464
+     ],
+     [
+      0.316216,
+      0.933402
+     ],
+     [
+      0.901121,
+      0.932185
+     ],
+     [
+      0.895516,
+      0.320234
+     ],
+     [
+      0.91413,
+      0.303469
+     ],
+     [
+      0.960822,
+      0.265359
+     ],
+     [
+      0.60838,
+      0.013652
+     ],
+     [
+      0.011403,
+      0.012661
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+    "note": "Washington held checks give 1.12 m original RMSE. A tentative cross-Pennsylvania comparison to 203 differs by 75 m; a historical stagger or misidentification remains possible.",
+    "currentAnchors": [
+     [
+      41.6087519,
+      -93.6105446
+     ],
+     [
+      41.6087445,
+      -93.6082847
+     ],
+     [
+      41.605197,
+      -93.6105653
+     ]
+    ]
+   },
+   "change": "First display. Median block edge error 0.25 m. The old 75 m conflict with 203 was a real jog in E Washington that 203 also draws.",
+   "limitations": "Only 7 clear edges, two of them 3 to 6 m off. The riverbank has no check. The Iowa Childrens Home inset on this scan has no placement.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0197:b",
+   "sheet": 197,
+   "part": "b",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "anchorBefore": [
+    [
+     41.6059366,
+     -93.6098717
+    ],
+    [
+     41.6059366,
+     -93.6081468
+    ],
+    [
+     41.6036437,
+     -93.6098717
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6059366,
+     -93.6098717
+    ],
+    [
+     41.6059366,
+     -93.6081468
+    ],
+    [
+     41.6036437,
+     -93.6098717
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.027851,
+      0.945708
+     ],
+     [
+      0.779319,
+      0.945708
+     ],
+     [
+      0.779319,
+      0.220037
+     ],
+     [
+      0.027851,
+      0.220037
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
+    "note": "The River View and southern checks give 0.53 m original RMSE, but the tentative Pennsylvania rail comparison to 203 differs by 78 m and common track identity is unresolved.",
+    "currentAnchors": [
+     [
+      41.6059366,
+      -93.6098717
+     ],
+     [
+      41.6059366,
+      -93.6081468
+     ],
+     [
+      41.6036437,
+      -93.6098717
+     ]
+    ]
+   },
+   "change": "First display. 9 of 10 clear block edges within 2 m. The railroad curve runs through into 203.",
+   "limitations": "East side near Pennsylvania about 1.5 to 2.5 m off.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0172:",
+   "sheet": 172,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.5865512,
+     -93.6094645
+    ],
+    [
+     41.5873446,
+     -93.6055512
+    ],
+    [
+     41.5829993,
+     -93.6082062
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.58642742286886,
+     -93.6094701469392
+    ],
+    [
+     41.58722138473271,
+     -93.60563163901541
+    ],
+    [
+     41.58294332850868,
+     -93.60821060383469
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.9875,
+      0.8849682428
+     ],
+     [
+      0.9875,
+      0.098
+     ],
+     [
+      0.0125,
+      0.098
+     ],
+     [
+      0.0125,
+      0.8849682428
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.055516,
+      0.097907
+     ],
+     [
+      0.055474,
+      0.447503
+     ],
+     [
+      0.093067,
+      0.447582
+     ],
+     [
+      0.093063,
+      0.483854
+     ],
+     [
+      0.072517,
+      0.483811
+     ],
+     [
+      0.072511,
+      0.531224
+     ],
+     [
+      0.055464,
+      0.531189
+     ],
+     [
+      0.055422,
+      0.885061
+     ],
+     [
+      0.987613,
+      0.885061
+     ],
+     [
+      0.987613,
+      0.097907
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "docs/runs/20261229T005225Z-sheet-172-correction/placement.json",
+    "note": "The similarity fit improves withheld Elm and Raccoon corners, the historical street axes, and six property-edge ties to approved 173 and 174. The opposite-side Vine hydrant marks do not support treating that pair as the same point. Owner-reported edge check, 2026-12-31. Fresh same-era ties on each side of Raccoon agree better with the current fit and fixed Sheets 173 and 174. The prior upper fit was retained. See docs/runs/20261231-owner-repairs/README.md. Owner approved the position on 2026-12-31. Trimming review remains open. Preserve the earlier Raccoon Street observations.",
+    "currentAnchors": [
+     [
+      41.58642742286886,
+      -93.6094701469392
+     ],
+     [
+      41.58722138473271,
+      -93.60563163901541
+     ],
+     [
+      41.58294332850868,
+      -93.60821060383469
+     ]
+    ]
+   },
+   "change": "Ends at the alley between S.E. 5th and S.E. 6th, where 171 takes over.",
+   "limitations": "",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0173:",
+   "sheet": 173,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.5830854,
+     -93.6105318
+    ],
+    [
+     41.583845,
+     -93.6066567
+    ],
+    [
+     41.579669,
+     -93.6093349
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5830854,
+     -93.6105318
+    ],
+    [
+     41.583845,
+     -93.6066567
+    ],
+    [
+     41.579669,
+     -93.6093349
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.5598364565,
+      0.0458415952
+     ],
+     [
+      0.5595128327,
+      0.0106007067
+     ],
+     [
+      0.0125,
+      0.0106007067
+     ],
+     [
+      0.0125,
+      0.9893992933
+     ],
+     [
+      0.9875,
+      0.9893992933
+     ],
+     [
+      0.9875,
+      0.0409423967
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.012388,
+      0.989494
+     ],
+     [
+      0.987612,
+      0.989494
+     ],
+     [
+      0.987612,
+      0.040846
+     ],
+     [
+      0.602503,
+      0.045258
+     ],
+     [
+      0.602517,
+      0.046789
+     ],
+     [
+      0.082353,
+      0.051631
+     ],
+     [
+      0.082991,
+      0.122015
+     ],
+     [
+      0.012388,
+      0.122672
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "data/controls/east-screen-02.json",
+    "note": "Raccoon through Shaw aligns well along both block sides. Preserve pending resolution of 172. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md.",
+    "currentAnchors": [
+     [
+      41.5830854,
+      -93.6105318
+     ],
+     [
+      41.583845,
+      -93.6066567
+     ],
+     [
+      41.579669,
+      -93.6093349
+     ]
+    ]
+   },
+   "change": "Removed the printed 173, 171 and empty outlines north of Raccoon that lay over 171.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0027:",
+   "sheet": 27,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.5934644,
+     -93.6251351
+    ],
+    [
+     41.5904482,
+     -93.6251703
+    ],
+    [
+     41.5934952,
+     -93.6298458
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.593454116635264,
+     -93.62528635145495
+    ],
+    [
+     41.59043791615475,
+     -93.62532155145495
+    ],
+    [
+     41.593484916640165,
+     -93.62999705145494
+    ]
+   ],
+   "displayBefore": {
+    "k": null
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.012389,
+      0.992978
+     ],
+     [
+      0.987611,
+      0.992978
+     ],
+     [
+      0.987611,
+      0.047644
+     ],
+     [
+      0.344725,
+      0.052447
+     ],
+     [
+      0.345198,
+      0.098736
+     ],
+     [
+      0.142594,
+      0.10025
+     ],
+     [
+      0.142123,
+      0.053961
+     ],
+     [
+      0.012389,
+      0.054931
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "data/controls/sheet27-corner-test-02.json",
+    "note": null,
+    "currentAnchors": [
+     [
+      41.593454116635264,
+      -93.62528635145495
+     ],
+     [
+      41.59043791615475,
+      -93.62532155145495
+     ],
+     [
+      41.593484916640165,
+      -93.62999705145494
+     ]
+    ]
+   },
+   "change": "Removed the printed 27, compass and margin that lay over houses on 29 east of 6th.",
+   "limitations": "",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0076:",
+   "sheet": 76,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.609154,
+     -93.6272424
+    ],
+    [
+     41.60916,
+     -93.6232384
+    ],
+    [
+     41.6056147,
+     -93.6271983
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.609154,
+     -93.6272424
+    ],
+    [
+     41.60916,
+     -93.6232384
+    ],
+    [
+     41.6056147,
+     -93.6271983
+    ]
+   ],
+   "displayBefore": {
+    "k": null
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.008221,
+      0.989457
+     ],
+     [
+      0.983446,
+      0.989457
+     ],
+     [
+      0.983446,
+      0.962656
+     ],
+     [
+      0.963307,
+      0.96248
+     ],
+     [
+      0.970766,
+      0.370235
+     ],
+     [
+      0.945207,
+      0.083404
+     ],
+     [
+      0.967451,
+      0.073651
+     ],
+     [
+      0.968245,
+      0.010543
+     ],
+     [
+      0.008221,
+      0.010543
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "data/controls/north-screen-01.json",
+    "note": "Translation gain at Clark is below picking precision. Rotation worsens Clark. Preserve through the bend near 5th. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification.",
+    "currentAnchors": [
+     [
+      41.609154,
+      -93.6272424
+     ],
+     [
+      41.60916,
+      -93.6232384
+     ],
+     [
+      41.6056147,
+      -93.6271983
+     ]
+    ]
+   },
+   "change": "Removed the margin east of 4th that lay over houses on 77.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0057:b",
+   "sheet": 57,
+   "part": "b",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.6069039,
+     -93.6496307
+    ],
+    [
+     41.6068989,
+     -93.6481328
+    ],
+    [
+     41.6035063,
+     -93.6496504
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6069039,
+     -93.6496307
+    ],
+    [
+     41.6068989,
+     -93.6481328
+    ],
+    [
+     41.6035063,
+     -93.6496504
+    ]
+   ],
+   "displayBefore": {
+    "k": null
+   },
+   "displayAfter": {
+    "k": [
+     [
+      1,
+      0.010469
+     ],
+     [
+      0,
+      0.010469
+     ],
+     [
+      0,
+      0.928809
+     ],
+     [
+      0.299603,
+      0.928368
+     ],
+     [
+      0.299763,
+      0.940585
+     ],
+     [
+      0.457933,
+      0.940352
+     ],
+     [
+      0.457773,
+      0.928135
+     ],
+     [
+      0.608745,
+      0.927913
+     ],
+     [
+      0.608939,
+      0.942661
+     ],
+     [
+      0.950542,
+      0.942158
+     ],
+     [
+      0.951287,
+      0.998778
+     ],
+     [
+      1,
+      0.998778
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "data/controls/north-screen-02.json",
+    "note": "The straight Clark and Forest frontages align closely. Confirm continuity at the altered bend to the north before fitting. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md.",
+    "currentAnchors": [
+     [
+      41.6069039,
+      -93.6496307
+     ],
+     [
+      41.6068989,
+      -93.6481328
+     ],
+     [
+      41.6035063,
+      -93.6496504
+     ]
+    ]
+   },
+   "change": "Removed the scale bar, printed 58 and house fragments that repeated 58b.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0057:c",
+   "sheet": 57,
+   "part": "c",
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.6069402,
+     -93.6481533
+    ],
+    [
+     41.6069371,
+     -93.6466771
+    ],
+    [
+     41.6034984,
+     -93.6481737
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6069402,
+     -93.6481533
+    ],
+    [
+     41.6069371,
+     -93.6466771
+    ],
+    [
+     41.6034984,
+     -93.6481737
+    ]
+   ],
+   "displayBefore": {
+    "k": null
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.991971,
+      0.011652
+     ],
+     [
+      0,
+      0.011652
+     ],
+     [
+      0,
+      0.929061
+     ],
+     [
+      0.9343,
+      0.928219
+     ],
+     [
+      0.93495,
+      0.975293
+     ],
+     [
+      0.991971,
+      0.975293
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "data/controls/north-screen-02.json",
+    "note": "Both sides of this narrow strip agree across the Clark and Forest blocks. Check the 57b boundary before adjusting either. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md.",
+    "currentAnchors": [
+     [
+      41.6069402,
+      -93.6481533
+     ],
+     [
+      41.6069371,
+      -93.6466771
+     ],
+     [
+      41.6034984,
+      -93.6481737
+     ]
+    ]
+   },
+   "change": "Removed the strip that repeated the north end of 58c.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0033:",
+   "sheet": 33,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": true,
+   "anchorBefore": [
+    [
+     41.5985606,
+     -93.6557997
+    ],
+    [
+     41.5986091,
+     -93.6517591
+    ],
+    [
+     41.5950308,
+     -93.6558138
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5985606,
+     -93.6557997
+    ],
+    [
+     41.5986091,
+     -93.6517591
+    ],
+    [
+     41.5950308,
+     -93.6558138
+    ]
+   ],
+   "displayBefore": {
+    "k": null
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.012389,
+      0.989419
+     ],
+     [
+      0.983445,
+      0.989419
+     ],
+     [
+      0.983445,
+      0.01414
+     ],
+     [
+      0.299153,
+      0.01414
+     ],
+     [
+      0.301125,
+      0.271622
+     ],
+     [
+      0.012389,
+      0.265935
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "data/controls/university-screen-01.json",
+    "note": "Kingman fit worsens School. The east frontage of 28th is less consistent than 26th and 27th. Check historic widths along 28th before revisiting. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md.",
+    "currentAnchors": [
+     [
+      41.5985606,
+      -93.6557997
+     ],
+     [
+      41.5986091,
+      -93.6517591
+     ],
+     [
+      41.5950308,
+      -93.6558138
+     ]
+    ]
+   },
+   "change": "Removed the printed 33, 54 and blank margin that lay over houses on 54b north of Rutland.",
+   "limitations": "",
+   "status": "retained_original"
+  }
+ ]
+}

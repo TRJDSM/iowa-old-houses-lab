@@ -1,0 +1,120 @@
+{
+ "key": "g02629190102:02629_02_1901-0162:",
+ "sheet": 162,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "anchorBefore": [
+  [
+   41.5886488,
+   -93.6133103
+  ],
+  [
+   41.5894357,
+   -93.6093627
+  ],
+  [
+   41.5852297,
+   -93.6120529
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5886478,
+   -93.6132914
+  ],
+  [
+   41.5894235,
+   -93.6094047
+  ],
+  [
+   41.5851909,
+   -93.6120351
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.017888,
+    0.842801
+   ],
+   [
+    0.029069,
+    0.844364
+   ],
+   [
+    0.02898,
+    0.896915
+   ],
+   [
+    0.77837,
+    0.892822
+   ],
+   [
+    0.778352,
+    0.903728
+   ],
+   [
+    0.983112,
+    0.902174
+   ],
+   [
+    0.983112,
+    0.599906
+   ],
+   [
+    0.975112,
+    0.599906
+   ],
+   [
+    0.975112,
+    0.118612
+   ],
+   [
+    0.586088,
+    0.119664
+   ],
+   [
+    0.586258,
+    0.102906
+   ],
+   [
+    0.031888,
+    0.102906
+   ],
+   [
+    0.031888,
+    0.599906
+   ],
+   [
+    0.017888,
+    0.599906
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-01.json",
+  "note": "A small southwest translation helps the held-out row and west join but worsens checks toward 153, 163 and 172. Resolve the eastern grid and Vine rail alignment first.",
+  "currentAnchors": [
+   [
+    41.5886488,
+    -93.6133103
+   ],
+   [
+    41.5894357,
+    -93.6093627
+   ],
+   [
+    41.5852297,
+    -93.6120529
+   ]
+  ]
+ },
+ "change": "Corrected position. A small stretch lowers held-out error from 2.46 to 0.59 m; measured again afterwards at 0.4 m.",
+ "limitations": "Part of the printed 153 and its compass remain north of Walnut.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20261231-next-batch/README.md"
+}

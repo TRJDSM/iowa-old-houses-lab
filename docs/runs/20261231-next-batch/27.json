@@ -1,0 +1,98 @@
+{
+ "key": "g02629190101:02629_01_1901-0027:",
+ "sheet": 27,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": true,
+ "anchorBefore": [
+  [
+   41.5934644,
+   -93.6251351
+  ],
+  [
+   41.5904482,
+   -93.6251703
+  ],
+  [
+   41.5934952,
+   -93.6298458
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.593454116635264,
+   -93.62528635145495
+  ],
+  [
+   41.59043791615475,
+   -93.62532155145495
+  ],
+  [
+   41.593484916640165,
+   -93.62999705145494
+  ]
+ ],
+ "displayBefore": {
+  "k": null
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.012389,
+    0.992978
+   ],
+   [
+    0.987611,
+    0.992978
+   ],
+   [
+    0.987611,
+    0.047644
+   ],
+   [
+    0.344725,
+    0.052447
+   ],
+   [
+    0.345198,
+    0.098736
+   ],
+   [
+    0.142594,
+    0.10025
+   ],
+   [
+    0.142123,
+    0.053961
+   ],
+   [
+    0.012389,
+    0.054931
+   ]
+  ]
+ },
+ "before": {
+  "status": "approved",
+  "report": "data/controls/sheet27-corner-test-02.json",
+  "note": null,
+  "currentAnchors": [
+   [
+    41.593454116635264,
+    -93.62528635145495
+   ],
+   [
+    41.59043791615475,
+    -93.62532155145495
+   ],
+   [
+    41.593484916640165,
+    -93.62999705145494
+   ]
+  ]
+ },
+ "change": "Removed the printed 27, compass and margin that lay over houses on 29 east of 6th.",
+ "limitations": "",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20261231-next-batch/README.md"
+}
