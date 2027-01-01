@@ -19,7 +19,7 @@ Tyler also asked for a progress save here, pushed to the research branch, after 
 
 - **Done:** the 20 earlier approvals were published first ([lab 58ff703](https://github.com/TRJDSM/iowa-old-houses-lab/commit/58ff703e1fb4ac5b8dc1182aaff3588d295718ab), [main 2e1b4b7](https://github.com/TRJDSM/iowa-old-houses/commit/2e1b4b78e19fa571d53fe265b36c4cf5269ce93d)). Then 13 new placements: 29, 35, 39, 54b, 58a, 58b, 58c, 60w, 77, 162, 171, 197a and 197b. Only 162 and 171 moved.
 - **Pending again after a trim:** 27, 33, 57b, 57c, 76, 172 and 173, all approved before. None moved.
-- **In progress:** nothing. Publication is recorded below once verified.
+- **In progress:** nothing. Published to both sites and verified byte for byte on December 31, 2026: [lab 305f7fc](https://github.com/TRJDSM/iowa-old-houses-lab/commit/305f7fc05593675ea0bcb86296dc65af5e2e06ac) and [main c9a4227](https://github.com/TRJDSM/iowa-old-houses/commit/c9a42272815a1cd16f403b27bac18088ae632445).
 - **Next:** Tyler reviews the 20 pending placements. Nothing is approved until Tyler says so. [Report, measurements, tools, set-aside sheets and rollback](runs/20261231-next-batch/README.md).
 
 Keep sheet 27 out of the lab Full Map rollback list: it already showed its approved position there. Sheet 197 also holds an Iowa Children's Home inset with no placement key.
