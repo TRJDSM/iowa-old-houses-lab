@@ -1,0 +1,131 @@
+{
+ "key": "g02629190101:02629_01_1901-0008:",
+ "sheet": 8,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 8,
+  "ftWas": 15.9,
+  "ftNow": 1.3,
+  "ftMedian": 1.6,
+  "ftWorst": 2.5,
+  "moved": 48.1
+ },
+ "anchorBefore": [
+  [
+   41.5862421,
+   -93.6256452
+  ],
+  [
+   41.5870817,
+   -93.6214719
+  ],
+  [
+   41.5825892,
+   -93.6243339
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5861172,
+   -93.6254766
+  ],
+  [
+   41.5869176,
+   -93.6215758
+  ],
+  [
+   41.5826888,
+   -93.6242192
+  ]
+ ],
+ "displayBefore": {
+  "k": [
+   [
+    0.168889,
+    0.949095
+   ],
+   [
+    0.835111,
+    0.949095
+   ],
+   [
+    0.835111,
+    0.071905
+   ],
+   [
+    0.168889,
+    0.071905
+   ]
+  ]
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.835222,
+    0.110821
+   ],
+   [
+    0.741937,
+    0.109713
+   ],
+   [
+    0.741822,
+    0.116712
+   ],
+   [
+    0.666828,
+    0.115822
+   ],
+   [
+    0.666697,
+    0.123821
+   ],
+   [
+    0.209852,
+    0.118396
+   ],
+   [
+    0.210241,
+    0.07181
+   ],
+   [
+    0.168778,
+    0.07181
+   ],
+   [
+    0.168778,
+    0.94919
+   ],
+   [
+    0.835222,
+    0.94919
+   ]
+  ]
+ },
+ "before": {
+  "status": "candidate_pending_review",
+  "report": "docs/runs/20270101-batch-2/8.json",
+  "note": "Corrected position, at Sanborn's own scale. The old one squeezed the sheet. Remaining: Only nine clear spots on the ground shown. A small wall diagram for 409-411 Court Av, printed in the east margin, is not shown. Awaiting owner review.",
+  "currentAnchors": [
+   [
+    41.5861172,
+    -93.6254766
+   ],
+   [
+    41.5869176,
+    -93.6215758
+   ],
+   [
+    41.5826888,
+    -93.6242192
+   ]
+  ]
+ },
+ "change": "Edge moved to meet 13 along Walnut. Its own Walnut label is covered there; W. Walnut is still named on 9.",
+ "limitations": "Only eight clear spots. A small wall diagram for 409-411 Court Av, printed in the east margin, is not shown.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-6/README.md"
+}

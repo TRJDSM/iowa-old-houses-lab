@@ -750,6 +750,29 @@
       ],
       "report": "data/controls/north-screen-02.json",
       "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0029:",
+      "anchors": [
+        [
+          41.5937349,
+          -93.626183
+        ],
+        [
+          41.5937172,
+          -93.6222302
+        ],
+        [
+          41.5901951,
+          -93.6261347
+        ]
+      ],
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "approvalRecord": "docs/review-20270101-twenty.md",
+      "edges": {
+        "file": "data/controls/revised-edge-repairs-20261231d.json",
+        "sha256": "7f47e8de49ed8a794129766b9b08952dcc1850e22492653580f18c0aeb5aa37b"
+      }
     }
   ]
 }

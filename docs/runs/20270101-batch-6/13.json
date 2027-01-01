@@ -1,0 +1,104 @@
+{
+ "key": "g02629190101:02629_01_1901-0013:",
+ "sheet": 13,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 10,
+  "ftWas": 22.2,
+  "ftNow": 4.4,
+  "ftMedian": 3.3,
+  "ftWorst": 15.6,
+  "moved": 85.7
+ },
+ "anchorBefore": [
+  [
+   41.5882929,
+   -93.6261235
+  ],
+  [
+   41.5890364,
+   -93.6220888
+  ],
+  [
+   41.5851821,
+   -93.6254503
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5883452,
+   -93.6262312
+  ],
+  [
+   41.5891048,
+   -93.6223158
+  ],
+  [
+   41.5849042,
+   -93.6250379
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.202417,
+    0.233907
+   ],
+   [
+    0.206678,
+    0.763095
+   ],
+   [
+    0.665111,
+    0.763095
+   ],
+   [
+    0.665111,
+    0.755095
+   ],
+   [
+    0.740111,
+    0.755095
+   ],
+   [
+    0.740111,
+    0.748095
+   ],
+   [
+    0.900111,
+    0.748095
+   ],
+   [
+    0.900111,
+    0.230216
+   ]
+  ]
+ },
+ "before": {
+  "status": "rejected",
+  "report": "data/controls/central-screen-01.json",
+  "note": "Opposite vectors on Grand and Walnut with an already skewed baseline. Neither simple model preserves 4th and Locust. Verify the historic aspect ratio and the 12 seam.",
+  "currentAnchors": [
+   [
+    41.5882929,
+    -93.6261235
+   ],
+   [
+    41.5890364,
+    -93.6220888
+   ],
+   [
+    41.5851821,
+    -93.6254503
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. The original was 22 ft off. 6th, Grand, Locust and Walnut meet 8, 9, 12 and 30. An earlier screen rejected stretched fits for this page; this one is not stretched.",
+ "limitations": "One of 10 spots is 16 ft off. The ground east of 4th St is margin from this page.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-6/README.md"
+}

@@ -1,0 +1,96 @@
+{
+ "key": "g02629190101:02629_01_1901-0003:",
+ "sheet": 3,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 15,
+  "ftWas": 39.3,
+  "ftNow": 6.3,
+  "ftMedian": 2.5,
+  "ftWorst": 22.1,
+  "moved": 37.2
+ },
+ "anchorBefore": [
+  [
+   41.58327715791747,
+   -93.62365512279324
+  ],
+  [
+   41.58385405494892,
+   -93.61973035688646
+  ],
+  [
+   41.579823603427066,
+   -93.62274934720298
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5832045,
+   -93.6236762
+  ],
+  [
+   41.5839898,
+   -93.6197698
+  ],
+  [
+   41.5797711,
+   -93.6224426
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.025312,
+    0.057794
+   ],
+   [
+    0.019594,
+    0.975095
+   ],
+   [
+    0.983111,
+    0.975095
+   ],
+   [
+    0.983111,
+    0.012905
+   ],
+   [
+    0.659626,
+    0.012905
+   ],
+   [
+    0.659883,
+    0.05499
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/south-screen-01.json",
+  "note": "Elm to Raccoon blocks have a different subdivision pattern from Vine and Market. Verify former rights-of-way across the tracks.",
+  "currentAnchors": [
+   [
+    41.58327715791747,
+    -93.62365512279324
+   ],
+   [
+    41.58385405494892,
+    -93.61973035688646
+   ],
+   [
+    41.579823603427066,
+    -93.62274934720298
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. The original was 39 ft off. Vine, Market and SW 6th meet 2, 8 and 9.",
+ "limitations": "Half the spots are within 3 ft, but one is 22 ft off. Nothing is shown south or east of it.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-6/README.md"
+}

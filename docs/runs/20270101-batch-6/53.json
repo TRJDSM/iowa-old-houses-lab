@@ -1,0 +1,119 @@
+{
+ "key": "g02629190101:02629_01_1901-0053:",
+ "sheet": 53,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 6,
+  "ftWas": 5.7,
+  "ftNow": 4.2,
+  "ftMedian": 3.3,
+  "ftWorst": 9.0,
+  "moved": 19.1
+ },
+ "anchorBefore": [
+  [
+   41.6037999,
+   -93.6585566
+  ],
+  [
+   41.6038379,
+   -93.6546851
+  ],
+  [
+   41.6003528,
+   -93.6584966
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.6037663,
+   -93.6585779
+  ],
+  [
+   41.6038126,
+   -93.6548975
+  ],
+  [
+   41.6003539,
+   -93.658501
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "r": "full",
+  "a": [
+   [
+    41.603765282417186,
+    -93.65865878791207
+   ],
+   [
+    41.6038161615371,
+    -93.65461439230769
+   ],
+   [
+    41.60022911316721,
+    -93.65857909879291
+   ]
+  ],
+  "k": [
+   [
+    0.045174,
+    0.938933
+   ],
+   [
+    0.430812,
+    0.94145
+   ],
+   [
+    0.430777,
+    0.945332
+   ],
+   [
+    0.983111,
+    0.95821
+   ],
+   [
+    0.983111,
+    0.012905
+   ],
+   [
+    0.011889,
+    0.012905
+   ],
+   [
+    0.011889,
+    0.975095
+   ],
+   [
+    0.044849,
+    0.975095
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/university-screen-01.json",
+  "note": "Few surviving internal parcels in the large institutional tract. Verify Carpenter and historic frontage at both limits using pre-campus evidence.",
+  "currentAnchors": [
+   [
+    41.6037999,
+    -93.6585566
+   ],
+   [
+    41.6038379,
+    -93.6546851
+   ],
+   [
+    41.6003528,
+    -93.6584966
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. University meets 54.",
+ "limitations": "Only six clear spots, one 9 ft off. Only its south edge touches another page.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-6/README.md"
+}
