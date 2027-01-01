@@ -1,5 +1,5 @@
 {
-  "note": "Original approval records for sheets returned to pending after an owner-authorized display change. Restore these only with the matching displayBefore in decisions.json of docs/runs/20261231-seam-cleanup or docs/runs/20261231-compass-cleanup.",
+  "note": "Original approval records for sheets returned to pending after an owner-authorized display change. Restore these only with the matching displayBefore in decisions.json of docs/runs/20261231-seam-cleanup, docs/runs/20261231-compass-cleanup or docs/runs/20261231-next-batch. Ten of them have since been approved again with new records.",
   "approvals": [
     {
       "key": "g02629190102:02629_02_1901-0229:p1",
@@ -190,6 +190,139 @@
       ],
       "report": "docs/runs/20261227T080928Z-highland-park/decisions.json",
       "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0172:",
+      "anchors": [
+        [
+          41.58642742286886,
+          -93.6094701469392
+        ],
+        [
+          41.58722138473271,
+          -93.60563163901541
+        ],
+        [
+          41.58294332850868,
+          -93.60821060383469
+        ]
+      ],
+      "report": "docs/runs/20261229T005225Z-sheet-172-correction/placement.json",
+      "approvalRecord": "docs/review-20261231-batch.md"
+    },
+    {
+      "key": "g02629190102:02629_02_1901-0173:",
+      "anchors": [
+        [
+          41.5830854,
+          -93.6105318
+        ],
+        [
+          41.583845,
+          -93.6066567
+        ],
+        [
+          41.579669,
+          -93.6093349
+        ]
+      ],
+      "report": "data/controls/east-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0027:",
+      "anchors": [
+        [
+          41.593454116635264,
+          -93.62528635145495
+        ],
+        [
+          41.59043791615475,
+          -93.62532155145495
+        ],
+        [
+          41.593484916640165,
+          -93.62999705145494
+        ]
+      ],
+      "report": "data/controls/sheet27-corner-test-02.json",
+      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0076:",
+      "anchors": [
+        [
+          41.609154,
+          -93.6272424
+        ],
+        [
+          41.60916,
+          -93.6232384
+        ],
+        [
+          41.6056147,
+          -93.6271983
+        ]
+      ],
+      "report": "data/controls/north-screen-01.json",
+      "approvalRecord": "docs/review-20261220-seven-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0057:b",
+      "anchors": [
+        [
+          41.6069039,
+          -93.6496307
+        ],
+        [
+          41.6068989,
+          -93.6481328
+        ],
+        [
+          41.6035063,
+          -93.6496504
+        ]
+      ],
+      "report": "data/controls/north-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0057:c",
+      "anchors": [
+        [
+          41.6069402,
+          -93.6481533
+        ],
+        [
+          41.6069371,
+          -93.6466771
+        ],
+        [
+          41.6034984,
+          -93.6481737
+        ]
+      ],
+      "report": "data/controls/north-screen-02.json",
+      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
+    },
+    {
+      "key": "g02629190101:02629_01_1901-0033:",
+      "anchors": [
+        [
+          41.5985606,
+          -93.6557997
+        ],
+        [
+          41.5986091,
+          -93.6517591
+        ],
+        [
+          41.5950308,
+          -93.6558138
+        ]
+      ],
+      "report": "data/controls/university-screen-01.json",
+      "approvalRecord": "docs/review-20261220-twelve-originals.md"
     }
   ]
 }

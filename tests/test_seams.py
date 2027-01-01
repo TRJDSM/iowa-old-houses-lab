@@ -115,7 +115,9 @@ class SeamReplayTests(unittest.TestCase):
         self.assertEqual(result["archive_comparison_counts"], {"matched": 9, "different": 0, "missing_value": 0})
         self.assertEqual(result["observation_counts"]["ordinary_static_exclusions"], 2)
         self.assertFalse(result["unsupported"])
-        self.assertAlmostEqual(result["observations"][0]["current"]["distance"]["m"], 10.761702, places=6)
+        # 10.761702 m at the original positions; the 2026-12-31 corrections to 162 and 171 reduced it.
+        # The archived original value is still verified by the nine matched comparisons above.
+        self.assertAlmostEqual(result["observations"][0]["current"]["distance"]["m"], 3.503341, places=5)
         trial, = result["historical_summaries"].values()
         self.assertAlmostEqual(trial["rigid"]["point"]["rmse"]["m"], 5.640365, places=5)
         self.assertIsNone(trial["rigid"]["point"]["worst_regression_vs_original"])

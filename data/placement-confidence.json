@@ -1080,7 +1080,7 @@
       "key": "g02629190101:02629_01_1901-0054:b",
       "sheet": 54,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -1090,6 +1090,16 @@
             "data/controls/university-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "First display east of 29th. 12 of 14 block edges within 2 m; held-out error 1.84 m. Remaining: Two edges differ by more than 4 m. Part of the printed 54 remains at University and 28th.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Offsets of 2017 parcel block edges from printed lines, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -1332,6 +1342,16 @@
             "data/controls/north-screen-02.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Removed the scale bar, printed 58 and house fragments that repeated 58b. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Before and after renders with lost building and lost ink checks. No position change."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1364,6 +1384,16 @@
             "data/controls/north-screen-02.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Removed the strip that repeated the north end of 58c. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Before and after renders with lost building and lost ink checks. No position change."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -1460,7 +1490,7 @@
       "key": "g02629190101:02629_01_1901-0035:",
       "sheet": 35,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1470,6 +1500,16 @@
             "data/controls/west-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "First display, including the margin strip the old crop cut. 22 of 23 block edges within 2 m; held-out error 1.26 m. Remaining: 23rd St is labelled twice, once by 34 and once by 35. South blocks sit about 1.5 m off.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Offsets of 2017 parcel block edges from printed lines, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -1502,7 +1542,7 @@
       "key": "g02629190101:02629_01_1901-0058:a",
       "sheet": 58,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -1512,6 +1552,16 @@
             "data/controls/university-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "First display. North and south block edges within 1 m. Remaining: No independent east-west check. 24th St is labelled twice because Sanborn drew it too narrow and the parts were spread to its true width.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Offsets of 2017 parcel block edges from printed lines, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -1523,7 +1573,7 @@
       "key": "g02629190101:02629_01_1901-0058:b",
       "sheet": 58,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -1533,6 +1583,16 @@
             "data/controls/university-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "First display. All 7 clear block edges within 1 m in both directions, and houses shared with 57b coincide. Remaining: 24th and 23rd St are labelled twice, as for 58a.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Offsets of 2017 parcel block edges from printed lines, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -1544,7 +1604,7 @@
       "key": "g02629190101:02629_01_1901-0058:c",
       "sheet": 58,
       "part": "c",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -1554,6 +1614,16 @@
             "data/controls/university-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "First display. North and south block edges within 1.2 m. Remaining: No independent east-west check. 23rd and 22nd St are labelled twice.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Offsets of 2017 parcel block edges from printed lines, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -1565,7 +1635,7 @@
       "key": "g02629190101:02629_01_1901-0060:w",
       "sheet": 60,
       "part": "w",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -1575,6 +1645,16 @@
             "data/controls/university-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "First display. North and south block edges within 0.5 m. Remaining: No independent east-west check. The east half 60e is still unfinished, so the sheet stops at 21st.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Offsets of 2017 parcel block edges from printed lines, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -2673,6 +2753,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Removed the printed 33, 54 and blank margin that lay over houses on 54b north of Rutland. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Before and after renders with lost building and lost ink checks. No position change."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -2785,6 +2875,16 @@
             "docs/review-20261220-seven-originals.md"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Removed the margin east of 4th that lay over houses on 77. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Before and after renders with lost building and lost ink checks. No position change."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4398,7 +4498,7 @@
       "key": "g02629190101:02629_01_1901-0077:",
       "sheet": 77,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -4408,6 +4508,16 @@
             "data/controls/north-screen-02.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "First display. 23 of 32 block edges within 2 m; College and Clark within 0.5 m. Remaining: East side near Bluff about 3 m off. 4th St is 3 to 5 m wider than drawn because 76 and 77 disagree.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Offsets of 2017 parcel block edges from printed lines, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -4837,6 +4947,16 @@
             "heldPointCount": 3
           },
           "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "First display. Median block edge error 0.25 m. The old 75 m conflict with 203 was a real jog in E Washington that 203 also draws. Remaining: Only 7 clear edges, two of them 3 to 6 m off. The riverbank has no check. The Iowa Childrens Home inset on this scan has no placement.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Offsets of 2017 parcel block edges from printed lines, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4875,6 +4995,16 @@
             "heldPointCount": 2
           },
           "limitations": "Common 2017 cadastral source and bounded historic witness comparisons. Full coverage and geographic support outside sampled areas remain open."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "First display. 9 of 10 clear block edges within 2 m. The railroad curve runs through into 203. Remaining: East side near Pennsylvania about 1.5 to 2.5 m off.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Offsets of 2017 parcel block edges from printed lines, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6833,6 +6963,16 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate",
+          "reason": "Removed the printed 173, 171 and empty outlines north of Raccoon that lay over 171. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Before and after renders with lost building and lost ink checks. No position change."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -7100,7 +7240,7 @@
       "key": "g02629190102:02629_02_1901-0162:",
       "sheet": 162,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -7110,6 +7250,16 @@
             "data/controls/east-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Corrected position. A small stretch lowers held-out error from 2.46 to 0.59 m; measured again afterwards at 0.4 m. Remaining: Part of the printed 153 and its compass remain north of Walnut.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Offsets of 2017 parcel block edges from printed lines, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -7121,7 +7271,7 @@
       "key": "g02629190102:02629_02_1901-0171:",
       "sheet": 171,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -7131,6 +7281,16 @@
             "data/controls/east-screen-02.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Corrected position. Moved 3.25 m north and 0.83 m west. Held-out error falls from 2.92 to 0.97 m, and the tracks meet 172. Remaining: One edge at the south end still reads about 3 m off. Printed 172 remains beside the shed east of S.E. 5th.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Offsets of 2017 parcel block edges from printed lines, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -7456,6 +7616,16 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Ends at the alley between S.E. 5th and S.E. 6th, where 171 takes over. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Before and after renders with lost building and lost ink checks. No position change."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -7684,6 +7854,16 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "Removed the printed 27, compass and margin that lay over houses on 29 east of 6th. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Before and after renders with lost building and lost ink checks. No position change."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -7727,7 +7907,7 @@
       "key": "g02629190101:02629_01_1901-0029:",
       "sheet": 29,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -7737,6 +7917,16 @@
             "data/controls/central-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "First display. 18 of 20 modern block edges within 2 m; held-out error 1.32 m. Remaining: Edges between 4th and 5th differ by 1 to 3 m in mixed directions. Large later redevelopment there.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Offsets of 2017 parcel block edges from printed lines, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -8304,7 +8494,7 @@
       "key": "g02629190101:02629_01_1901-0039:",
       "sheet": 39,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -8314,6 +8504,16 @@
             "data/controls/central-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2026-12-31",
+          "confidence": "moderate-high",
+          "reason": "First display. All 11 clear block edges within 2 m. Remaining: No clear check south of School on the west side. Parts of printed 47 and 48 remain on Day.",
+          "source": [
+            "docs/runs/20261231-next-batch/README.md",
+            "docs/runs/20261231-next-batch/decisions.json"
+          ],
+          "basis": "Offsets of 2017 parcel block edges from printed lines, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",

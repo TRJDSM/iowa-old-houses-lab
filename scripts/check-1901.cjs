@@ -85,7 +85,8 @@ function without1891(viewer) {
 }
 const strip = h => h.trimEnd().replace(/const SHEETS=.*?;/,'').replace(/const REVIEWED1901=.*?;/,'');
 // Keep the reviewed Full Map comparison for 63/73 as well as pending sheets.
-const comparison = e=>e.status==='candidate_pending_review'||[63,73,165,172,176,182,183,228].includes(e.sheet)
+// Sheet 27 already showed its approved position on the lab Full Map, so returning it to review must not move it there.
+const comparison = e=>(e.status==='candidate_pending_review'&&e.sheet!==27)||[63,73,165,172,176,182,183,228].includes(e.sheet)
   ||(e.sheet===71&&e.part==='b')||(e.sheet===213&&['c','d'].includes(e.part))||(e.sheet===65&&["a","c"].includes(e.part));
 const rollback = Object.fromEntries(tracker.entries.filter(comparison)
   .sort((a,b)=>a.key.localeCompare(b.key)).map(e=>[e.key,e.originalAnchors]));
@@ -118,12 +119,15 @@ const southMaskLine = 'const revisedSouthMasks='+JSON.stringify(southMasks)+';\n
 const approvedSouthKeys = ['0020:', '0022:'].map(n=>'g02629190101:02629_01_1901-'+n);
 // Approvals returned to pending by an owner-authorized display change. Keep the original record intact.
 const reopened=new Map(JSON.parse(read('data/controls/reopened-approvals-20261231.json')).approvals.map(a=>[a.key,a]));
-assert.equal(reopened.size,10);
+assert.equal(reopened.size,17);
 for(const [k,a] of reopened){
   const e=tracker.entries.find(x=>x.key===k);
   assert.ok(['retained_original','candidate_pending_review','approved'].includes(e.status));
   assert.deepEqual(e.currentAnchors,a.anchors);
-  assert.ok(fs.existsSync(a.approvalRecord)&&fs.existsSync(a.report));
+  // Sheet 27 predates approval files. Its record names the locked viewer blob, which must still exist.
+  const blob=k==='g02629190101:02629_01_1901-0027:'&&a.approvalRecord.match(/locked in viewer blob ([0-9a-f]{40})$/);
+  assert.ok(blob?git('cat-file','-t',blob[1])==='blob':fs.existsSync(a.approvalRecord));
+  assert.ok(fs.existsSync(a.report));
   // The earlier record is history. A sheet approved again needs its own newer record.
   const again=JSON.parse(read('data/approved-anchors.json')).approvals.find(x=>x.key===k);
   assert.equal(Boolean(again),e.status==='approved');
@@ -155,7 +159,7 @@ const batchUse = 'k:reviewTrims[s.id+":"+(s.part||"")]||revisedSouthMasks[s.id+"
 const batchPaper = 'display1901.forEach((s,i)=>{if(reviewTrims[s.id+":"+(s.part||"")])sanReviewed._S[i].pb=null;});\n';
 // Display-only edge repairs for sheets awaiting review. An override never moves a sheet: any re-expressed
 // anchors must match the baseline. Position changes belong in SHEETS with their own report.
-const repairFile='data/controls/revised-edge-repairs-20261231c.json';
+const repairFile='data/controls/revised-edge-repairs-20261231d.json';
 const repairs=JSON.parse(read(repairFile));
 const repairLine='const edgeRepairs='+JSON.stringify(repairs)+';\n';
 const repairUse='.map(s=>({...s,...edgeRepairs[s.id+":"+(s.part||"")]}))';
@@ -163,7 +167,7 @@ const repairPaper='display1901.forEach((s,i)=>{if(edgeRepairs[s.id+":"+(s.part||
 for(const fragment of [repairLine,repairUse,repairPaper]) assert.equal(html.split(fragment).length,2);
 assert.ok(html.includes('const sanReviewed=new SCV(display1901'+repairUse+'.map(s=>({u:'));
 assert.ok(html.indexOf(repairPaper)>html.indexOf('const sanReviewed=new SCV('));
-assert.equal(Object.keys(repairs).length,20);
+assert.equal(Object.keys(repairs).length,40);
 const repairFirst='k:(edgeRepairs[s.id+":"+(s.part||"")]||{}).k||reviewTrims[';
 assert.equal(html.split(repairFirst).length,2);
 for(const [id,r] of Object.entries(repairs)){
@@ -194,7 +198,7 @@ assert.ok(withoutRepairs.split('const sanReviewed=new SCV(')[1].split('\n')[0].i
 assert.ok(html.indexOf(batchPaper)>html.indexOf('const sanReviewed=new SCV('));
 for(const [id,points] of Object.entries(batchTrim)){
   const e=tracker.entries.find(x=>x.key===id);
-  assert.ok(e && (e.status==='approved'||unchanged.includes(id)));
+  assert.ok(e && (e.status==='approved'||unchanged.includes(id)||(reopened.has(id)&&id in repairs)));
   assert.ok(!(id in southMasks));
   assert.ok(points.length>=3&&points.every(p=>p.length===2&&p.every(v=>Number.isFinite(v)&&v>=0&&v<=1)));
 }
@@ -236,8 +240,9 @@ for (const entry of ownerBatch) {
   }
 }
 for (const k of frozen) {
-  assert.ok(locked.has(k));
-  assert.deepEqual(locked.get(k).anchors,lockedViewer.find(s=>key(s)===k).a);
+  const record=locked.get(k)||reopened.get(k);
+  assert.ok(record);
+  assert.deepEqual(record.anchors,lockedViewer.find(s=>key(s)===k).a);
 }
 const december = array(git('cat-file','blob','952c55598a8da8a65648a5f50794c354b1674d05'));
 for (const n of ['0063','0073']) {

@@ -4,22 +4,25 @@ Updated 2026-12-31. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 99 protected approvals, no pending placements, 156 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 92 protected approvals, 20 pending placements, 143 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
 - [Main map](https://trjdsm.github.io/iowa-old-houses/). Select 1901 Revised.
 - Prior verified reference integration `1f4a812a4f73edd31e789314f7256fadb2f8d28b`; Mac local commit `40bd57a` was reported as the identical tree with different history. Preserve both histories; never force, reset, clean or overwrite dirty work.
 
-## Next batch in progress · December 31, 2026
+## Next batch awaiting owner review · December 31, 2026
 
 Tyler authorized the next 8 to 12 sheets plus 197a and 197b, favoring sheets beside approved ones and older areas near downtown. Publish to both maps in groups as pending, then send one TYLER: CHECK THIS table with sheet, confidence, where to zoom, what Tyler should see and what would make it wrong. Do not recommend approving everything before Tyler has looked. Same rules as the seam cleanup below.
 
 Tyler also asked for a progress save here, pushed to the research branch, after every two or three sheets. Unfinished sheets stay off 1901 Revised.
 
-- **Done:** approvals published ([lab 58ff703](https://github.com/TRJDSM/iowa-old-houses-lab/commit/58ff703e1fb4ac5b8dc1182aaff3588d295718ab), [main 2e1b4b7](https://github.com/TRJDSM/iowa-old-houses/commit/2e1b4b78e19fa571d53fe265b36c4cf5269ce93d), both served pages matched). Positions measured for 29, 35, 39, 54b, 58a, 58b, 58c, 60w, 77, 162, 171, 197a and 197b.
-- **In progress:** display edges for those 13. No viewer or tracker change yet.
-- **Next:** [the batch record](runs/20261231-next-batch/README.md) has measurements, trial positions, tools and remaining steps.
+- **Done:** the 20 earlier approvals were published first ([lab 58ff703](https://github.com/TRJDSM/iowa-old-houses-lab/commit/58ff703e1fb4ac5b8dc1182aaff3588d295718ab), [main 2e1b4b7](https://github.com/TRJDSM/iowa-old-houses/commit/2e1b4b78e19fa571d53fe265b36c4cf5269ce93d)). Then 13 new placements: 29, 35, 39, 54b, 58a, 58b, 58c, 60w, 77, 162, 171, 197a and 197b. Only 162 and 171 moved.
+- **Pending again after a trim:** 27, 33, 57b, 57c, 76, 172 and 173, all approved before. None moved.
+- **In progress:** nothing. Publication is recorded below once verified.
+- **Next:** Tyler reviews the 20 pending placements. Nothing is approved until Tyler says so. [Report, measurements, tools, set-aside sheets and rollback](runs/20261231-next-batch/README.md).
+
+Keep sheet 27 out of the lab Full Map rollback list: it already showed its approved position there. Sheet 197 also holds an Iowa Children's Home inset with no placement key.
 
 ## Owner approval of 20 placements · December 31, 2026
 

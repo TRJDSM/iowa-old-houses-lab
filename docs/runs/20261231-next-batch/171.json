@@ -1,0 +1,128 @@
+{
+ "key": "g02629190102:02629_02_1901-0171:",
+ "sheet": 171,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "anchorBefore": [
+  [
+   41.5856999,
+   -93.6129375
+  ],
+  [
+   41.5864992,
+   -93.6090348
+  ],
+  [
+   41.5822718,
+   -93.6116987
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5857291,
+   -93.6129474
+  ],
+  [
+   41.5865284,
+   -93.6090447
+  ],
+  [
+   41.582301,
+   -93.6117086
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.430222,
+    0.90519
+   ],
+   [
+    0.945222,
+    0.90519
+   ],
+   [
+    0.945222,
+    0.54419
+   ],
+   [
+    0.982222,
+    0.54419
+   ],
+   [
+    0.982222,
+    0.45781
+   ],
+   [
+    0.945222,
+    0.45781
+   ],
+   [
+    0.945222,
+    0.09281
+   ],
+   [
+    0.200222,
+    0.09281
+   ],
+   [
+    0.200222,
+    0.03984
+   ],
+   [
+    0.188881,
+    0.038169
+   ],
+   [
+    0.188838,
+    0.011905
+   ],
+   [
+    0.119889,
+    0.011905
+   ],
+   [
+    0.119889,
+    0.028002
+   ],
+   [
+    0.009778,
+    0.011776
+   ],
+   [
+    0.011778,
+    0.97519
+   ],
+   [
+    0.430222,
+    0.97519
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-02.json",
+  "note": "Cross streets agree better than the Market and Elm rows. Verify the Vine rail alignment with 162 and 172.",
+  "currentAnchors": [
+   [
+    41.5856999,
+    -93.6129375
+   ],
+   [
+    41.5864992,
+    -93.6090348
+   ],
+   [
+    41.5822718,
+    -93.6116987
+   ]
+  ]
+ },
+ "change": "Corrected position. Moved 3.25 m north and 0.83 m west. Held-out error falls from 2.92 to 0.97 m, and the tracks meet 172.",
+ "limitations": "One edge at the south end still reads about 3 m off. Printed 172 remains beside the shed east of S.E. 5th.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20261231-next-batch/README.md"
+}

@@ -45,7 +45,7 @@ def loo(G,model):
         f=solve(tr,model); e+=[c['off']-f(c) for c,q in zip(G,z) if q==v]
     return float(np.sqrt(np.mean(np.square(e))))
 def summary(n,l=None,verbose=False,tag=None):
-    l=l or layer(key(n)); C=controls(l,tag=tag); G=good(C)
+    l=l or layer(key(n)); fetch([l]); C=controls(l,tag=tag); G=good(C)
     print(f"== {n}: {len(C)} edges, {len(G)} clear; median |off| {np.median([abs(c['off']) for c in G]) if G else 0:.2f}; within 2 m {sum(abs(c['off'])<=2 for c in G)}; zone-held-out rmse",{m:round(loo(G,m),2) for m in('orig','shift','rigid','affine')} if len(G)>8 else '')
     for ax in 'xy':
         print('  ',ax,' '.join('%+.1f@%.2f,%.2f'%(c['off'],*c['uv']) for c in sorted([c for c in G if c['ax']==ax],key=lambda c:c['uv'])))

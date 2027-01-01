@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "92e6ccb342f1c7047e1fe48df3276ce329986fc6",
-  "approvedCount": 99,
+  "reviewBlob": "f43c9aad3502f02870d6774e7f3873370d1af58b",
+  "approvedCount": 92,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -1304,7 +1304,7 @@
       "key": "g02629190101:02629_01_1901-0054:b",
       "sheet": 54,
       "part": "b",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6004815,
@@ -1333,8 +1333,8 @@
           -93.6568398
         ]
       ],
-      "report": "data/controls/university-screen-01.json",
-      "note": "Brattleboro and Cottage Grove look close, but the split at the western trim requires independent ties to 54a and 43. Verify opposing frontages before adjustment."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "First display east of 29th. 12 of 14 block edges within 2 m; held-out error 1.84 m. Remaining: Two edges differ by more than 4 m. Part of the printed 54 remains at University and 28th. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0053:",
@@ -1700,7 +1700,7 @@
       "key": "g02629190101:02629_01_1901-0057:b",
       "sheet": 57,
       "part": "b",
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6069039,
@@ -1729,14 +1729,14 @@
           -93.6496504
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "The straight Clark and Forest frontages align closely. Confirm continuity at the altered bend to the north before fitting. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "Removed the scale bar, printed 58 and house fragments that repeated 58b. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0057:c",
       "sheet": 57,
       "part": "c",
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6069402,
@@ -1765,8 +1765,8 @@
           -93.6481737
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "Both sides of this narrow strip agree across the Clark and Forest blocks. Check the 57b boundary before adjusting either. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "Removed the strip that repeated the north end of 58c. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0044:",
@@ -1880,7 +1880,7 @@
       "key": "g02629190101:02629_01_1901-0035:",
       "sheet": 35,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5974907,
@@ -1909,8 +1909,8 @@
           -93.6483495
         ]
       ],
-      "report": "data/controls/west-screen-01.json",
-      "note": "School and the south edge suggest a southward correction, but the east side of block 2 already agrees. Translation gains less than the pick tolerance and rotation hurts Cottage Grove Ct. Verify pre-freeway corners and the diagonal join to 34 first."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "First display, including the margin strip the old crop cut. 22 of 23 block edges within 2 m; held-out error 1.26 m. Remaining: 23rd St is labelled twice, once by 34 and once by 35. South blocks sit about 1.5 m off. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0056:",
@@ -1952,7 +1952,7 @@
       "key": "g02629190101:02629_01_1901-0058:a",
       "sheet": 58,
       "part": "a",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6037868,
@@ -1981,14 +1981,14 @@
           -93.6509943
         ]
       ],
-      "report": "data/controls/university-screen-01.json",
-      "note": "Narrow strip with little independent parcel evidence north of Carpenter. Check continuity with 57a and 58b before adjusting."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "First display. North and south block edges within 1 m. Remaining: No independent east-west check. 24th St is labelled twice because Sanborn drew it too narrow and the parts were spread to its true width. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0058:b",
       "sheet": 58,
       "part": "b",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6037947,
@@ -2017,14 +2017,14 @@
           -93.6496603
         ]
       ],
-      "report": "data/controls/university-screen-01.json",
-      "note": "Carpenter and the alley look close. Confirm opposing frontage across both split seams and obtain independent northern lot checks."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "First display. All 7 clear block edges within 1 m in both directions, and houses shared with 57b coincide. Remaining: 24th and 23rd St are labelled twice, as for 58a. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0058:c",
       "sheet": 58,
       "part": "c",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6037924,
@@ -2053,14 +2053,14 @@
           -93.6481687
         ]
       ],
-      "report": "data/controls/university-screen-01.json",
-      "note": "Mixed interior line support on either side of Carpenter. Check variable trim at 58b and the join to 60w before a fit."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "First display. North and south block edges within 1.2 m. Remaining: No independent east-west check. 23rd and 22nd St are labelled twice. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0060:w",
       "sheet": 60,
       "part": "w",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6035997,
@@ -2089,8 +2089,8 @@
           -93.6468347
         ]
       ],
-      "report": "data/controls/university-screen-01.json",
-      "note": "Close western frontage and alley at Carpenter. Verify boundary with the eastern crop and continuity at University before a change."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "First display. North and south block edges within 0.5 m. Remaining: No independent east-west check. The east half 60e is still unfinished, so the sheet stops at 21st. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0060:e",
@@ -2960,7 +2960,7 @@
       "key": "g02629190101:02629_01_1901-0033:",
       "sheet": 33,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5985606,
@@ -2989,8 +2989,8 @@
           -93.6558138
         ]
       ],
-      "report": "data/controls/university-screen-01.json",
-      "note": "Kingman fit worsens School. The east frontage of 28th is less consistent than 26th and 27th. Check historic widths along 28th before revisiting. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "Removed the printed 33, 54 and blank margin that lay over houses on 54b north of Rutland. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0209:",
@@ -3032,7 +3032,7 @@
       "key": "g02629190101:02629_01_1901-0076:",
       "sheet": 76,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.609154,
@@ -3061,8 +3061,8 @@
           -93.6271983
         ]
       ],
-      "report": "data/controls/north-screen-01.json",
-      "note": "Translation gain at Clark is below picking precision. Rotation worsens Clark. Preserve through the bend near 5th. Tyler visually approved the unchanged placement on 2026-12-20; not survey certification."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "Removed the margin east of 4th that lay over houses on 77. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0065:a",
@@ -4292,7 +4292,7 @@
       "key": "g02629190101:02629_01_1901-0077:",
       "sheet": 77,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6092264,
@@ -4321,8 +4321,8 @@
           -93.623636
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "College shows drift near the bend while Clark is closer. Need corner controls on each side of the bend."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "First display. 23 of 32 block edges within 2 m; College and Clark within 0.5 m. Remaining: East side near Bluff about 3 m off. 4th St is 3 to 5 m wider than drawn because 76 and 77 disagree. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0079:",
@@ -4580,7 +4580,7 @@
       "key": "g02629190102:02629_02_1901-0197:a",
       "sheet": 197,
       "part": "a",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6087519,
@@ -4609,14 +4609,14 @@
           -93.6105653
         ]
       ],
-      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
-      "note": "Washington held checks give 1.12 m original RMSE. A tentative cross-Pennsylvania comparison to 203 differs by 75 m; a historical stagger or misidentification remains possible."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "First display. Median block edge error 0.25 m. The old 75 m conflict with 203 was a real jog in E Washington that 203 also draws. Remaining: Only 7 clear edges, two of them 3 to 6 m off. The riverbank has no check. The Iowa Childrens Home inset on this scan has no placement. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0197:b",
       "sheet": 197,
       "part": "b",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6059366,
@@ -4645,8 +4645,8 @@
           -93.6098717
         ]
       ],
-      "report": "docs/runs/20261227T075604Z-east-clipping-recovery/decisions.json",
-      "note": "The River View and southern checks give 0.53 m original RMSE, but the tentative Pennsylvania rail comparison to 203 differs by 78 m and common track identity is unresolved."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "First display. 9 of 10 clear block edges within 2 m. The railroad curve runs through into 203. Remaining: East side near Pennsylvania about 1.5 to 2.5 m off. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0090:",
@@ -6200,7 +6200,7 @@
       "key": "g02629190102:02629_02_1901-0173:",
       "sheet": 173,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5830854,
@@ -6229,8 +6229,8 @@
           -93.6093349
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Raccoon through Shaw aligns well along both block sides. Preserve pending resolution of 172. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "Removed the printed 173, 171 and empty outlines north of Raccoon that lay over 171. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0227:",
@@ -6488,7 +6488,7 @@
       "key": "g02629190102:02629_02_1901-0162:",
       "sheet": 162,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5886488,
@@ -6505,26 +6505,26 @@
       ],
       "currentAnchors": [
         [
-          41.5886488,
-          -93.6133103
+          41.5886478,
+          -93.6132914
         ],
         [
-          41.5894357,
-          -93.6093627
+          41.5894235,
+          -93.6094047
         ],
         [
-          41.5852297,
-          -93.6120529
+          41.5851909,
+          -93.6120351
         ]
       ],
-      "report": "data/controls/east-screen-01.json",
-      "note": "A small southwest translation helps the held-out row and west join but worsens checks toward 153, 163 and 172. Resolve the eastern grid and Vine rail alignment first."
+      "report": "docs/runs/20261231-next-batch/162.json",
+      "note": "Corrected position. A small stretch lowers held-out error from 2.46 to 0.59 m; measured again afterwards at 0.4 m. Remaining: Part of the printed 153 and its compass remain north of Walnut. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0171:",
       "sheet": 171,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5856999,
@@ -6541,20 +6541,20 @@
       ],
       "currentAnchors": [
         [
-          41.5856999,
-          -93.6129375
+          41.5857291,
+          -93.6129474
         ],
         [
-          41.5864992,
-          -93.6090348
+          41.5865284,
+          -93.6090447
         ],
         [
-          41.5822718,
-          -93.6116987
+          41.582301,
+          -93.6117086
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Cross streets agree better than the Market and Elm rows. Verify the Vine rail alignment with 162 and 172."
+      "report": "docs/runs/20261231-next-batch/171.json",
+      "note": "Corrected position. Moved 3.25 m north and 0.83 m west. Held-out error falls from 2.92 to 0.97 m, and the tracks meet 172. Remaining: One edge at the south end still reads about 3 m off. Printed 172 remains beside the shed east of S.E. 5th. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0170:a",
@@ -6920,7 +6920,7 @@
       "key": "g02629190102:02629_02_1901-0172:",
       "sheet": 172,
       "part": null,
-      "status": "approved",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5865512,
@@ -6950,7 +6950,7 @@
         ]
       ],
       "report": "docs/runs/20261229T005225Z-sheet-172-correction/placement.json",
-      "note": "The similarity fit improves withheld Elm and Raccoon corners, the historical street axes, and six property-edge ties to approved 173 and 174. The opposite-side Vine hydrant marks do not support treating that pair as the same point. Owner-reported edge check, 2026-12-31. Fresh same-era ties on each side of Raccoon agree better with the current fit and fixed Sheets 173 and 174. The prior upper fit was retained. See docs/runs/20261231-owner-repairs/README.md. Owner approved the position on 2026-12-31. Trimming review remains open. Preserve the earlier Raccoon Street observations."
+      "note": "Ends at the alley between S.E. 5th and S.E. 6th, where 171 takes over. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0184:",
@@ -7172,7 +7172,7 @@
       "key": "g02629190101:02629_01_1901-0027:",
       "sheet": 27,
       "part": null,
-      "status": "approved",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5934644,
@@ -7201,8 +7201,8 @@
           -93.62999705145494
         ]
       ],
-      "report": "data/controls/sheet27-corner-test-02.json",
-      "note": null
+      "report": "docs/runs/20261231-next-batch/27.json",
+      "note": "Removed the printed 27, compass and margin that lay over houses on 29 east of 6th. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0028:",
@@ -7244,7 +7244,7 @@
       "key": "g02629190101:02629_01_1901-0029:",
       "sheet": 29,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5937349,
@@ -7273,8 +7273,8 @@
           -93.6261347
         ]
       ],
-      "report": "data/controls/central-screen-01.json",
-      "note": "6th to 5th retains much of the pattern, but displacement east of 5th differs and 4th is obscured. Need pre-redevelopment corners toward 42 and 30."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "First display. 18 of 20 modern block edges within 2 m; held-out error 1.32 m. Remaining: Edges between 4th and 5th differ by 1 to 3 m in mixed directions. Large later redevelopment there. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0030:",
@@ -8108,7 +8108,7 @@
       "key": "g02629190101:02629_01_1901-0039:",
       "sheet": 39,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5964118,
@@ -8137,8 +8137,8 @@
           -93.6338962
         ]
       ],
-      "report": "data/controls/central-screen-01.json",
-      "note": "School corridor survives in part, while the northwest is cut by a diagonal and southern lot interiors have changed. Verify the 40 and 48 joins and controls west of 11th."
+      "report": "docs/runs/20261231-next-batch/decisions.json",
+      "note": "First display. All 11 clear block edges within 2 m. Remaining: No clear check south of School on the west side. Parts of printed 47 and 48 remain on Day. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0040:",
@@ -9365,5 +9365,22 @@
       "note": "Moderate confidence. Four cadastral frontage corners at Scott and Maury support the original for provisional review. Agar and stockyard joins and runtime coverage remain unresolved. Owner visually reviewed the sheet and said it looks very accurate on 2026-12-21; see docs/review-20261221-sheet220.md. Stockyard join remains unresolved."
     }
   ],
-  "unchangedReview": []
+  "unchangedReview": [
+    "g02629190101:02629_01_1901-0054:b",
+    "g02629190101:02629_01_1901-0057:b",
+    "g02629190101:02629_01_1901-0057:c",
+    "g02629190101:02629_01_1901-0035:",
+    "g02629190101:02629_01_1901-0058:a",
+    "g02629190101:02629_01_1901-0058:b",
+    "g02629190101:02629_01_1901-0058:c",
+    "g02629190101:02629_01_1901-0060:w",
+    "g02629190101:02629_01_1901-0033:",
+    "g02629190101:02629_01_1901-0076:",
+    "g02629190101:02629_01_1901-0077:",
+    "g02629190102:02629_02_1901-0197:a",
+    "g02629190102:02629_02_1901-0197:b",
+    "g02629190102:02629_02_1901-0173:",
+    "g02629190101:02629_01_1901-0029:",
+    "g02629190101:02629_01_1901-0039:"
+  ]
 }

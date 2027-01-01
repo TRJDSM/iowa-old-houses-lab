@@ -1,6 +1,11 @@
-# Next batch · progress save · December 31, 2026
+# Next batch · December 31, 2026
 
-In progress. **Nothing here is on 1901 Revised yet.** Tyler's rules: [handoff](../../HANDOFF.md).
+Thirteen new placements and seven trimmed neighbours are on 1901 Revised, all **pending owner review**. 112 visible: 92 approved, 20 pending. Full Map and pins are unchanged. Tyler's rules: [handoff](../../HANDOFF.md).
+
+[Decisions, flaws, old and new edges, prior status](decisions.json) · [162](162.json) · [171](171.json) · [27](27.json) · [display control](../../../data/controls/revised-edge-repairs-20261231d.json) · [saved approvals](../../../data/controls/reopened-approvals-20261231.json)
+
+- **New:** 29, 35, 39, 54b, 58a, 58b, 58c, 60w, 77, 162, 171, 197a, 197b. Only 162 and 171 moved.
+- **Approved before, trimmed, pending again:** 27, 33, 57b, 57c, 76, 172, 173. None moved.
 
 ## Done
 
@@ -26,12 +31,25 @@ In progress. **Nothing here is on 1901 Revised yet.** Tyler's rules: [handoff](.
 - 41, 46, 161, 170a: mixed offsets. Possible later batch.
 - Sheet 197 also holds an Iowa Children's Home inset at N.E. 9th St. No placement key covers it.
 
+## Edges
+
+Scan borders are removed. New sheets stop at street centres, and approved margins are trimmed only where they printed over a new sheet. 57, 58, 59 and 60 were split because Sanborn drew the numbered streets too narrow. Each part keeps its own position, so a street label can appear twice. Cuts are in `tools/cut.py`, and final shapes in `decisions.json`.
+
+## Checks
+
+- Recorded joins not used in the fits: 162 to 171 fell from 8.87 to 3.41 m RMSE, 162 to 172 from about 9.2 to 1.20 m, and 162 to 161 from 2.85 to 1.74 m. 162 to unfinished 163 worsened from 4.08 to 4.94 m.
+- `tools/chk.py` compares every removed strip with the result. It caught a barn on 57b and a shed on 171 that early cuts had removed. Both were restored. The one remaining building flag is two houses that belong to unfinished 60e.
+- Lost ink is scan borders, sheet numbers, scale bars, compasses, empty outlines and duplicate street lines.
+- Viewer integrity, renderer fixtures, 136 Python tests and 77 historical hashes pass. One seam test pinned the old 162 to 171 gap and was updated from 10.76 to 3.50 m. Its archived original value is still checked.
+- Both viewers match the tested layers and were opened in Chrome.
+
 ## Next
 
-1. Choose display edges. Work on the full scan with `fullplane()` in `tools/rep.py` so old split crops cut nothing. Remove black scan borders. Cut at street centres. New sheets give way to approved ones unless an approved margin prints over houses.
-2. Approved margins likely needing a trim, which returns them to pending: 27 over 29, 76 over 77, 172 and 173 over 171, 33 over 54b. Check 57b and 57c over 58, and 153 over 162.
-3. Check lost buildings and lost black ink, then compare before and after.
-4. Integrate with a new edge control file, both trackers and both viewers, and publish as pending. The pattern is in [the compass cleanup](../20261231-compass-cleanup/README.md).
+60e, 57a and 59 would complete the area around 58. 161, 163, 153 and 169 border 162 and 171. 48 needs a decision about 47's wide margin.
+
+## Rollback
+
+For the seven approved sheets, restore `displayBefore` and the `before` fields from `decisions.json`, and move each record from the saved approvals back to the lock. For new sheets, restore `before` and remove the key from `REVIEWED1901` and `edgeRepairs`. Update the checker, note and `reviewBlob` on both sites. Keep confidence history.
 
 ## Running the tools
 
