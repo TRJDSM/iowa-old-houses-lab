@@ -1,0 +1,96 @@
+{
+ "key": "g02629190101:02629_01_1901-0012:",
+ "sheet": 12,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 22,
+  "ftWas": 10.7,
+  "ftNow": 1.6,
+  "ftMedian": 1.6,
+  "ftWorst": 5.7,
+  "moved": 14.9
+ },
+ "anchorBefore": [
+  [
+   41.5883567,
+   -93.6289582
+  ],
+  [
+   41.5891385,
+   -93.624874
+  ],
+  [
+   41.5848706,
+   -93.6277414
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5883042,
+   -93.6288481
+  ],
+  [
+   41.5890839,
+   -93.6249397
+  ],
+  [
+   41.5848694,
+   -93.6276233
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.183889,
+    0.962095
+   ],
+   [
+    0.470111,
+    0.962095
+   ],
+   [
+    0.470111,
+    0.920095
+   ],
+   [
+    0.830111,
+    0.920095
+   ],
+   [
+    0.830111,
+    0.115905
+   ],
+   [
+    0.183889,
+    0.115905
+   ]
+  ]
+ },
+ "before": {
+  "status": "rejected",
+  "report": "data/controls/central-screen-01.json",
+  "note": "Reject translation and rigid models. Both worsen 6th and Walnut while improving the west. Need independent evidence of historic block dimensions and the 11, 28 and 13 joins before any scale test.",
+  "currentAnchors": [
+   [
+    41.5883567,
+    -93.6289582
+   ],
+   [
+    41.5891385,
+    -93.624874
+   ],
+   [
+    41.5848706,
+    -93.6277414
+   ]
+  ]
+ },
+ "change": "Corrected position. The old position stretched the sheet; it is now at Sanborn's own scale.",
+ "limitations": "High St joins at a slight angle to 24. The Younkers note south of Walnut stands alone until sheet 7 is added.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-1/README.md"
+}

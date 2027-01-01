@@ -1,0 +1,104 @@
+{
+ "key": "g02629190102:02629_02_1901-0152:",
+ "sheet": 152,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 14,
+  "ftWas": 10.9,
+  "ftNow": 3.3,
+  "ftMedian": 0.8,
+  "ftWorst": 19.7,
+  "moved": 18.9
+ },
+ "anchorBefore": [
+  [
+   41.5910799,
+   -93.6155685
+  ],
+  [
+   41.5918493,
+   -93.6118081
+  ],
+  [
+   41.5876101,
+   -93.6142901
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5910768,
+   -93.6155802
+  ],
+  [
+   41.5918477,
+   -93.6116687
+  ],
+  [
+   41.5876224,
+   -93.614363
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.539981,
+    0.936093
+   ],
+   [
+    0.599985,
+    0.950094
+   ],
+   [
+    0.932111,
+    0.950094
+   ],
+   [
+    0.932111,
+    0.898037
+   ],
+   [
+    0.926491,
+    0.898067
+   ],
+   [
+    0.927289,
+    0.029906
+   ],
+   [
+    0.019889,
+    0.029906
+   ],
+   [
+    0.019889,
+    0.902087
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-01.json",
+  "note": "Grand and Locust are close but the northern cross streets have lost continuity. Resolve the E 4th to E 5th Walnut seam with 162.",
+  "currentAnchors": [
+   [
+    41.5910799,
+    -93.6155685
+   ],
+   [
+    41.5918493,
+    -93.6118081
+   ],
+   [
+    41.5876101,
+    -93.6142901
+   ]
+  ]
+ },
+ "change": "Corrected position. Hydrants and street lines on E 5th now meet 153.",
+ "limitations": "One of fourteen spots is 20 ft off, by the railroad. E 5th St is labelled twice.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-1/README.md"
+}

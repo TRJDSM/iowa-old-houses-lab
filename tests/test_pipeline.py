@@ -46,9 +46,18 @@ class PipelineTests(unittest.TestCase):
     def test_inspection_distinguishes_tracker_from_history(self):
         code, result = self.invoke("inspect", SOURCE_47, "")
         self.assertEqual(code, 0)
-        self.assertEqual(result["current"]["status"], "approved")
-        self.assertFalse(result["pending_review"])
-        self.assertEqual(result["repository_approval"]["approvalRecord"], "docs/sheet47-review.md")
+        # 47 returns to review when its display changes, so compare with the live tracker and the lock.
+        root = Path(pipeline.__file__).resolve().parents[1]
+        entry, = (e for e in json.loads((root / "data/placement-tracker.json").read_text())["entries"]
+                  if e["key"] == SOURCE_47 + ":")
+        approval = [a for a in json.loads((root / "data/approved-anchors.json").read_text())["approvals"]
+                    if a["key"] == SOURCE_47 + ":"]
+        self.assertEqual(result["current"]["status"], entry["status"])
+        self.assertEqual(result["pending_review"], not approval)
+        if approval:
+            self.assertEqual(result["repository_approval"]["approvalRecord"], approval[0]["approvalRecord"])
+        else:
+            self.assertFalse(result["repository_approval"])
         self.assertEqual(result["historical_first_run"]["historical_status"], "deferred")
 
     def test_inspection_requires_exact_part(self):

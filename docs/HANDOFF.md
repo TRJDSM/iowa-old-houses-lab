@@ -4,7 +4,7 @@ Updated 2027-01-01. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 112 protected approvals, no pending placements, 143 deferred, five rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 106 protected approvals, 18 pending placements, 132 deferred, four rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
@@ -17,8 +17,10 @@ Tyler authorized two batches of 8 to 12 new sheets. Batch 1: 57a, 59 and 60e, th
 
 After each batch send one TYLER: CHECK THIS list by page number, new pages first and trimmed-only pages second: where to zoom, moved or trimmed only, feet off on the original map, feet off now, number of spots checked, what to see, confidence and known flaw. Short, plain English, feet not meters. Stop after batch 2.
 
-- **Done:** the 20 approvals below.
-- **In progress:** batch 1 measurement.
+- **Batch 1, pending review:** new 12, 48, 57a, 59a, 59b, 59c, 60e (21st to 20th only), 152, 154, 161, 163 and 169. Trimmed and pending again: 11, 47, 60w, 66, 162 and 171. [Report, table, tools and rollback](runs/20270101-batch-1/README.md). B1PUB
+- **Method:** most old errors were stretching. Every full scan should be about 0.1403 m per pixel. `tools/std.py` holds that scale and only slides and turns. [Results for every unfinished sheet](runs/20270101-batch-1/all-sheet-scan.json).
+- **In progress:** batch 2. Strongest candidates: 6, 7, 8, 45, 46, 61a, 61b, 71a, 80, 166, 181 and 184. Nothing from it is on the map yet.
+- **Next:** measure, cut, check and publish batch 2, then stop. Approved 11 averages about 10 ft off and may deserve a correction.
 
 ## Owner approval of 20 more placements · January 1, 2027
 
