@@ -1,0 +1,132 @@
+{
+ "key": "g02629190102:02629_02_1901-0196:",
+ "sheet": 196,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 20,
+  "ftWas": 12.6,
+  "ftNow": 3.4,
+  "ftMedian": 1.6,
+  "ftWorst": 11.5,
+  "moved": 23.4
+ },
+ "anchorBefore": [
+  [
+   41.6006382,
+   -93.6114322
+  ],
+  [
+   41.6006465,
+   -93.6076264
+  ],
+  [
+   41.5971248,
+   -93.6115006
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.6007177,
+   -93.6116438
+  ],
+  [
+   41.6007073,
+   -93.6075988
+  ],
+  [
+   41.5971546,
+   -93.6116602
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.210111,
+    0.945094
+   ],
+   [
+    0.210111,
+    0.904094
+   ],
+   [
+    0.648626,
+    0.904094
+   ],
+   [
+    0.642486,
+    0.56785
+   ],
+   [
+    0.95952,
+    0.573298
+   ],
+   [
+    0.954252,
+    0.556275
+   ],
+   [
+    0.950782,
+    0.41505
+   ],
+   [
+    0.939769,
+    0.415079
+   ],
+   [
+    0.938504,
+    0.067092
+   ],
+   [
+    0.77451,
+    0.06752
+   ],
+   [
+    0.774312,
+    0.012906
+   ],
+   [
+    0.011889,
+    0.012906
+   ],
+   [
+    0.011889,
+    0.872094
+   ],
+   [
+    0.049889,
+    0.872094
+   ],
+   [
+    0.049889,
+    0.945094
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
+  "note": "The 4.73 m northward translation improves held RMSE from 4.29 to 2.89 m and improves two east joins. Both Buchanan joins to 190 worsen to about 10 m.",
+  "currentAnchors": [
+   [
+    41.6006382,
+    -93.6114322
+   ],
+   [
+    41.6006465,
+    -93.6076264
+   ],
+   [
+    41.5971248,
+    -93.6115006
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. Filmore, Fremont and Buchanan meet 191, 192 and 199.",
+ "limitations": "One of 20 spots is 11 ft off. Blank page margins show on the west edge.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-4/README.md"
+}

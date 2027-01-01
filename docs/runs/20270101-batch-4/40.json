@@ -1,0 +1,112 @@
+{
+ "key": "g02629190101:02629_01_1901-0040:",
+ "sheet": 40,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 12,
+  "ftWas": 3.6,
+  "ftNow": 2.8,
+  "ftMedian": 2.1,
+  "ftWorst": 14.8,
+  "moved": 5.6
+ },
+ "anchorBefore": [
+  [
+   41.5935515,
+   -93.6291629
+  ],
+  [
+   41.5905451,
+   -93.6291629
+  ],
+  [
+   41.5935513,
+   -93.6338671
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5935552,
+   -93.6291409
+  ],
+  [
+   41.5905301,
+   -93.6291408
+  ],
+  [
+   41.5935551,
+   -93.6338786
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.0306,
+    0.062552
+   ],
+   [
+    0.022894,
+    0.980095
+   ],
+   [
+    0.978036,
+    0.980095
+   ],
+   [
+    0.977533,
+    0.841395
+   ],
+   [
+    0.983111,
+    0.84138
+   ],
+   [
+    0.983111,
+    0.619905
+   ],
+   [
+    0.650111,
+    0.619905
+   ],
+   [
+    0.650111,
+    0.039905
+   ],
+   [
+    0.037028,
+    0.039905
+   ],
+   [
+    0.036795,
+    0.062522
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/central-screen-01.json",
+  "note": "Crocker frontage partially aligns. The Center area and the western blocks are affected by diagonal redevelopment. Seek historic ties to unresolved 25 before any movement.",
+  "currentAnchors": [
+   [
+    41.5935515,
+    -93.6291629
+   ],
+   [
+    41.5905451,
+    -93.6291629
+   ],
+   [
+    41.5935513,
+    -93.6338671
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. Crocker, 9th and Center meet 39 and 27.",
+ "limitations": "One of 12 spots is 15 ft off. Blank paper beside Center is not shown.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-4/README.md"
+}

@@ -1,0 +1,124 @@
+{
+ "key": "g02629190102:02629_02_1901-0227:",
+ "sheet": 227,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 37,
+  "ftWas": 15.4,
+  "ftNow": 3.1,
+  "ftMedian": 1.6,
+  "ftWorst": 20.5,
+  "moved": 32.0
+ },
+ "anchorBefore": [
+  [
+   41.5750085,
+   -93.618002
+  ],
+  [
+   41.5740538,
+   -93.6141917
+  ],
+  [
+   41.5714343,
+   -93.6195231
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5750135,
+   -93.6180199
+  ],
+  [
+   41.5740525,
+   -93.6141844
+  ],
+  [
+   41.5716109,
+   -93.6195433
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.919699,
+    0.81536
+   ],
+   [
+    0.895965,
+    0.779523
+   ],
+   [
+    0.977747,
+    0.6292
+   ],
+   [
+    0.956251,
+    0.516386
+   ],
+   [
+    0.956667,
+    0.474418
+   ],
+   [
+    0.931417,
+    0.470732
+   ],
+   [
+    0.935626,
+    0.046042
+   ],
+   [
+    0.911109,
+    0.046291
+   ],
+   [
+    0.911143,
+    0.044216
+   ],
+   [
+    0.011889,
+    0.04408
+   ],
+   [
+    0.011889,
+    0.973094
+   ],
+   [
+    0.564661,
+    0.973094
+   ],
+   [
+    0.54364,
+    0.922798
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
+  "note": "Original held S 8th RMSE is 5.37 m and the translation worsens it. Good S 7th ties do not locate the altered Indianola and Bloomfield blocks.",
+  "currentAnchors": [
+   [
+    41.5750085,
+    -93.618002
+   ],
+   [
+    41.5740538,
+    -93.6141917
+   ],
+   [
+    41.5714343,
+    -93.6195231
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. S 7th, Clay and Webster meet 224, 228 and 229.",
+ "limitations": "One of 37 spots is 20 ft off. A building on the west page edge at S Jefferson is cut by the page itself.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-4/README.md"
+}

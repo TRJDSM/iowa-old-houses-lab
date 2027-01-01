@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "c17a6a34a4bdfd0c20ce1ba3bd56a7c2a22a73e1",
-  "approvedCount": 100,
+  "reviewBlob": "d4afafeb6cb5e46b21845cb624b557323d506913",
+  "approvedCount": 95,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -1513,8 +1513,8 @@
           -93.6426937
         ]
       ],
-      "report": "docs/runs/20270101-batch-3/61a.json",
-      "note": "Edge recut to meet the moved 62. Remaining: 19th St is labelled by 59 only. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-4/61a.json",
+      "note": "Removed its margin corner now covered by 86. Remaining: 19th St is labelled by 59 only. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0061:b",
@@ -1585,8 +1585,8 @@
           -93.6467768
         ]
       ],
-      "report": "docs/runs/20270101-batch-1/59a.json",
-      "note": "Corrected position. The old one stretched this strip sideways. Houses it shares with 60w now land within about 2 ft. Remaining: One of eight spots is 22 ft off, north of Clark. 21st St is labelled twice. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-4/59a.json",
+      "note": "Removed its outline copies of houses north of Clark, which 86 draws in full. Remaining: One spot is 12 ft off. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0059:b",
@@ -1621,8 +1621,8 @@
           -93.6452365389
         ]
       ],
-      "report": "docs/runs/20270101-batch-3/59b.json",
-      "note": "Moved about 5 ft to fit the block edges better. Remaining: Only seven clear spots. 20th and 21st St are labelled twice. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-4/59b.json",
+      "note": "Removed its margin north of Clark, now covered by 86. Remaining: Only six clear spots. 20th and 21st St are labelled twice. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0059:c",
@@ -1657,8 +1657,8 @@
           -93.6438225
         ]
       ],
-      "report": "docs/runs/20270101-batch-3/59c.json",
-      "note": "Edge recut to meet the moved 59b. Remaining: 20th St is labelled twice. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-4/59c.json",
+      "note": "Filled the thin white strip along 20th St and met 86 at Clark. Remaining: 20th St is labelled twice. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0057:a",
@@ -2348,7 +2348,7 @@
       "key": "g02629190102:02629_02_1901-0201:",
       "sheet": 201,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6055029,
@@ -2377,8 +2377,8 @@
           -93.6086379
         ]
       ],
-      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "note": "Four withheld Hubbell and residential checks have 1.23 m original RMSE. Pennsylvania-side redevelopment and the join to 198a remain unresolved. Owner visually approved this unchanged placement on 2026-12-21; see docs/review-20261221-east-residential.md."
+      "report": "docs/runs/20270101-batch-4/decisions.json",
+      "note": "Removed its scale bar and blank margin south of Hubbell that covered houses on 199. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0202:",
@@ -2528,7 +2528,7 @@
       "key": "g02629190102:02629_02_1901-0160:a",
       "sheet": 160,
       "part": "a",
-      "status": "approved",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5961953,
@@ -2545,20 +2545,20 @@
       ],
       "currentAnchors": [
         [
-          41.5961953,
-          -93.5904975
+          41.5961967,
+          -93.5905766
         ],
         [
-          41.5969701,
-          -93.5865313
+          41.5969577,
+          -93.5866617
         ],
         [
-          41.5927856,
-          -93.5891951
+          41.5927395,
+          -93.589375
         ]
       ],
-      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
-      "note": "E 17th joins differ by 11.8–14.8 m at baseline; preliminary status is preserved. Translation reduces them to 0.23–2.19 m but worsens four plausible interior parcel divisions to 11.2–12.8 m. The existing split needs historical adjudication. Owner approved the position on 2026-12-31. Trimming review remains open. Keep the reported coverage issue east of E 18th open."
+      "report": "docs/runs/20270101-batch-4/160a.json",
+      "note": "Corrected position. It was one lot width (52 ft) too far east. Remaining: None known. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0021:",
@@ -3464,7 +3464,7 @@
       "key": "g02629190101:02629_01_1901-0086:",
       "sheet": 86,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6092538,
@@ -3481,20 +3481,20 @@
       ],
       "currentAnchors": [
         [
-          41.6092538,
-          -93.6464102
+          41.6092838,
+          -93.6465147
         ],
         [
-          41.609255,
-          -93.6424765
+          41.6092807,
+          -93.6424698
         ],
         [
-          41.6057823,
-          -93.6464379
+          41.605725,
+          -93.6465196
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "The Meek area and diagonal give inconsistent offsets at the northern edge. Need independent historic controls beyond the bend."
+      "report": "docs/runs/20270101-batch-4/86.json",
+      "note": "New page, placed at Sanborn's own scale. Clark, 19th and 20th meet 59 and 61. Remaining: One of 26 spots is 16 ft off. Nothing is shown north or west of it yet. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0193:",
@@ -3536,7 +3536,7 @@
       "key": "g02629190102:02629_02_1901-0196:",
       "sheet": 196,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6006382,
@@ -3553,20 +3553,20 @@
       ],
       "currentAnchors": [
         [
-          41.6006382,
-          -93.6114322
+          41.6007177,
+          -93.6116438
         ],
         [
-          41.6006465,
-          -93.6076264
+          41.6007073,
+          -93.6075988
         ],
         [
-          41.5971248,
-          -93.6115006
+          41.5971546,
+          -93.6116602
         ]
       ],
-      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "note": "The 4.73 m northward translation improves held RMSE from 4.29 to 2.89 m and improves two east joins. Both Buchanan joins to 190 worsen to about 10 m."
+      "report": "docs/runs/20270101-batch-4/196.json",
+      "note": "New page, placed at Sanborn's own scale. Filmore, Fremont and Buchanan meet 191, 192 and 199. Remaining: One of 20 spots is 11 ft off. Blank page margins show on the west edge. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0175:",
@@ -3608,7 +3608,7 @@
       "key": "g02629190101:02629_01_1901-0082:",
       "sheet": 82,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6123569,
@@ -3637,14 +3637,14 @@
           -93.6273104
         ]
       ],
-      "report": "data/controls/north-screen-01.json",
-      "note": "Small translation gain near 7th is below precision. Rotation regresses southern frontage. Verify the former 6th right-of-way before moving. Owner visually approved this unchanged placement on 2026-12-20; see docs/review-20261220-twelve-originals.md."
+      "report": "docs/runs/20270101-batch-4/decisions.json",
+      "note": "Removed the margin east of 4th St that covered house fronts on 83. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0083:",
       "sheet": 83,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.6122418,
@@ -3673,8 +3673,8 @@
           -93.6237283
         ]
       ],
-      "report": "data/controls/north-screen-02.json",
-      "note": "Franklin aligns but large eastern holdings and a modified diagonal obscure the rest. Need surviving corners away from Franklin."
+      "report": "docs/runs/20270101-batch-4/decisions.json",
+      "note": "New page at its original position, which fits better than any other. Remaining: One of 21 spots is 20 ft off. Nothing is shown north of it. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0207:",
@@ -4220,7 +4220,7 @@
       "key": "g02629190102:02629_02_1901-0199:",
       "sheet": 199,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6026603,
@@ -4237,20 +4237,20 @@
       ],
       "currentAnchors": [
         [
-          41.6026603,
-          -93.6085826
+          41.6027003,
+          -93.6085631
         ],
         [
-          41.6026336,
-          -93.6045147
+          41.6026992,
+          -93.6045182
         ],
         [
-          41.5992048,
-          -93.6085736
+          41.5991374,
+          -93.6085648
         ]
       ],
-      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "note": "The original Filmore held RMSE is 5.03 m. Translation and rigid trials worsen it to 7.15 and 6.81 m. The eastern bend behaves differently from the western returns."
+      "report": "docs/runs/20270101-batch-4/199.json",
+      "note": "New page, placed at Sanborn's own scale. Hubbell, E 9th and Filmore meet 201 and 192. Remaining: Half the spots are within 2 ft, but one is 18 ft off. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0216:",
@@ -4868,7 +4868,7 @@
       "key": "g02629190102:02629_02_1901-0190:",
       "sheet": 190,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5977864,
@@ -4885,20 +4885,20 @@
       ],
       "currentAnchors": [
         [
-          41.5977864,
-          -93.6124273
+          41.5978955,
+          -93.6124245
         ],
         [
-          41.5977796,
-          -93.6084997
+          41.597922,
+          -93.6083797
         ],
         [
-          41.5946659,
-          -93.6123014
+          41.5943324,
+          -93.6123827
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Buchanan and Walker differ across former lots. Verify old alignment at Pennsylvania and the southern boundary."
+      "report": "docs/runs/20270101-batch-4/190.json",
+      "note": "New page, placed at Sanborn's own scale. The original was 24 ft off. Pennsylvania, Buchanan and Maple meet 191, 196, 181 and 182. Remaining: No neighbor is shown on the west side. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0205:",
@@ -6236,7 +6236,7 @@
       "key": "g02629190102:02629_02_1901-0227:",
       "sheet": 227,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5750085,
@@ -6253,20 +6253,20 @@
       ],
       "currentAnchors": [
         [
-          41.5750085,
-          -93.618002
+          41.5750135,
+          -93.6180199
         ],
         [
-          41.5740538,
-          -93.6141917
+          41.5740525,
+          -93.6141844
         ],
         [
-          41.5714343,
-          -93.6195231
+          41.5716109,
+          -93.6195433
         ]
       ],
-      "report": "docs/runs/20261227T083257Z-south-residential/decisions.json",
-      "note": "Original held S 8th RMSE is 5.37 m and the translation worsens it. Good S 7th ties do not locate the altered Indianola and Bloomfield blocks."
+      "report": "docs/runs/20270101-batch-4/227.json",
+      "note": "New page, placed at Sanborn's own scale. S 7th, Clay and Webster meet 224, 228 and 229. Remaining: One of 37 spots is 20 ft off. A building on the west page edge at S Jefferson is cut by the page itself. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0230:a",
@@ -6560,7 +6560,7 @@
       "key": "g02629190102:02629_02_1901-0170:a",
       "sheet": 170,
       "part": "a",
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5822752,
@@ -6577,26 +6577,26 @@
       ],
       "currentAnchors": [
         [
-          41.5822752,
-          -93.6141738
+          41.5822709,
+          -93.6141649
         ],
         [
-          41.5830846,
-          -93.6102676
+          41.5830709,
+          -93.6102639
         ],
         [
-          41.5803072,
-          -93.6134262
+          41.5803073,
+          -93.6134453
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "The diagonal at Allen introduces a possible one-lot alias. Check both angled frontages against 170b."
+      "report": "docs/runs/20270101-batch-4/170a.json",
+      "note": "New page, placed at Sanborn's own scale. E Raccoon and SE 4th meet 169, 171 and 173. Remaining: One of 17 spots is 14 ft off. 169 and 171 repeat some outlines along E Raccoon. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0170:b",
       "sheet": 170,
       "part": "b",
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5807673,
@@ -6613,20 +6613,20 @@
       ],
       "currentAnchors": [
         [
-          41.5807673,
-          -93.6112923
+          41.58074731460608,
+          -93.61129975000001
         ],
         [
-          41.5810936,
-          -93.6095401
+          41.58110732432652,
+          -93.6095443
         ],
         [
-          41.579287,
-          -93.6107853
+          41.57926597290743,
+          -93.61075689385966
         ]
       ],
-      "report": "data/controls/east-screen-02.json",
-      "note": "Small Shaw riverside fragment with little support across the width. Need earlier river and street evidence."
+      "report": "docs/runs/20270101-batch-4/170b.json",
+      "note": "New page, placed at Sanborn's own scale. Same position as 170a; the drawing continues across. Remaining: Only five clear spots. The boxed SE 5th and Shaw inset on this page is not shown. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0185:",
@@ -7172,7 +7172,7 @@
       "key": "g02629190101:02629_01_1901-0027:",
       "sheet": 27,
       "part": null,
-      "status": "approved",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5934644,
@@ -7202,7 +7202,7 @@
         ]
       ],
       "report": "docs/runs/20261231-next-batch/27.json",
-      "note": "Removed the printed 27, compass and margin that lay over houses on 29 east of 6th. Approved by Tyler as displayed on January 1, 2027."
+      "note": "Removed the blank margin west of 9th St that covered houses on 40. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0028:",
@@ -7388,7 +7388,7 @@
       "key": "g02629190102:02629_02_1901-0160:b",
       "sheet": 160,
       "part": "b",
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5961843,
@@ -7405,20 +7405,20 @@
       ],
       "currentAnchors": [
         [
-          41.5961843,
-          -93.5906195
+          41.5961967,
+          -93.5905766
         ],
         [
-          41.5969449,
-          -93.5866952
+          41.5969577,
+          -93.5866617
         ],
         [
-          41.5927146,
-          -93.589419
+          41.5927395,
+          -93.589375
         ]
       ],
-      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
-      "note": "Original held RMSE is 4.09 m against 6.45 m translated. Shared source cut differs from 160a by 13.48–22.49 m. Copying 160a anchors would displace the held east-side corners by 13.96–20.55 m."
+      "report": "docs/runs/20270101-batch-4/160b.json",
+      "note": "New page, placed at Sanborn's own scale. Same position as 160a, so E 18th has its printed width. Remaining: Averages 6 ft off. Sliding it 50 ft would match the spots better, but would close up E 18th. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0001:",
@@ -8144,7 +8144,7 @@
       "key": "g02629190101:02629_01_1901-0040:",
       "sheet": 40,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5935515,
@@ -8161,26 +8161,26 @@
       ],
       "currentAnchors": [
         [
-          41.5935515,
-          -93.6291629
+          41.5935552,
+          -93.6291409
         ],
         [
-          41.5905451,
-          -93.6291629
+          41.5905301,
+          -93.6291408
         ],
         [
-          41.5935513,
-          -93.6338671
+          41.5935551,
+          -93.6338786
         ]
       ],
-      "report": "data/controls/central-screen-01.json",
-      "note": "Crocker frontage partially aligns. The Center area and the western blocks are affected by diagonal redevelopment. Seek historic ties to unresolved 25 before any movement."
+      "report": "docs/runs/20270101-batch-4/40.json",
+      "note": "New page, placed at Sanborn's own scale. Crocker, 9th and Center meet 39 and 27. Remaining: One of 12 spots is 15 ft off. Blank paper beside Center is not shown. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0041:",
       "sheet": 41,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5967615,
@@ -8197,20 +8197,20 @@
       ],
       "currentAnchors": [
         [
-          41.5967615,
-          -93.6294679
+          41.5967596,
+          -93.6295149
         ],
         [
-          41.5967458,
-          -93.6254521
+          41.5967771,
+          -93.62547
         ],
         [
-          41.5932398,
-          -93.6294927
+          41.5932166,
+          -93.6294875
         ]
       ],
-      "report": "data/controls/central-screen-01.json",
-      "note": "School and Crocker look close, but the north edge borders a displaced grid on 49. Verify original lot continuations north of School and 27 seam."
+      "report": "docs/runs/20270101-batch-4/41.json",
+      "note": "New page, placed at Sanborn's own scale. 9th, School and Crocker meet 39 and 27. Remaining: One spot is 22 ft off. 49 above it is itself about 9 ft off, so lots near the join are a few feet uneven. No clear check east of 6th Ave. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0042:",
@@ -8252,7 +8252,7 @@
       "key": "g02629190101:02629_01_1901-0049:",
       "sheet": 49,
       "part": null,
-      "status": "approved",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.599683793740844,
@@ -8282,7 +8282,7 @@
         ]
       ],
       "report": "data/controls/sheet49-translation-01.json",
-      "note": "Medium confidence. Westward translation improves withheld comparisons and sampled seams. Inspect remaining 6th and Laurel offset to 50 and north join with 67. Tyler visually approved the published placement on 2026-12-17; not survey certification."
+      "note": "Removed its scale bar and outline copies of houses that 41 draws in full. Remaining: Its placement averages about 9 ft off. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0050:",
@@ -9371,8 +9371,11 @@
     "g02629190101:02629_01_1901-0060:w",
     "g02629190101:02629_01_1901-0060:e",
     "g02629190101:02629_01_1901-0045:",
+    "g02629190102:02629_02_1901-0201:",
     "g02629190101:02629_01_1901-0066:",
     "g02629190101:02629_01_1901-0074:",
+    "g02629190101:02629_01_1901-0082:",
+    "g02629190101:02629_01_1901-0083:",
     "g02629190101:02629_01_1901-0047:",
     "g02629190101:02629_01_1901-0048:",
     "g02629190101:02629_01_1901-0009:",

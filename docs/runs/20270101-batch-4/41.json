@@ -1,0 +1,128 @@
+{
+ "key": "g02629190101:02629_01_1901-0041:",
+ "sheet": 41,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 19,
+  "ftWas": 3.5,
+  "ftNow": 4.4,
+  "ftMedian": 3.3,
+  "ftWorst": 22.1,
+  "moved": 9.0
+ },
+ "anchorBefore": [
+  [
+   41.5967615,
+   -93.6294679
+  ],
+  [
+   41.5967458,
+   -93.6254521
+  ],
+  [
+   41.5932398,
+   -93.6294927
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5967596,
+   -93.6295149
+  ],
+  [
+   41.5967771,
+   -93.62547
+  ],
+  [
+   41.5932166,
+   -93.6294875
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.019786,
+    0.115905
+   ],
+   [
+    0.018593,
+    0.167361
+   ],
+   [
+    0.054891,
+    0.167973
+   ],
+   [
+    0.052746,
+    0.931065
+   ],
+   [
+    0.011889,
+    0.930614
+   ],
+   [
+    0.011889,
+    0.936759
+   ],
+   [
+    0.973892,
+    0.948692
+   ],
+   [
+    0.973713,
+    0.975095
+   ],
+   [
+    0.980111,
+    0.975095
+   ],
+   [
+    0.980111,
+    0.112905
+   ],
+   [
+    0.649889,
+    0.112905
+   ],
+   [
+    0.649889,
+    0.121905
+   ],
+   [
+    0.355111,
+    0.121905
+   ],
+   [
+    0.355111,
+    0.115905
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/central-screen-01.json",
+  "note": "School and Crocker look close, but the north edge borders a displaced grid on 49. Verify original lot continuations north of School and 27 seam.",
+  "currentAnchors": [
+   [
+    41.5967615,
+    -93.6294679
+   ],
+   [
+    41.5967458,
+    -93.6254521
+   ],
+   [
+    41.5932398,
+    -93.6294927
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. 9th, School and Crocker meet 39 and 27.",
+ "limitations": "One spot is 22 ft off. 49 above it is itself about 9 ft off, so lots near the join are a few feet uneven. No clear check east of 6th Ave.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-4/README.md"
+}

@@ -117,25 +117,6 @@
       "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
     },
     {
-      "key": "g02629190101:02629_01_1901-0049:",
-      "anchors": [
-        [
-          41.599686155574105,
-          -93.62942016713453
-        ],
-        [
-          41.59964376666934,
-          -93.6253644830145
-        ],
-        [
-          41.59612955057745,
-          -93.62948649465189
-        ]
-      ],
-      "report": "data/controls/sheet49-translation-01.json",
-      "approvalRecord": "docs/sheet49-review.md"
-    },
-    {
       "key": "g02629190101:02629_01_1901-0063:",
       "anchors": [
         [
@@ -396,25 +377,6 @@
         [
           41.6087864,
           -93.6307559
-        ]
-      ],
-      "report": "data/controls/north-screen-01.json",
-      "approvalRecord": "docs/review-20261220-twelve-originals.md"
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0082:",
-      "anchors": [
-        [
-          41.6123569,
-          -93.6272972
-        ],
-        [
-          41.612333,
-          -93.6232783
-        ],
-        [
-          41.6088233,
-          -93.6273104
         ]
       ],
       "report": "data/controls/north-screen-01.json",
@@ -725,25 +687,6 @@
       "approvalRecord": "docs/review-20261221-sheet220.md"
     },
     {
-      "key": "g02629190102:02629_02_1901-0201:",
-      "anchors": [
-        [
-          41.6055029,
-          -93.6086148
-        ],
-        [
-          41.6055348,
-          -93.6045321
-        ],
-        [
-          41.6019656,
-          -93.6086379
-        ]
-      ],
-      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "approvalRecord": "docs/review-20261221-east-residential.md"
-    },
-    {
       "key": "g02629190102:02629_02_1901-0202:",
       "anchors": [
         [
@@ -833,25 +776,6 @@
         [
           41.5921147,
           -93.5923617
-        ]
-      ],
-      "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
-      "approvalRecord": "docs/review-20261231-batch.md"
-    },
-    {
-      "key": "g02629190102:02629_02_1901-0160:a",
-      "anchors": [
-        [
-          41.5961953,
-          -93.5904975
-        ],
-        [
-          41.5969701,
-          -93.5865313
-        ],
-        [
-          41.5927856,
-          -93.5891951
         ]
       ],
       "report": "docs/runs/20261227T082126Z-outstanding-controls/decisions.json",
@@ -1672,29 +1596,6 @@
       "edges": {
         "file": "data/controls/revised-edge-repairs-20261231c.json",
         "sha256": "c65b09e6b61b083d3029d1e3ca2cf76718f3863bfc7d902177d6e23bfea30e17"
-      }
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0027:",
-      "anchors": [
-        [
-          41.593454116635264,
-          -93.62528635145495
-        ],
-        [
-          41.59043791615475,
-          -93.62532155145495
-        ],
-        [
-          41.593484916640165,
-          -93.62999705145494
-        ]
-      ],
-      "report": "docs/runs/20261231-next-batch/27.json",
-      "approvalRecord": "docs/review-20270101-twenty.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20261231d.json",
-        "sha256": "2506fdb18037541bc5f893c29b385c18db6b295e19821d0909855bdc8304eab8"
       }
     },
     {
