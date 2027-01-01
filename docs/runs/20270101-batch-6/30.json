@@ -1,0 +1,104 @@
+{
+ "key": "g02629190101:02629_01_1901-0030:",
+ "sheet": 30,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-low",
+ "wasApproved": false,
+ "feet": {
+  "spots": 20,
+  "ftWas": 6.5,
+  "ftNow": 8.0,
+  "ftMedian": 7.0,
+  "ftWorst": 22.1,
+  "moved": 19.7
+ },
+ "anchorBefore": [
+  [
+   41.5909558,
+   -93.626245
+  ],
+  [
+   41.5909558,
+   -93.622245
+  ],
+  [
+   41.5874576,
+   -93.6260625
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.590945,
+   -93.6262179
+  ],
+  [
+   41.5909431,
+   -93.6221729
+  ],
+  [
+   41.5874016,
+   -93.626221
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.191002,
+    0.689506
+   ],
+   [
+    0.26261,
+    0.918141
+   ],
+   [
+    0.983111,
+    0.754073
+   ],
+   [
+    0.983111,
+    0.145905
+   ],
+   [
+    0.570111,
+    0.145905
+   ],
+   [
+    0.570111,
+    0.132905
+   ],
+   [
+    0.101143,
+    0.132905
+   ],
+   [
+    0.193356,
+    0.689012
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/central-screen-01.json",
+  "note": "Park and Chestnut offsets differ from the diagonal at Grand. Confirm southern non-collinear checks and the 28 and 12 seams before moving.",
+  "currentAnchors": [
+   [
+    41.5909558,
+    -93.626245
+   ],
+   [
+    41.5909558,
+    -93.622245
+   ],
+   [
+    41.5874576,
+    -93.6260625
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. Park, 6th, Chestnut and Grand meet 12, 13, 28 and 29.",
+ "limitations": "Averages 8 ft off, and the original averaged 6.5 ft at the same spots. The joins are much better here, but most of these blocks were rebuilt, so the modern lines are a weak check.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-6/README.md"
+}

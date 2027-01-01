@@ -1,0 +1,96 @@
+{
+ "key": "g02629190101:02629_01_1901-0042:",
+ "sheet": 42,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-low",
+ "wasApproved": false,
+ "feet": {
+  "spots": 3,
+  "ftWas": 7.7,
+  "ftNow": 7.1,
+  "ftMedian": 2.5,
+  "ftWorst": 16.4,
+  "moved": 12.2
+ },
+ "anchorBefore": [
+  [
+   41.5967421,
+   -93.6262459
+  ],
+  [
+   41.5967421,
+   -93.62221
+  ],
+  [
+   41.5932028,
+   -93.6262459
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5967346,
+   -93.6262973
+  ],
+  [
+   41.5967509,
+   -93.6222524
+  ],
+  [
+   41.5931915,
+   -93.6262717
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.183788,
+    0.171845
+   ],
+   [
+    0.184121,
+    0.920673
+   ],
+   [
+    0.983111,
+    0.927548
+   ],
+   [
+    0.983111,
+    0.012905
+   ],
+   [
+    0.199429,
+    0.012905
+   ],
+   [
+    0.195822,
+    0.172044
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/central-screen-01.json",
+  "note": "Crocker and 6th appear close. Most northeastern streets lack matching parcel support. Need independent northern references near 50.",
+  "currentAnchors": [
+   [
+    41.5967421,
+    -93.6262459
+   ],
+   [
+    41.5967421,
+    -93.62221
+   ],
+   [
+    41.5932028,
+    -93.6262459
+   ]
+  ]
+ },
+ "change": "New page, placed at Sanborn's own scale. 6th, School and Crocker meet 29 and 41.",
+ "limitations": "Only three clear spots on the ground shown, averaging 7 ft off. 4th St shifts at School as printed.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-6/README.md"
+}

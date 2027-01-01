@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "b101a03d08ae4d961f75a32a131fc71df0a14720",
-  "approvedCount": 91,
+  "reviewBlob": "14b2843c350b32c9dd5ea7668d49ac8f72978663",
+  "approvedCount": 90,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -1340,7 +1340,7 @@
       "key": "g02629190101:02629_01_1901-0053:",
       "sheet": 53,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.6037999,
@@ -1357,20 +1357,20 @@
       ],
       "currentAnchors": [
         [
-          41.6037999,
-          -93.6585566
+          41.6037663,
+          -93.6585779
         ],
         [
-          41.6038379,
-          -93.6546851
+          41.6038126,
+          -93.6548975
         ],
         [
-          41.6003528,
-          -93.6584966
+          41.6003539,
+          -93.658501
         ]
       ],
-      "report": "data/controls/university-screen-01.json",
-      "note": "Few surviving internal parcels in the large institutional tract. Verify Carpenter and historic frontage at both limits using pre-campus evidence."
+      "report": "docs/runs/20270101-batch-6/53.json",
+      "note": "New page, placed at Sanborn's own scale. University meets 54. Remaining: Only six clear spots, one 9 ft off. Only its south edge touches another page. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0055:",
@@ -4940,7 +4940,7 @@
       "key": "g02629190102:02629_02_1901-0221:a",
       "sheet": 221,
       "part": "a",
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5821753,
@@ -4969,8 +4969,8 @@
           -93.5728851
         ]
       ],
-      "report": "docs/runs/20261222T060844Z-se-corridor/README.md",
-      "note": "The 52% source split cut projects 3.66–6.30 m apart from 221b. No verified ground control."
+      "report": "docs/runs/20270101-batch-6/decisions.json",
+      "note": "New page part at its original position. It already fits within 2 ft. Remaining: It stands apart from the rest of the map, so no neighbor confirms it. The boxed south-west inset is not shown. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0221:b",
@@ -5185,8 +5185,8 @@
           -93.6218042
         ]
       ],
-      "report": "docs/runs/20270101-batch-2/decisions.json",
-      "note": "Removed the blank margin, compass and partial outlines west of 4th St that lay over 8. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-6/decisions.json",
+      "note": "Removed the margins that covered buildings on 3 and 13. Remaining: Averages 5 ft off. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0067:",
@@ -5509,8 +5509,8 @@
           -93.6242192
         ]
       ],
-      "report": "docs/runs/20270101-batch-2/8.json",
-      "note": "Corrected position, at Sanborn's own scale. The old one squeezed the sheet. Remaining: Only nine clear spots on the ground shown. A small wall diagram for 409-411 Court Av, printed in the east margin, is not shown. Awaiting owner review."
+      "report": "docs/runs/20270101-batch-6/8.json",
+      "note": "Edge moved to meet 13 along Walnut. Its own Walnut label is covered there; W. Walnut is still named on 9. Remaining: Only eight clear spots. A small wall diagram for 409-411 Court Av, printed in the east margin, is not shown. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0211:",
@@ -6416,7 +6416,7 @@
       "key": "g02629190101:02629_01_1901-0013:",
       "sheet": 13,
       "part": null,
-      "status": "rejected",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5882929,
@@ -6433,20 +6433,20 @@
       ],
       "currentAnchors": [
         [
-          41.5882929,
-          -93.6261235
+          41.5883452,
+          -93.6262312
         ],
         [
-          41.5890364,
-          -93.6220888
+          41.5891048,
+          -93.6223158
         ],
         [
-          41.5851821,
-          -93.6254503
+          41.5849042,
+          -93.6250379
         ]
       ],
-      "report": "data/controls/central-screen-01.json",
-      "note": "Opposite vectors on Grand and Walnut with an already skewed baseline. Neither simple model preserves 4th and Locust. Verify the historic aspect ratio and the 12 seam."
+      "report": "docs/runs/20270101-batch-6/13.json",
+      "note": "New page, placed at Sanborn's own scale. The original was 22 ft off. 6th, Grand, Locust and Walnut meet 8, 9, 12 and 30. An earlier screen rejected stretched fits for this page; this one is not stretched. Remaining: One of 10 spots is 16 ft off. The ground east of 4th St is margin from this page. Awaiting owner review."
     },
     {
       "key": "g02629190102:02629_02_1901-0161:",
@@ -7244,7 +7244,7 @@
       "key": "g02629190101:02629_01_1901-0029:",
       "sheet": 29,
       "part": null,
-      "status": "approved",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5937349,
@@ -7273,14 +7273,14 @@
           -93.6261347
         ]
       ],
-      "report": "docs/runs/20261231-next-batch/decisions.json",
-      "note": "First display. 18 of 20 modern block edges within 2 m; held-out error 1.32 m. Remaining: Edges between 4th and 5th differ by 1 to 3 m in mixed directions. Large later redevelopment there. Approved by Tyler as displayed on January 1, 2027."
+      "report": "docs/runs/20270101-batch-6/decisions.json",
+      "note": "Removed the margin and scale bar south of Park that covered houses on 30. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0030:",
       "sheet": 30,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5909558,
@@ -7297,20 +7297,20 @@
       ],
       "currentAnchors": [
         [
-          41.5909558,
-          -93.626245
+          41.590945,
+          -93.6262179
         ],
         [
-          41.5909558,
-          -93.622245
+          41.5909431,
+          -93.6221729
         ],
         [
-          41.5874576,
-          -93.6260625
+          41.5874016,
+          -93.626221
         ]
       ],
-      "report": "data/controls/central-screen-01.json",
-      "note": "Park and Chestnut offsets differ from the diagonal at Grand. Confirm southern non-collinear checks and the 28 and 12 seams before moving."
+      "report": "docs/runs/20270101-batch-6/30.json",
+      "note": "New page, placed at Sanborn's own scale. Park, 6th, Chestnut and Grand meet 12, 13, 28 and 29. Remaining: Averages 8 ft off, and the original averaged 6.5 ft at the same spots. The joins are much better here, but most of these blocks were rebuilt, so the modern lines are a weak check. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0032:",
@@ -7496,7 +7496,7 @@
       "key": "g02629190101:02629_01_1901-0003:",
       "sheet": 3,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.58327715791747,
@@ -7513,20 +7513,20 @@
       ],
       "currentAnchors": [
         [
-          41.58327715791747,
-          -93.62365512279324
+          41.5832045,
+          -93.6236762
         ],
         [
-          41.58385405494892,
-          -93.61973035688646
+          41.5839898,
+          -93.6197698
         ],
         [
-          41.579823603427066,
-          -93.62274934720298
+          41.5797711,
+          -93.6224426
         ]
       ],
-      "report": "data/controls/south-screen-01.json",
-      "note": "Elm to Raccoon blocks have a different subdivision pattern from Vine and Market. Verify former rights-of-way across the tracks."
+      "report": "docs/runs/20270101-batch-6/3.json",
+      "note": "New page, placed at Sanborn's own scale. The original was 39 ft off. Vine, Market and SW 6th meet 2, 8 and 9. Remaining: Half the spots are within 3 ft, but one is 22 ft off. Nothing is shown south or east of it. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0004:",
@@ -7856,7 +7856,7 @@
       "key": "g02629190101:02629_01_1901-0017:",
       "sheet": 17,
       "part": null,
-      "status": "deferred",
+      "status": "retained_original",
       "originalAnchors": [
         [
           41.5882018,
@@ -7885,8 +7885,8 @@
           -93.6372782
         ]
       ],
-      "report": "data/controls/south-screen-01.json",
-      "note": "Woodland looks close but the Linden redevelopment interrupts the approach to Grand. Confirm corners at the diagonal and west side."
+      "report": "docs/runs/20270101-batch-6/decisions.json",
+      "note": "New page at its original position, which fits better than any other. Woodland, High, 12th and Grand meet 16, 18, 24 and 26. Remaining: One of 13 spots is 18 ft off. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0016:",
@@ -8216,7 +8216,7 @@
       "key": "g02629190101:02629_01_1901-0042:",
       "sheet": 42,
       "part": null,
-      "status": "deferred",
+      "status": "candidate_pending_review",
       "originalAnchors": [
         [
           41.5967421,
@@ -8233,20 +8233,20 @@
       ],
       "currentAnchors": [
         [
-          41.5967421,
-          -93.6262459
+          41.5967346,
+          -93.6262973
         ],
         [
-          41.5967421,
-          -93.62221
+          41.5967509,
+          -93.6222524
         ],
         [
-          41.5932028,
-          -93.6262459
+          41.5931915,
+          -93.6262717
         ]
       ],
-      "report": "data/controls/central-screen-01.json",
-      "note": "Crocker and 6th appear close. Most northeastern streets lack matching parcel support. Need independent northern references near 50."
+      "report": "docs/runs/20270101-batch-6/42.json",
+      "note": "New page, placed at Sanborn's own scale. 6th, School and Crocker meet 29 and 41. Remaining: Only three clear spots on the ground shown, averaging 7 ft off. 4th St shifts at School as printed. Awaiting owner review."
     },
     {
       "key": "g02629190101:02629_01_1901-0049:",
@@ -9381,8 +9381,11 @@
     "g02629190101:02629_01_1901-0083:",
     "g02629190101:02629_01_1901-0047:",
     "g02629190101:02629_01_1901-0048:",
+    "g02629190102:02629_02_1901-0221:a",
     "g02629190101:02629_01_1901-0009:",
     "g02629190102:02629_02_1901-0169:",
+    "g02629190101:02629_01_1901-0029:",
+    "g02629190101:02629_01_1901-0017:",
     "g02629190101:02629_01_1901-0078:",
     "g02629190101:02629_01_1901-0084:a"
   ]

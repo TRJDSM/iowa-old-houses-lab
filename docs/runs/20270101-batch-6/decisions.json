@@ -1,0 +1,1143 @@
+{
+ "schema": "oih-next-batch-v1",
+ "date": "2027-01-01",
+ "entries": [
+  {
+   "key": "g02629190101:02629_01_1901-0003:",
+   "sheet": 3,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "feet": {
+    "spots": 15,
+    "ftWas": 39.3,
+    "ftNow": 6.3,
+    "ftMedian": 2.5,
+    "ftWorst": 22.1,
+    "moved": 37.2
+   },
+   "anchorBefore": [
+    [
+     41.58327715791747,
+     -93.62365512279324
+    ],
+    [
+     41.58385405494892,
+     -93.61973035688646
+    ],
+    [
+     41.579823603427066,
+     -93.62274934720298
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5832045,
+     -93.6236762
+    ],
+    [
+     41.5839898,
+     -93.6197698
+    ],
+    [
+     41.5797711,
+     -93.6224426
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.025312,
+      0.057794
+     ],
+     [
+      0.019594,
+      0.975095
+     ],
+     [
+      0.983111,
+      0.975095
+     ],
+     [
+      0.983111,
+      0.012905
+     ],
+     [
+      0.659626,
+      0.012905
+     ],
+     [
+      0.659883,
+      0.05499
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/south-screen-01.json",
+    "note": "Elm to Raccoon blocks have a different subdivision pattern from Vine and Market. Verify former rights-of-way across the tracks.",
+    "currentAnchors": [
+     [
+      41.58327715791747,
+      -93.62365512279324
+     ],
+     [
+      41.58385405494892,
+      -93.61973035688646
+     ],
+     [
+      41.579823603427066,
+      -93.62274934720298
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. The original was 39 ft off. Vine, Market and SW 6th meet 2, 8 and 9.",
+   "limitations": "Half the spots are within 3 ft, but one is 22 ft off. Nothing is shown south or east of it.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0008:",
+   "sheet": 8,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 8,
+    "ftWas": 15.9,
+    "ftNow": 1.3,
+    "ftMedian": 1.6,
+    "ftWorst": 2.5,
+    "moved": 48.1
+   },
+   "anchorBefore": [
+    [
+     41.5862421,
+     -93.6256452
+    ],
+    [
+     41.5870817,
+     -93.6214719
+    ],
+    [
+     41.5825892,
+     -93.6243339
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5861172,
+     -93.6254766
+    ],
+    [
+     41.5869176,
+     -93.6215758
+    ],
+    [
+     41.5826888,
+     -93.6242192
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.168889,
+      0.949095
+     ],
+     [
+      0.835111,
+      0.949095
+     ],
+     [
+      0.835111,
+      0.071905
+     ],
+     [
+      0.168889,
+      0.071905
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.835222,
+      0.110821
+     ],
+     [
+      0.741937,
+      0.109713
+     ],
+     [
+      0.741822,
+      0.116712
+     ],
+     [
+      0.666828,
+      0.115822
+     ],
+     [
+      0.666697,
+      0.123821
+     ],
+     [
+      0.209852,
+      0.118396
+     ],
+     [
+      0.210241,
+      0.07181
+     ],
+     [
+      0.168778,
+      0.07181
+     ],
+     [
+      0.168778,
+      0.94919
+     ],
+     [
+      0.835222,
+      0.94919
+     ]
+    ]
+   },
+   "before": {
+    "status": "candidate_pending_review",
+    "report": "docs/runs/20270101-batch-2/8.json",
+    "note": "Corrected position, at Sanborn's own scale. The old one squeezed the sheet. Remaining: Only nine clear spots on the ground shown. A small wall diagram for 409-411 Court Av, printed in the east margin, is not shown. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.5861172,
+      -93.6254766
+     ],
+     [
+      41.5869176,
+      -93.6215758
+     ],
+     [
+      41.5826888,
+      -93.6242192
+     ]
+    ]
+   },
+   "change": "Edge moved to meet 13 along Walnut. Its own Walnut label is covered there; W. Walnut is still named on 9.",
+   "limitations": "Only eight clear spots. A small wall diagram for 409-411 Court Av, printed in the east margin, is not shown.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0009:",
+   "sheet": 9,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 24,
+    "ftWas": 5.1,
+    "ftNow": 5.1,
+    "ftMedian": 6.2,
+    "ftWorst": 9.8,
+    "moved": 0.0
+   },
+   "anchorBefore": [
+    [
+     41.5866511,
+     -93.6229927
+    ],
+    [
+     41.5874829,
+     -93.6190375
+    ],
+    [
+     41.5832177,
+     -93.6218042
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5866511,
+     -93.6229927
+    ],
+    [
+     41.5874829,
+     -93.6190375
+    ],
+    [
+     41.5832177,
+     -93.6218042
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.008224,
+      0.079381
+     ],
+     [
+      0.193759,
+      0.080403
+     ],
+     [
+      0.208341,
+      0.95852
+     ],
+     [
+      0.008224,
+      0.957418
+     ],
+     [
+      0.008224,
+      0.989456
+     ],
+     [
+      0.983443,
+      0.989456
+     ],
+     [
+      0.983443,
+      0.010544
+     ],
+     [
+      0.008224,
+      0.010544
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.207539,
+      0.916795
+     ],
+     [
+      0.525191,
+      0.919973
+     ],
+     [
+      0.52593,
+      0.989551
+     ],
+     [
+      0.983552,
+      0.989551
+     ],
+     [
+      0.983552,
+      0.010449
+     ],
+     [
+      0.260904,
+      0.010449
+     ],
+     [
+      0.260959,
+      0.119915
+     ],
+     [
+      0.194286,
+      0.118742
+     ]
+    ]
+   },
+   "before": {
+    "status": "retained_original",
+    "report": "docs/runs/20270101-batch-2/decisions.json",
+    "note": "Removed the blank margin, compass and partial outlines west of 4th St that lay over 8. Awaiting owner review.",
+    "currentAnchors": [
+     [
+      41.5866511,
+      -93.6229927
+     ],
+     [
+      41.5874829,
+      -93.6190375
+     ],
+     [
+      41.5832177,
+      -93.6218042
+     ]
+    ]
+   },
+   "change": "Removed the margins that covered buildings on 3 and 13.",
+   "limitations": "Averages 5 ft off.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0013:",
+   "sheet": 13,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 10,
+    "ftWas": 22.2,
+    "ftNow": 4.4,
+    "ftMedian": 3.3,
+    "ftWorst": 15.6,
+    "moved": 85.7
+   },
+   "anchorBefore": [
+    [
+     41.5882929,
+     -93.6261235
+    ],
+    [
+     41.5890364,
+     -93.6220888
+    ],
+    [
+     41.5851821,
+     -93.6254503
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5883452,
+     -93.6262312
+    ],
+    [
+     41.5891048,
+     -93.6223158
+    ],
+    [
+     41.5849042,
+     -93.6250379
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.202417,
+      0.233907
+     ],
+     [
+      0.206678,
+      0.763095
+     ],
+     [
+      0.665111,
+      0.763095
+     ],
+     [
+      0.665111,
+      0.755095
+     ],
+     [
+      0.740111,
+      0.755095
+     ],
+     [
+      0.740111,
+      0.748095
+     ],
+     [
+      0.900111,
+      0.748095
+     ],
+     [
+      0.900111,
+      0.230216
+     ]
+    ]
+   },
+   "before": {
+    "status": "rejected",
+    "report": "data/controls/central-screen-01.json",
+    "note": "Opposite vectors on Grand and Walnut with an already skewed baseline. Neither simple model preserves 4th and Locust. Verify the historic aspect ratio and the 12 seam.",
+    "currentAnchors": [
+     [
+      41.5882929,
+      -93.6261235
+     ],
+     [
+      41.5890364,
+      -93.6220888
+     ],
+     [
+      41.5851821,
+      -93.6254503
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. The original was 22 ft off. 6th, Grand, Locust and Walnut meet 8, 9, 12 and 30. An earlier screen rejected stretched fits for this page; this one is not stretched.",
+   "limitations": "One of 10 spots is 16 ft off. The ground east of 4th St is margin from this page.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0017:",
+   "sheet": 17,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "feet": {
+    "spots": 13,
+    "ftWas": 5.5,
+    "ftNow": 5.5,
+    "ftMedian": 2.5,
+    "ftWorst": 18.0,
+    "moved": 0.0
+   },
+   "anchorBefore": [
+    [
+     41.5882018,
+     -93.6325746
+    ],
+    [
+     41.5851981,
+     -93.6325553
+    ],
+    [
+     41.5881854,
+     -93.6372782
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5882018,
+     -93.6325746
+    ],
+    [
+     41.5851981,
+     -93.6325553
+    ],
+    [
+     41.5881854,
+     -93.6372782
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.657783,
+      0.043654
+     ],
+     [
+      0.07492,
+      0.178935
+     ],
+     [
+      0.073493,
+      0.973441
+     ],
+     [
+      0.517676,
+      0.975095
+     ],
+     [
+      0.970144,
+      0.975095
+     ],
+     [
+      0.86743,
+      0.634367
+     ],
+     [
+      0.850335,
+      0.638374
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/south-screen-01.json",
+    "note": "Woodland looks close but the Linden redevelopment interrupts the approach to Grand. Confirm corners at the diagonal and west side.",
+    "currentAnchors": [
+     [
+      41.5882018,
+      -93.6325746
+     ],
+     [
+      41.5851981,
+      -93.6325553
+     ],
+     [
+      41.5881854,
+      -93.6372782
+     ]
+    ]
+   },
+   "change": "New page at its original position, which fits better than any other. Woodland, High, 12th and Grand meet 16, 18, 24 and 26.",
+   "limitations": "One of 13 spots is 18 ft off.",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0029:",
+   "sheet": 29,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": true,
+   "feet": {
+    "spots": 15,
+    "ftWas": 2.4,
+    "ftNow": 2.4,
+    "ftMedian": 0.8,
+    "ftWorst": 9.0,
+    "moved": 0.0
+   },
+   "anchorBefore": [
+    [
+     41.5937349,
+     -93.626183
+    ],
+    [
+     41.5937172,
+     -93.6222302
+    ],
+    [
+     41.5901951,
+     -93.6261347
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5937349,
+     -93.626183
+    ],
+    [
+     41.5937172,
+     -93.6222302
+    ],
+    [
+     41.5901951,
+     -93.6261347
+    ]
+   ],
+   "displayBefore": {
+    "k": [
+     [
+      0.102873,
+      0.198775
+     ],
+     [
+      0.100747,
+      0.372762
+     ],
+     [
+      0.155919,
+      0.372486
+     ],
+     [
+      0.148352,
+      0.991688
+     ],
+     [
+      0.981959,
+      0.98752
+     ],
+     [
+      0.985417,
+      0.070692
+     ],
+     [
+      0.159595,
+      0.071587
+     ],
+     [
+      0.158045,
+      0.1985
+     ]
+    ]
+   },
+   "displayAfter": {
+    "k": [
+     [
+      0.155804,
+      0.372581
+     ],
+     [
+      0.1491,
+      0.921198
+     ],
+     [
+      0.562446,
+      0.919348
+     ],
+     [
+      0.562277,
+      0.932362
+     ],
+     [
+      0.982288,
+      0.930482
+     ],
+     [
+      0.985531,
+      0.070597
+     ],
+     [
+      0.159483,
+      0.071492
+     ],
+     [
+      0.157933,
+      0.198406
+     ],
+     [
+      0.102761,
+      0.198681
+     ],
+     [
+      0.100632,
+      0.372857
+     ]
+    ]
+   },
+   "before": {
+    "status": "approved",
+    "report": "docs/runs/20261231-next-batch/decisions.json",
+    "note": "First display. 18 of 20 modern block edges within 2 m; held-out error 1.32 m. Remaining: Edges between 4th and 5th differ by 1 to 3 m in mixed directions. Large later redevelopment there. Approved by Tyler as displayed on January 1, 2027.",
+    "currentAnchors": [
+     [
+      41.5937349,
+      -93.626183
+     ],
+     [
+      41.5937172,
+      -93.6222302
+     ],
+     [
+      41.5901951,
+      -93.6261347
+     ]
+    ]
+   },
+   "change": "Removed the margin and scale bar south of Park that covered houses on 30.",
+   "limitations": "",
+   "status": "retained_original"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0030:",
+   "sheet": 30,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-low",
+   "wasApproved": false,
+   "feet": {
+    "spots": 20,
+    "ftWas": 6.5,
+    "ftNow": 8.0,
+    "ftMedian": 7.0,
+    "ftWorst": 22.1,
+    "moved": 19.7
+   },
+   "anchorBefore": [
+    [
+     41.5909558,
+     -93.626245
+    ],
+    [
+     41.5909558,
+     -93.622245
+    ],
+    [
+     41.5874576,
+     -93.6260625
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.590945,
+     -93.6262179
+    ],
+    [
+     41.5909431,
+     -93.6221729
+    ],
+    [
+     41.5874016,
+     -93.626221
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.191002,
+      0.689506
+     ],
+     [
+      0.26261,
+      0.918141
+     ],
+     [
+      0.983111,
+      0.754073
+     ],
+     [
+      0.983111,
+      0.145905
+     ],
+     [
+      0.570111,
+      0.145905
+     ],
+     [
+      0.570111,
+      0.132905
+     ],
+     [
+      0.101143,
+      0.132905
+     ],
+     [
+      0.193356,
+      0.689012
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/central-screen-01.json",
+    "note": "Park and Chestnut offsets differ from the diagonal at Grand. Confirm southern non-collinear checks and the 28 and 12 seams before moving.",
+    "currentAnchors": [
+     [
+      41.5909558,
+      -93.626245
+     ],
+     [
+      41.5909558,
+      -93.622245
+     ],
+     [
+      41.5874576,
+      -93.6260625
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. Park, 6th, Chestnut and Grand meet 12, 13, 28 and 29.",
+   "limitations": "Averages 8 ft off, and the original averaged 6.5 ft at the same spots. The joins are much better here, but most of these blocks were rebuilt, so the modern lines are a weak check.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0042:",
+   "sheet": 42,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate-low",
+   "wasApproved": false,
+   "feet": {
+    "spots": 3,
+    "ftWas": 7.7,
+    "ftNow": 7.1,
+    "ftMedian": 2.5,
+    "ftWorst": 16.4,
+    "moved": 12.2
+   },
+   "anchorBefore": [
+    [
+     41.5967421,
+     -93.6262459
+    ],
+    [
+     41.5967421,
+     -93.62221
+    ],
+    [
+     41.5932028,
+     -93.6262459
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5967346,
+     -93.6262973
+    ],
+    [
+     41.5967509,
+     -93.6222524
+    ],
+    [
+     41.5931915,
+     -93.6262717
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "k": [
+     [
+      0.183788,
+      0.171845
+     ],
+     [
+      0.184121,
+      0.920673
+     ],
+     [
+      0.983111,
+      0.927548
+     ],
+     [
+      0.983111,
+      0.012905
+     ],
+     [
+      0.199429,
+      0.012905
+     ],
+     [
+      0.195822,
+      0.172044
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/central-screen-01.json",
+    "note": "Crocker and 6th appear close. Most northeastern streets lack matching parcel support. Need independent northern references near 50.",
+    "currentAnchors": [
+     [
+      41.5967421,
+      -93.6262459
+     ],
+     [
+      41.5967421,
+      -93.62221
+     ],
+     [
+      41.5932028,
+      -93.6262459
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. 6th, School and Crocker meet 29 and 41.",
+   "limitations": "Only three clear spots on the ground shown, averaging 7 ft off. 4th St shifts at School as printed.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190101:02629_01_1901-0053:",
+   "sheet": 53,
+   "part": null,
+   "review": "pending",
+   "confidence": "moderate",
+   "wasApproved": false,
+   "feet": {
+    "spots": 6,
+    "ftWas": 5.7,
+    "ftNow": 4.2,
+    "ftMedian": 3.3,
+    "ftWorst": 9.0,
+    "moved": 19.1
+   },
+   "anchorBefore": [
+    [
+     41.6037999,
+     -93.6585566
+    ],
+    [
+     41.6038379,
+     -93.6546851
+    ],
+    [
+     41.6003528,
+     -93.6584966
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.6037663,
+     -93.6585779
+    ],
+    [
+     41.6038126,
+     -93.6548975
+    ],
+    [
+     41.6003539,
+     -93.658501
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.603765282417186,
+      -93.65865878791207
+     ],
+     [
+      41.6038161615371,
+      -93.65461439230769
+     ],
+     [
+      41.60022911316721,
+      -93.65857909879291
+     ]
+    ],
+    "k": [
+     [
+      0.045174,
+      0.938933
+     ],
+     [
+      0.430812,
+      0.94145
+     ],
+     [
+      0.430777,
+      0.945332
+     ],
+     [
+      0.983111,
+      0.95821
+     ],
+     [
+      0.983111,
+      0.012905
+     ],
+     [
+      0.011889,
+      0.012905
+     ],
+     [
+      0.011889,
+      0.975095
+     ],
+     [
+      0.044849,
+      0.975095
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "data/controls/university-screen-01.json",
+    "note": "Few surviving internal parcels in the large institutional tract. Verify Carpenter and historic frontage at both limits using pre-campus evidence.",
+    "currentAnchors": [
+     [
+      41.6037999,
+      -93.6585566
+     ],
+     [
+      41.6038379,
+      -93.6546851
+     ],
+     [
+      41.6003528,
+      -93.6584966
+     ]
+    ]
+   },
+   "change": "New page, placed at Sanborn's own scale. University meets 54.",
+   "limitations": "Only six clear spots, one 9 ft off. Only its south edge touches another page.",
+   "status": "candidate_pending_review"
+  },
+  {
+   "key": "g02629190102:02629_02_1901-0221:a",
+   "sheet": 221,
+   "part": "a",
+   "review": "pending",
+   "confidence": "moderate-high",
+   "wasApproved": false,
+   "feet": {
+    "spots": 22,
+    "ftWas": 1.8,
+    "ftNow": 1.8,
+    "ftMedian": 0.8,
+    "ftWorst": 11.5,
+    "moved": 0.0
+   },
+   "anchorBefore": [
+    [
+     41.5821753,
+     -93.5728973
+    ],
+    [
+     41.5821705,
+     -93.5688756
+    ],
+    [
+     41.5803384,
+     -93.5728851
+    ]
+   ],
+   "anchorAfter": [
+    [
+     41.5821753,
+     -93.5728973
+    ],
+    [
+     41.5821705,
+     -93.5688756
+    ],
+    [
+     41.5803384,
+     -93.5728851
+    ]
+   ],
+   "displayBefore": null,
+   "displayAfter": {
+    "r": "full",
+    "a": [
+     [
+      41.5821753,
+      -93.57289730000001
+     ],
+     [
+      41.582170500000004,
+      -93.5688756
+     ],
+     [
+      41.57864275362326,
+      -93.57287383846155
+     ]
+    ],
+    "k": [
+     [
+      0.011888,
+      0.526095
+     ],
+     [
+      0.432903,
+      0.526095
+     ],
+     [
+      0.482903,
+      0.820095
+     ],
+     [
+      0.983112,
+      0.820095
+     ],
+     [
+      0.983112,
+      0.012905
+     ],
+     [
+      0.011888,
+      0.012905
+     ]
+    ]
+   },
+   "before": {
+    "status": "deferred",
+    "report": "docs/runs/20261222T060844Z-se-corridor/README.md",
+    "note": "The 52% source split cut projects 3.66–6.30 m apart from 221b. No verified ground control.",
+    "currentAnchors": [
+     [
+      41.5821753,
+      -93.5728973
+     ],
+     [
+      41.5821705,
+      -93.5688756
+     ],
+     [
+      41.5803384,
+      -93.5728851
+     ]
+    ]
+   },
+   "change": "New page part at its original position. It already fits within 2 ft.",
+   "limitations": "It stands apart from the rest of the map, so no neighbor confirms it. The boxed south-west inset is not shown.",
+   "status": "retained_original"
+  }
+ ]
+}

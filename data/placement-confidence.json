@@ -1121,7 +1121,7 @@
       "key": "g02629190101:02629_01_1901-0053:",
       "sheet": 53,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -1131,6 +1131,16 @@
             "data/controls/university-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate",
+          "reason": "New page, placed at Sanborn's own scale. University meets 54. Remaining: Only six clear spots, one 9 ft off. Only its south edge touches another page.",
+          "source": [
+            "docs/runs/20270101-batch-6/README.md",
+            "docs/runs/20270101-batch-6/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -5916,7 +5926,7 @@
       "key": "g02629190102:02629_02_1901-0221:a",
       "sheet": 221,
       "part": "a",
-      "confidence": "moderate-low",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -5957,6 +5967,16 @@
             ]
           },
           "limitations": "Wabash, English and north Maury are visible in the archive crop. Actual crop rounding and PBX are unverified. Live browser and PBX coverage unverified."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "New page part at its original position. It already fits within 2 ft. Remaining: It stands apart from the rest of the map, so no neighbor confirms it. The boxed south-west inset is not shown.",
+          "source": [
+            "docs/runs/20270101-batch-6/README.md",
+            "docs/runs/20270101-batch-6/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -6226,6 +6246,16 @@
           "source": [
             "docs/runs/20270101-batch-2/README.md",
             "docs/runs/20270101-batch-2/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Removed the margins that covered buildings on 3 and 13. Remaining: Averages 5 ft off.",
+          "source": [
+            "docs/runs/20270101-batch-6/README.md",
+            "docs/runs/20270101-batch-6/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
@@ -6678,6 +6708,16 @@
           "source": [
             "docs/runs/20270101-batch-2/README.md",
             "docs/runs/20270101-batch-2/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Edge moved to meet 13 along Walnut. Its own Walnut label is covered there; W. Walnut is still named on 9. Remaining: Only eight clear spots. A small wall diagram for 409-411 Court Av, printed in the east margin, is not shown.",
+          "source": [
+            "docs/runs/20270101-batch-6/README.md",
+            "docs/runs/20270101-batch-6/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
@@ -7888,7 +7928,7 @@
       "key": "g02629190101:02629_01_1901-0013:",
       "sheet": 13,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -7898,6 +7938,16 @@
             "data/controls/central-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "New page, placed at Sanborn's own scale. The original was 22 ft off. 6th, Grand, Locust and Walnut meet 8, 9, 12 and 30. An earlier screen rejected stretched fits for this page; this one is not stretched. Remaining: One of 10 spots is 16 ft off. The ground east of 4th St is margin from this page.",
+          "source": [
+            "docs/runs/20270101-batch-6/README.md",
+            "docs/runs/20270101-batch-6/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "rejected",
@@ -8787,6 +8837,16 @@
             "docs/runs/20261231-next-batch/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Removed the margin and scale bar south of Park that covered houses on 30. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270101-batch-6/README.md",
+            "docs/runs/20270101-batch-6/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -8798,7 +8858,7 @@
       "key": "g02629190101:02629_01_1901-0030:",
       "sheet": 30,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -8808,6 +8868,16 @@
             "data/controls/central-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-low",
+          "reason": "New page, placed at Sanborn's own scale. Park, 6th, Chestnut and Grand meet 12, 13, 28 and 29. Remaining: Averages 8 ft off, and the original averaged 6.5 ft at the same spots. The joins are much better here, but most of these blocks were rebuilt, so the modern lines are a weak check.",
+          "source": [
+            "docs/runs/20270101-batch-6/README.md",
+            "docs/runs/20270101-batch-6/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -8962,7 +9032,7 @@
       "key": "g02629190101:02629_01_1901-0003:",
       "sheet": 3,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -8972,6 +9042,16 @@
             "data/controls/south-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate",
+          "reason": "New page, placed at Sanborn's own scale. The original was 39 ft off. Vine, Market and SW 6th meet 2, 8 and 9. Remaining: Half the spots are within 3 ft, but one is 22 ft off. Nothing is shown south or east of it.",
+          "source": [
+            "docs/runs/20270101-batch-6/README.md",
+            "docs/runs/20270101-batch-6/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -9274,7 +9354,7 @@
       "key": "g02629190101:02629_01_1901-0017:",
       "sheet": 17,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -9284,6 +9364,16 @@
             "data/controls/south-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate",
+          "reason": "New page at its original position, which fits better than any other. Woodland, High, 12th and Grand meet 16, 18, 24 and 26. Remaining: One of 13 spots is 18 ft off.",
+          "source": [
+            "docs/runs/20270101-batch-6/README.md",
+            "docs/runs/20270101-batch-6/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -9587,7 +9677,7 @@
       "key": "g02629190101:02629_01_1901-0042:",
       "sheet": 42,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-low",
       "history": [
         {
           "date": "2026-12-21",
@@ -9597,6 +9687,16 @@
             "data/controls/central-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-low",
+          "reason": "New page, placed at Sanborn's own scale. 6th, School and Crocker meet 29 and 41. Remaining: Only three clear spots on the ground shown, averaging 7 ft off. 4th St shifts at School as printed.",
+          "source": [
+            "docs/runs/20270101-batch-6/README.md",
+            "docs/runs/20270101-batch-6/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
