@@ -1,0 +1,179 @@
+{
+ "key": "g02629190102:02629_02_1901-0180:",
+ "sheet": 180,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 2,
+  "ftWas": 8.6,
+  "ftNow": 0.8,
+  "ftMedian": 0.8,
+  "ftWorst": 1.6,
+  "moved": 9.8
+ },
+ "anchorBefore": [
+  [
+   41.5945531,
+   -93.615346
+  ],
+  [
+   41.5953332,
+   -93.6115312
+  ],
+  [
+   41.5910721,
+   -93.6140667
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5945460584,
+   -93.6153433802
+  ],
+  [
+   41.5953231731,
+   -93.6114341631
+  ],
+  [
+   41.5910937214,
+   -93.6141164364
+  ]
+ ],
+ "displayBefore": {
+  "k": [
+   [
+    0.546348,
+    0.94257
+   ],
+   [
+    0.930111,
+    0.943011
+   ],
+   [
+    0.930111,
+    0.012906
+   ],
+   [
+    0.011889,
+    0.012906
+   ],
+   [
+    0.011889,
+    0.952062
+   ],
+   [
+    0.546219,
+    0.95554
+   ]
+  ]
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.011889,
+    0.944094
+   ],
+   [
+    0.164889,
+    0.944094
+   ],
+   [
+    0.164889,
+    0.964094
+   ],
+   [
+    0.375111,
+    0.964094
+   ],
+   [
+    0.375111,
+    0.944094
+   ],
+   [
+    0.434889,
+    0.944094
+   ],
+   [
+    0.434889,
+    0.980094
+   ],
+   [
+    0.634111,
+    0.980094
+   ],
+   [
+    0.634111,
+    0.944094
+   ],
+   [
+    0.734889,
+    0.944094
+   ],
+   [
+    0.734889,
+    0.963094
+   ],
+   [
+    0.785111,
+    0.963094
+   ],
+   [
+    0.785111,
+    0.944094
+   ],
+   [
+    0.941111,
+    0.944094
+   ],
+   [
+    0.941111,
+    0.095906
+   ],
+   [
+    0.919111,
+    0.095906
+   ],
+   [
+    0.919111,
+    0.045906
+   ],
+   [
+    0.755111,
+    0.045906
+   ],
+   [
+    0.755111,
+    0.012906
+   ],
+   [
+    0.011889,
+    0.012906
+   ]
+  ]
+ },
+ "before": {
+  "status": "candidate_pending_review",
+  "report": "docs/runs/20270101-batch-5/180.json",
+  "note": "New page, placed at Sanborn's own scale. E 6th, Lyon and Des Moines meet 181, 153 and 152. Remaining: Only two clear spots. The joins with its neighbors carry this one. Awaiting owner review.",
+  "currentAnchors": [
+   [
+    41.594546,
+    -93.6152446
+   ],
+   [
+    41.5953393,
+    -93.6113412
+   ],
+   [
+    41.5910988,
+    -93.6139921
+   ]
+  ]
+ },
+ "change": "Moved about 31 ft west. The railroad tracks now run straight into 152, and the street corners it shares with 152, 181 and 190 agree within about 11 ft, where all three were 31 to 37 ft off.",
+ "limitations": "Few modern lines survive. One of seven clear areas is 28 ft off. The joins with 152, 181 and 190 are the main evidence.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-8/README.md"
+}

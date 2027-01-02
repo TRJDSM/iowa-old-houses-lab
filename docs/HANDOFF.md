@@ -4,7 +4,7 @@ Updated 2027-01-01. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 140 protected approvals, 27 pending placements, 92 deferred, one rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 132 protected approvals, 35 pending placements, 92 deferred, one rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
@@ -30,9 +30,11 @@ After each batch send one TYLER: CHECK THIS list by page number, new pages first
 - **Batch 7, pending review:** Tyler looked at 48 and did not approve it. 48 and 49 were moved to true scale, and 49 was split along 8th. Approved 165 was re-checked at Tyler's request and turned about one degree; new page 164 now fits beside it. Edges recut: 39, 41, 42, 47, 65a, 66, 67, 163 and 166. 39, 65a, 65c and 165 were approved and are pending again. [Report](runs/20270101-batch-7/README.md). Published and verified byte for byte on both sites: [lab 1ab9421](https://github.com/TRJDSM/iowa-old-houses-lab/commit/1ab9421aa1cbe8cf03dfd0ae815f3a26b71092a4), [main 02f761b](https://github.com/TRJDSM/iowa-old-houses/commit/02f761b49ebfcd10932b9cfc6997ad3cdc459964).
 - **Viewer note:** the second piece of 49 and the trimmed frame of 65 live in `data/controls/revised-display-pieces-20270101.json`, added by one line after the 47 trim in both viewers.
 - **Owner approval of 54, January 1, 2027.** Tyler approved 38 new pages and 16 trims as live at lab `1ab9421` and main `02f761b`. [Record](review-20270101-fifty-four.md). Tyler also confirmed the batch 7 work stays, and the rule: if a change is not clearly better, put it back.
-- **Now:** 167 visible, 140 approved, 27 pending.
-- **In progress, batch 8:** fix 154, 170a, 41, 180, 38 and 47 (only those and their neighbors, no new pages), and make the viewers load Library of Congress scans more gently. On January 1 the Library server returned 503 or no answer for sizes it had not already cached, including 80, 26 and 40.
-- **Next:** publish batch 8 to both maps as pending, then Tyler reviews what is left.
+- **Batch 8, pending review:** 38 split at 13th and 14th (38 was wrong, not 47), 180 moved 31 ft west onto 152's tracks, 153 turned slightly. Edges recut: 37, 47, 152, 154, 163, 169, 170a, 171, 173, 181 and 190. Eight approved sheets are pending again: 37, 152, 153, 169, 171, 173, 181 and 190. The same publication carries Tyler's 54 approvals. [Report](runs/20270101-batch-8/README.md). PUB8
+- **Viewer notes:** display pieces for 38, 49 and 65 live in `data/controls/revised-display-pieces-20270101b.json`. Both viewers now load Library of Congress pages through one small queue; the exact change is in `data/controls/viewer-loader-20270101.json`.
+- **Now:** 167 visible, 132 approved, 35 pending.
+- **In progress:** nothing.
+- **Next:** Tyler reviews the 35 pending placements. Nothing is approved until Tyler says so.
 
 ## Owner approval of 20 more placements · January 1, 2027
 

@@ -5029,6 +5029,16 @@
             "docs/runs/20270101-batch-7/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Removed the bottom margin, scale bar and printed 38 that lay over 38. Not moved. 47 was right and 38 was wrong. Remaining: It averages 6 ft off.",
+          "source": [
+            "docs/runs/20270101-batch-8/README.md",
+            "docs/runs/20270101-batch-8/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -5040,7 +5050,7 @@
       "key": "g02629190102:02629_02_1901-0153:",
       "sheet": 153,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-20",
@@ -5061,6 +5071,16 @@
             "data/controls/east-screen-01.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Moved, a small turn. The old position leaned 7 to 11 ft at the north. Lot lines now average 1.5 ft off, down from 3.0, and its joins with 152, 163, 180 and 181 all closed up. Houses and stores cut off along E Walnut, E 7th and Pennsylvania are shown in full. Remaining: It meets 154 about 8 ft off north-south along the alley. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270101-batch-8/README.md",
+            "docs/runs/20270101-batch-8/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -6175,6 +6195,16 @@
             "docs/runs/20270101-batch-5/190.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Shows the house at 831 E 6th that the corner of 180 covered. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270101-batch-8/README.md",
+            "docs/runs/20270101-batch-8/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -7948,6 +7978,16 @@
             "docs/runs/20270101-batch-1/152.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Top and right margins trimmed to meet 180 and 153. The printed 152 and 180 are gone. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270101-batch-8/README.md",
+            "docs/runs/20270101-batch-8/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -8083,6 +8123,16 @@
             "docs/runs/20261231-next-batch/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate",
+          "reason": "Left edge recut along S.E. 4th so its first lot line and house numbers show. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270101-batch-8/README.md",
+            "docs/runs/20270101-batch-8/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -8511,6 +8561,16 @@
             "docs/runs/20261231-next-batch/171.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Bottom margin and printed 170 that covered 170a removed. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270101-batch-8/README.md",
+            "docs/runs/20270101-batch-8/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -8540,6 +8600,16 @@
           "source": [
             "docs/runs/20270101-batch-4/README.md",
             "docs/runs/20270101-batch-4/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Edge recut along E Raccoon and S.E. 4th. The houses at the top right, hidden under the margins of 169, 171 and 173, are shown in full. Not moved.",
+          "source": [
+            "docs/runs/20270101-batch-8/README.md",
+            "docs/runs/20270101-batch-8/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
@@ -8760,6 +8830,16 @@
             "docs/runs/20270101-batch-2/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate",
+          "reason": "Edges recut along E 7th, the alley and E Walnut. Removed the scale bar and compass that hid parts of houses, and restored the full front of 714 to 718 E Walnut. Not moved: measurements do not support a move.",
+          "source": [
+            "docs/runs/20270101-batch-8/README.md",
+            "docs/runs/20270101-batch-8/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -8799,6 +8879,16 @@
           "source": [
             "docs/runs/20270101-batch-7/README.md",
             "docs/runs/20270101-batch-7/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Removed the margin that covered the fronts along the north side of E Walnut. Not moved.",
+          "source": [
+            "docs/runs/20270101-batch-8/README.md",
+            "docs/runs/20270101-batch-8/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
@@ -8873,6 +8963,16 @@
             "docs/runs/20270101-batch-1/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate",
+          "reason": "Bottom margin and scale bar that covered 170a removed. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270101-batch-8/README.md",
+            "docs/runs/20270101-batch-8/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -10122,6 +10222,16 @@
             "docs/review-20261220-twelve-originals.md"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Right margin trimmed along 15th where the corrected 38 now sits. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270101-batch-8/README.md",
+            "docs/runs/20270101-batch-8/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -10151,6 +10261,16 @@
           "source": [
             "docs/runs/20270101-batch-5/README.md",
             "docs/runs/20270101-batch-5/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Split at 13th and 14th. Sanborn drew both streets too narrow, so everything west of 13th sat 21 to 23 ft too far east. The part from 13th to 14th now sits 22 ft farther west and the part from 14th to 15th 53 ft farther west. Nothing is stretched. East of 13th did not move. Remaining: No modern lines survive from 14th to 15th. That part rests on the printed 66 ft width of 14th and on 37, and meets 37 within about 5 ft east-west and 5 to 11 ft north-south. Street names repeat where the streets were widened.",
+          "source": [
+            "docs/runs/20270101-batch-8/README.md",
+            "docs/runs/20270101-batch-8/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
@@ -10858,7 +10978,7 @@
       "key": "g02629190102:02629_02_1901-0180:",
       "sheet": 180,
       "part": null,
-      "confidence": "moderate",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -10876,6 +10996,16 @@
           "source": [
             "docs/runs/20270101-batch-5/README.md",
             "docs/runs/20270101-batch-5/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Moved about 31 ft west. The railroad tracks now run straight into 152, and the street corners it shares with 152, 181 and 190 agree within about 11 ft, where all three were 31 to 37 ft off. Remaining: Few modern lines survive. One of seven clear areas is 28 ft off. The joins with 152, 181 and 190 are the main evidence.",
+          "source": [
+            "docs/runs/20270101-batch-8/README.md",
+            "docs/runs/20270101-batch-8/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
@@ -10929,6 +11059,16 @@
             "docs/runs/20270101-batch-5/181.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-01",
+          "confidence": "moderate-high",
+          "reason": "Left edge now shows the lots and house numbers along E 6th that 180 covered, and the full feed mill note on Des Moines St. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270101-batch-8/README.md",
+            "docs/runs/20270101-batch-8/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
