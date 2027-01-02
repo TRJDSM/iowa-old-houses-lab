@@ -36,6 +36,11 @@ After each batch send one TYLER: CHECK THIS list by page number, new pages first
 - **Main map note:** another session changed the main map's controls and credits on January 1 (main `1bfcd44`). Fetch and build on top of it; never publish from an older copy.
 - **Now:** 167 visible, 166 approved, 1 pending (199), 92 deferred.
 - **In progress, batch 9 (Tyler, January 2):** fix 199 near E 9th and Filmore. Then test leftovers with 1891 and 1957 as extra witnesses, each first lined up to today's lots or approved 1901 sheets: 155, 32, 25, 1, 4, 10a, 10b and 14, then 72, 23, 44 and 93. Place a sheet only if lots, neighbors and old maps agree. Otherwise leave it off and record why.
+  - **199 and 192:** 199 itself fits. 192 is the one off, about 10 to 15 ft too far north along Filmore. Plan: refit 192, recut both edges.
+  - **13 (approved, live) is about 31 ft too far south.** Seven corners it shares with 8 agree on that, and so do today's lots, 1891 page 4 and 1957 page 43a. Plan: move it and return it to pending. 30, 12 and 9 were checked and stay.
+  - **Good trial positions:** 14, 10a, 10b, 4, 31 and 32, by corners drawn on both pages, with 1891 as a separate check where it has enough buildings. 155 by 1891 and 1957. [Trial positions and tools](runs/20270102-batch-9/). Not trimmed, not on the map.
+  - **1:** its approved neighbors 2 and 6 disagree by about 30 ft north-south. Not settled.
+  - **Still to test:** 72, 25, 44, 23, 93.
 - **Next:** publish batch 9 to both maps as pending, then one short list for Tyler, least certain first.
 
 ## Owner approval of 20 more placements · January 1, 2027
