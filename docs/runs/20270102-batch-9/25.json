@@ -1,0 +1,112 @@
+{
+ "key": "g02629190101:02629_01_1901-0025:",
+ "sheet": 25,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 7,
+  "ftWas": 20.5,
+  "ftNow": 7.9,
+  "ftMedian": 5.7,
+  "ftWorst": 19.7,
+  "moved": 30.2
+ },
+ "anchorBefore": [
+  [
+   41.5919847,
+   -93.6333184
+  ],
+  [
+   41.5919113,
+   -93.6294364
+  ],
+  [
+   41.5885868,
+   -93.6334331
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.59197935613268,
+   -93.63341917220782
+  ],
+  [
+   41.59195518650719,
+   -93.62937431117977
+  ],
+  [
+   41.58843363304953,
+   -93.63345711891074
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.327715,
+    0.368873
+   ],
+   [
+    0.029454,
+    0.368873
+   ],
+   [
+    0.029454,
+    0.680867
+   ],
+   [
+    0.33904,
+    0.680867
+   ],
+   [
+    0.388603,
+    0.883532
+   ],
+   [
+    0.943589,
+    0.934033
+   ],
+   [
+    0.943589,
+    0.56041
+   ],
+   [
+    0.937502,
+    0.56041
+   ],
+   [
+    0.937502,
+    0.093446
+   ],
+   [
+    0.327715,
+    0.093446
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/sheet25-scale-diagnostic-01.json",
+  "note": "Do not force scale change; acquire independent northern and western controls.",
+  "currentAnchors": [
+   [
+    41.5919847,
+    -93.6333184
+   ],
+   [
+    41.5919113,
+    -93.6294364
+   ],
+   [
+    41.5885868,
+    -93.6334331
+   ]
+  ]
+ },
+ "change": "New page, at Sanborn's own scale. 15 corners shared with 40 and 10 shared with 26a agree within about 4 ft, and the old maps agree within 9 ft.",
+ "limitations": "It meets 27 about 16 ft off north-south and 24 about 17 ft off east-west.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270102-batch-9/README.md"
+}

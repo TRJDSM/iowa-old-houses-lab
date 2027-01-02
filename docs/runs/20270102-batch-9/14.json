@@ -1,0 +1,124 @@
+{
+ "key": "g02629190101:02629_01_1901-0014:",
+ "sheet": 14,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 22,
+  "ftWas": 65.5,
+  "ftNow": 3.1,
+  "ftMedian": 2.5,
+  "ftWorst": 9.0,
+  "moved": 113.9
+ },
+ "anchorBefore": [
+  [
+   41.589912456530485,
+   -93.62371558718836
+  ],
+  [
+   41.590464246781785,
+   -93.61973070353166
+  ],
+  [
+   41.586415275113175,
+   -93.62285152242828
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.58948381153313,
+   -93.62399223723004
+  ],
+  [
+   41.59031224360433,
+   -93.62010189218712
+  ],
+  [
+   41.58607329927641,
+   -93.62269390741135
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.31418,
+    0.045704
+   ],
+   [
+    0.194179,
+    0.401195
+   ],
+   [
+    0.166317,
+    0.493891
+   ],
+   [
+    0.171319,
+    0.933022
+   ],
+   [
+    0.221318,
+    0.933022
+   ],
+   [
+    0.221318,
+    0.947046
+   ],
+   [
+    0.804397,
+    0.947046
+   ],
+   [
+    0.804397,
+    0.493913
+   ],
+   [
+    0.828679,
+    0.399412
+   ],
+   [
+    0.907993,
+    0.135296
+   ],
+   [
+    0.664324,
+    0.085276
+   ],
+   [
+    0.642894,
+    0.076129
+   ],
+   [
+    0.324926,
+    0.018182
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/south-screen-01.json",
+  "note": "Oblique downtown grid in a clipped mask gives weak support. Identify west and east street corners independently of 10a.",
+  "currentAnchors": [
+   [
+    41.589912456530485,
+    -93.62371558718836
+   ],
+   [
+    41.590464246781785,
+    -93.61973070353166
+   ],
+   [
+    41.586415275113175,
+    -93.62285152242828
+   ]
+  ]
+ },
+ "change": "New page, at Sanborn's own scale. It sat about 114 ft off. Street corners meet the corrected 13 within 5 ft and 9 and 30 within 8 to 10 ft.",
+ "limitations": "Most of it was rebuilt, so few old buildings are left to compare. It does not meet 32 exactly along Chestnut.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270102-batch-9/README.md"
+}

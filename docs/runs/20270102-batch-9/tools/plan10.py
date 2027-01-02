@@ -1,0 +1,45 @@
+import json
+_p=lambda *b:[(b[0],b[1]),(b[2],b[1]),(b[2],b[3]),(b[0],b[3])]
+_x=lambda sx,sy,*L:[(x/sx,y/sy) for x,y in L]
+def own(ip): return {
+ '14':_x(14,16.4,(455,30),(900,125),(930,140),(1271,222),(1160,655),(1126,810),(1126,1553),(310,1553),(310,1530),(240,1530),(233,810),(272,658),(440,75)),
+ '10a':_x(14,16.45,(318,205),(805,352),(818,352),(818,1500),(545,1500),(545,1548),(142,1548),(138,740),(158,615),(290,205)),
+ '10b':_x(14,16.45,(903,170),(1376,170),(1376,1546),(903,1546)),
+ '4':_x(14,16.45,(207,107),(655,107),(655,126),(1375,126),(1375,1400),(1180,1400),(1180,1632),(207,1632)),
+ '32':_x(14,16.45,(20,20),(1270,20),(1270,98),(1376,98),(1376,1440),(487,1440),(487,1604),(74,1604),(74,1290),(27,1290),(27,985),(55,985),(55,330),(20,330)),
+ '31':_x(14,16.4,(95,25),(1362,25),(1362,1565),(66,1565),(66,880),(38,880),(38,780),(66,780),(66,130),(95,130)),
+ '155':_x(11.5,13.57,(108,38),(1016,38),(1016,300),(1026,300),(1026,645),(1006,645),(1006,700),(1021,700),(1021,1300),(14,1287),(14,436),(62,436),(62,76),(108,76)),
+ '25':_x(11.5,13.47,(377,126),(1078,126),(1078,755),(1085,755),(1085,1258),(447,1190),(390,917),(34,917),(34,497),(377,497)),
+ '23':_x(11.5,13.46,(20,110),(1140,110),(1140,1243),(715,1243),(715,1232),(20,1232)),
+ '93':[(1.2,5.7),(13.9,5.7),(13.9,2.3),(17,2.3),(17,3.6),(44.2,3.6),(44.2,1.7),(48.9,1.7),(48.9,3.6),(49.2,3.6),(49.2,4.4),(50.6,4.4),(50.6,3.6),(52.2,3.6),(52.2,4.5),(54,4.5),(54,3.45),(62,3.45),(62,3.3),(79.5,3.3),(79.5,2.0),(82.8,2.0),(82.8,2.65),(94,2.65),(94,14.6),(98.3,14.6),(98.3,99),(3.2,99),(3.2,37),(1.2,37)],
+ '13':[(20.2,23.4),(90,23.0),(90,78.0),(20.5,78.0)],
+ '199':[(17.6,62.7),(1.2,62.7),(1.2,8),(28.2,8),(28.2,10.2),(30.2,10.2),(30.2,12.3),(50.5,12.3),(50.5,11.6),(91.6,11.6),(90.2,58),(90.2,63.5),(94.2,74),(95.6,79.3),(70.9,85.2),(49.8,85.2),(49.8,91.1),(21.5,91.1),(21.5,92.3),(17.6,92.3)],
+ '192':[(4.6,24.8),(7.6,26.9),(31.3,32.5),(22.6,61.1),(20.4,66.8),(11.2,99),(12.7,99),(12.9,98.3),(89.4,96.9),(89.4,99.3),(92.4,99.3),(92.4,6.5),(90.9,6.5),(90.9,1.8),(10.5,1.6),(8.7,1.6),(4.6,19)]}
+YIELD={'32':['14','10a'],'31':['32'],'10b':['10a'],'4':['10b'],'13':['14'],'192':['199'],'10a':['14'],'23':['24','38','38m','38w']}
+TRIM={'30':['14','13','32'],'9':['14','10a','10b','4','13'],'3':['4'],'29':['32','31'],'42':['31'],'154':['155'],'156':['155'],'164':['155'],'165':['155'],'183':['155','192'],'184':['155'],
+ '24':['25'],'26a':['25'],'27':['25'],'28':['25'],'40':['25','23'],'21':['23'],'16':['93'],'17':['93'],'18':['93'],'5':['93'],'8':['13'],
+ '193':['192'],'200':['199','192'],'201':['199'],'202':['199']}
+GROW={'156':[_p(6,92.5,11,96.3)],'9':[_p(18.3,10.2,21.2,14.4)],'17':[_p(86,40,96.3,98),_p(90,86,98.6,98.6)],'18':[_p(1.4,91,96,97.5)],'183':[_p(24,94,29,98.5)],'200':[[(0.8,70),(10,70),(13,86),(13.5,91),(9,92),(1,86)]],'8':[_p(20.5,11.2,84,12.6)]}
+CUTS={'8':[('8',_p(82.9,10.5,85.6,12.7))],'5':[('5',_p(12.5,0,17.5,5.6))],'200':[('200',[(13,86.3),(40,80.2),(77.5,71.8),(100,71.8),(100,100),(13,100)]),('200',_p(7.5,0,100,18))],'202':[('202',_p(0,87,100,100)),('202',_p(0,17.5,4.9,100))],'201':[('201',_p(89.9,91.8,100,100)),('201',_p(96,0,100,100))]}
+SHOTS=[('riv',['14','10a','10b','4','32','31','13'],2300),('mid',['25','23','93'],2300),('cap',['155','192','199'],2100)]
+LATE={}; ZOOM=[]
+RUN='docs/runs/20270102-batch-9'; REP='data/controls/revised-edge-repairs-20270102a.json'; PREV='data/controls/revised-edge-repairs-20270101h.json'; DATE='2027-01-02'
+MOVED=['14','10a','10b','4','32','31','155','25','23','93','13','192']; REISSUE=[]; FULLFRAME=[]; PIECES='data/controls/revised-display-pieces-20270101b.json'
+_n='No modern lot lines change.'
+META={
+'14':('moderate-high',"New page, at Sanborn's own scale. It sat about 114 ft off. Street corners meet the corrected 13 within 5 ft and 9 and 30 within 8 to 10 ft.",'Most of it was rebuilt, so few old buildings are left to compare. It does not meet 32 exactly along Chestnut.'),
+'10a':('moderate',"New page, at Sanborn's own scale. Second and the avenues meet 14 and 9 within 4 ft. This is the riverfront half of page 10, north of Walnut.",'No old building could be matched separately on the 1891 or 1957 maps. Lots average 8 ft off. It rests mostly on 14 and 9.'),
+'10b':('moderate-high',"New page, at Sanborn's own scale. This is the half of page 10 from Walnut to Vine. It meets 9 and 10a within 4 ft, and a separate match to the 1891 map agrees within 5 ft.",'Only two modern lot lines are left to check.'),
+'4':('moderate-high',"New page, at Sanborn's own scale. It sat about 105 ft off. It meets 9, 3 and 10b within 5 to 10 ft, and a separate match to 1891 agrees within 7 ft.",'The riverbank has changed. Third St is named on both 3 and 4.'),
+'32':('moderate',"New page, at Sanborn's own scale, about 48 ft west of the original. It meets 14, 10a and 29 within 2 to 6 ft, and a separate match to 1891 agrees within 9 ft.",'Lots average 9 ft off, and one is 22 ft off.'),
+'31':('moderate',"New page, at Sanborn's own scale. It sat about 213 ft off. It meets 32, 42 and 29 within 3 to 9 ft, and 35 places on the 1891 map agree within about 9 ft.",'The riverside was rebuilt. Lots average 9 ft off, and one is 20 ft off.'),
+'155':('moderate',"New page, the Capitol, at Sanborn's own scale. It meets 154, 156 and 164 within 3 to 7 ft. The Capitol itself lines up on the 1957 map, and separate 1891 and 1957 matches agree within about 8 ft.",'One 1891 page with few matches disagrees by 21 ft. Only one modern lot line is left to check.'),
+'25':('moderate-high',"New page, at Sanborn's own scale. 15 corners shared with 40 and 10 shared with 26a agree within about 4 ft, and the old maps agree within 9 ft.",'It meets 27 about 16 ft off north-south and 24 about 17 ft off east-west.'),
+'23':('moderate',"New page, at Sanborn's own scale. It meets 21 within 3 ft, 24 within 7 ft and 40 within 9 ft.",'Lots average 7 ft off, and one is 22 ft off, no better than the original at the same spots. 38 is 8 to 10 ft off north-south along Crocker, and one corner there reads 25 ft off. The old-map match differs by up to 21 ft.'),
+'93':('moderate',"New page, at Sanborn's own scale, about 10 ft from the original. Six lot and alley corners shared with 18 agree within 7 ft, and six along Grand agree with 16 within about 3 ft.",'Lots average 9 ft off, no better than the original. The water works is 11 to 22 ft from the 1891 map, and a weak automatic match differs by up to 26 ft.'),
+'13':('moderate-high','Moved about 31 ft north and 12 to 15 ft west. Tyler had approved it in the old place. All seven corners shared with 8 now agree within 8 ft, where all were 30 to 34 ft off. Lots, 1891 and 1957 agree with the move.','It meets 30 about 10 to 16 ft off north-south. Lines along 6th repeat by a few feet.'),
+'192':('moderate-high','Moved 1 to 15 ft with a small turn. It sat too far north along Filmore, which caused the trouble beside 199. Corners shared with 199 now agree within 5 ft. They were about 11 ft off.','One spot is 20 ft off. Lines along E 12th repeat by a few feet.'),
+'199':('moderate','Edges recut along Filmore, E 12th and Hubbell. Not moved. Its position was right and 192 was off. The cut-off labels at E 9th and Filmore are gone.','Half the spots are within 2 ft, but one is 18 ft off.'),
+}
+_t={'30':'East and south margins trimmed where 32, 14 and 13 now sit.','9':'Top and right margins trimmed where 13, 14, 10a, 10b and 4 now sit. The fire alarm at 4th and Walnut is whole.','3':'Right margin trimmed along S.W. 3rd where 4 now sits.','29':'Right margin and compass trimmed along 4th where 31 and 32 now sit.','42':'Right margin trimmed along 4th where 31 now sits.','154':'Right margin trimmed where 155 now shows the Capitol.','156':'Left margin trimmed where 155 now sits.','164':'Top margin and compass trimmed along E Walnut where 155 now sits.','165':'Top margin trimmed along E Walnut where 155 now sits.','183':'Edge recut along Des Moines St to meet 155, and a sliver removed along 192.','184':'Edge trimmed along Des Moines St where 155 now sits.','24':'Right margin trimmed where 25 now sits.','26a':'Top margin trimmed along Pleasant where 25 now sits.','27':'Left margin trimmed along 9th where 25 now sits.','28':'Left margin trimmed along 9th where 25 now sits.','40':'Bottom margins trimmed where 25 and 23 now sit.','21':'Right margin trimmed along 15th where 23 now sits.','16':'Bottom margin trimmed along Grand where 93 now sits.','17':'Shows more of Grand, up to 93.','18':'Shows the lots up to its join with 93, so the houses there are drawn once.','5':'Top left corner, blank paper and the printed 5, trimmed so houses on 93 show.','8':'Top edge recut along Walnut to meet 13 after its move.','193':'Left edge trimmed along E 12th to meet 192.','200':'Margins trimmed along Filmore, E 12th and Hubbell. The compass and stamp that covered 193 are gone.','201':'Bottom right margin trimmed at Hubbell and E 12th.','202':'Bottom and left margins, compass and scale bar trimmed. They covered 200 and 201.'}
+META.update({k:(None,v+' Not moved.','') for k,v in _t.items()})

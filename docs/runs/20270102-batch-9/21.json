@@ -1,0 +1,127 @@
+{
+ "key": "g02629190101:02629_01_1901-0021:",
+ "sheet": 21,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": true,
+ "feet": {
+  "spots": 30,
+  "ftWas": 1.2,
+  "ftNow": 1.3,
+  "ftMedian": 0.8,
+  "ftWorst": 4.1,
+  "moved": 1.5
+ },
+ "anchorBefore": [
+  [
+   41.5941496,
+   -93.6415243
+  ],
+  [
+   41.5941372,
+   -93.6375288
+  ],
+  [
+   41.590648,
+   -93.6415441
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.59415365094005,
+   -93.64152429999999
+  ],
+  [
+   41.59414125094082,
+   -93.63752879999998
+  ],
+  [
+   41.5906520511598,
+   -93.6415441
+  ]
+ ],
+ "displayBefore": {
+  "k": [
+   [
+    0,
+    0
+   ],
+   [
+    0.9454,
+    0
+   ],
+   [
+    0.9727,
+    0.9647
+   ],
+   [
+    0,
+    0.9682
+   ]
+  ]
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.971295,
+    0.911089
+   ],
+   [
+    0.945726,
+    0.911182
+   ],
+   [
+    0.944776,
+    0.707603
+   ],
+   [
+    0.954474,
+    0.707571
+   ],
+   [
+    0.95229,
+    0.239488
+   ],
+   [
+    0.945812,
+    0.01058
+   ],
+   [
+    0.008221,
+    0.01058
+   ],
+   [
+    0.008221,
+    0.968266
+   ],
+   [
+    0.972815,
+    0.964796
+   ]
+  ]
+ },
+ "before": {
+  "status": "approved",
+  "report": "data/controls/sherman-hill-line-test-01.json",
+  "note": "Visual approval despite individual held-out block regressions; preserve, not a general acceptance precedent. Owner-reported edge check, 2026-12-31. The bounded clipped strip contains the Sheet 22 cross-reference and Park right-of-way lines. Broad extension duplicates roadway ink over as-owned Sheet 22 detail. See docs/runs/20261231-owner-repairs/README.md.",
+  "currentAnchors": [
+   [
+    41.59415365094005,
+    -93.64152429999999
+   ],
+   [
+    41.59414125094082,
+    -93.63752879999998
+   ],
+   [
+    41.5906520511598,
+    -93.6415441
+   ]
+  ]
+ },
+ "change": "Right margin trimmed along 15th where 23 now sits. Not moved.",
+ "limitations": "",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270102-batch-9/README.md"
+}

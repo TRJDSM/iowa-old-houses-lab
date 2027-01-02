@@ -1,0 +1,156 @@
+{
+ "key": "g02629190101:02629_01_1901-0032:",
+ "sheet": 32,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 12,
+  "ftWas": 29.1,
+  "ftNow": 8.7,
+  "ftMedian": 8.2,
+  "ftWorst": 22.1,
+  "moved": 48.5
+ },
+ "anchorBefore": [
+  [
+   41.592654983245325,
+   -93.61852312285406
+  ],
+  [
+   41.589618608292554,
+   -93.61848813698809
+  ],
+  [
+   41.592624302623605,
+   -93.62327425032267
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5926146333885,
+   -93.61869000338311
+  ],
+  [
+   41.58958943484278,
+   -93.6186769771519
+  ],
+  [
+   41.59260319406859,
+   -93.62342765537227
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.039175,
+    0.598689
+   ],
+   [
+    0.019175,
+    0.598689
+   ],
+   [
+    0.019175,
+    0.784289
+   ],
+   [
+    0.052746,
+    0.784289
+   ],
+   [
+    0.052746,
+    0.975171
+   ],
+   [
+    0.347968,
+    0.975171
+   ],
+   [
+    0.347968,
+    0.875475
+   ],
+   [
+    0.982968,
+    0.875475
+   ],
+   [
+    0.982968,
+    0.849962
+   ],
+   [
+    0.964163,
+    0.849201
+   ],
+   [
+    0.943529,
+    0.573037
+   ],
+   [
+    0.948045,
+    0.552956
+   ],
+   [
+    0.93855,
+    0.339903
+   ],
+   [
+    0.953495,
+    0.339605
+   ],
+   [
+    0.947517,
+    0.321649
+   ],
+   [
+    0.952489,
+    0.05948
+   ],
+   [
+    0.907254,
+    0.05948
+   ],
+   [
+    0.907254,
+    0.012063
+   ],
+   [
+    0.014175,
+    0.012063
+   ],
+   [
+    0.014175,
+    0.200703
+   ],
+   [
+    0.039175,
+    0.200703
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/south-screen-01.json",
+  "note": "Center and Chestnut appear offset in the same direction but width changes at 2nd and the river complicate matching. Verify 2nd and Commercial at larger scale.",
+  "currentAnchors": [
+   [
+    41.592654983245325,
+    -93.61852312285406
+   ],
+   [
+    41.589618608292554,
+    -93.61848813698809
+   ],
+   [
+    41.592624302623605,
+    -93.62327425032267
+   ]
+  ]
+ },
+ "change": "New page, at Sanborn's own scale, about 48 ft west of the original. It meets 14, 10a and 29 within 2 to 6 ft, and a separate match to 1891 agrees within 9 ft.",
+ "limitations": "Lots average 9 ft off, and one is 22 ft off.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270102-batch-9/README.md"
+}

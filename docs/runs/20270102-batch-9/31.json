@@ -1,0 +1,136 @@
+{
+ "key": "g02629190101:02629_01_1901-0031:",
+ "sheet": 31,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 8,
+  "ftWas": 144.6,
+  "ftNow": 8.9,
+  "ftMedian": 4.9,
+  "ftWorst": 19.7,
+  "moved": 213.2
+ },
+ "anchorBefore": [
+  [
+   41.595522,
+   -93.6179742
+  ],
+  [
+   41.5924843,
+   -93.6179169
+  ],
+  [
+   41.5954718,
+   -93.6227185
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.59530748954828,
+   -93.61869864864231
+  ],
+  [
+   41.59228246378978,
+   -93.61866806446945
+  ],
+  [
+   41.59528070280292,
+   -93.62343618690868
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.047032,
+    0.079173
+   ],
+   [
+    0.047032,
+    0.475515
+   ],
+   [
+    0.027032,
+    0.475515
+   ],
+   [
+    0.027032,
+    0.53668
+   ],
+   [
+    0.047032,
+    0.53668
+   ],
+   [
+    0.047032,
+    0.954363
+   ],
+   [
+    0.939088,
+    0.954363
+   ],
+   [
+    0.939934,
+    0.787546
+   ],
+   [
+    0.906364,
+    0.787422
+   ],
+   [
+    0.907297,
+    0.603537
+   ],
+   [
+    0.927297,
+    0.603611
+   ],
+   [
+    0.929325,
+    0.203915
+   ],
+   [
+    0.904325,
+    0.203822
+   ],
+   [
+    0.905282,
+    0.015149
+   ],
+   [
+    0.067746,
+    0.015149
+   ],
+   [
+    0.067746,
+    0.079173
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/south-screen-01.json",
+  "note": "Riverside consolidation leaves sparse cross-block evidence. Recover historic frontage on both sides of the former streets before measuring.",
+  "currentAnchors": [
+   [
+    41.595522,
+    -93.6179742
+   ],
+   [
+    41.5924843,
+    -93.6179169
+   ],
+   [
+    41.5954718,
+    -93.6227185
+   ]
+  ]
+ },
+ "change": "New page, at Sanborn's own scale. It sat about 213 ft off. It meets 32, 42 and 29 within 3 to 9 ft, and 35 places on the 1891 map agree within about 9 ft.",
+ "limitations": "The riverside was rebuilt. Lots average 9 ft off, and one is 20 ft off.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270102-batch-9/README.md"
+}
