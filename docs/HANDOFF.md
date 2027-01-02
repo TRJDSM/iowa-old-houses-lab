@@ -39,8 +39,8 @@ After each batch send one TYLER: CHECK THIS list by page number, new pages first
   - **199 and 192:** 199 itself fits. 192 is the one off, about 10 to 15 ft too far north along Filmore. Plan: refit 192, recut both edges.
   - **13 (approved, live) is about 31 ft too far south.** Seven corners it shares with 8 agree on that, and so do today's lots, 1891 page 4 and 1957 page 43a. Plan: move it and return it to pending. 30, 12 and 9 were checked and stay.
   - **Good trial positions:** 14, 10a, 10b, 4, 31 and 32, by corners drawn on both pages, with 1891 as a separate check where it has enough buildings. 155 by 1891 and 1957. [Trial positions and tools](runs/20270102-batch-9/). Not trimmed, not on the map.
-  - **1:** its approved neighbors 2 and 6 disagree by about 30 ft north-south. Not settled.
-  - **Still to test:** 72, 25, 44, 23, 93.
+  - **25, 23 and 93 also pass.** 93 agrees with 18 within 7 ft at six shared corners. 72, 44 and 1 stay off. Reasons will be in the batch 9 report.
+  - **Edges are cut and checked** for 14, 10a, 10b, 4, 31, 32, 155, 25, 23, 93, 13, 192 and 199 and their neighbors. [Positions](runs/20270102-batch-9/positions.json), [edge plan](runs/20270102-batch-9/tools/plan10.py). Not on the map yet.
 - **Next:** publish batch 9 to both maps as pending, then one short list for Tyler, least certain first.
 
 ## Owner approval of 20 more placements · January 1, 2027
