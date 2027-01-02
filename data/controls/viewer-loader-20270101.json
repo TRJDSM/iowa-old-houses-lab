@@ -1,0 +1,21 @@
+{
+ "note": "Exact text replaced in both viewers on 2027-01-01 so Library of Congress pages load a few at a time and keep retrying. Swap after for before to restore the old loader.",
+ "pairs": [
+  {
+   "before": "const SCV=L.Layer.extend(",
+   "after": "// One polite queue for every Sanborn layer: a few Library of Congress requests at a time, nearest the map center first, fewer after a refusal. One that takes 8 seconds steps aside so others can go, and one that never answers is dropped after 45.\nconst LOC={q:new Map(),n:0,max:6,ok:0,slow:0,want(u,d,f){let j=this.q.get(u);if(!j)this.q.set(u,j={u,d,f:[],im:null});j.d=Math.min(j.d,d);j.f.push(f);return j},\nquit(j,f){j.f=j.f.filter(x=>x!==f);if(!j.f.length&&this.q.get(j.u)===j)this.end(j,true)},\nend(j,stop){this.q.delete(j.u);const im=j.im;if(!im)return;clearTimeout(j.t);clearTimeout(j.s);im.onload=im.onerror=null;j.im=null;if(j.slow){j.slow=0;this.slow--}else this.n--;if(stop)im.src=\"\"},\ngo(){while(this.n<this.max){let b=null;for(const j of this.q.values())if(!j.im&&(!b||j.d<b.d))b=j;if(!b)return;const j=b,im=j.im=new Image(),done=(good,skip)=>{this.end(j,!good);if(skip);else if(!good){this.max=3;this.ok=0}else if(++this.ok>=8)this.max=6;j.f.forEach(f=>f(good?im:null));this.go()};this.n++;im.crossOrigin=\"anonymous\";im.onload=()=>done(true);im.onerror=()=>done(false);j.t=setTimeout(()=>done(false),45000);j.s=setTimeout(()=>{if(j.f.every(f=>f.skip()))done(false,true);else if(this.slow<4){j.slow=1;this.slow++;this.n--;this.go()}},8000);im.src=j.u}}};\nconst SCV=L.Layer.extend("
+  },
+  {
+   "before": "_drop(t){if(t.img){t.img.onload=null;t.img.src=\"\";t.img=null}if(t.pend){t.pend.onload=null;t.pend.src=\"\";t.pend=null}t.want=0},\n",
+   "after": "_drop(t){clearTimeout(t.timer);if(t.job)LOC.quit(t.job,t.cb);t.job=t.cb=t.img=null;t.timer=t.ideal=t.i=t.fails=0},\n// Ask for one page. A failed size, or on the first pass one that takes over 8 seconds, is followed by the other standard sizes, then by slower and slower retries that never stop while the page is blank.\n_get(t){const have=t.img?t.img.naturalWidth:0,ok=v=>v>=t.ideal*.97;if(ok(have)){clearTimeout(t.timer);t.timer=0;if(t.job)LOC.quit(t.job,t.cb);t.job=null;return}if(t.timer)return;\nconst o=[t.ideal,...t.sizes.filter(v=>v>t.ideal),...t.sizes.filter(v=>v<t.ideal).reverse()].filter(v=>v>have),u=t.u.replace(\"/2400,/\",\"/\"+o[t.i%o.length]+\",/\");if(t.job){if(t.job.u===u){t.job.d=t.d;return}LOC.quit(t.job,t.cb)}\nt.cb=im=>{t.job=null;if(im){if(!t.img)t.fails=0;if(!t.img||im.naturalWidth>t.img.naturalWidth)t.img=im;if(t.pb===undefined)t.pb=window.PBX?window.PBX(im):null;this._draw();if(ok(im.naturalWidth)){t.i=t.fails=0;return}t.i=0}else t.i++;t.fails++;if(t.img&&t.fails>12)return;\nconst wait=!t.img&&t.fails<o.length?500:Math.min(30000,3000*2**Math.min(8,Math.max(0,t.fails-o.length)));t.timer=setTimeout(()=>{t.timer=0;this._get(t);LOC.go()},wait*(.75+Math.random()/2))};t.cb.skip=()=>!t.img&&t.fails<o.length-1;t.job=LOC.want(u,t.d,t.cb)},\n"
+  },
+  {
+   "before": "const a=m.latLngToContainerPoint(t.c[0]),b=m.latLngToContainerPoint(t.c[1]),sw=a.distanceTo(b)*r,w=Math.max(150,Math.min(Math.round(2400*t.fr),Math.round(sw*1.25/100)*100||150));\nconst have=t.img?t.img.naturalWidth:0;if(t.want===w||(have&&have>=w*0.8&&have<=w*1.6))continue;t.want=w;if(t.pend){t.pend.onload=null;t.pend.src=\"\"}const im=new Image();im.crossOrigin=\"anonymous\";t.pend=im;im.onerror=()=>{if(t.pend!==im)return;t.pend=null;t.want=0;t.fails=(t.fails||0)+1;if(t.fails<40)setTimeout(()=>this._up(),Math.min(15000,2000*t.fails))};im.onload=()=>{if(t.pend!==im)return;if(t.img)t.img.src=\"\";t.img=im;t.pend=null;if(t.pb===undefined)t.pb=window.PBX?window.PBX(im):null;this._draw()};im.src=t.u.replace(\"/2400,/\",\"/\"+w+\",/\")}\nthis._draw()},\n",
+   "after": "const a=m.latLngToContainerPoint(t.c[0]),b=m.latLngToContainerPoint(t.c[1]),need=a.distanceTo(b)*r*1.25,top=Math.round(2400*t.fr),mid=m.latLngToContainerPoint(t.bb.getCenter());\nt.sizes=[300,600,1200].filter(v=>v<top).concat(top);t.d=mid.distanceTo(sz.divideBy(2));const ideal=t.sizes.find(v=>v>=need*.8)||top;if(t.ideal!==ideal){t.ideal=ideal;t.i=t.fails=0;clearTimeout(t.timer);t.timer=0}this._get(t)}\nLOC.go();this._draw()},\n"
+  },
+  {
+   "before": "img:null,want:0}})",
+   "after": "img:null}})"
+  }
+ ]
+}

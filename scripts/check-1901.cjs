@@ -6,7 +6,9 @@ const read = path => fs.readFileSync(path,'utf8');
 const hash = path => git('hash-object',path);
 const base = JSON.parse(read('data/baseline-1901.json'));
 const tracker = JSON.parse(read('data/placement-tracker.json'));
-const html = read('review.html');
+// The January 1, 2027 loader asks the Library of Congress for a few pages at a time. Reverse that one exact change, then check everything else as before.
+const loader = JSON.parse(read('data/controls/viewer-loader-20270101.json')).pairs;
+const html = loader.reduce((h,{before,after}) => { assert.equal(h.split(after).length,2,'Missing or duplicate loader fragment'); return h.replace(after,()=>before); }, read('review.html'));
 const original = git('cat-file','blob','58cfeb143202d66490f76fd8eb73de362c788212');
 assert.equal(hash('data/baseline-1901.json'),'e3ab3f1b4d10001ce6d1b51fd3c7ef442d6b23f6');
 assert.equal(tracker.baselineCommit,base.source.commit);
@@ -86,7 +88,10 @@ function without1891(viewer) {
 const strip = h => h.trimEnd().replace(/const SHEETS=.*?;/,'').replace(/const REVIEWED1901=.*?;/,'');
 // Keep the reviewed Full Map comparison for 63/73 as well as pending sheets.
 // Sheet 27 already showed its approved position on the lab Full Map, so returning it to review must not move it there.
+const approved54=new Set(JSON.parse(read('data/approved-anchors.json')).approvals.filter(a=>a.approvalRecord==='docs/review-20270101-fifty-four.md').map(a=>a.key));
 const comparison = e=>(e.status==='candidate_pending_review'&&e.sheet!==27)||[63,73,162,165,171,172,176,182,183,228].includes(e.sheet)
+  // Corrected sheets approved January 1, 2027 keep their original position on the Full Map.
+  ||(e.status==='approved'&&e.sheet!==27&&JSON.stringify(e.currentAnchors)!==JSON.stringify(e.originalAnchors)&&approved54.has(e.key))
   ||(e.sheet===71&&e.part==='b')||(e.sheet===213&&['c','d'].includes(e.part))||(e.sheet===65&&["a","c"].includes(e.part));
 const rollback = Object.fromEntries(tracker.entries.filter(comparison)
   .sort((a,b)=>a.key.localeCompare(b.key)).map(e=>[e.key,e.originalAnchors]));
@@ -119,7 +124,7 @@ const southMaskLine = 'const revisedSouthMasks='+JSON.stringify(southMasks)+';\n
 const approvedSouthKeys = ['0020:', '0022:'].map(n=>'g02629190101:02629_01_1901-'+n);
 // Approvals returned to pending by an owner-authorized display change. Keep the original record intact.
 const reopenedList=JSON.parse(read('data/controls/reopened-approvals-20261231.json')).approvals;
-assert.equal(reopenedList.length,43);
+assert.equal(reopenedList.length,51);
 // A sheet reopened twice has two records. The oldest is the original approval.
 const reopened=new Map([...reopenedList].reverse().map(a=>[a.key,a]));
 for(const a of reopenedList){
@@ -127,7 +132,7 @@ for(const a of reopenedList){
   const e=tracker.entries.find(x=>x.key===k);
   assert.ok(['retained_original','candidate_pending_review','approved'].includes(e.status));
   // These sheets were also moved after their approval. The run report must hold both the approved and the current position.
-  const movedReport={'g02629190101:02629_01_1901-0011:':'docs/runs/20270101-batch-2/11.json','g02629190101:02629_01_1901-0026:a':'docs/runs/20270101-batch-3/26a.json','g02629190102:02629_02_1901-0160:a':'docs/runs/20270101-batch-4/160a.json','g02629190101:02629_01_1901-0049:':'docs/runs/20270101-batch-7/49.json','g02629190102:02629_02_1901-0165:':'docs/runs/20270101-batch-7/165.json'}[k];
+  const movedReport={'g02629190101:02629_01_1901-0011:':'docs/runs/20270101-batch-2/11.json','g02629190101:02629_01_1901-0026:a':'docs/runs/20270101-batch-3/26a.json','g02629190102:02629_02_1901-0160:a':'docs/runs/20270101-batch-4/160a.json','g02629190101:02629_01_1901-0049:':'docs/runs/20270101-batch-7/49.json','g02629190102:02629_02_1901-0165:':'docs/runs/20270101-batch-7/165.json','g02629190102:02629_02_1901-0153:':'docs/runs/20270101-batch-8/153.json'}[k];
   const moved=movedReport&&JSON.parse(read(movedReport));
   if(moved){assert.equal(moved.key,k);assert.deepEqual(moved.before.currentAnchors,a.anchors);assert.deepEqual(moved.anchorAfter,e.currentAnchors);}
   else assert.deepEqual(e.currentAnchors,a.anchors);
@@ -166,7 +171,7 @@ const batchUse = 'k:reviewTrims[s.id+":"+(s.part||"")]||revisedSouthMasks[s.id+"
 const batchPaper = 'display1901.forEach((s,i)=>{if(reviewTrims[s.id+":"+(s.part||"")])sanReviewed._S[i].pb=null;});\n';
 // Display-only edge repairs for sheets awaiting review. An override never moves a sheet: any re-expressed
 // anchors must match the recorded current position. Position changes belong in SHEETS with their own report.
-const repairFile='data/controls/revised-edge-repairs-20270101g.json';
+const repairFile='data/controls/revised-edge-repairs-20270101h.json';
 const repairs=JSON.parse(read(repairFile));
 const repairLine='const edgeRepairs='+JSON.stringify(repairs)+';\n';
 const repairUse='.map(s=>({...s,...edgeRepairs[s.id+":"+(s.part||"")]}))';
@@ -177,20 +182,24 @@ assert.ok(html.indexOf(repair47)>html.indexOf('original47.k=margin47.s47'));
 for(const fragment of [repairLine,repairUse,repairPaper,repair47]) assert.equal(html.split(fragment).length,2);
 assert.ok(html.includes('const sanReviewed=new SCV(display1901'+repairUse+'.map(s=>({u:'));
 assert.ok(html.indexOf(repairPaper)>html.indexOf('const sanReviewed=new SCV('));
-assert.equal(Object.keys(repairs).length,110);
-// Two display pieces: the trimmed main frame of 65, and the 9th to 8th strip of 49. Exact text, tied to the saved control.
-const pieces=JSON.parse(read('data/controls/revised-display-pieces-20270101.json'));
-assert.deepEqual(Object.keys(pieces),['main65','west49']);
-const pieceLine='// Owner-authorized display pieces: the trimmed main frame of 65, and the strip of 49 between 9th and 8th with its own slight turn.\nconst displayPieces='+JSON.stringify(pieces)+';\n{const main65=sanReviewed._S.find(t=>t.u.includes(sheet65Id+"/"));if(linked65&&main65)main65.k=displayPieces.main65.k;const s49=sanReviewed._S.find(t=>t.u.includes("1901-0049/"));if(s49){const w49=new SCV([{u:s49.u,c:displayPieces.west49.a,k:displayPieces.west49.k}])._S[0];w49.pb=null;sanReviewed._S.push(w49);}}\n';
+assert.equal(Object.keys(repairs).length,112);
+// Four display pieces: the trimmed main frame of 65, the 9th to 8th strip of 49, and the two parts of 38 west of 13th. Exact text, tied to the saved control.
+const pieces=JSON.parse(read('data/controls/revised-display-pieces-20270101b.json'));
+assert.deepEqual(Object.keys(pieces),['main65','west49','mid38','west38']);
+const pieceLine='// Owner-authorized display pieces: the trimmed main frame of 65, the strip of 49 between 9th and 8th, and the two parts of 38 west of 13th, each with its own position.\nconst displayPieces='+JSON.stringify(pieces)+';\n{const main65=sanReviewed._S.find(t=>t.u.includes(sheet65Id+"/"));if(linked65&&main65)main65.k=displayPieces.main65.k;for(const [id,name] of [["1901-0049/","west49"],["1901-0038/","mid38"],["1901-0038/","west38"]]){const s=sanReviewed._S.find(t=>t.u.includes(id));if(!s)continue;const q=new SCV([{u:s.u,c:displayPieces[name].a,k:displayPieces[name].k}])._S[0];q.pb=null;sanReviewed._S.push(q);}}\n';
 assert.equal(html.split(repair47+pieceLine).length,2);
 for(const p of Object.values(pieces)) assert.ok(p.k.length>=3&&p.k.every(q=>q.length===2&&q.every(v=>Number.isFinite(v)&&v>=0&&v<=1)));
 {
-  // The strip may turn and slide, never stretch: same width and height as the rest of 49, and corners within 8 m of it.
+  // A piece may turn and slide, never stretch: Sanborn's own scale on every side, and corners near the rest of its page.
   const merc=([lat,lng])=>[6378137*Math.log(Math.tan(Math.PI/4+lat*Math.PI/360)),6378137*lng*Math.PI/180];
-  const w=pieces.west49.a.map(merc), m=tracker.entries.find(e=>e.key==='g02629190101:02629_01_1901-0049:').currentAnchors.map(merc);
   const d=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]);
-  for(const j of [1,2]) assert.ok(Math.abs(d(w[0],w[j])/d(m[0],m[j])-1)<1e-4);
-  assert.ok(w.every((p,j)=>d(p,m[j])<8));
+  for(const [name,sheet,far] of [['west49','0049',8],['mid38','0038',14],['west38','0038',27]]){
+    const w=pieces[name].a.map(merc), m=tracker.entries.find(e=>e.key==='g02629190101:02629_01_1901-'+sheet+':').currentAnchors.map(merc);
+    for(const j of [1,2]) assert.ok(Math.abs(d(w[0],w[j])/d(m[0],m[j])-1)<(sheet==='0049'?1e-4:.012),name);
+    assert.ok(w.every((p,j)=>d(p,m[j])<far),name);
+  }
+  const u=pieces.mid38.a.map(merc), v=pieces.west38.a.map(merc);
+  for(const j of [1,2]) assert.ok(Math.abs(d(u[0],u[j])/d(v[0],v[j])-1)<1e-4);
 }
 const repairFirst='k:(edgeRepairs[s.id+":"+(s.part||"")]||{}).k||reviewTrims[';
 assert.equal(html.split(repairFirst).length,2);

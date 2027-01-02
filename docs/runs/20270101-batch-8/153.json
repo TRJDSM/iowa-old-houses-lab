@@ -1,0 +1,199 @@
+{
+ "key": "g02629190102:02629_02_1901-0153:",
+ "sheet": 153,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": true,
+ "feet": {
+  "spots": 26,
+  "ftWas": 4.0,
+  "ftNow": 1.8,
+  "ftMedian": 0.8,
+  "ftWorst": 4.9,
+  "moved": 7.8
+ },
+ "anchorBefore": [
+  [
+   41.5918155,
+   -93.6120171
+  ],
+  [
+   41.5925936,
+   -93.608168
+  ],
+  [
+   41.5883761,
+   -93.610809
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5918132811,
+   -93.6120783816
+  ],
+  [
+   41.5926105168,
+   -93.608176361
+  ],
+  [
+   41.5883671917,
+   -93.6108195897
+  ]
+ ],
+ "displayBefore": {
+  "k": [
+   [
+    0.009,
+    0.027
+   ],
+   [
+    0.927,
+    0.027
+   ],
+   [
+    0.927,
+    0.913
+   ],
+   [
+    0.009,
+    0.913
+   ]
+  ]
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.603077,
+    0.031381
+   ],
+   [
+    0.236052,
+    0.029866
+   ],
+   [
+    0.235897,
+    0.048865
+   ],
+   [
+    0.187231,
+    0.048582
+   ],
+   [
+    0.187386,
+    0.029582
+   ],
+   [
+    0.085057,
+    0.028987
+   ],
+   [
+    0.084764,
+    0.064986
+   ],
+   [
+    0.012389,
+    0.064564
+   ],
+   [
+    0.012389,
+    0.913094
+   ],
+   [
+    0.394889,
+    0.913094
+   ],
+   [
+    0.394889,
+    0.935594
+   ],
+   [
+    0.780111,
+    0.935594
+   ],
+   [
+    0.780111,
+    0.930894
+   ],
+   [
+    0.841889,
+    0.930894
+   ],
+   [
+    0.841889,
+    0.931794
+   ],
+   [
+    0.916111,
+    0.931794
+   ],
+   [
+    0.916111,
+    0.450094
+   ],
+   [
+    0.927111,
+    0.450094
+   ],
+   [
+    0.927111,
+    0.22106
+   ],
+   [
+    0.964099,
+    0.195052
+   ],
+   [
+    0.974111,
+    0.160011
+   ],
+   [
+    0.974111,
+    0.055906
+   ],
+   [
+    0.927111,
+    0.055906
+   ],
+   [
+    0.927111,
+    0.032119
+   ],
+   [
+    0.735759,
+    0.031682
+   ],
+   [
+    0.73615,
+    0.057986
+   ],
+   [
+    0.603493,
+    0.059398
+   ]
+  ]
+ },
+ "before": {
+  "status": "approved",
+  "report": "data/controls/east-screen-01.json",
+  "note": "Grand, Locust and central block sides align well. Preserve them and check the oblique eastern street before any change. Owner visually approved this original placement on 2026-12-21; see docs/review-20261221-seventeen-originals.md.",
+  "currentAnchors": [
+   [
+    41.5918155,
+    -93.6120171
+   ],
+   [
+    41.5925936,
+    -93.608168
+   ],
+   [
+    41.5883761,
+    -93.610809
+   ]
+  ]
+ },
+ "change": "Moved, a small turn. The old position leaned 7 to 11 ft at the north. Lot lines now average 1.5 ft off, down from 3.0, and its joins with 152, 163, 180 and 181 all closed up. Houses and stores cut off along E Walnut, E 7th and Pennsylvania are shown in full.",
+ "limitations": "It meets 154 about 8 ft off north-south along the alley.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270101-batch-8/README.md"
+}
