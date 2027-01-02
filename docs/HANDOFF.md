@@ -1,10 +1,10 @@
 # Current handoff — Des Moines 1901 lab
 
-Updated 2027-01-01. This is the single living entry point for ChatGPT, Codex, Claude and any successor. Read [AGENTS.md](../AGENTS.md) first. This file is context, not authorization to start a run, change billing, install software or publish. Follow Tyler's current instructions. Do not auto-resume. The authoritative current research checkpoint is the verified remote head of `research/second-run-preparation`, not a SHA in an old report.
+Updated 2027-01-02. This is the single living entry point for ChatGPT, Codex, Claude and any successor. Read [AGENTS.md](../AGENTS.md) first. This file is context, not authorization to start a run, change billing, install software or publish. Follow Tyler's current instructions. Do not auto-resume. The authoritative current research checkpoint is the verified remote head of `research/second-run-preparation`, not a SHA in an old report.
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 132 protected approvals, 35 pending placements, 92 deferred, one rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 166 protected approvals, 1 pending placement, 92 deferred, one rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
@@ -32,9 +32,11 @@ After each batch send one TYLER: CHECK THIS list by page number, new pages first
 - **Owner approval of 54, January 1, 2027.** Tyler approved 38 new pages and 16 trims as live at lab `1ab9421` and main `02f761b`. [Record](review-20270101-fifty-four.md). Tyler also confirmed the batch 7 work stays, and the rule: if a change is not clearly better, put it back.
 - **Batch 8, pending review:** 38 split at 13th and 14th (38 was wrong, not 47), 180 moved 31 ft west onto 152's tracks, 153 turned slightly. Edges recut: 37, 47, 152, 154, 163, 169, 170a, 171, 173, 181 and 190. Eight approved sheets are pending again: 37, 152, 153, 169, 171, 173, 181 and 190. The same publication carries Tyler's 54 approvals. [Report](runs/20270101-batch-8/README.md). Published and verified byte for byte on both sites: [lab 0e7466c](https://github.com/TRJDSM/iowa-old-houses-lab/commit/0e7466cb8fd76d42c6236cab8e58621d53047fcb), [main dfb93dc](https://github.com/TRJDSM/iowa-old-houses/commit/dfb93dcb2bcd2fa0a02e8568abb5a460d112f07d).
 - **Viewer notes:** display pieces for 38, 49 and 65 live in `data/controls/revised-display-pieces-20270101b.json`. Both viewers now load Library of Congress pages through one small queue; the exact change is in `data/controls/viewer-loader-20270101.json`.
-- **Now:** 167 visible, 132 approved, 35 pending.
-- **In progress:** nothing.
-- **Next:** Tyler reviews the 35 pending placements. Nothing is approved until Tyler says so.
+- **Owner approval of 34, January 2, 2027.** Tyler approved every pending sheet except 199. [Record](review-20270102-thirty-four.md). The pieces of 38, 49 and 65 are now locked by hash too. Published alone, before new work. PUB_A34
+- **Main map note:** another session changed the main map's controls and credits on January 1 (main `1bfcd44`). Fetch and build on top of it; never publish from an older copy.
+- **Now:** 167 visible, 166 approved, 1 pending (199), 92 deferred.
+- **In progress, batch 9 (Tyler, January 2):** fix 199 near E 9th and Filmore. Then test leftovers with 1891 and 1957 as extra witnesses, each first lined up to today's lots or approved 1901 sheets: 155, 32, 25, 1, 4, 10a, 10b and 14, then 72, 23, 44 and 93. Place a sheet only if lots, neighbors and old maps agree. Otherwise leave it off and record why.
+- **Next:** publish batch 9 to both maps as pending, then one short list for Tyler, least certain first.
 
 ## Owner approval of 20 more placements · January 1, 2027
 

@@ -1,8 +1,8 @@
 {
   "schema": "oih-placement-tracker-v1",
   "baselineCommit": "0366f582ad87092a253ca61d00f490e9d886ed3f",
-  "reviewBlob": "7009d0a788f21df13da5aadf58956dd3205552df",
-  "approvedCount": 132,
+  "reviewBlob": "010c382c05e508b2262ea5232dfae18dc7bf00ff",
+  "approvedCount": 166,
   "entries": [
     {
       "key": "g02629190102:02629_02_1901-0237:c",
@@ -2096,7 +2096,7 @@
       "key": "g02629190101:02629_01_1901-0060:e",
       "sheet": 60,
       "part": "e",
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6035971,
@@ -2126,7 +2126,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-1/decisions.json",
-      "note": "First display of the block from 21st to 20th only, at the original position. Remaining: The block from 20th to 19th stays hidden. Sanborn squeezed 20th St, so its houses land about 27 ft west of the same houses on 59c. Awaiting owner review."
+      "note": "First display of the block from 21st to 20th only, at the original position. Remaining: The block from 20th to 19th stays hidden. Sanborn squeezed 20th St, so its houses land about 27 ft west of the same houses on 59c. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0036:",
@@ -2528,7 +2528,7 @@
       "key": "g02629190102:02629_02_1901-0160:a",
       "sheet": 160,
       "part": "a",
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5961953,
@@ -2558,7 +2558,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-4/160a.json",
-      "note": "Corrected position. It was one lot width (52 ft) too far east. Remaining: None known. Awaiting owner review."
+      "note": "Corrected position. It was one lot width (52 ft) too far east. Remaining: None known. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0021:",
@@ -2744,7 +2744,7 @@
       "key": "g02629190101:02629_01_1901-0066:",
       "sheet": 66,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6027651,
@@ -2774,7 +2774,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-7/decisions.json",
-      "note": "Removed the margin and scale bar that lay over 48 and 49. Not moved. Remaining: A sliver of its printed 49 remains in an alley. Awaiting owner review."
+      "note": "Removed the margin and scale bar that lay over 48 and 49. Not moved. Remaining: A sliver of its printed 49 remains in an alley. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0071:a",
@@ -3068,7 +3068,7 @@
       "key": "g02629190101:02629_01_1901-0065:a",
       "sheet": 65,
       "part": "a",
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6028957,
@@ -3098,7 +3098,7 @@
         ]
       ],
       "report": "data/controls/sheet65a-joint-20261219.json",
-      "note": "Removed the bottom margin, printed 48 and library stamp that covered houses on 48's north side. Not moved. Awaiting owner review."
+      "note": "Removed the bottom margin, printed 48 and library stamp that covered houses on 48's north side. Not moved. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0065:b",
@@ -3140,7 +3140,7 @@
       "key": "g02629190101:02629_01_1901-0065:c",
       "sheet": 65,
       "part": "c",
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6006195,
@@ -3170,7 +3170,7 @@
         ]
       ],
       "report": "data/controls/sheet65c-joint-20261219.json",
-      "note": "Pending only because it is drawn as one picture with 65a. Its own edge did not change. Awaiting owner review."
+      "note": "Pending only because it is drawn as one picture with 65a. Its own edge did not change. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0167:",
@@ -4040,7 +4040,7 @@
       "key": "g02629190101:02629_01_1901-0047:",
       "sheet": 47,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5998406,
@@ -4070,13 +4070,13 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-8/decisions.json",
-      "note": "Removed the bottom margin, scale bar and printed 38 that lay over 38. Not moved. 47 was right and 38 was wrong. Remaining: It averages 6 ft off. Awaiting owner review."
+      "note": "Removed the bottom margin, scale bar and printed 38 that lay over 38. Not moved. 47 was right and 38 was wrong. Remaining: It averages 6 ft off. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0153:",
       "sheet": 153,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5918155,
@@ -4106,7 +4106,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-8/153.json",
-      "note": "Moved, a small turn. The old position leaned 7 to 11 ft at the north. Lot lines now average 1.5 ft off, down from 3.0, and its joins with 152, 163, 180 and 181 all closed up. Houses and stores cut off along E Walnut, E 7th and Pennsylvania are shown in full. Remaining: It meets 154 about 8 ft off north-south along the alley. Awaiting owner review."
+      "note": "Moved, a small turn. The old position leaned 7 to 11 ft at the north. Lot lines now average 1.5 ft off, down from 3.0, and its joins with 152, 163, 180 and 181 all closed up. Houses and stores cut off along E Walnut, E 7th and Pennsylvania are shown in full. Remaining: It meets 154 about 8 ft off north-south along the alley. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0186:",
@@ -4184,7 +4184,7 @@
       "key": "g02629190101:02629_01_1901-0048:",
       "sheet": 48,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5997789,
@@ -4214,7 +4214,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-7/48.json",
-      "note": "Moved. The old position was twisted and skewed, so it was 12 to 15 ft off at the north and 20 to 22 ft off along 9th. It now sits at Sanborn's own scale and is within about 3 ft by lot lines, except along 9th. Remaining: The printed 9th St frontage is 11 to 16 ft from the modern line while the alley behind it is exact, so 9th was probably widened later. The block-edge average (6.6 ft) is mostly that street. Awaiting owner review."
+      "note": "Moved. The old position was twisted and skewed, so it was 12 to 15 ft off at the north and 20 to 22 ft off along 9th. It now sits at Sanborn's own scale and is within about 3 ft by lot lines, except along 9th. Remaining: The printed 9th St frontage is 11 to 16 ft from the modern line while the alley behind it is exact, so 9th was probably widened later. The block-edge average (6.6 ft) is mostly that street. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0199:",
@@ -4868,7 +4868,7 @@
       "key": "g02629190102:02629_02_1901-0190:",
       "sheet": 190,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5977864,
@@ -4898,7 +4898,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-5/190.json",
-      "note": "Shows the house at 831 E 6th that the corner of 180 covered. Not moved. Awaiting owner review."
+      "note": "Shows the house at 831 E 6th that the corner of 180 covered. Not moved. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0205:",
@@ -5192,7 +5192,7 @@
       "key": "g02629190101:02629_01_1901-0067:",
       "sheet": 67,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.6027971,
@@ -5222,7 +5222,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-5/67.json",
-      "note": "Edge recut to meet 49 along its south side. Not moved. Awaiting owner review."
+      "note": "Edge recut to meet 49 along its south side. Not moved. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0073:",
@@ -5624,7 +5624,7 @@
       "key": "g02629190101:02629_01_1901-0080:",
       "sheet": 80,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.612354,
@@ -5654,7 +5654,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-3/80.json",
-      "note": "Corrected position, at Sanborn's own scale. Batch 2 had it one street width (52 ft) too far north. Jefferson now runs straight into 81, and the alleys and streets meet 73 and 74. Remaining: No clear check along Spring Creek. Awaiting owner review."
+      "note": "Corrected position, at Sanborn's own scale. Batch 2 had it one street width (52 ft) too far north. Jefferson now runs straight into 81, and the alleys and streets meet 73 and 74. Remaining: No clear check along Spring Creek. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0206:",
@@ -6092,7 +6092,7 @@
       "key": "g02629190102:02629_02_1901-0152:",
       "sheet": 152,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5910799,
@@ -6122,7 +6122,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-1/152.json",
-      "note": "Top and right margins trimmed to meet 180 and 153. The printed 152 and 180 are gone. Not moved. Awaiting owner review."
+      "note": "Top and right margins trimmed to meet 180 and 153. The printed 152 and 180 are gone. Not moved. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0157:",
@@ -6200,7 +6200,7 @@
       "key": "g02629190102:02629_02_1901-0173:",
       "sheet": 173,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5830854,
@@ -6230,13 +6230,13 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-8/decisions.json",
-      "note": "Left edge recut along S.E. 4th so its first lot line and house numbers show. Not moved. Awaiting owner review."
+      "note": "Left edge recut along S.E. 4th so its first lot line and house numbers show. Not moved. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0227:",
       "sheet": 227,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5750085,
@@ -6266,7 +6266,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-4/227.json",
-      "note": "New page, placed at Sanborn's own scale. S 7th, Clay and Webster meet 224, 228 and 229. Remaining: One of 37 spots is 20 ft off. A building on the west page edge at S Jefferson is cut by the page itself. Awaiting owner review."
+      "note": "New page, placed at Sanborn's own scale. S 7th, Clay and Webster meet 224, 228 and 229. Remaining: One of 37 spots is 20 ft off. A building on the west page edge at S Jefferson is cut by the page itself. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0230:a",
@@ -6524,7 +6524,7 @@
       "key": "g02629190102:02629_02_1901-0171:",
       "sheet": 171,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5856999,
@@ -6554,13 +6554,13 @@
         ]
       ],
       "report": "docs/runs/20261231-next-batch/171.json",
-      "note": "Bottom margin and printed 170 that covered 170a removed. Not moved. Awaiting owner review."
+      "note": "Bottom margin and printed 170 that covered 170a removed. Not moved. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0170:a",
       "sheet": 170,
       "part": "a",
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5822752,
@@ -6590,7 +6590,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-4/170a.json",
-      "note": "Edge recut along E Raccoon and S.E. 4th. The houses at the top right, hidden under the margins of 169, 171 and 173, are shown in full. Not moved. Awaiting owner review."
+      "note": "Edge recut along E Raccoon and S.E. 4th. The houses at the top right, hidden under the margins of 169, 171 and 173, are shown in full. Not moved. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0170:b",
@@ -6776,7 +6776,7 @@
       "key": "g02629190102:02629_02_1901-0154:",
       "sheet": 154,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5924131,
@@ -6806,13 +6806,13 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-2/154.json",
-      "note": "Edges recut along E 7th, the alley and E Walnut. Removed the scale bar and compass that hid parts of houses, and restored the full front of 714 to 718 E Walnut. Not moved: measurements do not support a move. Awaiting owner review."
+      "note": "Edges recut along E 7th, the alley and E Walnut. Removed the scale bar and compass that hid parts of houses, and restored the full front of 714 to 718 E Walnut. Not moved: measurements do not support a move. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0163:",
       "sheet": 163,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5893179,
@@ -6842,13 +6842,13 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-1/163.json",
-      "note": "Removed the margin that covered the fronts along the north side of E Walnut. Not moved. Awaiting owner review."
+      "note": "Removed the margin that covered the fronts along the north side of E Walnut. Not moved. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0164:",
       "sheet": 164,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5900909,
@@ -6878,13 +6878,13 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-7/164.json",
-      "note": "New page, at Sanborn's own scale. E Court, E Walnut and the railroad run straight across from 163 to 165. Remaining: Few modern lines survive here: four clear areas by lot lines, one of them about 20 ft off. The joins with 154, 163 and 165 are the main evidence. It meets 163 within about 9 ft and 165 within about 5 to 14 ft across E 11th. Awaiting owner review."
+      "note": "New page, at Sanborn's own scale. E Court, E Walnut and the railroad run straight across from 163 to 165. Remaining: Few modern lines survive here: four clear areas by lot lines, one of them about 20 ft off. The joins with 154, 163 and 165 are the main evidence. It meets 163 within about 9 ft and 165 within about 5 to 14 ft across E 11th. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0169:",
       "sheet": 169,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.585053,
@@ -6914,7 +6914,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-8/decisions.json",
-      "note": "Bottom margin and scale bar that covered 170a removed. Not moved. Awaiting owner review."
+      "note": "Bottom margin and scale bar that covered 170a removed. Not moved. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0172:",
@@ -7388,7 +7388,7 @@
       "key": "g02629190102:02629_02_1901-0160:b",
       "sheet": 160,
       "part": "b",
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5961843,
@@ -7418,7 +7418,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-4/160b.json",
-      "note": "New page, placed at Sanborn's own scale. Same position as 160a, so E 18th has its printed width. Remaining: Averages 6 ft off. Sliding it 50 ft would match the spots better, but would close up E 18th. Awaiting owner review."
+      "note": "New page, placed at Sanborn's own scale. Same position as 160a, so E 18th has its printed width. Remaining: Averages 6 ft off. Sliding it 50 ft would match the spots better, but would close up E 18th. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0001:",
@@ -7676,7 +7676,7 @@
       "key": "g02629190101:02629_01_1901-0011:",
       "sheet": 11,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.58781084260351,
@@ -7706,7 +7706,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-3/11.json",
-      "note": "Edge recut to meet the moved 26a. Remaining: One of 26 spots is 11 ft off. 11th St is labelled twice. Awaiting owner review."
+      "note": "Edge recut to meet the moved 26a. Remaining: One of 26 spots is 11 ft off. 11th St is labelled twice. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0012:",
@@ -7964,7 +7964,7 @@
       "key": "g02629190101:02629_01_1901-0026:a",
       "sheet": 26,
       "part": "a",
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.58974858728926,
@@ -7994,7 +7994,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-3/26a.json",
-      "note": "Corrected position, at Sanborn's own scale, replacing a stretched one. Remaining: A few spots are still 6 to 10 ft off. Two scale bars cross at Pleasant and 9th. Awaiting owner review."
+      "note": "Corrected position, at Sanborn's own scale, replacing a stretched one. Remaining: A few spots are still 6 to 10 ft off. Two scale bars cross at Pleasant and 9th. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0026:b",
@@ -8036,7 +8036,7 @@
       "key": "g02629190101:02629_01_1901-0037:",
       "sheet": 37,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5969525,
@@ -8066,13 +8066,13 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-8/decisions.json",
-      "note": "Right margin trimmed along 15th where the corrected 38 now sits. Not moved. Awaiting owner review."
+      "note": "Right margin trimmed along 15th where the corrected 38 now sits. Not moved. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0038:",
       "sheet": 38,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.59693003007332,
@@ -8102,13 +8102,13 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-5/38.json",
-      "note": "Split at 13th and 14th. Sanborn drew both streets too narrow, so everything west of 13th sat 21 to 23 ft too far east. The part from 13th to 14th now sits 22 ft farther west and the part from 14th to 15th 53 ft farther west. Nothing is stretched. East of 13th did not move. Remaining: No modern lines survive from 14th to 15th. That part rests on the printed 66 ft width of 14th and on 37, and meets 37 within about 5 ft east-west and 5 to 11 ft north-south. Street names repeat where the streets were widened. Awaiting owner review."
+      "note": "Split at 13th and 14th. Sanborn drew both streets too narrow, so everything west of 13th sat 21 to 23 ft too far east. The part from 13th to 14th now sits 22 ft farther west and the part from 14th to 15th 53 ft farther west. Nothing is stretched. East of 13th did not move. Remaining: No modern lines survive from 14th to 15th. That part rests on the printed 66 ft width of 14th and on 37, and meets 37 within about 5 ft east-west and 5 to 11 ft north-south. Street names repeat where the streets were widened. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0039:",
       "sheet": 39,
       "part": null,
-      "status": "retained_original",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5964118,
@@ -8138,13 +8138,13 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-7/decisions.json",
-      "note": "Removed the margin that lay over 48 and 49. Not moved. Awaiting owner review."
+      "note": "Removed the margin that lay over 48 and 49. Not moved. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0040:",
       "sheet": 40,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5935515,
@@ -8174,13 +8174,13 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-4/40.json",
-      "note": "New page, placed at Sanborn's own scale. Crocker, 9th and Center meet 39 and 27. Remaining: One of 12 spots is 15 ft off. Blank paper beside Center is not shown. Awaiting owner review."
+      "note": "New page, placed at Sanborn's own scale. Crocker, 9th and Center meet 39 and 27. Remaining: One of 12 spots is 15 ft off. Blank paper beside Center is not shown. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0041:",
       "sheet": 41,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5967615,
@@ -8210,13 +8210,13 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-4/41.json",
-      "note": "Edge recut to meet 49 along School. Not moved. Its streets now meet 49 within about 3 ft. Remaining: One spot is 22 ft off. Awaiting owner review."
+      "note": "Edge recut to meet 49 along School. Not moved. Its streets now meet 49 within about 3 ft. Remaining: One spot is 22 ft off. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0042:",
       "sheet": 42,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5967421,
@@ -8246,13 +8246,13 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-6/42.json",
-      "note": "Edge recut to meet 49 and 41. Not moved. Remaining: Few clear spots. A better-scoring position was rejected because it matched the wrong side of a street. Awaiting owner review."
+      "note": "Edge recut to meet 49 and 41. Not moved. Remaining: Few clear spots. A better-scoring position was rejected because it matched the wrong side of a street. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0049:",
       "sheet": 49,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.599683793740844,
@@ -8282,7 +8282,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-7/49.json",
-      "note": "Moved and split along 8th St. The old position was turned, so it was 15 to 23 ft off at the north and about right in the center. Both pieces are at Sanborn's own scale, not stretched. The strip from 9th to 8th has its own half-degree turn. Remaining: The west side of 7th is 16 to 18 ft from the modern line. Modern 7th has changed. Lines step slightly along 8th where the pieces meet. Awaiting owner review."
+      "note": "Moved and split along 8th St. The old position was turned, so it was 15 to 23 ft off at the north and about right in the center. Both pieces are at Sanborn's own scale, not stretched. The strip from 9th to 8th has its own half-degree turn. Remaining: The west side of 7th is 16 to 18 ft from the modern line. Modern 7th has changed. Lines step slightly along 8th where the pieces meet. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190101:02629_01_1901-0050:",
@@ -8864,7 +8864,7 @@
       "key": "g02629190102:02629_02_1901-0180:",
       "sheet": 180,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5945531,
@@ -8894,13 +8894,13 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-8/180.json",
-      "note": "Moved about 31 ft west. The railroad tracks now run straight into 152, and the street corners it shares with 152, 181 and 190 agree within about 11 ft, where all three were 31 to 37 ft off. Remaining: Few modern lines survive. One of seven clear areas is 28 ft off. The joins with 152, 181 and 190 are the main evidence. Awaiting owner review."
+      "note": "Moved about 31 ft west. The railroad tracks now run straight into 152, and the street corners it shares with 152, 181 and 190 agree within about 11 ft, where all three were 31 to 37 ft off. Remaining: Few modern lines survive. One of seven clear areas is 28 ft off. The joins with 152, 181 and 190 are the main evidence. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0181:",
       "sheet": 181,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5951612,
@@ -8930,7 +8930,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-5/181.json",
-      "note": "Left edge now shows the lots and house numbers along E 6th that 180 covered, and the full feed mill note on Des Moines St. Not moved. Awaiting owner review."
+      "note": "Left edge now shows the lots and house numbers along E 6th that 180 covered, and the full feed mill note on Des Moines St. Not moved. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0189:a",
@@ -9260,7 +9260,7 @@
       "key": "g02629190102:02629_02_1901-0165:",
       "sheet": 165,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5903418,
@@ -9290,13 +9290,13 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-7/165.json",
-      "note": "Moved, mostly a one-degree turn. The old position leaned 7 to 10 ft west at the north and 6 to 10 ft east at the south, and up to 14 ft in the north-south direction. It now sits at Sanborn's own scale and averages 1.7 ft off in 28 checks. Remaining: The west third has no surviving modern lines. Its north-west blocks rest on the rest of the page. Awaiting owner review."
+      "note": "Moved, mostly a one-degree turn. The old position leaned 7 to 10 ft west at the north and 6 to 10 ft east at the south, and up to 14 ft in the north-south direction. It now sits at Sanborn's own scale and averages 1.7 ft off in 28 checks. Remaining: The west third has no surviving modern lines. Its north-west blocks rest on the rest of the page. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0166:",
       "sheet": 166,
       "part": null,
-      "status": "candidate_pending_review",
+      "status": "approved",
       "originalAnchors": [
         [
           41.5907991,
@@ -9326,7 +9326,7 @@
         ]
       ],
       "report": "docs/runs/20270101-batch-2/166.json",
-      "note": "Edge recut to meet 165 along E 13th. Not moved. Remaining: E Walnut is labelled twice, and two scale bars meet at E Vine. Awaiting owner review."
+      "note": "Edge recut to meet 165 along E 13th. Not moved. Remaining: E Walnut is labelled twice, and two scale bars meet at E Vine. Approved by Tyler as displayed on January 2, 2027."
     },
     {
       "key": "g02629190102:02629_02_1901-0220:",
@@ -9365,13 +9365,5 @@
       "note": "Moderate confidence. Four cadastral frontage corners at Scott and Maury support the original for provisional review. Agar and stockyard joins and runtime coverage remain unresolved. Owner visually reviewed the sheet and said it looks very accurate on 2026-12-21; see docs/review-20261221-sheet220.md. Stockyard join remains unresolved."
     }
   ],
-  "unchangedReview": [
-    "g02629190101:02629_01_1901-0060:e",
-    "g02629190101:02629_01_1901-0066:",
-    "g02629190101:02629_01_1901-0047:",
-    "g02629190102:02629_02_1901-0173:",
-    "g02629190102:02629_02_1901-0169:",
-    "g02629190101:02629_01_1901-0037:",
-    "g02629190101:02629_01_1901-0039:"
-  ]
+  "unchangedReview": []
 }

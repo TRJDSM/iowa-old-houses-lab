@@ -88,9 +88,9 @@ function without1891(viewer) {
 const strip = h => h.trimEnd().replace(/const SHEETS=.*?;/,'').replace(/const REVIEWED1901=.*?;/,'');
 // Keep the reviewed Full Map comparison for 63/73 as well as pending sheets.
 // Sheet 27 already showed its approved position on the lab Full Map, so returning it to review must not move it there.
-const approved54=new Set(JSON.parse(read('data/approved-anchors.json')).approvals.filter(a=>a.approvalRecord==='docs/review-20270101-fifty-four.md').map(a=>a.key));
+const approved54=new Set(JSON.parse(read('data/approved-anchors.json')).approvals.filter(a=>['docs/review-20270101-fifty-four.md','docs/review-20270102-thirty-four.md'].includes(a.approvalRecord)).map(a=>a.key));
 const comparison = e=>(e.status==='candidate_pending_review'&&e.sheet!==27)||[63,73,162,165,171,172,176,182,183,228].includes(e.sheet)
-  // Corrected sheets approved January 1, 2027 keep their original position on the Full Map.
+  // Corrected sheets approved January 1 and 2, 2027 keep their original position on the Full Map.
   ||(e.status==='approved'&&e.sheet!==27&&JSON.stringify(e.currentAnchors)!==JSON.stringify(e.originalAnchors)&&approved54.has(e.key))
   ||(e.sheet===71&&e.part==='b')||(e.sheet===213&&['c','d'].includes(e.part))||(e.sheet===65&&["a","c"].includes(e.part));
 const rollback = Object.fromEntries(tracker.entries.filter(comparison)
@@ -143,7 +143,7 @@ for(const a of reopenedList){
   // The earlier record is history. A sheet approved again needs its own newer record.
   const again=JSON.parse(read('data/approved-anchors.json')).approvals.find(x=>x.key===k);
   assert.equal(Boolean(again),e.status==='approved');
-  if(again) assert.ok(again.edges&&again.approvalRecord!==a.approvalRecord);
+  if(again) assert.ok((again.edges||again.pieces)&&again.approvalRecord!==a.approvalRecord);
 }
 const westKeys = ['0182:', '0183:'].map(n=>'g02629190102:02629_02_1901-'+n);
 for (const key of westKeys) {
@@ -188,6 +188,8 @@ const pieces=JSON.parse(read('data/controls/revised-display-pieces-20270101b.jso
 assert.deepEqual(Object.keys(pieces),['main65','west49','mid38','west38']);
 const pieceLine='// Owner-authorized display pieces: the trimmed main frame of 65, the strip of 49 between 9th and 8th, and the two parts of 38 west of 13th, each with its own position.\nconst displayPieces='+JSON.stringify(pieces)+';\n{const main65=sanReviewed._S.find(t=>t.u.includes(sheet65Id+"/"));if(linked65&&main65)main65.k=displayPieces.main65.k;for(const [id,name] of [["1901-0049/","west49"],["1901-0038/","mid38"],["1901-0038/","west38"]]){const s=sanReviewed._S.find(t=>t.u.includes(id));if(!s)continue;const q=new SCV([{u:s.u,c:displayPieces[name].a,k:displayPieces[name].k}])._S[0];q.pb=null;sanReviewed._S.push(q);}}\n';
 assert.equal(html.split(repair47+pieceLine).length,2);
+// Approved pieces are locked by hash.
+for(const a of JSON.parse(read('data/approved-anchors.json')).approvals) for(const [n,h] of Object.entries(a.pieces?.sha256||{})) assert.equal(require('node:crypto').createHash('sha256').update(JSON.stringify(pieces[n])).digest('hex'),h,n);
 for(const p of Object.values(pieces)) assert.ok(p.k.length>=3&&p.k.every(q=>q.length===2&&q.every(v=>Number.isFinite(v)&&v>=0&&v<=1)));
 {
   // A piece may turn and slide, never stretch: Sanborn's own scale on every side, and corners near the rest of its page.
@@ -273,7 +275,8 @@ for (const entry of ownerBatch) {
   }
 }
 for (const k of frozen) {
-  const record=locked.get(k)||reopened.get(k);
+  // The oldest record is the historic approval, even if the sheet was approved again later.
+  const record=reopened.get(k)||locked.get(k);
   assert.ok(record);
   assert.deepEqual(record.anchors,lockedViewer.find(s=>key(s)===k).a);
 }
