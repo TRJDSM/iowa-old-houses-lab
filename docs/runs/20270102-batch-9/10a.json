@@ -1,0 +1,124 @@
+{
+ "key": "g02629190101:02629_01_1901-0010:a",
+ "sheet": 10,
+ "part": "a",
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 8,
+  "ftWas": 38.6,
+  "ftNow": 7.7,
+  "ftMedian": 7.8,
+  "ftWorst": 13.9,
+  "moved": 57.3
+ },
+ "anchorBefore": [
+  [
+   41.59016772781707,
+   -93.62100928758223
+  ],
+  [
+   41.59081113303305,
+   -93.61705943909439
+  ],
+  [
+   41.586692102185985,
+   -93.61999908869487
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.589982924269,
+   -93.62124877148928
+  ],
+  [
+   41.59081950831133,
+   -93.61736152704547
+  ],
+  [
+   41.586566768897484,
+   -93.61993436109965
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.19857,
+    0.146973
+   ],
+   [
+    0.128963,
+    0.375515
+   ],
+   [
+    0.104342,
+    0.46983
+   ],
+   [
+    0.102848,
+    0.921083
+   ],
+   [
+    0.101201,
+    0.921079
+   ],
+   [
+    0.101318,
+    0.941128
+   ],
+   [
+    0.389397,
+    0.941128
+   ],
+   [
+    0.389397,
+    0.911949
+   ],
+   [
+    0.584397,
+    0.911949
+   ],
+   [
+    0.584397,
+    0.213887
+   ],
+   [
+    0.575016,
+    0.213887
+   ],
+   [
+    0.227159,
+    0.124526
+   ],
+   [
+    0.207062,
+    0.124526
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/south-screen-01.json",
+  "note": "The Chestnut and Grand bend differs from the Locust and Walnut grid. Verify river alignment and the split with 10b.",
+  "currentAnchors": [
+   [
+    41.59016772781707,
+    -93.62100928758223
+   ],
+   [
+    41.59081113303305,
+    -93.61705943909439
+   ],
+   [
+    41.586692102185985,
+    -93.61999908869487
+   ]
+  ]
+ },
+ "change": "New page, at Sanborn's own scale. Second and the avenues meet 14 and 9 within 4 ft. This is the riverfront half of page 10, north of Walnut.",
+ "limitations": "No old building could be matched separately on the 1891 or 1957 maps. Lots average 8 ft off. It rests mostly on 14 and 9.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270102-batch-9/README.md"
+}

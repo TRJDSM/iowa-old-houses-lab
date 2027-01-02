@@ -1,0 +1,96 @@
+{
+ "key": "g02629190101:02629_01_1901-0010:b",
+ "sheet": 10,
+ "part": "b",
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 2,
+  "ftWas": 25.1,
+  "ftNow": 2.5,
+  "ftMedian": 2.5,
+  "ftWorst": 3.3,
+  "moved": 30.6
+ },
+ "anchorBefore": [
+  [
+   41.5871968575139,
+   -93.62236093467905
+  ],
+  [
+   41.587557086450346,
+   -93.61834740593997
+  ],
+  [
+   41.583665197147795,
+   -93.62179534574419
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.58679430020121,
+   -93.62229449483196
+  ],
+  [
+   41.58759083911531,
+   -93.61839223501033
+  ],
+  [
+   41.58336471226622,
+   -93.62104321772333
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.982968,
+    0.939912
+   ],
+   [
+    0.982968,
+    0.103249
+   ],
+   [
+    0.930075,
+    0.103249
+   ],
+   [
+    0.93048,
+    0.128216
+   ],
+   [
+    0.644889,
+    0.131561
+   ],
+   [
+    0.644889,
+    0.939912
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/south-screen-01.json",
+  "note": "The narrow Walnut to Vine mask has oblique edges and little axial support. Need corners on both sides of Court and a join check with 9.",
+  "currentAnchors": [
+   [
+    41.5871968575139,
+    -93.62236093467905
+   ],
+   [
+    41.587557086450346,
+    -93.61834740593997
+   ],
+   [
+    41.583665197147795,
+    -93.62179534574419
+   ]
+  ]
+ },
+ "change": "New page, at Sanborn's own scale. This is the half of page 10 from Walnut to Vine. It meets 9 and 10a within 4 ft, and a separate match to the 1891 map agrees within 5 ft.",
+ "limitations": "Only two modern lot lines are left to check.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270102-batch-9/README.md"
+}

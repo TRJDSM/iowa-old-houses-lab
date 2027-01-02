@@ -1,0 +1,120 @@
+{
+ "key": "g02629190101:02629_01_1901-0004:",
+ "sheet": 4,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": false,
+ "feet": {
+  "spots": 13,
+  "ftWas": 70.2,
+  "ftNow": 6.0,
+  "ftMedian": 4.9,
+  "ftWorst": 14.8,
+  "moved": 104.8
+ },
+ "anchorBefore": [
+  [
+   41.5838704796826,
+   -93.62057025914537
+  ],
+  [
+   41.58444737671405,
+   -93.6166454932386
+  ],
+  [
+   41.580416925192196,
+   -93.61966448355511
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.58396330701602,
+   -93.62058470332107
+  ],
+  [
+   41.58477427697421,
+   -93.61668781399797
+  ],
+  [
+   41.58053827173494,
+   -93.6193108787594
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.484022,
+    0.076501
+   ],
+   [
+    0.467968,
+    0.076501
+   ],
+   [
+    0.467968,
+    0.064951
+   ],
+   [
+    0.147746,
+    0.064951
+   ],
+   [
+    0.147746,
+    0.992192
+   ],
+   [
+    0.842968,
+    0.992192
+   ],
+   [
+    0.842968,
+    0.851158
+   ],
+   [
+    0.982254,
+    0.851158
+   ],
+   [
+    0.982254,
+    0.076501
+   ],
+   [
+    0.820103,
+    0.076501
+   ],
+   [
+    0.820086,
+    0.079545
+   ],
+   [
+    0.484013,
+    0.078132
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/south-screen-01.json",
+  "note": "Market and Elm meet substantial riverfront changes. Need earlier bank and street evidence away from the levee.",
+  "currentAnchors": [
+   [
+    41.5838704796826,
+    -93.62057025914537
+   ],
+   [
+    41.58444737671405,
+    -93.6166454932386
+   ],
+   [
+    41.580416925192196,
+    -93.61966448355511
+   ]
+  ]
+ },
+ "change": "New page, at Sanborn's own scale. It sat about 105 ft off. It meets 9, 3 and 10b within 5 to 10 ft, and a separate match to 1891 agrees within 7 ft.",
+ "limitations": "The riverbank has changed. Third St is named on both 3 and 4.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270102-batch-9/README.md"
+}

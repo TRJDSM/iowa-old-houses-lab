@@ -4,7 +4,7 @@ Updated 2027-01-02. This is the single living entry point for ChatGPT, Codex, Cl
 
 ## Goal and state
 
-Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 166 protected approvals, 1 pending placement, 92 deferred, one rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
+Complete the 1901 Des Moines Sanborn overlay with defensible property-level accuracy, historically correct joins and preserved small features. The latest research tracker has 260 placement keys across 184 scans, with 138 protected approvals, 39 pending placements, 82 deferred, one rejected and zero unexamined. The tracker and approval lock govern current state. Both Revised viewers must carry identical review membership.
 
 - [Lab repository](https://github.com/TRJDSM/iowa-old-houses-lab), research branch `research/second-run-preparation`.
 - [Published laboratory](https://trjdsm.github.io/iowa-old-houses-lab/review.html). Select 1901 Revised Only.
@@ -34,14 +34,12 @@ After each batch send one TYLER: CHECK THIS list by page number, new pages first
 - **Viewer notes:** display pieces for 38, 49 and 65 live in `data/controls/revised-display-pieces-20270101b.json`. Both viewers now load Library of Congress pages through one small queue; the exact change is in `data/controls/viewer-loader-20270101.json`.
 - **Owner approval of 34, January 2, 2027.** Tyler approved every pending sheet except 199. [Record](review-20270102-thirty-four.md). The pieces of 38, 49 and 65 are now locked by hash too. Published alone, before new work. Published and verified byte for byte on both sites: [lab 0d40a54](https://github.com/TRJDSM/iowa-old-houses-lab/commit/0d40a54e7cf054437665f87a02af1eacd49a2b1b), [main b7eeda1](https://github.com/TRJDSM/iowa-old-houses/commit/b7eeda1820cc4b750c65567c5f08ad2b0b8380ec).
 - **Main map note:** another session changed the main map's controls and credits on January 1 (main `1bfcd44`). Fetch and build on top of it; never publish from an older copy.
-- **Now:** 167 visible, 166 approved, 1 pending (199), 92 deferred.
-- **In progress, batch 9 (Tyler, January 2):** fix 199 near E 9th and Filmore. Then test leftovers with 1891 and 1957 as extra witnesses, each first lined up to today's lots or approved 1901 sheets: 155, 32, 25, 1, 4, 10a, 10b and 14, then 72, 23, 44 and 93. Place a sheet only if lots, neighbors and old maps agree. Otherwise leave it off and record why.
-  - **199 and 192:** 199 itself fits. 192 is the one off, about 10 to 15 ft too far north along Filmore. Plan: refit 192, recut both edges.
-  - **13 (approved, live) is about 31 ft too far south.** Seven corners it shares with 8 agree on that, and so do today's lots, 1891 page 4 and 1957 page 43a. Plan: move it and return it to pending. 30, 12 and 9 were checked and stay.
-  - **Good trial positions:** 14, 10a, 10b, 4, 31 and 32, by corners drawn on both pages, with 1891 as a separate check where it has enough buildings. 155 by 1891 and 1957. [Trial positions and tools](runs/20270102-batch-9/). Not trimmed, not on the map.
-  - **25, 23 and 93 also pass.** 93 agrees with 18 within 7 ft at six shared corners. 72, 44 and 1 stay off. Reasons will be in the batch 9 report.
-  - **Edges are cut and checked** for 14, 10a, 10b, 4, 31, 32, 155, 25, 23, 93, 13, 192 and 199 and their neighbors. [Positions](runs/20270102-batch-9/positions.json), [edge plan](runs/20270102-batch-9/tools/plan10.py). Not on the map yet.
-- **Next:** publish batch 9 to both maps as pending, then one short list for Tyler, least certain first.
+- **Batch 9, pending review:** ten new pages (4, 10a, 10b, 14, 23, 25, 31, 32, 93, 155). Two approved pages moved: 13 about 31 ft north, 192 up to 15 ft south. 192 was the cause of the trouble beside 199, which was only recut. 28 approved pages are pending again, all but 13 and 192 for edges only. [Report](runs/20270102-batch-9/README.md). PUB9
+- **Left off, with reasons in the report:** 1, 72 and 44.
+- **Full Map rule:** 21, 24, 27 and 28 already show their approved positions on the lab Full Map. Returning them to review must not move them there. The checker now enforces this.
+- **Now:** 177 visible, 138 approved, 39 pending, 82 deferred, 1 rejected.
+- **In progress:** nothing.
+- **Next:** Tyler reviews the 39 pending placements. Nothing is approved until Tyler says so. Possible next check: whether approved sheet 2 is turned slightly, which would also decide sheet 1.
 
 ## Owner approval of 20 more placements · January 1, 2027
 

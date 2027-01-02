@@ -1,0 +1,143 @@
+{
+ "key": "g02629190101:02629_01_1901-0013:",
+ "sheet": 13,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate-high",
+ "wasApproved": true,
+ "feet": {
+  "spots": 15,
+  "ftWas": 21.9,
+  "ftNow": 2.4,
+  "ftMedian": 1.6,
+  "ftWorst": 6.6,
+  "moved": 55.6
+ },
+ "anchorBefore": [
+  [
+   41.5882929,
+   -93.6261235
+  ],
+  [
+   41.5890364,
+   -93.6220888
+  ],
+  [
+   41.5851821,
+   -93.6254503
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.5884192,
+   -93.6262756
+  ],
+  [
+   41.5891881,
+   -93.6223635
+  ],
+  [
+   41.584981,
+   -93.6250676
+  ]
+ ],
+ "displayBefore": {
+  "k": [
+   [
+    0.202417,
+    0.233907
+   ],
+   [
+    0.206678,
+    0.763095
+   ],
+   [
+    0.665111,
+    0.763095
+   ],
+   [
+    0.665111,
+    0.755095
+   ],
+   [
+    0.740111,
+    0.755095
+   ],
+   [
+    0.740111,
+    0.748095
+   ],
+   [
+    0.900111,
+    0.748095
+   ],
+   [
+    0.900111,
+    0.230216
+   ]
+  ]
+ },
+ "displayAfter": {
+  "k": [
+   [
+    0.900111,
+    0.780095
+   ],
+   [
+    0.900111,
+    0.771893
+   ],
+   [
+    0.880314,
+    0.772237
+   ],
+   [
+    0.879978,
+    0.75825
+   ],
+   [
+    0.82998,
+    0.759119
+   ],
+   [
+    0.814509,
+    0.322212
+   ],
+   [
+    0.839881,
+    0.23025
+   ],
+   [
+    0.201888,
+    0.233906
+   ],
+   [
+    0.204889,
+    0.780095
+   ]
+  ]
+ },
+ "before": {
+  "status": "approved",
+  "report": "docs/runs/20270101-batch-6/13.json",
+  "note": "New page, placed at Sanborn's own scale. The original was 22 ft off. 6th, Grand, Locust and Walnut meet 8, 9, 12 and 30. An earlier screen rejected stretched fits for this page; this one is not stretched. Remaining: One of 10 spots is 16 ft off. The ground east of 4th St is margin from this page. Approved by Tyler as displayed on January 1, 2027.",
+  "currentAnchors": [
+   [
+    41.5883452,
+    -93.6262312
+   ],
+   [
+    41.5891048,
+    -93.6223158
+   ],
+   [
+    41.5849042,
+    -93.6250379
+   ]
+  ]
+ },
+ "change": "Moved about 31 ft north and 12 to 15 ft west. Tyler had approved it in the old place. All seven corners shared with 8 now agree within 8 ft, where all were 30 to 34 ft off. Lots, 1891 and 1957 agree with the move.",
+ "limitations": "It meets 30 about 10 to 16 ft off north-south. Lines along 6th repeat by a few feet.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270102-batch-9/README.md"
+}

@@ -2334,6 +2334,16 @@
             "docs/runs/20261231-edge-repairs/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "Moved 1 to 15 ft with a small turn. It sat too far north along Filmore, which caused the trouble beside 199. Corners shared with 199 now agree within 5 ft. They were about 11 ft off. Remaining: One spot is 20 ft off. Lines along E 12th repeat by a few feet. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2506,6 +2516,16 @@
             "docs/runs/20270101-batch-4/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "Bottom right margin trimmed at Hubbell and E 12th. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2567,6 +2587,16 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "Bottom and left margins, compass and scale bar trimmed. They covered 200 and 201. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -2846,6 +2876,16 @@
           ],
           "basis": "fresh same-era joins and bounded renderer replay",
           "limitations": "Approved anchors held fixed; archive-derived Safari imagery; windowed checks do not establish full-sheet building coverage."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "Right margin trimmed along 15th where 23 now sits. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -4010,6 +4050,16 @@
             "docs/runs/20261231-seam-cleanup/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "Margins trimmed along Filmore, E 12th and Hubbell. The compass and stamp that covered 193 are gone. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -4272,6 +4322,16 @@
             "docs/runs/20261231-seam-cleanup/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "Left edge trimmed along E 12th to meet 192. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "unexamined",
@@ -5337,7 +5397,7 @@
       "key": "g02629190102:02629_02_1901-0199:",
       "sheet": 199,
       "part": null,
-      "confidence": "moderate-high",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -5373,6 +5433,16 @@
           "source": [
             "docs/runs/20270101-batch-4/README.md",
             "docs/runs/20270101-batch-4/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "Edges recut along Filmore, E 12th and Hubbell. Not moved. Its position was right and 192 was off. The cut-off labels at E 9th and Filmore are gone. Remaining: Half the spots are within 2 ft, but one is 18 ft off.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
           ],
           "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
@@ -6718,6 +6788,16 @@
             "docs/runs/20270101-batch-6/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "Top and right margins trimmed where 13, 14, 10a, 10b and 4 now sit. The fire alarm at 4th and Walnut is whole. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -7001,6 +7081,16 @@
             "docs/runs/20261231-west-review/183.json"
           ],
           "basis": "Visual acceptance at the published geometry. No new geographic measurement."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "Edge recut along Des Moines St to meet 155, and a sliver removed along 192. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -7220,6 +7310,16 @@
             "docs/runs/20270101-batch-6/8.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "Top edge recut along Walnut to meet 13 after its move. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -8538,6 +8638,16 @@
             "docs/runs/20270101-batch-6/13.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "Moved about 31 ft north and 12 to 15 ft west. Tyler had approved it in the old place. All seven corners shared with 8 now agree within 8 ft, where all were 30 to 34 ft off. Lots, 1891 and 1957 agree with the move. Remaining: It meets 30 about 10 to 16 ft off north-south. Lines along 6th repeat by a few feet. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "rejected",
@@ -8928,6 +9038,16 @@
             "docs/runs/20261231-revised-trims/measurements.json"
           ],
           "basis": "Offline scan and display inspection. No absolute accuracy reassessment."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "Left margin trimmed where 155 now sits. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -8939,7 +9059,7 @@
       "key": "g02629190102:02629_02_1901-0155:",
       "sheet": 155,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -8949,6 +9069,16 @@
             "data/controls/east-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "New page, the Capitol, at Sanborn's own scale. It meets 154, 156 and 164 within 3 to 7 ft. The Capitol itself lines up on the 1957 map, and separate 1891 and 1957 matches agree within about 8 ft. Remaining: One 1891 page with few matches disagrees by 21 ft. Only one modern lot line is left to check.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -9010,6 +9140,16 @@
             "docs/runs/20270101-batch-2/154.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "Right margin trimmed where 155 now shows the Capitol. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -9112,6 +9252,16 @@
             "docs/runs/20270101-batch-7/164.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "Top margin and compass trimmed along E Walnut where 155 now sits. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -9317,6 +9467,16 @@
             "docs/runs/20270101-batch-2/184.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "Edge trimmed along Des Moines St where 155 now sits. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -9450,6 +9610,16 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "Right margin trimmed where 25 now sits. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -9461,7 +9631,7 @@
       "key": "g02629190101:02629_01_1901-0023:",
       "sheet": 23,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -9471,6 +9641,16 @@
             "data/controls/west-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "New page, at Sanborn's own scale. It meets 21 within 3 ft, 24 within 7 ft and 40 within 9 ft. Remaining: Lots average 7 ft off, and one is 22 ft off, no better than the original at the same spots. 38 is 8 to 10 ft off north-south along Crocker, and one corner there reads 25 ft off. The old-map match differs by up to 21 ft.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -9482,7 +9662,7 @@
       "key": "g02629190101:02629_01_1901-0025:",
       "sheet": 25,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -9492,6 +9672,16 @@
             "data/controls/sheet25-scale-diagnostic-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "New page, at Sanborn's own scale. 15 corners shared with 40 and 10 shared with 26a agree within about 4 ft, and the old maps agree within 9 ft. Remaining: It meets 27 about 16 ft off north-south and 24 about 17 ft off east-west.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -9564,6 +9754,16 @@
             "docs/runs/20261231-next-batch/27.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "Left margin trimmed along 9th where 25 now sits. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -9596,6 +9796,16 @@
             "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-low",
+          "reason": "Left margin trimmed along 9th where 25 now sits. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -9657,6 +9867,16 @@
             "docs/runs/20270101-batch-6/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "Right margin and compass trimmed along 4th where 31 and 32 now sit. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -9698,6 +9918,16 @@
             "docs/runs/20270101-batch-6/30.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-low",
+          "reason": "East and south margins trimmed where 32, 14 and 13 now sit. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -9709,7 +9939,7 @@
       "key": "g02629190101:02629_01_1901-0032:",
       "sheet": 32,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -9719,6 +9949,16 @@
             "data/controls/south-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "New page, at Sanborn's own scale, about 48 ft west of the original. It meets 14, 10a and 29 within 2 to 6 ft, and a separate match to 1891 agrees within 9 ft. Remaining: Lots average 9 ft off, and one is 22 ft off.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -9730,7 +9970,7 @@
       "key": "g02629190101:02629_01_1901-0031:",
       "sheet": 31,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -9740,6 +9980,16 @@
             "data/controls/south-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "New page, at Sanborn's own scale. It sat about 213 ft off. It meets 32, 42 and 29 within 3 to 9 ft, and 35 places on the 1891 map agree within about 9 ft. Remaining: The riverside was rebuilt. Lots average 9 ft off, and one is 20 ft off.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -9902,6 +10152,16 @@
             "docs/runs/20270101-batch-6/3.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "Right margin trimmed along S.W. 3rd where 4 now sits. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -9913,7 +10173,7 @@
       "key": "g02629190101:02629_01_1901-0004:",
       "sheet": 4,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -9923,6 +10183,16 @@
             "data/controls/south-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "New page, at Sanborn's own scale. It sat about 105 ft off. It meets 9, 3 and 10b within 5 to 10 ft, and a separate match to 1891 agrees within 7 ft. Remaining: The riverbank has changed. Third St is named on both 3 and 4.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -9964,6 +10234,16 @@
             "docs/runs/20270101-batch-5/5.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "Top left corner, blank paper and the printed 5, trimmed so houses on 93 show. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -10180,7 +10460,7 @@
       "key": "g02629190101:02629_01_1901-0010:a",
       "sheet": 10,
       "part": "a",
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -10190,6 +10470,16 @@
             "data/controls/south-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "New page, at Sanborn's own scale. Second and the avenues meet 14 and 9 within 4 ft. This is the riverfront half of page 10, north of Walnut. Remaining: No old building could be matched separately on the 1891 or 1957 maps. Lots average 8 ft off. It rests mostly on 14 and 9.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -10201,7 +10491,7 @@
       "key": "g02629190101:02629_01_1901-0010:b",
       "sheet": 10,
       "part": "b",
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -10211,6 +10501,16 @@
             "data/controls/south-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "New page, at Sanborn's own scale. This is the half of page 10 from Walnut to Vine. It meets 9 and 10a within 4 ft, and a separate match to the 1891 map agrees within 5 ft. Remaining: Only two modern lot lines are left to check.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -10243,6 +10543,16 @@
             "data/controls/south-screen-01.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "Shows the lots up to its join with 93, so the houses there are drawn once. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -10284,6 +10594,16 @@
             "docs/runs/20270101-batch-6/decisions.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "Shows more of Grand, up to 93. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -10316,6 +10636,16 @@
             "data/controls/south-screen-01.json"
           ],
           "basis": "Retrospective evidence-only differentiation; user-approved geometry unchanged. Confidence reflects actual observed alignment, not completeness of every verification step."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "Bottom margin trimmed along Grand where 93 now sits. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -10327,7 +10657,7 @@
       "key": "g02629190101:02629_01_1901-0014:",
       "sheet": 14,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate-high",
       "history": [
         {
           "date": "2026-12-21",
@@ -10337,6 +10667,16 @@
             "data/controls/south-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "New page, at Sanborn's own scale. It sat about 114 ft off. Street corners meet the corrected 13 within 5 ft and 9 and 30 within 8 to 10 ft. Remaining: Most of it was rebuilt, so few old buildings are left to compare. It does not meet 32 exactly along Chestnut.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -10399,6 +10739,16 @@
             "docs/runs/20270101-batch-3/26a.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "Top margin trimmed along Pleasant where 25 now sits. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "approved",
@@ -10625,6 +10975,16 @@
             "docs/runs/20270101-batch-4/40.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "Bottom margins trimmed where 25 and 23 now sit. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -10727,6 +11087,16 @@
             "docs/runs/20270101-batch-6/42.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-low",
+          "reason": "Right margin trimmed along 4th where 31 now sits. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -11152,7 +11522,7 @@
       "key": "g02629190101:02629_01_1901-0093:",
       "sheet": 93,
       "part": null,
-      "confidence": "unassessed",
+      "confidence": "moderate",
       "history": [
         {
           "date": "2026-12-21",
@@ -11162,6 +11532,16 @@
             "data/controls/south-screen-01.json"
           ],
           "basis": "initial inventory; not an accuracy judgment"
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate",
+          "reason": "New page, at Sanborn's own scale, about 10 ft from the original. Six lot and alley corners shared with 18 agree within 7 ft, and six along Grand agree with 16 within about 3 ft. Remaining: Lots average 9 ft off, no better than the original. The water works is 11 to 22 ft from the 1891 map, and a weak automatic match differs by up to 26 ft.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",
@@ -11846,6 +12226,16 @@
             "docs/runs/20270101-batch-7/165.json"
           ],
           "basis": "Owner visual review. No new measurement or rating change."
+        },
+        {
+          "date": "2027-01-02",
+          "confidence": "moderate-high",
+          "reason": "Top margin trimmed along E Walnut where 155 now sits. Not moved. Previously approved; returned to pending because its display changed.",
+          "source": [
+            "docs/runs/20270102-batch-9/README.md",
+            "docs/runs/20270102-batch-9/decisions.json"
+          ],
+          "basis": "2017 parcel block edges against printed lines, neighbouring sheets, and before and after renders from live LOC images with lost building and lost ink checks."
         }
       ],
       "initialTrackerStatus": "deferred",

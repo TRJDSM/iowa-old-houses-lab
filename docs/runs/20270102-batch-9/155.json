@@ -1,0 +1,128 @@
+{
+ "key": "g02629190102:02629_02_1901-0155:",
+ "sheet": 155,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 1,
+  "ftWas": 4.6,
+  "ftNow": 5.7,
+  "ftMedian": 5.7,
+  "ftWorst": 5.7,
+  "moved": 13.9
+ },
+ "anchorBefore": [
+  [
+   41.5931984,
+   -93.6053631
+  ],
+  [
+   41.5939579,
+   -93.6015053
+  ],
+  [
+   41.5897584,
+   -93.6041209
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.59317455344327,
+   -93.6053544836764
+  ],
+  [
+   41.593961722553956,
+   -93.601448868391
+  ],
+  [
+   41.58972531172562,
+   -93.6041116170467
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.093802,
+    0.055912
+   ],
+   [
+    0.053802,
+    0.055912
+   ],
+   [
+    0.053802,
+    0.321203
+   ],
+   [
+    0.012063,
+    0.321203
+   ],
+   [
+    0.012063,
+    0.948508
+   ],
+   [
+    0.887937,
+    0.958091
+   ],
+   [
+    0.887937,
+    0.51575
+   ],
+   [
+    0.874894,
+    0.51575
+   ],
+   [
+    0.874894,
+    0.475407
+   ],
+   [
+    0.892285,
+    0.475407
+   ],
+   [
+    0.892285,
+    0.220982
+   ],
+   [
+    0.883589,
+    0.220982
+   ],
+   [
+    0.883589,
+    0.027909
+   ],
+   [
+    0.093802,
+    0.027909
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/east-screen-01.json",
+  "note": "The Capitol footprint is distinctive but the surrounding smaller blocks have changed. Check the original building sections and eastern street rights-of-way before relying on them.",
+  "currentAnchors": [
+   [
+    41.5931984,
+    -93.6053631
+   ],
+   [
+    41.5939579,
+    -93.6015053
+   ],
+   [
+    41.5897584,
+    -93.6041209
+   ]
+  ]
+ },
+ "change": "New page, the Capitol, at Sanborn's own scale. It meets 154, 156 and 164 within 3 to 7 ft. The Capitol itself lines up on the 1957 map, and separate 1891 and 1957 matches agree within about 8 ft.",
+ "limitations": "One 1891 page with few matches disagrees by 21 ft. Only one modern lot line is left to check.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270102-batch-9/README.md"
+}

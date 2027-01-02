@@ -1,0 +1,120 @@
+{
+ "key": "g02629190101:02629_01_1901-0023:",
+ "sheet": 23,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 6,
+  "ftWas": 3.6,
+  "ftNow": 7.2,
+  "ftMedian": 4.5,
+  "ftWorst": 22.1,
+  "moved": 37.2
+ },
+ "anchorBefore": [
+  [
+   41.5934448,
+   -93.6334369
+  ],
+  [
+   41.5905401,
+   -93.6334505
+  ],
+  [
+   41.5934566,
+   -93.6379652
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.59354619791252,
+   -93.6333872989095
+  ],
+  [
+   41.59052108156912,
+   -93.63338829734818
+  ],
+  [
+   41.593547113215244,
+   -93.63812832774404
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.036875,
+    0.915399
+   ],
+   [
+    0.621628,
+    0.915399
+   ],
+   [
+    0.621628,
+    0.923572
+   ],
+   [
+    0.858832,
+    0.923572
+   ],
+   [
+    0.858722,
+    0.673675
+   ],
+   [
+    0.977454,
+    0.673336
+   ],
+   [
+    0.975105,
+    0.081629
+   ],
+   [
+    0.01728,
+    0.081629
+   ],
+   [
+    0.01728,
+    0.094422
+   ],
+   [
+    0.023419,
+    0.09443
+   ],
+   [
+    0.029264,
+    0.849767
+   ],
+   [
+    0.036291,
+    0.849722
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/west-screen-01.json",
+  "note": "Center edges still agree in the overlay, but Davies, Park Alley and much of the 13th frontage have lost the original lot pattern. Need pre-redevelopment controls on both sides of Center before moving near 21 and 24.",
+  "currentAnchors": [
+   [
+    41.5934448,
+    -93.6334369
+   ],
+   [
+    41.5905401,
+    -93.6334505
+   ],
+   [
+    41.5934566,
+    -93.6379652
+   ]
+  ]
+ },
+ "change": "New page, at Sanborn's own scale. It meets 21 within 3 ft, 24 within 7 ft and 40 within 9 ft.",
+ "limitations": "Lots average 7 ft off, and one is 22 ft off, no better than the original at the same spots. 38 is 8 to 10 ft off north-south along Crocker, and one corner there reads 25 ft off. The old-map match differs by up to 21 ft.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270102-batch-9/README.md"
+}

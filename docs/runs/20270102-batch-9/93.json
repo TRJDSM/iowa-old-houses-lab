@@ -1,0 +1,192 @@
+{
+ "key": "g02629190101:02629_01_1901-0093:",
+ "sheet": 93,
+ "part": null,
+ "review": "pending",
+ "confidence": "moderate",
+ "wasApproved": false,
+ "feet": {
+  "spots": 17,
+  "ftWas": 8.5,
+  "ftNow": 8.6,
+  "ftMedian": 5.7,
+  "ftWorst": 18.9,
+  "moved": 10.4
+ },
+ "anchorBefore": [
+  [
+   41.5856036,
+   -93.6355935
+  ],
+  [
+   41.5826612,
+   -93.6345001
+  ],
+  [
+   41.5846615,
+   -93.6401181
+  ]
+ ],
+ "anchorAfter": [
+  [
+   41.585595652030776,
+   -93.635549487155
+  ],
+  [
+   41.582680783066806,
+   -93.63446533796836
+  ],
+  [
+   41.584641520729335,
+   -93.64013483832423
+  ]
+ ],
+ "displayBefore": null,
+ "displayAfter": {
+  "k": [
+   [
+    0.011889,
+    0.370094
+   ],
+   [
+    0.031889,
+    0.370094
+   ],
+   [
+    0.031889,
+    0.990094
+   ],
+   [
+    0.983111,
+    0.990094
+   ],
+   [
+    0.983111,
+    0.145906
+   ],
+   [
+    0.940111,
+    0.145906
+   ],
+   [
+    0.940111,
+    0.026406
+   ],
+   [
+    0.828111,
+    0.026406
+   ],
+   [
+    0.828111,
+    0.019906
+   ],
+   [
+    0.794889,
+    0.019906
+   ],
+   [
+    0.794889,
+    0.032906
+   ],
+   [
+    0.619889,
+    0.032906
+   ],
+   [
+    0.619889,
+    0.034406
+   ],
+   [
+    0.539889,
+    0.034406
+   ],
+   [
+    0.539889,
+    0.044906
+   ],
+   [
+    0.522111,
+    0.044906
+   ],
+   [
+    0.522111,
+    0.035906
+   ],
+   [
+    0.505889,
+    0.035906
+   ],
+   [
+    0.505889,
+    0.043906
+   ],
+   [
+    0.492111,
+    0.043906
+   ],
+   [
+    0.492111,
+    0.035906
+   ],
+   [
+    0.489111,
+    0.035906
+   ],
+   [
+    0.489111,
+    0.016906
+   ],
+   [
+    0.441889,
+    0.016906
+   ],
+   [
+    0.441889,
+    0.035906
+   ],
+   [
+    0.170111,
+    0.035906
+   ],
+   [
+    0.170111,
+    0.022906
+   ],
+   [
+    0.138889,
+    0.022906
+   ],
+   [
+    0.138889,
+    0.056906
+   ],
+   [
+    0.011889,
+    0.056906
+   ]
+  ]
+ },
+ "before": {
+  "status": "deferred",
+  "report": "data/controls/south-screen-01.json",
+  "note": "Locust and Walnut align better than the altered rail corridor. Check southern row limits and the join toward 18.",
+  "currentAnchors": [
+   [
+    41.5856036,
+    -93.6355935
+   ],
+   [
+    41.5826612,
+    -93.6345001
+   ],
+   [
+    41.5846615,
+    -93.6401181
+   ]
+  ]
+ },
+ "change": "New page, at Sanborn's own scale, about 10 ft from the original. Six lot and alley corners shared with 18 agree within 7 ft, and six along Grand agree with 16 within about 3 ft.",
+ "limitations": "Lots average 9 ft off, no better than the original. The water works is 11 to 22 ft from the 1891 map, and a weak automatic match differs by up to 26 ft.",
+ "status": "candidate_pending_review",
+ "evidence": "docs/runs/20270102-batch-9/README.md"
+}

@@ -22,25 +22,6 @@
       "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
     },
     {
-      "key": "g02629190101:02629_01_1901-0021:",
-      "anchors": [
-        [
-          41.59415365094005,
-          -93.64152429999999
-        ],
-        [
-          41.59414125094082,
-          -93.63752879999998
-        ],
-        [
-          41.5906520511598,
-          -93.6415441
-        ]
-      ],
-      "report": "data/controls/sherman-hill-line-test-01.json",
-      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
-    },
-    {
       "key": "g02629190101:02629_01_1901-0019:",
       "anchors": [
         [
@@ -76,44 +57,6 @@
         ]
       ],
       "report": "data/controls/sherman-hill-line-test-01.json",
-      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0024:",
-      "anchors": [
-        [
-          41.590998020643546,
-          -93.63307357506613
-        ],
-        [
-          41.58793331551738,
-          -93.63306087506614
-        ],
-        [
-          41.59098682062481,
-          -93.63785997506614
-        ]
-      ],
-      "report": "data/controls/sheet24-boundary-test-01.json",
-      "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0028:",
-      "anchors": [
-        [
-          41.590631128638215,
-          -93.62522854511766
-        ],
-        [
-          41.58761472038682,
-          -93.62523574155276
-        ],
-        [
-          41.590637193313285,
-          -93.62993961813558
-        ]
-      ],
-      "report": "data/controls/sheet28-rigid-test-02.json",
       "approvalRecord": "Prior trial and visual-review records; locked in viewer blob 7bf06210e198b0c6c93ca94ddfa660a86dc10e0c"
     },
     {
@@ -383,44 +326,6 @@
       "approvalRecord": "docs/review-20261221-seventeen-originals.md"
     },
     {
-      "key": "g02629190101:02629_01_1901-0016:",
-      "anchors": [
-        [
-          41.5881508,
-          -93.6410795
-        ],
-        [
-          41.5881516,
-          -93.6370471
-        ],
-        [
-          41.5846118,
-          -93.6410774
-        ]
-      ],
-      "report": "data/controls/south-screen-01.json",
-      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0018:",
-      "anchors": [
-        [
-          41.586542,
-          -93.6314021
-        ],
-        [
-          41.583636,
-          -93.6303104
-        ],
-        [
-          41.585584,
-          -93.6359526
-        ]
-      ],
-      "report": "data/controls/south-screen-01.json",
-      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
-    },
-    {
       "key": "g02629190101:02629_01_1901-0054:a",
       "anchors": [
         [
@@ -456,25 +361,6 @@
         ]
       ],
       "report": "data/controls/north-screen-02.json",
-      "approvalRecord": "docs/review-20261221-seventeen-originals.md"
-    },
-    {
-      "key": "g02629190102:02629_02_1901-0156:",
-      "anchors": [
-        [
-          41.5938439,
-          -93.602073
-        ],
-        [
-          41.5946246,
-          -93.5981954
-        ],
-        [
-          41.5904134,
-          -93.6008443
-        ]
-      ],
-      "report": "data/controls/east-screen-01.json",
       "approvalRecord": "docs/review-20261221-seventeen-originals.md"
     },
     {
@@ -571,44 +457,6 @@
       ],
       "report": "docs/runs/20261222T054410Z-sheets-219a-220/220.json",
       "approvalRecord": "docs/review-20261221-sheet220.md"
-    },
-    {
-      "key": "g02629190102:02629_02_1901-0202:",
-      "anchors": [
-        [
-          41.6053598,
-          -93.6049343
-        ],
-        [
-          41.6053909,
-          -93.6008839
-        ],
-        [
-          41.6018216,
-          -93.6049247
-        ]
-      ],
-      "report": "docs/runs/20261222T062644Z-east-residential/decisions.json",
-      "approvalRecord": "docs/review-20261221-east-residential.md"
-    },
-    {
-      "key": "g02629190102:02629_02_1901-0183:",
-      "anchors": [
-        [
-          41.596213304465856,
-          -93.60719232875864
-        ],
-        [
-          41.59702003731091,
-          -93.60332722982193
-        ],
-        [
-          41.5927631719544,
-          -93.60595947555612
-        ]
-      ],
-      "report": "docs/runs/20261231-west-review/183.json",
-      "approvalRecord": "docs/review-20261231-west-pair.md"
     },
     {
       "key": "g02629190101:02629_01_1901-0068:",
@@ -1102,52 +950,6 @@
       }
     },
     {
-      "key": "g02629190102:02629_02_1901-0192:",
-      "anchors": [
-        [
-          41.5994599,
-          -93.6082103
-        ],
-        [
-          41.6002347,
-          -93.604315
-        ],
-        [
-          41.595985,
-          -93.6070065
-        ]
-      ],
-      "report": "docs/runs/20261231-edge-repairs/decisions.json",
-      "approvalRecord": "docs/review-20261231-twenty.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20261231c.json",
-        "sha256": "49470b26570871e68cf3524164db5af23f669ba3d7f6b10e9ca1365e005fa32d"
-      }
-    },
-    {
-      "key": "g02629190102:02629_02_1901-0193:",
-      "anchors": [
-        [
-          41.6000956,
-          -93.6047532
-        ],
-        [
-          41.6009148,
-          -93.6008893
-        ],
-        [
-          41.596645,
-          -93.6035239
-        ]
-      ],
-      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
-      "approvalRecord": "docs/review-20261231-twenty.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20261231c.json",
-        "sha256": "2b08e4cf32abf9602765f4ab17a2920d302ce2794f2b41db4bb4108fc662399c"
-      }
-    },
-    {
       "key": "g02629190102:02629_02_1901-0194:",
       "anchors": [
         [
@@ -1168,29 +970,6 @@
       "edges": {
         "file": "data/controls/revised-edge-repairs-20261231c.json",
         "sha256": "e7dbd14b6c939c0483cf9414c03377c788780d9e63acdb1dc8314fa2c6fe2b00"
-      }
-    },
-    {
-      "key": "g02629190102:02629_02_1901-0200:",
-      "anchors": [
-        [
-          41.60293,
-          -93.6049954
-        ],
-        [
-          41.6029568,
-          -93.6009434
-        ],
-        [
-          41.5993978,
-          -93.6049571
-        ]
-      ],
-      "report": "docs/runs/20261231-seam-cleanup/decisions.json",
-      "approvalRecord": "docs/review-20261231-twenty.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20261231c.json",
-        "sha256": "b521509cc64a7ba6ff5520896fa22c02f5fd7bb7108cb8e150d33d09e0c443db"
       }
     },
     {
@@ -1723,52 +1502,6 @@
       }
     },
     {
-      "key": "g02629190101:02629_01_1901-0003:",
-      "anchors": [
-        [
-          41.5832045,
-          -93.6236762
-        ],
-        [
-          41.5839898,
-          -93.6197698
-        ],
-        [
-          41.5797711,
-          -93.6224426
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-6/3.json",
-      "approvalRecord": "docs/review-20270101-fifty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101g.json",
-        "sha256": "7e30b8d83e6f1b33fc2f257cd81ffdcb35a98235df9d1eb2fa3d7a4352c26142"
-      }
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0005:",
-      "anchors": [
-        [
-          41.5829461,
-          -93.6352262
-        ],
-        [
-          41.5837637,
-          -93.6313317
-        ],
-        [
-          41.5795232,
-          -93.6339417
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-5/5.json",
-      "approvalRecord": "docs/review-20270101-fifty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101g.json",
-        "sha256": "82b6615a2e34f3a9421b13a275c3ccaa7f9ed25ce30038f26f2ae7dba7d56d97"
-      }
-    },
-    {
       "key": "g02629190101:02629_01_1901-0006:",
       "anchors": [
         [
@@ -1815,52 +1548,6 @@
       }
     },
     {
-      "key": "g02629190101:02629_01_1901-0008:",
-      "anchors": [
-        [
-          41.5861172,
-          -93.6254766
-        ],
-        [
-          41.5869176,
-          -93.6215758
-        ],
-        [
-          41.5826888,
-          -93.6242192
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-6/8.json",
-      "approvalRecord": "docs/review-20270101-fifty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101g.json",
-        "sha256": "598894169fee860fc174f6c2c6306a8fb798d2bc70502577e184fd7188178e4e"
-      }
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0009:",
-      "anchors": [
-        [
-          41.5866511,
-          -93.6229927
-        ],
-        [
-          41.5874829,
-          -93.6190375
-        ],
-        [
-          41.5832177,
-          -93.6218042
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-6/decisions.json",
-      "approvalRecord": "docs/review-20270101-fifty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101g.json",
-        "sha256": "b0801d4848e015135924c7b46d3adb153e9a3dac4eecc10017bdb866890662e3"
-      }
-    },
-    {
       "key": "g02629190101:02629_01_1901-0012:",
       "anchors": [
         [
@@ -1881,121 +1568,6 @@
       "edges": {
         "file": "data/controls/revised-edge-repairs-20270101g.json",
         "sha256": "688b3d0c9628961446f4deccdacab257b85399a674b549cc13f6a63982f290c6"
-      }
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0013:",
-      "anchors": [
-        [
-          41.5883452,
-          -93.6262312
-        ],
-        [
-          41.5891048,
-          -93.6223158
-        ],
-        [
-          41.5849042,
-          -93.6250379
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-6/13.json",
-      "approvalRecord": "docs/review-20270101-fifty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101g.json",
-        "sha256": "c69ceedfd628443ff43095d141d5216d43d6d39a1b937c0c3c79991b546a59f3"
-      }
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0017:",
-      "anchors": [
-        [
-          41.5882018,
-          -93.6325746
-        ],
-        [
-          41.5851981,
-          -93.6325553
-        ],
-        [
-          41.5881854,
-          -93.6372782
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-6/decisions.json",
-      "approvalRecord": "docs/review-20270101-fifty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101g.json",
-        "sha256": "1d7c7ae5556e727c2bbdf5069964fcf93f89ce5346a9f5ec9812769669562812"
-      }
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0027:",
-      "anchors": [
-        [
-          41.593454116635264,
-          -93.62528635145495
-        ],
-        [
-          41.59043791615475,
-          -93.62532155145495
-        ],
-        [
-          41.593484916640165,
-          -93.62999705145494
-        ]
-      ],
-      "report": "docs/runs/20261231-next-batch/27.json",
-      "approvalRecord": "docs/review-20270101-fifty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101g.json",
-        "sha256": "134d5b2fbf29b0e4ed584b348ac41197c2f7c3e220af80a6de5526d00e0f1d05"
-      }
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0029:",
-      "anchors": [
-        [
-          41.5937349,
-          -93.626183
-        ],
-        [
-          41.5937172,
-          -93.6222302
-        ],
-        [
-          41.5901951,
-          -93.6261347
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-6/decisions.json",
-      "approvalRecord": "docs/review-20270101-fifty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101g.json",
-        "sha256": "ae5a63f8a79d9bf4f4b6c4a5c0b561e1c9aee92dee8cbd05373cdf5af898b51d"
-      }
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0030:",
-      "anchors": [
-        [
-          41.590945,
-          -93.6262179
-        ],
-        [
-          41.5909431,
-          -93.6221729
-        ],
-        [
-          41.5874016,
-          -93.626221
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-6/30.json",
-      "approvalRecord": "docs/review-20270101-fifty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101g.json",
-        "sha256": "9957a03fb37cd3f43ddbe8e7a87c27ff6a7610b365f62400acf3fd26d48fdf65"
       }
     },
     {
@@ -2735,29 +2307,6 @@
       }
     },
     {
-      "key": "g02629190102:02629_02_1901-0184:",
-      "anchors": [
-        [
-          41.5968469,
-          -93.6040075
-        ],
-        [
-          41.5976378,
-          -93.6001032
-        ],
-        [
-          41.5934076,
-          -93.6027619
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-2/184.json",
-      "approvalRecord": "docs/review-20270101-fifty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101g.json",
-        "sha256": "e659305e28fbefe757f0daa929ca236d160ff2e5cfc1c0ed6715369e1dbb1a0c"
-      }
-    },
-    {
       "key": "g02629190102:02629_02_1901-0196:",
       "anchors": [
         [
@@ -2778,29 +2327,6 @@
       "edges": {
         "file": "data/controls/revised-edge-repairs-20270101g.json",
         "sha256": "30d0c1aae259a4221490ba16bdf8938ed67552acc4076e83d28e8156a62d7e6a"
-      }
-    },
-    {
-      "key": "g02629190102:02629_02_1901-0201:",
-      "anchors": [
-        [
-          41.6055029,
-          -93.6086148
-        ],
-        [
-          41.6055348,
-          -93.6045321
-        ],
-        [
-          41.6019656,
-          -93.6086379
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-4/decisions.json",
-      "approvalRecord": "docs/review-20270101-fifty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101g.json",
-        "sha256": "6dbec81b347018b7cfbfd87bcbd916c1a718d7fdcdf6f0247727bb7ceeea4eb4"
       }
     },
     {
@@ -2847,29 +2373,6 @@
       "edges": {
         "file": "data/controls/revised-edge-repairs-20270101h.json",
         "sha256": "377f27ef1f13167303c1bfe22f8228efd8c916db70e8f2364d40219ed72286d8"
-      }
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0026:a",
-      "anchors": [
-        [
-          41.5895573,
-          -93.6340395
-        ],
-        [
-          41.5903648,
-          -93.6301413
-        ],
-        [
-          41.58614,
-          -93.6327739
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-3/26a.json",
-      "approvalRecord": "docs/review-20270102-thirty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101h.json",
-        "sha256": "f3ed6113f1ec0b745688d1694262686445d2d7ad65a276801317f747232ae284"
       }
     },
     {
@@ -2949,29 +2452,6 @@
       }
     },
     {
-      "key": "g02629190101:02629_01_1901-0040:",
-      "anchors": [
-        [
-          41.5935552,
-          -93.6291409
-        ],
-        [
-          41.5905301,
-          -93.6291408
-        ],
-        [
-          41.5935551,
-          -93.6338786
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-4/40.json",
-      "approvalRecord": "docs/review-20270102-thirty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101h.json",
-        "sha256": "8762bcd649ca4b2048891b212f7dff7b269aca9a9d5a9bb57ec73df95d9d1f2e"
-      }
-    },
-    {
       "key": "g02629190101:02629_01_1901-0041:",
       "anchors": [
         [
@@ -2992,29 +2472,6 @@
       "edges": {
         "file": "data/controls/revised-edge-repairs-20270101h.json",
         "sha256": "151b01a30561eae9c41f5e9da2f9676a74040ca783a51fe586af23acfa3a1106"
-      }
-    },
-    {
-      "key": "g02629190101:02629_01_1901-0042:",
-      "anchors": [
-        [
-          41.5967346,
-          -93.6262973
-        ],
-        [
-          41.5967509,
-          -93.6222524
-        ],
-        [
-          41.5931915,
-          -93.6262717
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-6/42.json",
-      "approvalRecord": "docs/review-20270102-thirty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101h.json",
-        "sha256": "6b2220d1afe5d9263c712af89397c6e86577a81bd2382a4254dfb609f4d9f781"
       }
     },
     {
@@ -3281,29 +2738,6 @@
       }
     },
     {
-      "key": "g02629190102:02629_02_1901-0154:",
-      "anchors": [
-        [
-          41.5924324,
-          -93.6088961
-        ],
-        [
-          41.5932512,
-          -93.6050021
-        ],
-        [
-          41.5889934,
-          -93.6076033
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-2/154.json",
-      "approvalRecord": "docs/review-20270102-thirty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101h.json",
-        "sha256": "ef40862b7bad960bcf5a48048befa53960a95429395a1f88d8b96a061abc4114"
-      }
-    },
-    {
       "key": "g02629190102:02629_02_1901-0160:a",
       "anchors": [
         [
@@ -3370,52 +2804,6 @@
       "edges": {
         "file": "data/controls/revised-edge-repairs-20270101h.json",
         "sha256": "53527dd18f15432d1014e2b6534e2b3463987d5a14bad255cfcfae836253c24c"
-      }
-    },
-    {
-      "key": "g02629190102:02629_02_1901-0164:",
-      "anchors": [
-        [
-          41.5899722885,
-          -93.6063585025
-        ],
-        [
-          41.5907315492,
-          -93.6024430375
-        ],
-        [
-          41.5865141472,
-          -93.6051596315
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-7/164.json",
-      "approvalRecord": "docs/review-20270102-thirty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101h.json",
-        "sha256": "eb664e001cb5412283be209bc12e1c7bb6fb0f70425190fe23ebd440ac2358aa"
-      }
-    },
-    {
-      "key": "g02629190102:02629_02_1901-0165:",
-      "anchors": [
-        [
-          41.5902920015,
-          -93.6031740241
-        ],
-        [
-          41.5910955252,
-          -93.5992743818
-        ],
-        [
-          41.5868478844,
-          -93.6019053651
-        ]
-      ],
-      "report": "docs/runs/20270101-batch-7/165.json",
-      "approvalRecord": "docs/review-20270102-thirty-four.md",
-      "edges": {
-        "file": "data/controls/revised-edge-repairs-20270101h.json",
-        "sha256": "1dfd250887bb7aad657975a65bbe251ae31e68858db70c85f9051f297e9cb129"
       }
     },
     {
